@@ -31,6 +31,7 @@ pub const RESUME: i32 = 36;
 pub const BACK: i32 = 6;
 pub const DEEP: i32 = 0;
 pub const TURN: i32 = 16;
+pub const TURNBACK: i32 = 2;
 pub const DEPTH: i32 = 16;
 pub const SIDE: i32 = 2;
 pub const BAND: i32 = 5;

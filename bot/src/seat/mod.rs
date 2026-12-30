@@ -667,10 +667,16 @@ impl Player {
                             && u.at.distance2(home) < 400
                     })
                     .count();
-                let blocked = now - t >= 120 && idle * 2 >= n;
+                let fortified=TURNBACK>0 && contacts.iter().any(|c|c.structure && c.priority==4 && c.at.distance2(bend)<=64);
+                let blocked = now - t >= 120 && idle * 2 >= n || fortified;
                 if blocked || reached >= QUORUM || now - t >= 2400 {
                     self.flank = None;
                     self.bypassed = true;
+                    if fortified {
+                        event("SK diverted",&[now-t,reached as i32]);
+                        if TURNBACK==2 {self.last_move=now-REORDER;}
+                        if TURNBACK==3 {self.last_move=now;}
+                    }
                     event("SK turned", &[reached as i32, now - t, idle as i32]);
                 } else {
                     order = Objective::Push(bend);
