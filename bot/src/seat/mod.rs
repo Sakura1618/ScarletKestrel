@@ -21,7 +21,6 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
-    infantry_orders: i32,
     travelled: bool,
     scout_contact: bool,
     intercepts: i32,
@@ -40,6 +39,8 @@ struct Player {
     last_train: i32,
     rejects: i32,
     attacks: i32,
+    last_air: i32,
+    air_orders: i32,
 }
 
 impl Player {
@@ -56,7 +57,6 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
-            infantry_orders: 0,
             travelled: false,
             scout_contact: false,
             intercepts: 0,
@@ -75,6 +75,8 @@ impl Player {
             last_train: -200,
             rejects: 0,
             attacks: 0,
+            last_air: -100,
+            air_orders: 0,
         }
     }
 
@@ -221,7 +223,15 @@ impl Player {
         self.placement = None;
         self.place_failures = 0;
         if self.view.own(Prop::Factory_Building_Queued) == 0
-            && let Some(k) = roster.base.building()
+            && let Some(k) = (if roster.base.refineries > 0
+                && roster.base.air == 0
+                && roster.base.reserve >= 50
+                && self.view.permitted(Kind::Air)
+            {
+                Some(Kind::Air)
+            } else {
+                roster.base.building()
+            })
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
@@ -245,13 +255,11 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
-        } else if self.infantry_orders < 12
-            && base.barracks > 0
+        } else if base.air > 0
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
-            && self.view.permitted(Kind::Gi)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Gi)))
+            && self.view.permitted(Kind::Jet)
         {
-            self.infantry_orders += 1;
+            self.submit(Order::queue_production(self.view.ty(Kind::Jet)));
         }
         if base.factories > 0 {
             self.queue_checks += 1;
@@ -342,11 +350,53 @@ impl Player {
             self.dispatched = false
         }
 
-        let mut mobile = [Techno(0); 64];
-        let mut nmobile = 0;
-        let mut toggle = [Techno(0); 64];
-        let mut ntoggle = 0;
-        let mut crew = 0;
+        if now - self.last_air >= 72 && (roster.base.jets >= 3 || self.air_orders > 0) {
+            let mut flight = [Techno(0); 32];
+            let mut count = 0;
+            for o in roster.iter().filter(|o| o.kind == Kind::Jet).take(32) {
+                flight[count] = o.actor;
+                count += 1;
+            }
+            if count > 0 {
+                let pick = visible.live[..visible.n]
+                    .iter()
+                    .filter(|v| v.contact.structure)
+                    .min_by_key(|v| {
+                        (
+                            match v.kind {
+                                Kind::Power => 0,
+                                Kind::Yard => 1,
+                                Kind::Factory => 2,
+                                Kind::Refinery => 3,
+                                _ => 4,
+                            },
+                            v.contact.at.distance2(goal),
+                            v.contact.at,
+                        )
+                    });
+                let order = if let Some(v) = pick
+                    && self.view.visible_enemy(v.target)
+                {
+                    Order::attack(&flight[..count], v.target)
+                } else {
+                    Order::move_to(&flight[..count], cell(self.intel.clue().unwrap_or(goal)))
+                };
+                if self.submit(order) {
+                    if self.air_orders % 5 == 0 {
+                        event(
+                            "SK flight",
+                            &[
+                                count as i32,
+                                pick.map_or(-1, |v| v.kind as i32),
+                                visible.n as i32,
+                            ],
+                        );
+                    }
+                    self.last_air = now;
+                    self.air_orders += 1;
+                }
+            }
+        }
         let mut army = [Techno(0); 64];
         let mut n = 0;
         for o in roster
@@ -354,26 +404,8 @@ impl Player {
             .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi))
             .take(64)
         {
-            let deployed = o.kind == Kind::Gi && self.view.deployed(o);
-            if deployed {
-                crew += 1;
-            }
-            let hold = o.kind == Kind::Gi && contacts.iter().any(|c| c.at.distance2(o.at) <= 25);
-            if hold != deployed {
-                toggle[ntoggle] = o.actor;
-                ntoggle += 1;
-            } else if !hold {
-                mobile[nmobile] = o.actor;
-                nmobile += 1;
-            }
             army[n] = o.actor;
             n += 1;
-        }
-        if now % 36 == 4 && ntoggle > 0 {
-            self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
-        }
-        if now % 300 == 4 && self.infantry_orders > 0 {
-            event("SK platoon", &[n as i32, crew, ntoggle as i32]);
         }
         let nearby = roster
             .iter()
@@ -416,8 +448,7 @@ impl Player {
         };
         let elapsed = now - self.last_move;
         if (elapsed >= 135 || order != self.last_order && elapsed >= 60)
-            && nmobile > 0
-            && self.submit(Order::attack_move(&mobile[..nmobile], cell(destination)))
+            && self.submit(Order::attack_move(&army[..n], cell(destination)))
         {
             self.last_move = now;
             self.last_order = order;
