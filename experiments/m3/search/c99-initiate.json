@@ -1,0 +1,98 @@
+{
+  "label": "c99-initiate",
+  "groups": "YY",
+  "question": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging.",
+  "base": {
+    "YURI_SQUAD": 18,
+    "BRAWL": 1,
+    "BRAWL_OIL": 0,
+    "LATE_PRESSURE": 0
+  },
+  "variants": [
+    {},
+    {
+      "BRAWL": 2
+    },
+    {
+      "BRAWL_OIL": 1
+    },
+    {
+      "BRAWL": 2,
+      "BRAWL_OIL": 1
+    },
+    {
+      "YURI_SQUAD": 12
+    },
+    {
+      "YURI_SQUAD": 15
+    },
+    {
+      "YURI_SQUAD": 17
+    },
+    {
+      "YURI_SQUAD": 20
+    },
+    {
+      "YURI_SQUAD": 22
+    },
+    {
+      "YURI_SQUAD": 25
+    },
+    {
+      "YURI_SQUAD": 28
+    },
+    {
+      "YURI_SQUAD": 31
+    },
+    {
+      "YURI_SQUAD": 34
+    },
+    {
+      "YURI_WHEEL": 0
+    },
+    {
+      "YURI_WHEEL": 1
+    },
+    {
+      "YURI_WHEEL": 2
+    },
+    {
+      "YURI_SQUAD": 22,
+      "BRAWL_OIL": 1
+    },
+    {
+      "YURI_SQUAD": 26,
+      "BRAWL_OIL": 1
+    },
+    {
+      "YURI_SQUAD": 15,
+      "BRAWL_OIL": 1
+    },
+    {
+      "YURI_SQUAD": 21,
+      "YURI_WHEEL": 0
+    },
+    {
+      "YURI_SQUAD": 22,
+      "BRAWL": 2
+    },
+    {
+      "AIM_STYLE": 0
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,85,86,87,88",
+      "advance": 6
+    },
+    {
+      "selection": "5,6,13,14,25,26,37,38,49,50,61,62,65,66,73,74,89,90",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
