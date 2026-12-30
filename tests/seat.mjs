@@ -17,7 +17,7 @@ const cell = (x,y) => 2n<<48n | BigInt(x)<<16n | BigInt(y);
 const names = ["AMCV","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","CMIN","ADOG","MTNK","FV","E1","POST",
   "SMCV","NACNST","NAPOWR","NAHAND","NAREFN","NAWEAP","HARV","DOG","HTNK","HTK","E2",
   "PCV","YACNST","YAPOWR","YABRCK","YAREFN","YAWEAP","SMIN","BRUTE","LTNK","YTNK","INIT","ENGINEER","SENGINEER","YENGINEER","GAYARD","DEST","AMRADR","NAYARD","HYD","NARADR","YAYARD","BSUB","NAPSIS",
-  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI","ROBO","DRON","CAOS","SREF","V3","TELE","GHOST","BORIS","VIRUS","CAOILD","CATHOSP","CAMACH","CAAIRP","CAPOWR"];
+  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI","ROBO","DRON","CAOS","SREF","V3","TELE","GHOST","BORIS","VIRUS","CAOILD","CATHOSP","CAMACH","CAAIRP","CAPOWR","GAPILL","NALASR","YAGGUN"];
 const ty = name => 1n<<48n | BigInt(names.indexOf(name)+1);
 const slots = (count, base, kind, x, y) =>
   Array.from({length:count},(_,k)=>({handle:BigInt(base+k),kind,pos:cell(x+k%3,y+Math.floor(k/3))}));
@@ -47,7 +47,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       if(id===globalRef) {assert.equal(key,240);return val(house);}
       if(id===house){
         if(key===188) return standard?val(0,3):val(15);
-        const own={82:7000,83:200,84:80,87:0,189:0,191:0,192:1,199:0,200:0,203:0,204:1,207:0,208:0,...economy};
+        const own={82:7000,83:200,84:80,87:0,189:0,191:0,192:1,193:0,195:0,196:0,199:0,200:0,203:0,204:1,207:0,208:0,...economy};
         assert(Object.hasOwn(own,key),"unexpected private field "+key);
         return val(own[key]);
       }

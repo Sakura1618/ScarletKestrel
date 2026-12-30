@@ -1,6 +1,7 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod army;
 mod expansion;
+mod fort;
 mod log;
 mod logistics;
 mod navy;
@@ -45,6 +46,7 @@ struct Player {
     last_order: Objective,
     engaged: bool,
     fallbacks: i32,
+    guard: fort::Defense,
     phase: Phase,
     line: Line,
     approach: Approach,
@@ -94,6 +96,7 @@ impl Player {
             last_order: Objective::Wait,
             engaged: false,
             fallbacks: 0,
+            guard: fort::Defense::default(),
             phase: Phase::Normal,
             line: Line::default(),
             approach: Approach::default(),
@@ -159,6 +162,7 @@ impl Player {
         match phase {
             0 | 6 => {
                 self.survey(now, &roster, home);
+                self.fortify(now, &roster, home);
                 if let Some(yard) = roster.get(Kind::Yard) {
                     self.construct(now, &roster, yard.at);
                 }

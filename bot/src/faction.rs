@@ -16,7 +16,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
     [
         "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV",
         "E1", "ENGINEER", "GAYARD", "DEST", "AMRADR", "GATECH", "CARRIER", "SHAD", "GGI", "ROBO",
-        "SREF", "GHOST",
+        "SREF", "GHOST", "GAPILL",
     ],
     [
         "SMCV",
@@ -41,6 +41,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "DRON",
         "V3",
         "BORIS",
+        "NALASR",
     ],
     [
         "PCV",
@@ -65,6 +66,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "CAOS",
         "TELE",
         "VIRUS",
+        "YAGGUN",
     ],
 ];
 
@@ -73,6 +75,7 @@ impl Faction {
     pub fn foundation(self, k: Kind) -> Option<(i32, i32)> {
         Some(match k {
             Kind::Dock | Kind::Yard => (4, 4),
+            Kind::Turret => (1, 1),
             Kind::Lab if self == Self::Soviet => (3, 3),
             Kind::Lab => (3, 2),
             Kind::Power if self == Self::Soviet => (3, 2),

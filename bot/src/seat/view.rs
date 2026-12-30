@@ -238,7 +238,11 @@ impl View {
                     continue;
                 };
                 let role = self.role(t);
-                let kind = role.map_or(Kind::Other, |(_, k)| k);
+                let kind =
+                    role.map_or(
+                        Kind::Other,
+                        |(_, k)| if k == Kind::Turret { Kind::Other } else { k },
+                    );
                 let structure = category == Category::Building as i64;
                 let priority = if structure {
                     building_score(kind)

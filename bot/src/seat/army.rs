@@ -347,6 +347,7 @@ impl Player {
             event("SK combine", &[roster.base.tanks, self.infantry_orders]);
         }
 
+        self.observe_raid(now, home, contacts);
         self.direct_team(now, roster, goal, &visible);
         self.watch_sea(now, &visible);
         self.navigate(now, roster, goal, &visible);
@@ -447,6 +448,10 @@ impl Player {
         if n == 0 {
             self.engaged = false;
             self.last_order = Objective::Wait;
+            return;
+        }
+        if self.extra_wave() && self.attacks == 0 && !self.intel.imminent && self.guard.wait(now, n)
+        {
             return;
         }
         if self.infantry_pressure
