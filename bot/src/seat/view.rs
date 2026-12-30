@@ -207,34 +207,6 @@ impl View {
         out
     }
 
-    pub fn sample_fight(&self, roster:&Roster, visible:&Sight) {
-        const TYPES2: [&str; 24]=["MTNK","FV","E1","GGI","ADOG","CMIN","SREF","MGTK","BFRT","TANY","JUMPJET","ORCA","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","AMRADR","GATECH","ATESLA","NASAM","GAPILL","ROBO","CLEG"];
-        let mut table=[TypeRef(0);24];
-        for (t,k) in TYPES2.iter().zip(table.iter_mut()) {
-            *k=TypeRef::techno_type(t).unwrap_or_default();
-        }
-        let encode=|actor:Techno,p:Point|{
-            let kind=get(actor,Prop::Type).ok().and_then(|id|table.iter().position(|t|t.0==id)).map_or(0,|v|v as i32+1);
-            let hp=get(actor,Prop::HealthPercent).unwrap_or(0) as i32;
-            kind*40000000+hp*262144+p.x*512+p.y
-        };
-        let mut packet=[0;64];
-        let mut n=0;
-        for u in roster.iter().filter(|u|matches!(u.kind,Kind::Tank|Kind::Ifv)).take(64) {
-            packet[n]=encode(u.actor,u.at);
-            n+=1;
-        }
-        for s in packet[..n].chunks(6){ super::log::event("SK vehicles",s); }
-        let mut n=0;
-        for v in &visible.live[..visible.n] {
-            if self.visible_enemy(v.target) {
-                packet[n]=encode(v.target,v.contact.at);
-                n+=1;
-            }
-        }
-        for s in packet[..n].chunks(6){ super::log::event("SK watched",s); }
-    }
-
     pub fn rearming(&self, o: &Own) -> bool {
         get(o.actor, Prop::WeaponReady) == Ok(0)
     }
