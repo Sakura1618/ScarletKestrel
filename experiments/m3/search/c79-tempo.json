@@ -1,0 +1,85 @@
+{
+  "label": "c79-tempo",
+  "groups": "YS",
+  "question": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression.",
+  "base": {
+    "YURI_MINES": 1,
+    "YURI_SQUAD": 18,
+    "YURI_HOME": 8,
+    "MUSTER_GAP": 0
+  },
+  "variants": [
+    {},
+    {
+      "YURI_HOME": 13
+    },
+    {
+      "YURI_HOME": 18
+    },
+    {
+      "YURI_HOME": 24
+    },
+    {
+      "YURI_HOME": 18,
+      "YURI_SQUAD": 13
+    },
+    {
+      "YURI_HOME": 24,
+      "YURI_SQUAD": 23
+    },
+    {
+      "YURI_HOME": 24,
+      "YURI_SQUAD": 28
+    },
+    {
+      "YURI_HOME": 24,
+      "YURI_SQUAD": 18,
+      "MUSTER_GAP": 11
+    },
+    {
+      "YURI_HOME": 24,
+      "YURI_BARRACKS": 3
+    },
+    {
+      "YURI_HOME": 24,
+      "YURI_SQUAD": 24,
+      "YURI_BARRACKS": 3
+    },
+    {
+      "YURI_HOME": 24,
+      "YURI_BARRACKS": 4,
+      "YURI_SQUAD": 26
+    },
+    {
+      "YURI_HOME": 22,
+      "YURI_BARRACKS": 1,
+      "YURI_REINFORCE": 1
+    },
+    {
+      "YURI_HOME": 24,
+      "YURI_SQUAD": 11,
+      "YURI_BARRACKS": 3
+    },
+    {
+      "YURI_HOME": 18,
+      "YURI_SQUAD": 18,
+      "REPLAN_UNTIL": 4600,
+      "ORE_FIRST": 1
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,25,26,37,38,85,86",
+      "advance": 5
+    },
+    {
+      "selection": "3,4,13,14,27,28,39,40,49,50,61,62,73,74,87,88",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
