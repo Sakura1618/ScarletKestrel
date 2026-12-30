@@ -214,17 +214,39 @@ impl View {
     }
 
     pub fn paradrop(&self) -> Option<TypeRef> {
-        let weapon = TypeRef::super_weapon("AmerParaDropSpecial").ok()?;
-        let mut available = Find::super_weapons()
-            .owned_by(self.me)
-            .of_type(weapon)
-            .where_prop(Prop::Ready, Op::Eq, 1);
-        let mut raw = [0; 1];
-        if let Ok((1, _)) = available.page(&mut raw, 0) {
-            Some(weapon)
-        } else {
-            None
+        let mut slots = [0; 8];
+        let mut q = Find::super_weapons().owned_by(self.me);
+        let (n, _) = q.page(&mut slots, 0).ok()?;
+        for &raw in &slots[..n] {
+            let ty = TypeRef(get(Techno(raw), Prop::Type).ok()?);
+            let ready = get(Techno(raw), Prop::Ready).unwrap_or(0);
+            let idx = [
+                "AmerParaDropSpecial",
+                "AmericanParaDropSpecial",
+                "ParaDropSpecial",
+            ]
+            .iter()
+            .position(|id| TypeRef::super_weapon(id) == Ok(ty));
+            if frame() % 600 == 4 {
+                super::log::event(
+                    "SK charge",
+                    &[
+                        n as i32,
+                        ty.id(),
+                        idx.map_or(-1, |i| i as i32),
+                        ready as i32,
+                        get(Techno(raw), Prop::ChargePercent).unwrap_or(-1) as i32,
+                    ],
+                );
+            }
+            if ready == 1 && idx.is_some() {
+                return Some(ty);
+            }
         }
+        if n == 0 && frame() % 600 == 4 {
+            super::log::event("SK nocharge", &[]);
+        }
+        None
     }
     pub fn visible_enemy(&self, t: Techno) -> bool {
         get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Enemy as i64)
