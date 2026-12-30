@@ -20,6 +20,7 @@ pub struct Own {
 pub struct Roster {
     pub base: Base,
     pub forward_asset: Option<Point>,
+    pub wells: i32,
     entries: [Own; MAX_OWN],
     n: usize,
 }
@@ -120,6 +121,7 @@ impl View {
     pub fn roster(&mut self, goal: Option<Point>) -> Roster {
         let mut out = Roster {
             forward_asset: None,
+            wells: 0,
             base: Base {
                 cash: self.own(Prop::Money) as i32,
                 reserve: (self.own(Prop::PowerOutput) - self.own(Prop::PowerDrain)) as i32,
@@ -149,7 +151,14 @@ impl View {
                 let Ok(raw_cell) = get(actor, Prop::Cell) else {
                     continue;
                 };
-                let Some((side, kind)) = self.role(get(actor, Prop::Type).unwrap_or(0)) else {
+                let Ok(ty) = get(actor, Prop::Type) else {
+                    continue;
+                };
+                if ty != 0 && ty == self.sites_of_interest[0].0 {
+                    out.wells += 1;
+                    continue;
+                }
+                let Some((side, kind)) = self.role(ty) else {
                     continue;
                 };
                 if !self.identified && matches!(kind, Kind::Mcv | Kind::Yard) {
@@ -257,8 +266,9 @@ impl View {
         out
     }
 
-    pub fn neutral_sites(&self, home: Point) -> [i32; 6] {
+    pub fn neutral_sites(&self, home: Point) -> ([i32; 6], Option<Techno>) {
         let mut result = [0; 6];
+        let mut nearest = None;
         let mut cells = [0; 64];
         let mut q = Find::objects()
             .seen_by(self.me)
@@ -286,11 +296,18 @@ impl View {
                     let d = point(Cell(c)).distance2(home);
                     if result[5] == 0 || d < result[5] {
                         result[5] = d;
+                        nearest = Some(obj);
                     }
                 }
             }
         }
-        result
+        (result, nearest)
+    }
+
+    pub fn eligible_well(&self, target: Techno) -> bool {
+        get(target, Prop::Visible) == Ok(1)
+            && get(target, Prop::Relation) == Ok(Relation::Neutral as i64)
+            && get(target, Prop::Type) == Ok(self.sites_of_interest[0].0)
     }
 
     pub fn paradrop(&self) -> Option<TypeRef> {

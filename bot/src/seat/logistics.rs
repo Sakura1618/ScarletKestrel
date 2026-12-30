@@ -2,10 +2,7 @@ use super::*;
 
 impl Player {
     pub(super) fn mining(&mut self, now: i32, roster: &Roster, home: Point) {
-        if now % 450 == 11 && now < 7200 {
-            let sites = self.view.neutral_sites(home);
-            event("SK civic", &sites);
-        }
+        self.oil_plan(now, roster, home);
         if self.view.side == Faction::Yuri && RICH_MINES > 0 {
             if now >= self.ore_survey || self.mines_seen != roster.base.refineries {
                 self.ore_survey = now + 900;
@@ -187,6 +184,14 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
+        } else if self.oil.wants(now)
+            && base.barracks > 0
+            && roster.get(Kind::Engineer).is_none()
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Engineer)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Engineer)))
+        {
+            self.oil.trained(now);
         } else if self.need_support(now, roster) {
             self.recruit(roster);
         } else if self.infantry_orders < self.rifles()

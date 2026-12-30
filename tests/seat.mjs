@@ -27,7 +27,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
                          frames=172, scenario=null, economy={}, terrain=null }) {
   const trace=[], events=[], reads=[];
   const invisible=slots(covert,700,"E1",far,45);
-  let t=0, army=[], contacts=[], inst;
+  let t=0, army=[], contacts=[], neutral=[], inst;
   const view=()=>new DataView(inst.exports.memory.buffer);
   const text=(p,n)=>new TextDecoder().decode(new Uint8Array(inst.exports.memory.buffer,p,n));
   const api={
@@ -62,11 +62,12 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       assert(!invisible.some(x=>x.handle===id),"queried a hidden unit");
       assert.notEqual(id,house+1n,"queried other house with "+balance+" credits");
       const ally=army.find(x=>x.handle===id);
-      const actor=ally ?? contacts.find(x=>x.handle===id);
+      const passive=neutral.find(x=>x.handle===id);
+      const actor=ally ?? passive ?? contacts.find(x=>x.handle===id);
       assert(actor,"queried a stale or hidden reference");
       if(!ally) assert([156,32,9,2,0].includes(key),"private enemy field "+key);
-      const type=/^(GA|NA|YA)/.test(actor.kind) || actor.kind==="POST"?3:["E1","E2","INIT","BRUTE","ADOG","DOG"].includes(actor.kind)?0:1;
-      const fields={0:ty(actor.kind),2:type,9:actor.pos,12:actor.mission??5,32:ally?0:2,
+      const type=/^(GA|NA|YA|CA)/.test(actor.kind) || actor.kind==="POST"?3:["E1","E2","INIT","BRUTE","ADOG","DOG"].includes(actor.kind)?0:1;
+      const fields={0:ty(actor.kind),2:type,9:actor.pos,12:actor.mission??5,32:ally?0:passive?3:2,
                     156:1,182:actor.ready??1,183:actor.deployed??0};
       assert(Object.hasOwn(fields,key));
       return val(fields[key]);
@@ -88,7 +89,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       } else if(scope===0 && clauses.some(x=>x[0]===32&&x[2]===3n)){
         assert.equal(owner,0n);
         assert.deepEqual(clauses,[[239,0,1n],[156,0,1n],[32,0,3n],[2,0,3n],[5,4,0n]]);
-        found=[];
+        found=neutral.map(x=>x.handle);
       } else if(scope===0){
         assert.equal(owner,0n);
         assert.deepEqual(clauses,[[239,0,1n],[156,0,1n],[32,0,2n],[5,4,0n]]);
@@ -112,7 +113,8 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       const ids=Array.from({length:n},(_,i)=>w.getBigInt64(p+24+8*i,true));
       assert(ids.every(id=>army.some(x=>id===x.handle)));
       assert([0,3,4,6,7,9,11,12,14,17,18,19,20,26,27].includes(command));
-      if(command===3 || command===17 || command===18) assert(contacts.some(x=>x.handle===target));
+      if(command===3 || command===18) assert(contacts.some(x=>x.handle===target));
+      if(command===17) assert([...contacts,...neutral].some(x=>x.handle===target));
       trace.push([t,command,target,kind,ids]);
       return 0;
     },
@@ -127,7 +129,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
     army=[...slots(1,1,"GACNST",8,8), ...slots(1,2,"GAPILE",9,10),
           ...slots(1,3,"ADOG",8,10), ...slots(force,20,"E1",distance?28:8,10)];
     if(visible<2) army.push(...slots(6,100,"MTNK",9,9));
-    if(scenario) ({army,contacts}=scenario(t));
+    if(scenario) ({army,contacts,neutral=[]}=scenario(t));
     inst.exports.on_frame();
   }
   return {trace,events,reads};

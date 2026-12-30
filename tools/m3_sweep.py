@@ -27,7 +27,8 @@ BOUNDS = dict(sweep.RANGES, BARRACKS=(1,7), HOME_RIFLES=(0,50), FIELD_RIFLES=(0,
               YURI_SQUAD=(5,55), SOVIET_WHEEL=(0,3), YURI_WHEEL=(0,3), MARKSMEN=(0,8), TRAIN_AFTER=(1,36),
               PARAS=(0,1), BREACHERS=(0,1), READY_TEAM=(12,200), ALLIED_MINES=(1,3), GI_RESERVE=(5,55), ALLIED_RESUME=(2000,8600),
               SIGHT_RANGE=(0,1), GI_FIRE=(0,2), MARGIN=(0,12), MIX_AT=(0,5),
-              ALLIED_MIX=(0,5),YURI_MIX=(0,5),YURI_MIX_HEAVY=(0,5))
+              ALLIED_MIX=(0,5),YURI_MIX=(0,5),YURI_MIX_HEAVY=(0,5),
+              OIL_LIMIT=(0,4), OIL_RANGE=(64,2400), OIL_HOLD=(0,1))
 
 
 def tune(text, params):

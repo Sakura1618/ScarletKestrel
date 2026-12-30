@@ -86,3 +86,7 @@ pub const MIX_AT: i32 = 3;
 pub const ALLIED_MIX: i32 = 2;
 pub const YURI_MIX: i32 = 2;
 pub const YURI_MIX_HEAVY: i32 = 2;
+
+pub const OIL_LIMIT: i32 = 1;
+pub const OIL_RANGE: i32 = 576;
+pub const OIL_HOLD: i32 = 0;

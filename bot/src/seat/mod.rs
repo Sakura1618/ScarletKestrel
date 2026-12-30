@@ -1,5 +1,6 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod army;
+mod expansion;
 mod log;
 mod logistics;
 mod navy;
@@ -52,6 +53,7 @@ struct Player {
     industry: Option<i32>,
     armored_industry: Option<i32>,
     combined: bool,
+    oil: expansion::Expansion,
     contacted: bool,
     found_base: bool,
     last_status: i32,
@@ -100,6 +102,7 @@ impl Player {
             industry: None,
             armored_industry: None,
             combined: false,
+            oil: expansion::Expansion::default(),
             contacted: false,
             found_base: false,
             last_status: -600,
