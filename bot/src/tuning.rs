@@ -153,7 +153,9 @@ pub const URBAN_ROUTE: i32 = 3;
 // 0 coordinated volleys, 1 direct attack, 2 protect units in mid-reload.
 pub const OPEN_STYLE: i32 = 1;
 pub const TOWN_STYLE: i32 = 0;
-pub const SHELTER_WEIGHT: i32 = 82;
+pub const SHELTER_WEIGHT: i32 = 0;
+pub const STALL_DELAY: i32 = 288;
+pub const STALL_MIN: i32 = 600;
 
 pub const ENGINEERS: i32 = 0;
 pub const INFILTRATE: i32 = 38;

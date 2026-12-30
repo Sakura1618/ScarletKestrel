@@ -75,6 +75,7 @@ struct Leg {
 #[derive(Debug, Default)]
 pub struct Approach {
     active: Option<Leg>,
+    closest: Option<(i32, i32)>,
     turned: bool,
     breached: bool,
     last_core: Option<i32>,
@@ -151,6 +152,40 @@ impl Approach {
         }
     }
 
+    /// Measure advance of the first group instead of trusting a lone scout.
+    pub fn abort_stall(
+        &mut self,
+        now: i32,
+        troops: &[Point],
+        delay: i32,
+        minimum: i32,
+    ) -> Option<(i32, i32)> {
+        let leg = self.active?;
+        if delay == 0 || troops.len() < 4 {
+            return None;
+        }
+        let mut near = [i32::MAX; 4];
+        for at in troops {
+            let distance = at.distance2(leg.bend);
+            if let Some(i) = near.iter().position(|d| *d > distance) {
+                near[i..].rotate_right(1);
+                near[i] = distance;
+            }
+        }
+        let left = near[3].isqrt();
+        let (record, at) = self.closest.get_or_insert((left, now));
+        if left < *record {
+            *record = left;
+            *at = now;
+        }
+        if now - leg.since < minimum || now - *at < delay || near[3] <= 49 {
+            return None;
+        }
+        self.direct();
+        self.closest = None;
+        Some((left, now - leg.since))
+    }
+
     pub fn plan(
         &mut self,
         now: i32,
@@ -173,6 +208,7 @@ impl Approach {
             && force.attacks < 7
             && let Some(start) = flank(home, goal, seen)
         {
+            self.closest = None;
             self.active = Some(Leg {
                 bend: start.0,
                 since: now,
@@ -440,5 +476,32 @@ mod tests {
                 armor_priority(unit(kind, GOAL)) > armor_priority(building(Kind::Factory, GOAL))
             );
         }
+    }
+}
+
+#[cfg(test)]
+mod mobility_tests {
+    use super::*;
+
+    #[test]
+    fn a_single_forward_unit_does_not_conceal_a_stalled_group() {
+        let p = Point::new(70, 70);
+        let mut a = Approach {
+            active: Some(Leg {
+                bend: p,
+                since: 400,
+            }),
+            ..Approach::default()
+        };
+        let mut units = [p.shift(15, 0); 6];
+        units[0] = p;
+        assert_eq!(a.abort_stall(600, &units, 288, 600), None);
+        assert_eq!(a.abort_stall(910, &units, 288, 600), None);
+        units[1..4].fill(p.shift(10, 0));
+        assert_eq!(a.abort_stall(1000, &units, 288, 600), None);
+        assert_eq!(a.abort_stall(1260, &units, 288, 600), None);
+        assert_eq!(a.abort_stall(1300, &units, 288, 600), Some((10, 900)));
+        assert_eq!(a.abort_stall(1600, &units, 288, 600), None);
+        assert!(a.turned && a.active.is_none());
     }
 }
