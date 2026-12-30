@@ -1,0 +1,118 @@
+Checkout: I:\Red Alert 2\ScarletKestrel\external\vera20k
+Target: I:\Red Alert 2\ScarletKestrel\external\vera20k\target\owned-worktrees\617522812aa304c3
+Command: ['cargo', 'test', '--config', 'target."cfg(all())".runner=["C:\\\\Users\\\\Sakura\\\\AppData\\\\Local\\\\Python\\\\pythoncore-3.15-64\\\\python.exe", "I:\\\\Red Alert 2\\\\ScarletKestrel\\\\external\\\\vera20k\\\\tools\\\\_cargo_test_record.py", "C:\\\\Users\\\\Sakura\\\\AppData\\\\Local\\\\Temp\\\\cargo-tests-2_b997h2\\\\tests.jsonl"]', '--message-format=json-render-diagnostics', '--locked', '-p', 'vera20k-sim-ext', '--lib', 'standard_reads::tests', '--features', 'test-support', '--', '--skip', 'player_proxy_tests', '--skip', 'offline_async_tests']
+warning: variable does not need to be mutable
+   --> services\relay-protocol\src\journal.rs:164:13
+    |
+164 |         let mut builder = fs::DirBuilder::new();
+    |             ----^^^^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `vera20k-relay-protocol` (lib) generated 1 warning (run `cargo fix --lib -p vera20k-relay-protocol` to apply 1 suggestion)
+warning: variable does not need to be mutable
+  --> crates\wasm-ext\src\native\desktop.rs:23:13
+   |
+23 |         let mut config = config();
+   |             ----^^^^^^
+   |             |
+   |             help: remove this `mut`
+   |
+   = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+  --> crates\wasm-ext\src\native\desktop.rs:40:13
+   |
+40 |         let mut config = decoder_config();
+   |             ----^^^^^^
+   |             |
+   |             help: remove this `mut`
+
+warning: `vera20k-wasm-ext` (lib) generated 2 warnings (run `cargo fix --lib -p vera20k-wasm-ext` to apply 2 suggestions)
+   Compiling vera20k-sim-ext v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\ext_modules)
+warning: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency
+  --> src\sim\ext_modules\offline_async\external_bridge.rs:21:33
+   |
+21 |     let generation=NEXT_SESSION.fetch_update(Ordering::Relaxed,Ordering::Relaxed,
+   |                                 ^^^^^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+   |
+21 -     let generation=NEXT_SESSION.fetch_update(Ordering::Relaxed,Ordering::Relaxed,
+21 +     let generation=NEXT_SESSION.try_update(Ordering::Relaxed,Ordering::Relaxed,
+   |
+
+warning: `vera20k-sim-ext` (lib test) generated 1 warning (run `cargo fix --lib -p vera20k-sim-ext --tests` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.41s
+     Running unittests lib.rs (target\owned-worktrees\617522812aa304c3\debug\deps\vera20k_sim_ext-bf03cdba85c7e1f8.exe)
+Running I:\Red Alert 2\ScarletKestrel\external\vera20k\target\owned-worktrees\617522812aa304c3\debug\deps\vera20k_sim_ext-bf03cdba85c7e1f8.exe (build lock released)
+
+running 61 tests
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b1_launch_and_reserved_rules_reject_invalid ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2_profile_independent_and_legacy_identity ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2_cancel_before_completion_never_clones ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b1_native_economy_power_and_opening ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b2_computer_busy_infantry_holder_preserved ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2_busy_independent_holder_is_not_replaced ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2_independent_queues_and_build_limit ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b_independent_infantry_native_completion ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b2_computer_aircraft_native_completion ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b2_computer_infantry_native_completion ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b2_computer_naval_native_completion ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b_computer_explicit_native_factory_ai_completion ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2_shared_paid_completion_and_refund ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b_profile_v3_and_old_v2_digest ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b_aircraft_native_docks_and_capacity ... ok
+test sim::ext_modules::standard_reads::tests::released_standard_domains_with_live_slot_keep_the_gate_not_the_revocation_path ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b2_stock_vat_only_paid_original_triggers_native_copy ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat_b1_paid_cancel_unchanged ... ok
+test sim::ext_modules::standard_reads::tests::scarlet_loss_reacquisition_cloak_and_disguise ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b2_partial_airfield_two_paid_completions ... ok
+test sim::ext_modules::standard_reads::tests::standard_build_cost_quotes_native_own_price_in_get_and_find ... ok
+test sim::ext_modules::standard_reads::tests::standard_attachment_uses_carrier_sight_and_exact_seat_sample ... ok
+test sim::ext_modules::standard_reads::tests::standard_can_enter_reads_own_carriers_for_an_own_viewpoint_object ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b_infantry_legacy_mask_and_stable_factory_order ... ok
+test sim::ext_modules::standard_reads::tests::standard_detached_snapshot_is_stable_and_seat_filtered ... ok
+test sim::ext_modules::standard_reads::tests::scarlet_out_of_sight_variations_match_snapshots_queries_and_subscriptions ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::naval_production_delivers_an_icebreaker_and_its_free_copy_on_water ... ok
+test sim::ext_modules::standard_reads::tests::standard_factory_properties_distinguish_exact_holders_and_effective_routing ... ok
+test sim::ext_modules::standard_reads::tests::standard_guest_queue_paid_cancel_and_duplicate_refusal ... ok
+test sim::ext_modules::standard_reads::tests::standard_order_at_deduplicates_current_frame_and_reports_backpressure ... ok
+test sim::ext_modules::standard_reads::tests::standard_lost_actor_and_house_orders_produce_issuer_refusals ... ok
+test sim::ext_modules::standard_reads::tests::standard_native_order_receipts_correlate_actual_dispatch_and_rejection ... ok
+test sim::ext_modules::standard_reads::tests::standard_enter_order_rechecks_at_dispatch_and_boards_only_when_valid ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_answers_relation_for_seen_enemy_and_keeps_other_props_hidden ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b_naval_water_and_refused_copy_cleanup ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_answers_visible_for_seen_enemy_and_excludes_hidden ... ok
+test sim::ext_modules::standard_reads::tests::standard_public_object_vars_do_not_reveal_hidden_holders ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_does_not_reveal_sim_only_handles ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_filters_order_succeeded_by_issuing_house ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_blocks_hidden_reads_but_open_seat_keeps_them ... ok
+test sim::ext_modules::standard_reads::tests::queued_module_orders_recheck_house_authority_at_drain ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_filters_rules_and_raw_string_names ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_hides_map_team_type_name_lookups ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_keeps_only_own_house_command_subscriptions ... ok
+test sim::ext_modules::standard_reads::tests::standard_rally_receipts_count_producers_across_ownership_changes ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_lists_unrevealed_cells_but_hides_dynamic_cell_props ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_orders_stop_when_house_control_is_lost ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b_native_grinder_consumes_free_copy_without_credit ... ok
+test sim::ext_modules::standard_reads::tests::standard_snapshot_is_taken_once_per_frame ... ok
+test sim::ext_modules::standard_reads::tests::standard_snapshot_guest_short_buffer_and_atomic_copy ... ok
+test sim::ext_modules::standard_reads::tests::standard_seat_refuses_privileged_writes_and_keeps_ordinary_orders ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b2_computer_repair_sale_actual_credit ... ok
+test sim::ext_modules::standard_reads::tests::compatibility_policy_survives_engine_snapshot_as_the_open_default ... ok
+test sim::ext_modules::standard_reads::tests::standard_order_at_guest_uses_existing_pending_queue ... ok
+test sim::ext_modules::standard_reads::tests::standard_policy_survives_engine_snapshot_and_keeps_gate ... ok
+test sim::ext_modules::standard_reads::tests::standard_policy_survives_trap_takeover_and_other_seat_continues ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2_saved_delivered_copy_no_repeat ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b1_saved_rules_and_world_restore ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b_saved_mobile_profile_and_copy ... ok
+test sim::ext_modules::standard_reads::tests::match_cheat::match_cheat_b2b2_computer_profile_and_saved_mobile_products ... ok
+test sim::ext_modules::standard_reads::tests::player_load_restores_module_slots_and_resaves_them ... ok
+
+test result: ok. 61 passed; 0 failed; 0 ignored; 0 measured; 105 filtered out; finished in 2.09s
+
+cargo_run: 9.8 s in all: 0.7 s waiting for the build lock, 0.0 s cache retention, 5.7 s Cargo, 2.1 s tests

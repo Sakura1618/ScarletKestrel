@@ -1,0 +1,91 @@
+{
+  "host": {
+    "automation_allowed": false,
+    "building_production_queue": false,
+    "per_factory_queues": false,
+    "retail_pathfinding": false,
+    "superweapon_limit": 0,
+    "terrain_deformation": false,
+    "wasm_budget": 0
+  },
+  "launch_options": {
+    "ally_change_allowed": true,
+    "bases": true,
+    "bridges_destroyable": true,
+    "build_off_ally": true,
+    "crates": false,
+    "default_ai_difficulty": 0,
+    "fog_of_war": false,
+    "game_speed": 1,
+    "harvester_truce": false,
+    "mcv_redeploy": true,
+    "multi_engineer": false,
+    "short_game": true,
+    "shroud": true,
+    "starting_credits": 10000,
+    "super_weapons": true,
+    "tech_level": 10,
+    "tiberium_grows": true,
+    "unit_count": 0
+  },
+  "maps": {
+    "BldFeud.MAP": {
+      "ini_hash": "0cd89c164d69056b",
+      "mp_starts": {
+        "0": [
+          36,
+          77
+        ],
+        "1": [
+          77,
+          36
+        ]
+      },
+      "rule_hash": "0384fe8dd0e835ef"
+    },
+    "XMP29U2.MAP": {
+      "ini_hash": "9780b5e7d6705369",
+      "mp_starts": {
+        "0": [
+          52,
+          97
+        ],
+        "1": [
+          65,
+          20
+        ]
+      },
+      "rule_hash": "254d20d45800ca46"
+    }
+  },
+  "options": {
+    "ai_difficulty": 0,
+    "ai_players": 2,
+    "ally_change_allowed": true,
+    "bans": {
+      "france": false,
+      "spy": false,
+      "stolen_tech": false,
+      "yuri": false
+    },
+    "bases": true,
+    "bridges_destroyable": true,
+    "build_off_ally": true,
+    "crates": false,
+    "extra_upgrade_crates": false,
+    "fog_of_war": false,
+    "game_speed": 1,
+    "harvester_truce": false,
+    "mcv_redeploy": true,
+    "multi_engineer": false,
+    "no_harvester_auto_attack": false,
+    "short_game": true,
+    "shroud": true,
+    "starting_credits": 10000,
+    "super_weapons": true,
+    "tech_level": 10,
+    "tiberium_grows": true,
+    "unit_count": 0,
+    "upgrade_crate_limit": 0
+  }
+}

@@ -74,7 +74,7 @@ def environment():
 
 
 def verify_retail():
-    allowed = INPUT["retail_archives_sha256"]
+    allowed = (INPUT["retail_archives_sha256"] | SOURCES["retail_dependencies"])
     require(set(p.name for p in DATA.iterdir()) == set(allowed), "unexpected retail file")
     for name, expected in allowed.items():
         check(DATA / name, expected)
@@ -87,7 +87,7 @@ def provision():
         folder.mkdir(exist_ok=True)
         require(folder.resolve().parent == LAB.resolve(), "redirected lab folder")
     check(INPUT["engine"], INPUT["engine_sha256"])
-    for name, expected in INPUT["retail_archives_sha256"].items():
+    for name, expected in (INPUT["retail_archives_sha256"] | SOURCES["retail_dependencies"]).items():
         original = Path(INPUT["retail_data"]) / name
         check(original, expected)
         if not (DATA / name).exists():

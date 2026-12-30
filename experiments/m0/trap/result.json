@@ -1,0 +1,326 @@
+{
+  "bots": {
+    "1": {
+      "aided": false,
+      "audit": {
+        "add_money": 0,
+        "add_money_credits": 0,
+        "ignore_prerequisites": 0,
+        "ignore_prerequisites_end": 0,
+        "instant_production": 0,
+        "instant_production_end": 0
+      },
+      "domains": 0,
+      "domains_seen": 15,
+      "dropout": true,
+      "file": "Trap.wasm",
+      "frames": 6,
+      "guard": {
+        "first_assistance": null,
+        "first_loss": 7,
+        "first_missing": 7,
+        "first_policy_change": null,
+        "house": 1,
+        "mask_intersection": 0,
+        "policy": "StandardPlayer",
+        "row": 1,
+        "samples": 61
+      },
+      "house": "Computer1",
+      "launch": 2,
+      "ops_max": 56,
+      "ops_p50": 56,
+      "ops_p99": 56,
+      "reason": "\"the bot Trap.wasm on seat 2 stopped in on_frame: trapped: wasmtime error: wasm trap: wasm `unreachable` instruction executed; wasm backtrace:; #0 func_index=3 func_offset=0x44 module_offset=0x1a5; #1 func_index=2 func_offset=0x70 module_offset=0x12f; the native AI takes over its house\"",
+      "seat": 1,
+      "sha256": "d0a232df9b129f37c914d2397f38817c92a138be330591622a1735208271ef91",
+      "stop_tick": "7",
+      "stopped": true
+    }
+  },
+  "candidate": "d0a232df9b129f37c914d2397f38817c92a138be330591622a1735208271ef91",
+  "end": {
+    "decided": false,
+    "first": {
+      "AMCV": 0,
+      "GACNST": 33
+    },
+    "houses": [
+      {
+        "bot": false,
+        "bot_row": null,
+        "buildings_lost": 0,
+        "built": 0,
+        "country": "Americans",
+        "credits": 10000,
+        "defeated": true,
+        "handicap": {
+          "income_cut": 0,
+          "no_commander": false,
+          "vera_seat": 0
+        },
+        "human": true,
+        "index": 0,
+        "kills": 0,
+        "kind": "watcher",
+        "mask": 0,
+        "name": "Watcher0",
+        "objects": [],
+        "observer": true,
+        "player_economy": true,
+        "policy": null,
+        "profile": "Original",
+        "spent": 0,
+        "start_slot": null,
+        "units_lost": 0
+      },
+      {
+        "bot": true,
+        "bot_row": 1,
+        "buildings_lost": 0,
+        "built": 0,
+        "country": "Americans",
+        "credits": 10000,
+        "defeated": false,
+        "handicap": {
+          "income_cut": 0,
+          "no_commander": false,
+          "vera_seat": 0
+        },
+        "human": false,
+        "index": 1,
+        "kills": 0,
+        "kind": "computer, VERA AI, bot seat",
+        "mask": 0,
+        "name": "Computer1",
+        "objects": [],
+        "observer": false,
+        "player_economy": true,
+        "policy": "StandardPlayer",
+        "profile": "Adaptive",
+        "spent": 0,
+        "start_slot": 0,
+        "units_lost": 0
+      },
+      {
+        "bot": false,
+        "bot_row": null,
+        "buildings_lost": 0,
+        "built": 0,
+        "country": "Americans",
+        "credits": 10000,
+        "defeated": false,
+        "handicap": {
+          "income_cut": 0,
+          "no_commander": false,
+          "vera_seat": 0
+        },
+        "human": false,
+        "index": 2,
+        "kills": 0,
+        "kind": "computer, VERA AI",
+        "mask": 0,
+        "name": "Computer2",
+        "objects": [],
+        "observer": false,
+        "player_economy": true,
+        "policy": null,
+        "profile": "Adaptive",
+        "spent": 0,
+        "start_slot": 1,
+        "units_lost": 0
+      }
+    ],
+    "last_tank_fire": null,
+    "low_power": 0,
+    "observed": {
+      "AMCV": 1,
+      "GACNST": 1
+    },
+    "paid_unload_ticks": 0,
+    "peak_tanks": 0,
+    "ticks": 60
+  },
+  "final": "8c88ef3449cbfdb3",
+  "frames": "fa6fe2f6644cba8f8ef308a5c8ce4f7ec4e34150f4d868b18c11b51f04696383",
+  "id": 13,
+  "kind": "probe",
+  "opening": {
+    "ares": false,
+    "automation": false,
+    "bot_budget": 500000,
+    "building_queue": false,
+    "effective_digest": "129fb585ced2a5acf63b1fcb33d66046b46e31b4cb04be0f16dc611bd7fd7d9a",
+    "fix_original_bugs": false,
+    "houses": [
+      {
+        "bot": false,
+        "bot_row": null,
+        "buildings_lost": 0,
+        "built": 0,
+        "country": "Americans",
+        "credits": 10000,
+        "defeated": false,
+        "handicap": {
+          "income_cut": 0,
+          "no_commander": false,
+          "vera_seat": 0
+        },
+        "human": true,
+        "index": 0,
+        "kills": 0,
+        "kind": "watcher",
+        "mask": 0,
+        "name": "Watcher0",
+        "objects": [],
+        "observer": true,
+        "player_economy": true,
+        "policy": null,
+        "profile": "Original",
+        "spent": 0,
+        "start_slot": null,
+        "units_lost": 0
+      },
+      {
+        "bot": true,
+        "bot_row": 1,
+        "buildings_lost": 0,
+        "built": 0,
+        "country": "Americans",
+        "credits": 10000,
+        "defeated": false,
+        "handicap": {
+          "income_cut": 0,
+          "no_commander": false,
+          "vera_seat": 0
+        },
+        "human": false,
+        "index": 1,
+        "kills": 0,
+        "kind": "computer, bot",
+        "mask": 15,
+        "name": "Computer1",
+        "objects": [
+          [
+            "AMCV",
+            36,
+            77
+          ]
+        ],
+        "observer": false,
+        "player_economy": true,
+        "policy": "StandardPlayer",
+        "profile": "Adaptive",
+        "spent": 0,
+        "start_slot": 0,
+        "units_lost": 0
+      },
+      {
+        "bot": false,
+        "bot_row": null,
+        "buildings_lost": 0,
+        "built": 0,
+        "country": "Americans",
+        "credits": 10000,
+        "defeated": false,
+        "handicap": {
+          "income_cut": 0,
+          "no_commander": false,
+          "vera_seat": 0
+        },
+        "human": false,
+        "index": 2,
+        "kills": 0,
+        "kind": "computer, VERA AI",
+        "mask": 0,
+        "name": "Computer2",
+        "objects": [
+          [
+            "AMCV",
+            77,
+            36
+          ]
+        ],
+        "observer": false,
+        "player_economy": true,
+        "policy": null,
+        "profile": "Adaptive",
+        "spent": 0,
+        "start_slot": 1,
+        "units_lost": 0
+      }
+    ],
+    "ini_hash": "0cd89c164d69056b",
+    "initial_state": "e85a063a54eda648",
+    "match_cheat": false,
+    "mp_starts": {
+      "0": [
+        36,
+        77
+      ],
+      "1": [
+        77,
+        36
+      ]
+    },
+    "npatch": false,
+    "options": {
+      "ai_difficulty": 0,
+      "ai_players": 2,
+      "ally_change_allowed": true,
+      "bans": {
+        "france": false,
+        "spy": false,
+        "stolen_tech": false,
+        "yuri": false
+      },
+      "bases": true,
+      "bridges_destroyable": true,
+      "build_off_ally": true,
+      "crates": false,
+      "extra_upgrade_crates": false,
+      "fog_of_war": false,
+      "game_speed": 1,
+      "harvester_truce": false,
+      "mcv_redeploy": true,
+      "multi_engineer": false,
+      "no_harvester_auto_attack": false,
+      "short_game": true,
+      "shroud": true,
+      "starting_credits": 10000,
+      "super_weapons": true,
+      "tech_level": 10,
+      "tiberium_grows": true,
+      "unit_count": 0,
+      "upgrade_crate_limit": 0
+    },
+    "per_factory_queues": false,
+    "phobos": false,
+    "player_bot_policy": true,
+    "rule_hash": "0384fe8dd0e835ef",
+    "seed": 1021,
+    "source": {
+      "entry_id": -2143682304,
+      "kind": "mix",
+      "logical_name": "BldFeud.MAP",
+      "payload_len": 72457,
+      "source_archive": "multimd.mix",
+      "source_sha256": "bf66f8ea4ca023cc53361adfb8af2a86d3c3875e4a0675a1b675e88c45ccf8f0"
+    },
+    "terrain_deformation": false,
+    "waypoints": [
+      [
+        36,
+        77
+      ],
+      [
+        77,
+        36
+      ]
+    ]
+  },
+  "result": "technical_loss",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "86d765cd36f86ae301c572d02d8454e1ab84d2b1aeb3385a31edbdba5476425e",
+  "ticks": 60
+}

@@ -1,0 +1,516 @@
+diff --git a/src/bin/scarlet_referee.rs b/src/bin/scarlet_referee.rs
+new file mode 100644
+index 0000000000000000000000000000000000000000..c3497309543b954f0edf1f3fe2e62a4b3508b91a
+--- /dev/null
++++ b/src/bin/scarlet_referee.rs
+@@ -0,0 +1,282 @@
++//! Isolated headless match admission and read-only evidence. No calls from the simulation.
++use super::*;
++use serde_json::{Value, json};
++use std::collections::{BTreeMap, BTreeSet};
++use vera20k_core::sim::ext_state::{BOT_FRAME_BUDGET, ModuleSource};
++use vera20k_core::skirmish_launch::{BotSeatPolicy, LaunchStartPosition};
++
++pub(super) fn seat(s: &mut SkirmishLaunchSession, first: u8) -> Result<(), String> {
++    if first > 1 || s.opponents.len() != 2 || s.humans.len() != 1 {
++        return Err("expected two computer seats with starts 0/1".into());
++    }
++    for (row, start) in s.opponents.iter_mut().zip([first, 1 - first]) {
++        row.start_position = LaunchStartPosition::Position(start);
++    }
++    let o = &mut s.options;
++    o.starting_credits = 10_000;
++    o.unit_count = 0;
++    o.bases = true;
++    o.short_game = true;
++    o.super_weapons = true;
++    o.crates = false;
++    o.fog_of_war = false;
++    o.shroud = true;
++    Ok(())
++}
++
++fn seats(sim: &Simulation, opening: bool) -> Vec<Value> {
++    let mut rows = Vec::new();
++    let claims = sim.ext_modules().claims();
++    for &owner in sim.houses().order() {
++        let who = sim.resolve(owner);
++        let observer = sim.session().is_observer_house(owner);
++        let house = &sim.houses()[&owner];
++        if !observer && house.multiplay_passive() {
++            continue;
++        }
++        let index = sim.houses().index_of(owner).unwrap();
++        let objects: Vec<_> = sim
++            .entities()
++            .iter_with_hot()
++            .filter(|(_, e, h)| {
++                opening && e.owner() == owner && h.is_alive() && !h.status().in_limbo()
++            })
++            .map(|(_, e, _)| json!([sim.resolve(e.type_ref()), e.position.rx(), e.position.ry()]))
++            .collect();
++        let stats = house.stats();
++        let start = sim
++            .session()
++            .start_slot_houses()
++            .iter()
++            .find(|(_, occupant)| **occupant == owner)
++            .map(|(slot, _)| *slot);
++        rows.push(json!({
++            "name":who, "index":index, "country":house.country().map(|c| sim.resolve(c)),
++            "human":house.is_human(), "observer":observer, "start_slot":start, "objects":objects,
++            "defeated":house.is_defeated(), "kind":house_kind(sim,owner,house),
++            "profile":format!("{:?}",house.ai_profile()), "handicap":house.bench_handicap(),
++            "bot":house.bot_seat(), "player_economy":house.uses_player_economy_or_combat_rules(sim.session().rule_policy()),
++            "policy":claims.bot_policy(index).map(|p|format!("{p:?}")),
++            "mask":claims.mask(index), "bot_row":claims.bot_seat(index),
++            "credits":house.economy().available_money(), "spent":house.economy().spent_credits(),
++            "built":stats.built(), "kills":stats.kills(),
++            "units_lost":stats.units_lost(),"buildings_lost":stats.buildings_lost()
++        }));
++    }
++    rows
++}
++
++pub(super) fn describe(scene: &HeadlessScenario, args: &Args) {
++    let sim = scene.sim();
++    let rules = &scene.runtime.resources.rules;
++    let digest = vera20k_core::map::source::effective_network_map_digest(
++        &scene.map.ini,
++        false,
++        rules.ares(),
++    );
++    println!(
++        "sk_open {}",
++        json!({
++            "seed":args.seed, "source":scene.source, "effective_digest":digest,
++            "waypoints":[sim.session().waypoint_cell(0),sim.session().waypoint_cell(1)],
++            "mp_starts":sim.session().mp_start_waypoints(), "options":sim.session().game_options(),
++            "houses":seats(sim,true), "phobos":rules.phobos(), "npatch":rules.npatch(), "ares":rules.ares(),
++            "match_cheat":rules.match_cheat().is_some(),"automation":sim.ext_modules().automation_allowed(),
++            "player_bot_policy":sim.session().rule_policy().bot_seat_player_economy(),
++            "bot_budget":BOT_FRAME_BUDGET,
++            "fix_original_bugs":rules.fixes_original_bugs(),
++            "building_queue":rules.general.building_production_queue,
++            "per_factory_queues":rules.general.per_factory_queues,
++            "terrain_deformation":sim.resolved_terrain().map(|t|t.terrain_deformation()),
++            "rule_hash":format!("{:016x}",rules.simulation_config_hash()),
++            "ini_hash":format!("{:016x}",rules.source_ini_hash()),
++            "initial_state":format!("{:016x}",sim.state_hash())
++        })
++    );
++}
++
++#[derive(Default)]
++pub(super) struct Referee {
++    guards: Vec<Guard>,
++    samples: u64,
++    low_power: u64,
++    first: BTreeMap<String, u64>,
++    seen: BTreeSet<u64>,
++    totals: BTreeMap<String, usize>,
++    cargo: BTreeMap<u64, u32>,
++    ledger: i64,
++    deposits: u64,
++    last_shot: Option<u64>,
++    peak_tanks: usize,
++}
++
++struct Guard {
++    row: u8,
++    house: usize,
++    policy: BotSeatPolicy,
++    all: i64,
++    first_loss: Option<u64>,
++    first_help: Option<u64>,
++    first_missing: Option<u64>,
++    first_policy: Option<u64>,
++}
++impl Referee {
++    pub(super) fn new(sim: &Simulation) -> Self {
++        let mut audit = Self::default();
++        for row in [1, 2] {
++            let c = sim.ext_modules().claims();
++            if let (Some(house), Some(policy)) = (c.bot_house(row), c.bot_policy_of_seat(row)) {
++                audit.guards.push(Guard {
++                    row,
++                    house,
++                    policy,
++                    all: 15,
++                    first_loss: None,
++                    first_help: None,
++                    first_missing: None,
++                    first_policy: None,
++                });
++            }
++        }
++        audit.observe(sim, 0);
++        audit
++    }
++
++    pub(super) fn observe(&mut self, sim: &Simulation, tick: u64) {
++        let modules = sim.ext_modules();
++        let claims = modules.claims();
++        let status = modules.status();
++        let helps = modules.bot_help();
++        self.samples += 1;
++        for g in &mut self.guards {
++            let source = ModuleSource::Bot(g.row);
++            let mask = claims.mask(g.house);
++            g.all &= mask;
++            if mask != 15 {
++                g.first_loss.get_or_insert(tick);
++            }
++            if claims.bot_policy(g.house) != Some(g.policy)
++                || claims.bot_house(g.row) != Some(g.house)
++                || claims.bot_seat(g.house) != Some(g.row)
++            {
++                g.first_policy.get_or_insert(tick);
++            }
++            if !status
++                .iter()
++                .any(|(m, reason)| *m == source && reason.is_none())
++            {
++                g.first_missing.get_or_insert(tick);
++            }
++            let ctl = modules.held().house_controls(g.house as u32);
++            if ctl.instant_production != 0
++                || ctl.ignore_prerequisites
++                || helps.iter().any(|(m, v)| {
++                    *m == source
++                        && (v.add_money != 0
++                            || v.add_money_credits != 0
++                            || v.ignore_prerequisites != 0
++                            || v.instant_production != 0)
++                })
++            {
++                g.first_help.get_or_insert(tick);
++            }
++        }
++        // Candidate's own units only. No opponent, scout-target or spectator data is
++        // exposed here. This is a sink on the CLI side of the Wasm boundary.
++        let Some(g) = self
++            .guards
++            .iter()
++            .find(|g| g.row == 1 && g.policy == BotSeatPolicy::StandardPlayer)
++        else {
++            return;
++        };
++        let owner = sim.houses().order()[g.house];
++        if sim
++            .power_states()
++            .get(&owner)
++            .is_some_and(|s| s.is_low_power())
++        {
++            self.low_power += 1;
++        }
++        let eco = sim.houses()[&owner].economy();
++        let ledger = i64::from(eco.available_money()) + i64::from(eco.spent_credits());
++        let mut tanks = 0usize;
++        for (id, e, hot) in sim.entities().iter_with_hot() {
++            if e.owner() != owner || !hot.is_alive() {
++                continue;
++            }
++            let name = sim.resolve(e.type_ref());
++            if let Some(m) = sim.miners().get(id) {
++                let cargo = m.cargo().len() as u32;
++                let before = self.cargo.insert(id, cargo).unwrap_or(0);
++                if cargo > 0 {
++                    self.first.entry("ore_loaded".into()).or_insert(tick);
++                }
++                if cargo < before && ledger > self.ledger {
++                    self.first.entry("ore_paid".into()).or_insert(tick);
++                    self.deposits += 1;
++                }
++            }
++            if hot.status().in_limbo() {
++                continue;
++            }
++            if self.seen.insert(id) {
++                self.first.entry(name.to_owned()).or_insert(tick);
++                *self.totals.entry(name.to_owned()).or_default() += 1;
++            }
++            if name == "MTNK" {
++                tanks += 1;
++                if hot.last_fire_frame().frame() >= 0 {
++                    self.first.entry("tank_fire".into()).or_insert(tick);
++                    let shot = hot.last_fire_frame().frame() as u64;
++                    self.last_shot = Some(shot.max(self.last_shot.unwrap_or_default()));
++                }
++            }
++        }
++        self.peak_tanks = self.peak_tanks.max(tanks);
++        self.ledger = ledger;
++    }
++
++    pub(super) fn finish(&self, sim: &Simulation, ticks: u64) {
++        for g in &self.guards {
++            println!(
++                "sk_guard {}",
++                json!({"row":g.row, "house":g.house, "policy":format!("{:?}",g.policy),
++                "mask_intersection":g.all,"first_loss":g.first_loss,"first_missing":g.first_missing,
++                "first_policy_change":g.first_policy,"first_assistance":g.first_help,"samples":self.samples})
++            );
++        }
++        println!(
++            "sk_result {}",
++            json!({"ticks":ticks,"decided":sim.network_match_winners().is_some(),
++            "houses":seats(sim,false),"first":self.first, "observed":self.totals,"low_power":self.low_power,
++            "paid_unload_ticks":self.deposits,"last_tank_fire":self.last_shot,"peak_tanks":self.peak_tanks})
++        );
++    }
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    #[test]
++    fn stock_starts_and_options() {
++        let mut s = watched_session("BldFeud.MAP", 2, 1).unwrap();
++        for first in [0, 1] {
++            seat(&mut s, first).unwrap();
++            assert_eq!(
++                s.opponents[0].start_position,
++                LaunchStartPosition::Position(first)
++            );
++            assert_eq!(
++                s.opponents[1].start_position,
++                LaunchStartPosition::Position(1 - first)
++            );
++            assert_eq!(
++                (s.options.unit_count, s.options.starting_credits),
++                (0, 10000)
++            );
++            assert!(!s.options.crates && s.options.shroud && s.options.short_game);
++        }
++        assert!(seat(&mut s, 2).is_err());
++    }
++}
+diff --git a/src/bin/sim-bench.rs b/src/bin/sim-bench.rs
+index ed3c06161b949205e2f420b566a0fd51f8f27f08..5fb59be0c22e0a6a86b3c0a78bbcece3692874b3 100644
+--- a/src/bin/sim-bench.rs
++++ b/src/bin/sim-bench.rs
+@@ -221,6 +221,7 @@
+ //! Build with `cargo build --release -p vera20k-core --bin sim-bench`; timings from a debug
+ //! build are not meaningful.
+ 
++mod scarlet_referee;
+ mod sim_bench_audit;
+ mod sim_bench_bots;
+ mod sim_bench_isolation;
+@@ -321,6 +322,7 @@ struct Args {
+     /// `--standard-bot N`: listed bot seats use the host-selected
+     /// `StandardPlayer` contract instead of the open bot contract.
+     standard_bots: Vec<usize>,
++    sk_first: Option<u8>,
+     vera_tuning: Option<String>,
+     /// One difficulty for all computers, or one per seat in order.
+     difficulties: Vec<AiDifficulty>,
+@@ -395,6 +397,7 @@ fn parse_args_from(mut argv: impl Iterator<Item = String>) -> Result<Args, Strin
+         seat_vera: Vec::new(),
+         bots: Vec::new(),
+         standard_bots: Vec::new(),
++        sk_first: None,
+         vera_tuning: None,
+         income_cut: Vec::new(),
+         difficulties: Vec::new(),
+@@ -530,6 +533,11 @@ fn parse_args_from(mut argv: impl Iterator<Item = String>) -> Result<Args, Strin
+                 let bot = sim_bench_bots::parse(&value()?, &args.bots)?;
+                 args.bots.push(bot);
+             }
++            "--sk-first" => {
++                args.sk_first = Some(match value()?.as_str() {
++                    "0" => 0, "1" => 1, _ => return Err("expected --sk-first 0 or 1".into()),
++                });
++            }
+             "--standard-bot" => {
+                 let seat = number(value()?)? as usize;
+                 if seat == 0 {
+@@ -1113,6 +1121,7 @@ struct Bench<'a> {
+     paths: PathTotals,
+     /// `--watchers`: the match's defeats and decision, reported as they happen.
+     watch: Option<Watch>,
++    referee: Option<scarlet_referee::Referee>,
+     /// `--bot`: the bot seats, watched after every frame.
+     bots: Option<sim_bench_bots::BotWatch>,
+     /// `--ai-report-dir`: structured AI match record and digest.
+@@ -1354,7 +1363,19 @@ fn skirmish_session(args: &Args, computers: usize) -> Result<SkirmishLaunchSessi
+         battle_session(&args.map, &sim_bench_match::COMPUTER_ROSTER[..computers])
+     };
+     let mut session = seat_computers(session, args)?;
++    if let Some(first) = args.sk_first {
++        if args.watchers != 1 || !matches!(args.scenario, ScenarioKind::Skirmish)
++            || !args.income_cut.is_empty() || !args.seat_vera.is_empty() || !args.teams.is_empty()
++            || !args.legacy_commander.is_empty() || !args.previous_vera.is_empty()
++            || !args.original_ai.is_empty() || args.fix_original_bugs {
++            return Err("expected unmodified watched skirmish".into());
++        }
++        scarlet_referee::seat(&mut session, first)?;
++    }
+     sim_bench_bots::seat(&mut session, &args.bots, &args.standard_bots)?;
++    if args.sk_first.is_some() {
++        println!("sk_launch {}", serde_json::to_string(&session).map_err(|e|e.to_string())?);
++    }
+     Ok(session)
+ }
+ 
+@@ -1362,6 +1383,11 @@ fn load_skirmish(args: &Args, session: SkirmishLaunchSession) -> Result<Headless
+     let mut launch = MatchLaunchDescriptor::from_resolved(session)
+         .map_err(|error| format!("resolve Battle launch: {error}"))?;
+     if args.watchers > 0 {
++        if args.sk_first.is_some() {
++            if launch.personal_rules().is_some() { return Err("no personal rule overrides".into()); }
++            let host = launch.session().options.host_rules.personal_rules()?;
++            println!("sk_rules {}", serde_json::to_string(&host).map_err(|e| e.to_string())?);
++        }
+         let mut scenario = headless_scenario::load_with_launch_and_ini(
+             &args.ra2_dir,
+             &args.map,
+@@ -1372,6 +1398,9 @@ fn load_skirmish(args: &Args, session: SkirmishLaunchSession) -> Result<Headless
+             None,
+             None,
+         )?;
++        if args.sk_first.is_some() {
++            scarlet_referee::describe(&scenario, args);
++        }
+         // Record the same admitted timing as the watched match. A house
+         // that wins during the recording needs it for the result timer.
+         scenario
+@@ -1556,6 +1585,9 @@ impl Frames for Bench<'_> {
+         if let Some(pass) = self.runtime.simulation.path_batch_stats() {
+             self.paths.add(pass);
+         }
++        if let Some(referee) = &mut self.referee {
++            referee.observe(&self.runtime.simulation, tick + 1);
++        }
+         if let Some(watch) = &mut self.watch {
+             watch.report(self.runtime, tick + 1);
+         }
+@@ -2014,6 +2046,9 @@ pub fn run(argv: impl Iterator<Item = String>) -> Result<(), String> {
+             seated_computers(&args)?
+         }
+     };
++    if args.sk_first.is_some() && (args.vera_tuning.is_some() || args.load_checkpoint.is_some()) {
++        return Err("no overrides or checkpoints".into());
++    }
+     if let Some(text) = args.vera_tuning.take() {
+         vera20k_core::rules::vera_ai::set_tuning_override(text);
+     }
+@@ -2302,6 +2337,7 @@ pub fn run(argv: impl Iterator<Item = String>) -> Result<(), String> {
+     }
+     let (measured, frames, paths, copy, bots, ai_recorder) = {
+         let mut bench = Bench {
++            referee: args.sk_first.map(|_| scarlet_referee::Referee::new(&runtime.simulation)),
+             runtime: &mut *runtime,
+             plan: &mut plan,
+             tick_ms,
+@@ -2321,6 +2357,9 @@ pub fn run(argv: impl Iterator<Item = String>) -> Result<(), String> {
+             args.hash_every,
+             args.frame_hashes.is_some(),
+         );
++        if let Some(referee) = &bench.referee {
++            referee.finish(&bench.runtime.simulation, measured.times.len());
++        }
+         (
+             measured,
+             frames,
+@@ -3250,6 +3289,7 @@ mod bot_seat_tests {
+                 copy_warmup: 0,
+                 paths: PathTotals::default(),
+                 watch: None,
++                referee: None,
+                 bots,
+                 ai_recorder: None,
+             };
+diff --git a/src/sim/ext_modules/standard_reads_tests.rs b/src/sim/ext_modules/standard_reads_tests.rs
+index b271ae7cdc20dd01ce458ed830316b7fc8ad99e7..93b09501118abbcceb7a9f760262f3b23d7f32e8 100644
+--- a/src/sim/ext_modules/standard_reads_tests.rs
++++ b/src/sim/ext_modules/standard_reads_tests.rs
+@@ -2367,3 +2367,87 @@ mod player_proxy_tests;
+ 
+ #[path = "match_cheat_tests.rs"]
+ mod match_cheat;
++
++// Scarlet Kestrel regression fixtures. These tests have no retail assets.
++#[test]
++fn scarlet_out_of_sight_variations_match_snapshots_queries_and_subscriptions() {
++    use super::super::snapshot_view::capture_standard_snapshot;
++    fn view(mut a: Arena) -> (Vec<u8>, Vec<(i64,i64)>, Vec<(i64,i64)>) {
++        let snapshot = capture_standard_snapshot(&a.sim,&a.rules,0).unwrap().unwrap();
++        assert!(snapshot.object(a.hidden_enemy as i64).is_none());
++        let bytes = snapshot.encode().to_vec();
++        a.sim.with_module_host(&a.rules, ModuleSource::Bot(0), |host| {
++            let all = host.find(&object_query(),64).unwrap().0.found;
++            let visible = host.find(&relation_visible_query(),64).unwrap().0.found;
++            for field in ["Type","Owner","Cell","Health","Relation","Visible"] {
++                assert_eq!(host.get(a.hidden_enemy as i64, property_id(field).unwrap()).unwrap(), (0,Status::Gone));
++            }
++            for field in ["Money","Factory.Vehicle.Queued"] {
++                assert_eq!(host.get(house_ref(1),property_id(field).unwrap()).unwrap(),HIDDEN);
++            }
++            let foreign = host.trigger_create(&trigger(house_ref(1), EVENT_COMMANDED)).unwrap();
++            assert_eq!(foreign.1, Status::Refused);
++            let own = host.trigger_create(&trigger(house_ref(0), EVENT_ORDER_REFUSED)).unwrap();
++            assert_eq!(own.1,Status::Ok);
++            assert_eq!(host.trigger_bind(own.0,a.hidden_enemy as i64).unwrap(),Status::Refused);
++            let as_other = Order{kind:0,target:cell_ref(5,5),value:0,units:vec![a.visible_enemy as i64]};
++            assert_eq!(host.order(house_ref(1),&as_other).unwrap(),Status::Refused);
++            (bytes,all.into_iter().map(|(x,y)|(x as i64,y)).collect(),
++             visible.into_iter().map(|(x,y)|(x as i64,y)).collect())
++        })
++    }
++    let baseline = view(arena(BotSeatPolicy::StandardPlayer));
++    for change in 0..3 {
++        let mut a=arena(BotSeatPolicy::StandardPlayer);
++        match change {
++            0 => {
++                let e=a.sim.entity_mut_for_test(a.hidden_enemy).unwrap();
++                e.position.set_rx_for_test(13);
++                e.position.set_ry_for_test(14);
++            },
++            1 => {
++                let enemy=a.sim.houses().order()[1];
++                a.sim.houses_mut_for_test().get_mut(&enemy).unwrap().economy_mut_for_test().set_credits_for_test(3789);
++            },
++            _ => {
++                for x in 11..15 {
++                    a.sim.spawn_object("MTNK","Americans",x,11,0,&a.rules).unwrap();
++                }
++                a.sim.resolve_type_handles(&a.rules);
++            },
++        }
++        assert_eq!(baseline,view(a),"hidden variant {change} changed the seat view");
++    }
++}
++
++#[test]
++fn scarlet_loss_reacquisition_cloak_and_disguise() {
++    use crate::sim::cloak_disguise::CloakRuntime;
++    fn enemies(a:&mut Arena)->Vec<i64> {
++        a.sim.with_module_host(&a.rules,ModuleSource::Bot(0),|host|{
++            host.find(&relation_visible_query(),64).unwrap().0.found.into_iter().map(|(_,id)|id).collect()
++        })
++    }
++    let mut a = arena(BotSeatPolicy::StandardPlayer);
++    let own = a.sim.houses().order()[0];
++    let id = a.visible_enemy;
++    assert_eq!(enemies(&mut a),[id as i64]);
++    *a.sim.fog_mut_for_test()=FogState::new(32,32);
++    assert!(enemies(&mut a).is_empty());
++    a.sim.fog_mut_for_test().mark_visible_for_owner(own,6,6);
++    assert_eq!(enemies(&mut a),[id as i64]);
++    let mut cloak=CloakRuntime::new(0);
++    cloak.set_state_for_test(2);
++    a.sim.entity_mut_for_test(id).unwrap().install_cloak(Some(Box::new(cloak)));
++    assert!(enemies(&mut a).is_empty());
++    a.sim.entity_mut_for_test(id).unwrap().install_cloak(None);
++    assert_eq!(enemies(&mut a),[id as i64]);
++    a.sim.spawn_object("MCV","Americans",15,15,0,&a.rules).unwrap();
++    a.sim.resolve_type_handles(&a.rules);
++    let worn=a.sim.interner().get("MCV").unwrap();
++    a.sim.entity_mut_for_test(id).unwrap().disguise_mut_for_test().acquire(0,Some(worn),Some(own));
++    assert!(enemies(&mut a).is_empty());
++    let gate=StandardSeatView::new(&a.sim,&a.rules,0).unwrap();
++    assert_ne!(gate.get(id as i64,property_id("Owner").unwrap()).unwrap(),(house_ref(1),Status::Ok));
++    assert_ne!(gate.get(id as i64,property_id("Type").unwrap()).unwrap(),gate.get(a.own as i64,property_id("Type").unwrap()).unwrap());
++}

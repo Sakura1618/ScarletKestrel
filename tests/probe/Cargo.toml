@@ -1,0 +1,22 @@
+[package]
+name = "seat-probe"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+stop = []
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+vera20k-sdk = { path = "../../external/wasm-sdk/rust/vera20k-sdk" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "abort"
+
+[workspace]

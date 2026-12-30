@@ -1,0 +1,185 @@
+Checkout: I:\Red Alert 2\ScarletKestrel\external\vera20k
+Target: I:\Red Alert 2\ScarletKestrel\external\vera20k\target\owned-worktrees\617522812aa304c3
+Command: ['cargo', 'test', '--config', 'target."cfg(all())".runner=["C:\\\\Users\\\\Sakura\\\\AppData\\\\Local\\\\Python\\\\pythoncore-3.15-64\\\\python.exe", "I:\\\\Red Alert 2\\\\ScarletKestrel\\\\external\\\\vera20k\\\\tools\\\\_cargo_test_record.py", "C:\\\\Users\\\\Sakura\\\\AppData\\\\Local\\\\Temp\\\\cargo-tests-id0vegwe\\\\tests.jsonl"]', '--message-format=json-render-diagnostics', '--locked', '-p', 'vera20k-core', '--lib', '--bin', 'sim-bench', '--features', 'dev-overlays,test-support', '--', 'scarlet_referee', 'standard_bot_flag_names_an_existing_bot_seat', 'bot_statistics_match_sorting', 'skirmish_roster_tests']
+   Compiling unicode-ident v1.0.24
+   Compiling typenum v1.19.0
+   Compiling windows-sys v0.61.2
+   Compiling hashbrown v0.17.1
+   Compiling bitflags v2.11.0
+   Compiling num-traits v0.2.19
+   Compiling getrandom v0.4.3
+   Compiling rand_core v0.10.1
+   Compiling serde_json v1.0.149
+   Compiling hashbrown v0.16.1
+   Compiling vera20k-sim-world v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\ecs_world)
+   Compiling proc-macro2 v1.0.106
+   Compiling raw-cpuid v11.6.0
+   Compiling png v0.18.1
+   Compiling indexmap v2.14.2
+   Compiling quote v1.0.44
+   Compiling vera20k-sim-combat-core v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\combat_core)
+   Compiling syn v2.0.117
+   Compiling syn v3.0.9
+   Compiling num-integer v0.1.46
+   Compiling generic-array v0.14.7
+   Compiling gimli v0.33.0
+   Compiling num-bigint v0.4.6
+   Compiling vera20k-sim-movement-core v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\movement_core)
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling vera20k-sim-runtime v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\runtime_crate)
+   Compiling sha2 v0.10.9
+   Compiling object v0.40.0
+   Compiling vera20k-sim-snapshot v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\snapshot_crate)
+   Compiling hmac v0.12.1
+   Compiling vera20k-net v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\net)
+   Compiling vera20k-sim-commander v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\vera_commander)
+   Compiling vera20k-sim-teams v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\team_script_vm)
+   Compiling vera20k-headless v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\headless_scenario)
+   Compiling vera20k-play-cli v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\play_cli)
+   Compiling winapi-util v0.1.11
+   Compiling tempfile v3.27.0
+   Compiling termcolor v1.4.1
+   Compiling same-file v1.0.6
+   Compiling socket2 v0.6.7
+   Compiling cpufeatures v0.3.1
+   Compiling chacha20 v0.10.2
+   Compiling serde_derive v1.0.228
+   Compiling thiserror-impl v2.0.18
+   Compiling zeroize_derive v1.5.0
+   Compiling zerocopy-derive v0.8.40
+   Compiling bytemuck_derive v1.10.2
+   Compiling atomig-macro v0.4.0
+   Compiling zerocopy-derive v0.7.35
+   Compiling strum_macros v0.26.4
+   Compiling pulley-macros v51.0.0
+   Compiling atomig v0.4.3
+   Compiling wasmtime-internal-versioned-export-macros v51.0.0
+   Compiling async-trait v0.1.92
+   Compiling pulley-interpreter v51.0.0
+   Compiling zeroize v1.9.1
+   Compiling zip v9.8.1
+   Compiling wasmtime v51.0.0
+   Compiling cranelift-codegen-meta v0.138.0
+   Compiling zerocopy v0.7.35
+   Compiling thiserror v2.0.18
+   Compiling serde v1.0.228
+   Compiling cobs v0.3.0
+   Compiling bytemuck v1.25.0
+   Compiling vera20k-relay-protocol v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\services\relay-protocol)
+   Compiling smallvec v1.16.4
+   Compiling zerocopy v0.8.40
+   Compiling vera20k-values v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\values)
+warning: variable does not need to be mutable
+   --> services\relay-protocol\src\journal.rs:164:13
+    |
+164 |         let mut builder = fs::DirBuilder::new();
+    |             ----^^^^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling parking_lot_core v0.9.12
+   Compiling vera20k-sim-storage v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\storage)
+   Compiling parking_lot v0.12.5
+   Compiling strum v0.26.3
+   Compiling wasmtime-internal-core v51.0.0
+   Compiling vera20k-wasm-ext-abi v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\crates\wasm-ext\abi)
+   Compiling cranelift-bitset v0.138.0
+   Compiling cranelift-entity v0.138.0
+   Compiling rav1d v1.1.0
+   Compiling vera20k-sim-tracks v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\tracks)
+   Compiling postcard v1.1.3
+   Compiling regalloc2 v0.15.3
+   Compiling cranelift-bforest v0.138.0
+   Compiling wasmparser v0.263.0
+   Compiling wasmtime-internal-jit-icache-coherence v51.0.0
+   Compiling wasmparser v0.245.1
+   Compiling half v2.7.1
+warning: `vera20k-relay-protocol` (lib) generated 1 warning (run `cargo fix --lib -p vera20k-relay-protocol` to apply 1 suggestion)
+   Compiling fixed v1.30.0
+   Compiling cranelift-codegen v0.138.0
+   Compiling wasm-encoder v0.245.1
+   Compiling wasmprinter v0.263.0
+   Compiling wasmtime-environ v51.0.0
+   Compiling vera20k-util v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\util)
+   Compiling vera20k-sim-execution v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\execution)
+   Compiling vera20k-sim-command v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\command_crate)
+   Compiling vera20k-sim-formations v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\formations)
+   Compiling vera20k-sim-order v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\order)
+   Compiling vera20k-assets v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\assets)
+   Compiling vera20k-rules v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\rules)
+   Compiling cranelift-frontend v0.138.0
+   Compiling cranelift-native v0.138.0
+   Compiling wasmtime-internal-unwinder v51.0.0
+   Compiling wasmtime-internal-cranelift v51.0.0
+   Compiling vera20k-map v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\map)
+   Compiling vera20k-wasm-ext v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\crates\wasm-ext)
+warning: variable does not need to be mutable
+  --> crates\wasm-ext\src\native\desktop.rs:23:13
+   |
+23 |         let mut config = config();
+   |             ----^^^^^^
+   |             |
+   |             help: remove this `mut`
+   |
+   = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+  --> crates\wasm-ext\src\native\desktop.rs:40:13
+   |
+40 |         let mut config = decoder_config();
+   |             ----^^^^^^
+   |             |
+   |             help: remove this `mut`
+
+warning: `vera20k-wasm-ext` (lib) generated 2 warnings (run `cargo fix --lib -p vera20k-wasm-ext` to apply 2 suggestions)
+   Compiling vera20k-sim-base v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\base)
+   Compiling vera20k-sim-pathfinding v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\pathfinding)
+   Compiling vera20k-skirmish-launch v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\skirmish_launch)
+   Compiling vera20k-sim-radiation v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\radiation_crate)
+   Compiling vera20k-sim-bridge v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\bridge_state)
+   Compiling vera20k-sim-production v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\production_crate)
+   Compiling vera20k-sim v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim)
+   Compiling vera20k-sim-ext v0.1.0 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src\sim\ext_modules)
+warning: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency
+  --> src\sim\ext_modules\offline_async\external_bridge.rs:21:33
+   |
+21 |     let generation=NEXT_SESSION.fetch_update(Ordering::Relaxed,Ordering::Relaxed,
+   |                                 ^^^^^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+   |
+21 -     let generation=NEXT_SESSION.fetch_update(Ordering::Relaxed,Ordering::Relaxed,
+21 +     let generation=NEXT_SESSION.try_update(Ordering::Relaxed,Ordering::Relaxed,
+   |
+
+warning: `vera20k-sim-ext` (lib) generated 1 warning (run `cargo fix --lib -p vera20k-sim-ext` to apply 1 suggestion)
+   Compiling vera20k-core v0.5.4 (I:\Red Alert 2\ScarletKestrel\external\vera20k\src)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 55s
+     Running unittests core_lib.rs (target\owned-worktrees\617522812aa304c3\debug\deps\vera20k_core-360eea968cc7a7cd.exe)
+     Running unittests bin\sim-bench.rs (target\owned-worktrees\617522812aa304c3\debug\deps\sim_bench-70f0be5db9840d8e.exe)
+Running I:\Red Alert 2\ScarletKestrel\external\vera20k\target\owned-worktrees\617522812aa304c3\debug\deps\vera20k_core-360eea968cc7a7cd.exe (build lock released)
+Running I:\Red Alert 2\ScarletKestrel\external\vera20k\target\owned-worktrees\617522812aa304c3\debug\deps\sim_bench-70f0be5db9840d8e.exe (build lock released)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 8 tests
+test scarlet_referee::tests::stock_starts_and_options ... ok
+test skirmish_roster_tests::mixed_commanders_are_real_replay_seats ... ok
+test skirmish_roster_tests::scale_battle_seats_adaptive_computers_only_on_request ... ok
+test skirmish_roster_tests::westwood_brutal_bench_keeps_the_old_commander_available_by_explicit_override ... ok
+test bot_seat_tests::standard_bot_flag_names_an_existing_bot_seat ... ok
+test skirmish_roster_tests::recording_refuses_non_replayable_overrides ... ok
+test skirmish_roster_tests::watched_team_recordings_use_the_selected_roster ... ok
+test sim_bench_bots::tests::bot_statistics_match_sorting_across_page_and_counter_boundaries ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.01s
+
+cargo_run: 118.2 s in all: 0.7 s waiting for the build lock, 0.0 s cache retention, 116.1 s Cargo, 0.1 s tests

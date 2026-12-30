@@ -1,0 +1,152 @@
+{
+  "engine": "1ebc53b1a7bad5f46c19577e611f12b13ff0e1c4",
+  "files": {
+    "evaluation\\battle.json": "016a6877c738e50059e12c4e81c0ef66cccde6ce8c6cbd55a07917033de41d92",
+    "lab\\Bots\\SkyLyn Experimental 0.1.3.wasm": "ce4b824b302fa2e10e520978645877c5b11881f95c767f68592a6698e704705f",
+    "lab\\bin\\sim-bench.exe": "c34b438ba67e303a3e238c80b03d9b37db723f53ea39c7cd19a0c35ccbb1d162",
+    "patches\\vera20k-v0.5.4.patch": "84cc5dccab3a565a6b1c7852f099107da57d7b7f58604d5c41852f0cee7e5712",
+    "tools\\__init__.py": "64841f8c5eab54418eb45b593b65ba0164cba2db16cdaffe56c3c8c3658f497a",
+    "tools\\arena.py": "8db3246187d4cdebbb5256e1b42d767cd4e0d694f29dfd97ab62764faccf27a2",
+    "tools\\audit.py": "8c2a27f6369a5152b558156f7b1be776ff52fec2b3279d525f6907838c1867b9",
+    "tools\\wasm.py": "e045898a9b7ee86c594189bd840a12a571695eb7a9355f50064b7ba5249670a3",
+    "tools\\workspace.py": "5a6612ec99512a641f71ab19edb49f60d7a235da97af6ff35f69cbba3f7c3642"
+  },
+  "git": "d77edf71e5c62c55887d9307da7c8eae8da3bc6e",
+  "inputs": {
+    "build": {
+      "commit": "1ebc53b",
+      "network_build": "b49c6994e3a4d089bef997d4f5d98c13e90d2312f8a2ce2adfa79e4ae0f57e64",
+      "npatch": true,
+      "package_version": "0.5.4",
+      "phobos": false,
+      "target": "windows"
+    },
+    "desktop_probe_battle_digest": "aaae22037c9e41ecd5edf54c381f93327d7b745c3c8f33a4206a87efe71fdaf2",
+    "engine": "I:\\Red Alert 2\\VERA20K\\vera20k.exe",
+    "engine_sha256": "5189a280f488588a6bf0bf1782f4e9c95fc8c49a91732a3811f4137c9e8443f5",
+    "excluded_copilot_sha256": "802744493dbd16d466c37d1a6088cb445a60e9d950522fe7b08b3309217d5234",
+    "retail_archives_sha256": {
+      "Multi.mix": "c040bcede176677d0faba2f868be6d527ffa2d47e0fff2e048025c0aea629cfc",
+      "expandmd01.mix": "0c0a64e741bdecdc3843a0beb6bb1f58aa2df5b86eb3bc4a953821ec98f3d6ec",
+      "multimd.mix": "ff4138ba95f7efd8bded14342fc9082b99c47e43c25ab18236e4eea141b488e9",
+      "ra2.mix": "896a8b64f9f1bb8ad5e0bc64fc0b8ea8c84112494761ea1a43478d10c5ef9914",
+      "ra2md.mix": "69d886defad9114dd440a013b364c8c004e369b5221d1889957b49d00058559d"
+    },
+    "retail_data": "I:\\Red Alert 2\\GameData",
+    "skylyn_bot": "I:\\Red Alert 2\\VERA20K\\Bots\\SkyLyn Experimental 0.1.3.wasm",
+    "skylyn_bot_sha256": "ce4b824b302fa2e10e520978645877c5b11881f95c767f68592a6698e704705f",
+    "source_tag": "v0.5.4"
+  },
+  "options": {
+    "host": {
+      "automation_allowed": false,
+      "building_production_queue": false,
+      "per_factory_queues": false,
+      "retail_pathfinding": false,
+      "superweapon_limit": 0,
+      "terrain_deformation": false,
+      "wasm_budget": 0
+    },
+    "launch_options": {
+      "ally_change_allowed": true,
+      "bases": true,
+      "bridges_destroyable": true,
+      "build_off_ally": true,
+      "crates": false,
+      "default_ai_difficulty": 0,
+      "fog_of_war": false,
+      "game_speed": 1,
+      "harvester_truce": false,
+      "mcv_redeploy": true,
+      "multi_engineer": false,
+      "short_game": true,
+      "shroud": true,
+      "starting_credits": 10000,
+      "super_weapons": true,
+      "tech_level": 10,
+      "tiberium_grows": true,
+      "unit_count": 0
+    },
+    "maps": {
+      "BldFeud.MAP": {
+        "ini_hash": "0cd89c164d69056b",
+        "mp_starts": {
+          "0": [
+            36,
+            77
+          ],
+          "1": [
+            77,
+            36
+          ]
+        },
+        "rule_hash": "0384fe8dd0e835ef"
+      },
+      "XMP29U2.MAP": {
+        "ini_hash": "9780b5e7d6705369",
+        "mp_starts": {
+          "0": [
+            52,
+            97
+          ],
+          "1": [
+            65,
+            20
+          ]
+        },
+        "rule_hash": "254d20d45800ca46"
+      }
+    },
+    "options": {
+      "ai_difficulty": 0,
+      "ai_players": 2,
+      "ally_change_allowed": true,
+      "bans": {
+        "france": false,
+        "spy": false,
+        "stolen_tech": false,
+        "yuri": false
+      },
+      "bases": true,
+      "bridges_destroyable": true,
+      "build_off_ally": true,
+      "crates": false,
+      "extra_upgrade_crates": false,
+      "fog_of_war": false,
+      "game_speed": 1,
+      "harvester_truce": false,
+      "mcv_redeploy": true,
+      "multi_engineer": false,
+      "no_harvester_auto_attack": false,
+      "short_game": true,
+      "shroud": true,
+      "starting_credits": 10000,
+      "super_weapons": true,
+      "tech_level": 10,
+      "tiberium_grows": true,
+      "unit_count": 0,
+      "upgrade_crate_limit": 0
+    }
+  },
+  "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "rust": "rustc 1.99.1 (58cf8f9c3 2026-10-13)\nbinary: rustc\ncommit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67\ncommit-date: 2026-10-13\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.1\nLLVM version: 23.1.1",
+  "sdk": "faa7dfea0f65b671e7c84937b679f0c3d0accdfb",
+  "sources": {
+    "engine": {
+      "commit": "1ebc53b1a7bad5f46c19577e611f12b13ff0e1c4",
+      "tag": "v0.5.4",
+      "url": "https://github.com/YuriPlanet/vera20k.git"
+    },
+    "manifest_sha256": "870bd917aab1bc2372c4847cc7c076f7a4f3e9b747d618a2645357c56a6351ed",
+    "plan_sha256": "9a627c692ca9652e1edbf8a0fd24a8c7c85de7eff230d9ecaf3895cfc2f01846",
+    "retail_dependencies": {
+      "langmd.mix": "a7962ebad4bc7bfdadeb9e8800cdb5d159972f04c755865624029fae67e44789",
+      "language.mix": "de845d622f35075dd1df0dceb1f6249aa557efc6329bb987795e71a4fb25321d"
+    },
+    "sdk": {
+      "commit": "faa7dfea0f65b671e7c84937b679f0c3d0accdfb",
+      "rust": "0.1.0",
+      "url": "https://github.com/YuriPlanet/wasm-sdk.git"
+    }
+  }
+}

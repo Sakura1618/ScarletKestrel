@@ -1,0 +1,29 @@
+{
+  "candidate": "Probe.wasm",
+  "id": 14,
+  "kind": "probe",
+  "map": {
+    "byte_length": 72457,
+    "effective_digest": "129fb585ced2a5acf63b1fcb33d66046b46e31b4cb04be0f16dc611bd7fd7d9a",
+    "file": "BldFeud.MAP",
+    "group": "development",
+    "id": 2,
+    "name": "世仇（2）",
+    "source_sha256": "bf66f8ea4ca023cc53361adfb8af2a86d3c3875e4a0675a1b675e88c45ccf8f0",
+    "starts": 2
+  },
+  "match": {
+    "candidate_country": "Americans",
+    "candidate_start": 1,
+    "group": "development",
+    "id": 14,
+    "map_id": 2,
+    "opponent": "vera",
+    "opponent_country": "Americans",
+    "opponent_start": 0,
+    "seed": 1021
+  },
+  "sha256": "2dfc811d924bd5a64efaf489e2cd44d178aba8b07f01480efc95bdc352d57b25",
+  "sim": "c34b438ba67e303a3e238c80b03d9b37db723f53ea39c7cd19a0c35ccbb1d162",
+  "ticks": 60
+}
