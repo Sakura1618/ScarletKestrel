@@ -126,13 +126,10 @@ impl Base {
         if self.air == 0 {
             return Some(Air);
         }
-        if self.labs == 0 {
-            return Some(if self.reserve < 100 { Power } else { Lab });
-        }
-        if self.refineries < 2 || (self.refineries < 3 && self.miners < 4 && self.cash >= 1200) {
+        if self.refineries < 3 && self.miners < 4 && self.cash >= 1600 {
             return Some(if self.reserve < 50 { Power } else { Refinery });
         }
-        if self.miners >= 3 && self.factories < 2 && self.cash >= 1600 {
+        if self.miners >= 3 && self.factories < 3 && self.cash >= 2200 {
             return Some(if self.reserve < 25 { Power } else { Factory });
         }
         None
@@ -140,7 +137,7 @@ impl Base {
 
     pub fn vehicle(self, imminent: bool) -> Kind {
         if self.miners == 0
-            || (!imminent && self.miners < 2)
+            || (!imminent && self.miners < 3)
             || (!imminent && self.miners < 4 && self.tanks >= 3 && self.cash > 1100)
         {
             Kind::Miner
