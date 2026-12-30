@@ -148,6 +148,22 @@ impl Player {
             self.last_order = Objective::Wait;
             return;
         }
+        if self.response.commit_initiates(
+            self.view.side,
+            n,
+            self.infantry_orders,
+            self.industry.is_some(),
+        ) {
+            event(
+                "SK production_read",
+                &[
+                    n as i32,
+                    i32::from(self.industry.is_some()),
+                    self.response.squad(self.view.side) as i32,
+                    self.response.initiate_fire(),
+                ],
+            );
+        }
         let launch = if self.allied_screen() {
             if self.oil.committed() {
                 WELL_SQUAD

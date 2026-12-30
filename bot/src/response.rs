@@ -5,6 +5,7 @@ use crate::{faction::Faction, tuning::*};
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
 pub struct Response {
     pub line: Option<Faction>,
+    production_seen: Option<bool>,
 }
 
 impl Response {
@@ -28,9 +29,34 @@ impl Response {
     pub fn initiates(self, own: Faction) -> bool {
         own == Faction::Yuri && self.line == Some(Faction::Yuri)
     }
+    /// Choose once, when the smaller column can depart. An early vehicle
+    /// factory or armor sighting is a reason to disrupt its defenses now.
+    /// Otherwise build up a larger force before exposing our front line.
+    pub fn commit_initiates(&mut self, own: Faction, live: usize, orders: i32, seen: bool) -> bool {
+        if !self.initiates(own)
+            || self.production_seen.is_some()
+            || (live < INITIATE_GROUP && orders < INITIATE_GROUP as i32 + 4)
+        {
+            return false;
+        }
+        self.production_seen = Some(seen);
+        true
+    }
+    pub fn initiate_fire(self) -> i32 {
+        if self.production_seen == Some(false) {
+            BUILDUP_FIRE
+        } else {
+            INITIATE_FIRE
+        }
+    }
+
     pub fn squad(self, own: Faction) -> usize {
         if self.initiates(own) {
-            INITIATE_GROUP
+            if self.production_seen == Some(false) {
+                BUILDUP_GROUP
+            } else {
+                INITIATE_GROUP
+            }
         } else if own == Faction::Yuri && self.line == Some(Faction::Soviet) {
             REINFORCED_SQUAD
         } else if self.conscripts(own) {
@@ -61,6 +87,21 @@ impl Response {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn formation_choice_depends_on_recon_at_readiness() {
+        let mut early = Response::default();
+        early.identify([0, 0, 3]);
+        let mut prepared = early;
+        assert!(!early.commit_initiates(Faction::Yuri, INITIATE_GROUP - 1, 0, false));
+        assert!(early.commit_initiates(Faction::Yuri, INITIATE_GROUP, 0, true));
+        assert!(prepared.commit_initiates(Faction::Yuri, INITIATE_GROUP, 0, false));
+        assert!(!prepared.commit_initiates(Faction::Yuri, INITIATE_GROUP + 1, 0, true));
+        assert_eq!(early.squad(Faction::Yuri), INITIATE_GROUP);
+        assert_eq!(early.initiate_fire(), INITIATE_FIRE);
+        assert_eq!(prepared.squad(Faction::Yuri), BUILDUP_GROUP);
+        assert_eq!(prepared.initiate_fire(), BUILDUP_FIRE);
+        assert_eq!(prepared.squad(Faction::Allied), FIRST_GROUP);
+    }
     #[test]
     fn observations_do_not_change_other_trees() {
         let mut c = Response::default();
