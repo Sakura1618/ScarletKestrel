@@ -1,5 +1,6 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod air;
+mod battery;
 mod convoy;
 mod drones;
 mod engineers;
@@ -54,6 +55,7 @@ struct Player {
     recall: i32,
     industry: Option<i32>,
     convoy: convoy::Convoy,
+    battery: battery::Battery,
     contacted: bool,
     found_base: bool,
     last_status: i32,
@@ -103,6 +105,7 @@ impl Player {
             recall: -300,
             industry: None,
             convoy: convoy::Convoy::default(),
+            battery: battery::Battery::default(),
             contacted: false,
             found_base: false,
             last_status: -600,
@@ -347,6 +350,7 @@ impl Player {
         if self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(k) = self
                 .fund_pressure(roster, now)
+                .or_else(|| self.battery_tech(roster))
                 .or_else(|| self.specialist_tech(roster))
                 .or_else(|| self.tech_plan(roster))
                 .or_else(|| self.naval_plan(now, roster))
@@ -440,7 +444,9 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let k = if self.view.side != Faction::Allied
+            let k = if self.siege() {
+                self.mixed_force(roster)
+            } else if self.view.side != Faction::Allied
                 && self.infantry_pressure
                 && self.drone.ordered < DRONES
                 && base.miners > 0
@@ -790,6 +796,7 @@ impl Player {
             self.dispatched = false
         }
 
+        self.bombard(now, roster, goal, &visible);
         self.escort(now, roster, goal, &visible);
         self.patrol(now, roster, goal, &visible);
         self.fly(now, roster, goal, &visible);

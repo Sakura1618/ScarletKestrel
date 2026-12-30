@@ -80,3 +80,7 @@ pub const OVERLAP: i32 = 240;
 
 pub const CHARGE: i32 = 64;
 pub const DRIVE: i32 = 36;
+
+pub const BATTERY: i32 = 0;
+pub const BATTERY_AFTER: i32 = 1;
+pub const ESCORTS: i32 = 2;
