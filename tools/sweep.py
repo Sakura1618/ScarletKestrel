@@ -10,7 +10,7 @@ from . import develop
 from .workspace import LAB, ROOT, SDK, stamp, require, save
 from .build import RUST
 
-RANGES = {"FIRST_GROUP": (6,38), "WAVE_LIMIT": (15,62), "RESERVE": (0,22),
+RANGES = {"FORM": (0,24), "FACTORY_AFTER": (0,36), "BAND": (1,30), "QUORUM": (1,20), "WIDTH": (6,36), "BACK": (0,30), "SIDE": (0,2), "FIRST_GROUP": (6,38), "WAVE_LIMIT": (15,62), "RESERVE": (0,22),
           "CONTACTS": (1,6), "DEPLOY_PERIOD": (12,96), "DEPLOY_RADIUS2": (8,64),
           "REORDER": (12,420), "REDIRECT": (12,240)}
 

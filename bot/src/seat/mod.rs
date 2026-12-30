@@ -34,6 +34,9 @@ struct Player {
     last_order: Objective,
     engaged: bool,
     phase: Phase,
+    flank: Option<(Point,i32)>,
+    bypassed: bool,
+    last_form: i32,
     recall: i32,
     contacted: bool,
     found_base: bool,
@@ -70,6 +73,9 @@ impl Player {
             last_order: Objective::Wait,
             engaged: false,
             phase: Phase::Normal,
+            flank: None,
+            bypassed: false,
+            last_form: -500,
             recall: -300,
             contacted: false,
             found_base: false,
@@ -126,7 +132,7 @@ impl Player {
         match phase {
             0 | 6 => {
                 if let Some(yard) = roster.get(Kind::Yard) {
-                    self.construct(&roster, yard.at);
+                    self.construct(now, &roster, yard.at);
                 }
                 if now - self.last_status >= 600 {
                     let b = roster.base;
@@ -179,7 +185,7 @@ impl Player {
         }
     }
 
-    fn construct(&mut self, roster: &Roster, home: Point) {
+    fn construct(&mut self, now: i32, roster: &Roster, home: Point) {
         if self.view.own(Prop::Factory_Building_Ready) != 0 {
             let k = self.view.kind(self.view.own(Prop::Factory_Building_Type));
             if k == Kind::Other {
@@ -226,6 +232,8 @@ impl Player {
         self.place_failures = 0;
         if self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(k) = roster.base.building()
+            && !(k == Kind::Factory && self.infantry_pressure && self.infantry_orders < FACTORY_AFTER
+                && roster.base.refineries>0 && roster.base.barracks>0 && !self.intel.imminent && now<6000)
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
@@ -483,9 +491,56 @@ impl Player {
             && !self.engaged
             && !self.intel.imminent
         {
+            // Assemble reserves on a shorter line while the barracks continue training.
+            if FORM > 0 && self.attacks==0 && nmobile >= 5 && now-self.last_form>=120 {
+                let at = if FORM == 1 {
+                    self.view.rally(home,goal)
+                } else {
+                    let len=home.distance2(goal).isqrt().max(1);
+                    home.shift((goal.x-home.x)*FORM/len,(goal.y-home.y)*FORM/len)
+                };
+                if self.submit(Order::move_to(&mobile[..nmobile],cell(at))) {
+                    self.last_form=now;
+                    event("SK form",&[nmobile as i32,at.x,at.y]);
+                }
+            }
             return;
         }
-        let order = self.intel.objective(home, goal, n, self.engaged, contacts);
+        let mut order = self.intel.objective(home, goal, n, self.engaged, contacts);
+        // Bypass an observed forward structure covering the direct approach.
+        if self.infantry_pressure && matches!(order, Objective::Push(_)) {
+            if self.flank.is_none() && !self.bypassed && self.attacks < 7 {
+                let (dx, dy)=(goal.x-home.x,goal.y-home.y);
+                let len=home.distance2(goal).isqrt().max(1);
+                if let Some(hazard)=contacts.iter().filter(|c| c.structure && c.priority == 4
+                    && (goal.x-c.at.x)*dx+(goal.y-c.at.y)*dy > 10*len && c.at.distance2(home)<len*len
+                    && ((c.at.x-home.x)*dy - (c.at.y-home.y)*dx).abs() <= BAND*len)
+                    .min_by_key(|c| (c.at.distance2(home),c.at)) {
+                    let side=if (hazard.at.x-home.x)*dy - (hazard.at.y-home.y)*dx >=0 {1} else {-1};
+                    let sign=if SIDE == 0 { side } else if SIDE == 1 {1} else {-1};
+                    let bend=goal.shift((-dx*BACK - sign*dy*WIDTH)/len,(-dy*BACK + sign*dx*WIDTH)/len);
+                    if bend.x>0 && bend.y>0 {
+                        self.flank=Some((bend,now));
+                        event("SK flank", &[bend.x,bend.y,hazard.at.x,hazard.at.y,sign]);
+                    }
+                }
+            }
+            if let Some((bend,t))=self.flank {
+                let reached=roster.iter().filter(|u| u.kind==Kind::Gi && u.at.distance2(bend)<=49).count();
+                let idle=roster.iter().filter(|u| u.kind==Kind::Gi && u.mission == Mission::Guard as i64 && u.at.distance2(home)<400).count();
+                let blocked=now-t>=120 && idle*2>=n;
+                if blocked || reached>=QUORUM || now-t>=2400 {
+                    self.flank=None;
+                    self.bypassed=true;
+                    event("SK turned", &[reached as i32,now-t,idle as i32]);
+                } else {
+                    order=Objective::Push(bend);
+                }
+            }
+            if self.bypassed && self.intel.clue().is_some_and(|p| p.distance2(goal)>100) {
+                order=Objective::Push(goal);
+            }
+        }
         let destination = match order {
             Objective::Wait => return,
             Objective::Intercept(p) => p,
