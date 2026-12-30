@@ -69,6 +69,23 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
 ];
 
 impl Faction {
+    /// The retail art definitions, in (rx, ry) order.
+    pub fn foundation(self, k: Kind) -> Option<(i32, i32)> {
+        Some(match k {
+            Kind::Dock | Kind::Yard => (4, 4),
+            Kind::Lab if self == Self::Soviet => (3, 3),
+            Kind::Lab => (3, 2),
+            Kind::Power if self == Self::Soviet => (3, 2),
+            Kind::Barracks if self == Self::Yuri => (2, 3),
+            Kind::Barracks | Kind::Radar if self == Self::Allied => (3, 2),
+            Kind::Power | Kind::Barracks | Kind::Radar => (2, 2),
+            Kind::Factory => (5, 3),
+            Kind::Refinery if self == Self::Yuri => (2, 2),
+            Kind::Refinery => (4, 3),
+            _ => return None,
+        })
+    }
+
     pub fn rifle_limit(self, pressure: bool) -> i32 {
         match (self, pressure) {
             (Self::Allied, true) => WAVE_LIMIT,
@@ -150,6 +167,17 @@ impl Faction {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn foundations_keep_public_axes_and_faction_variants() {
+        assert_eq!(Faction::Allied.foundation(Kind::Barracks), Some((3, 2)));
+        assert_eq!(Faction::Soviet.foundation(Kind::Barracks), Some((2, 2)));
+        assert_eq!(Faction::Yuri.foundation(Kind::Barracks), Some((2, 3)));
+        for f in ALL {
+            assert_eq!(f.foundation(Kind::Factory), Some((5, 3)));
+            assert_eq!(f.foundation(Kind::Dock), Some((4, 4)));
+            assert_eq!(f.foundation(Kind::Rifle), None);
+        }
+    }
     #[test]
     fn role_lookup_covers_the_three_production_trees() {
         for f in ALL {

@@ -402,20 +402,9 @@ impl View {
     }
 
     pub fn foundation_known(&self, k: Kind, p: Point) -> bool {
-        let (w, h) = match k {
-            Kind::Dock => (4, 4),
-            Kind::Lab if self.side == Faction::Soviet => (3, 3),
-            Kind::Lab => (3, 2),
-            Kind::Power if self.side == Faction::Soviet => (3, 2),
-            Kind::Barracks if self.side == Faction::Yuri => (2, 3),
-            Kind::Radar if self.side == Faction::Allied => (3, 2),
-            Kind::Power | Kind::Barracks | Kind::Radar => (2, 2),
-            Kind::Factory => (5, 3),
-            Kind::Refinery if self.side == Faction::Yuri => (2, 2),
-            Kind::Refinery => (4, 3),
-            _ => return false,
+        let Some((w, h)) = self.side.foundation(k) else {
+            return false;
         };
-        // Conservative footprint including approaches.
         for y in 0..h {
             for x in 0..w {
                 if get(cell(p.shift(x, y)), Prop::Revealed) != Ok(1) {

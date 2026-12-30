@@ -73,6 +73,10 @@ pub const PARAS: i32 = 1;
 pub const BREACHERS: i32 = 1;
 pub const READY_TEAM: i32 = 36;
 
-pub const ALLIED_MINES: i32 = 2;
+pub const ALLIED_MINES: i32 = 1;
 pub const GI_RESERVE: i32 = 14;
 pub const ALLIED_RESUME: i32 = 5200;
+
+pub const GI_FIRE: i32 = 0;
+pub const SIGHT_RANGE: i32 = 1;
+pub const MARGIN: i32 = 2;

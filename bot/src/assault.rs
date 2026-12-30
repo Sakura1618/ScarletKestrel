@@ -33,6 +33,29 @@ impl Line {
         now < self.advance_until
     }
 
+    /// Approximate direct-fire reach with quarter cells and the visible
+    /// building's public footprint. The host alone determines range and line of fire.
+    pub fn reaches(
+        &self,
+        now: i32,
+        at: Point,
+        c: Contact,
+        size: Option<(i32, i32)>,
+        margin: i32,
+    ) -> bool {
+        if !c.structure {
+            return at.distance2(c.at) <= DEPLOY_RADIUS2;
+        }
+        if self.advancing(now) {
+            return false;
+        }
+        let (w, h) = size.unwrap_or((1, 1));
+        let x = 4 * (c.at.x - at.x) + 2 * (w - 1);
+        let y = 4 * (c.at.y - at.y) + 2 * (h - 1);
+        let r = 20 + w + h - margin;
+        x * x + y * y <= r * r
+    }
+
     pub fn deploy(&self, now: i32, at: Point, seen: &[Contact]) -> bool {
         seen.iter()
             .any(|c| (!c.structure || !self.advancing(now)) && c.at.distance2(at) <= DEPLOY_RADIUS2)

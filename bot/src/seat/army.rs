@@ -104,7 +104,10 @@ impl Player {
         visible: &view::Sight,
     ) {
         use crate::volley::{Assignments, SHOOTERS, TARGETS};
-        if self.view.side == Faction::Allied || !self.infantry_pressure || now % VOLLEY_FRAMES != 4
+        let allied = self.view.side == Faction::Allied;
+        if (allied && (GI_FIRE == 0 || !self.extra_wave()))
+            || !self.infantry_pressure
+            || now % VOLLEY_FRAMES != 4
         {
             return;
         }
@@ -117,6 +120,9 @@ impl Player {
             .filter(|v| v.kind == Kind::Rifle)
             .take(SHOOTERS)
         {
+            if allied && GI_FIRE == 1 && !self.view.deployed(o) {
+                continue;
+            }
             if let Some(i) = plan.pick(o.at, contacts) {
                 targets |= 1 << i;
                 assigned[used] = (o.actor, i);
@@ -346,7 +352,21 @@ impl Player {
             if deployed {
                 crew += 1;
             }
-            let hold = deployable && o.kind == Kind::Rifle && self.line.deploy(now, o.at, contacts);
+            let hold = deployable
+                && o.kind == Kind::Rifle
+                && if self.extra_wave() && SIGHT_RANGE > 0 {
+                    visible.live[..visible.n].iter().any(|v| {
+                        self.line.reaches(
+                            now,
+                            o.at,
+                            v.contact,
+                            v.family.and_then(|f| f.foundation(v.contact.kind)),
+                            MARGIN,
+                        )
+                    })
+                } else {
+                    self.line.deploy(now, o.at, contacts)
+                };
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
@@ -465,7 +485,7 @@ impl Player {
                 }
             }
         }
-        if !self.route.active() || FREE_FIRE > 0 {
+        if !self.route.active() || FREE_FIRE > 0 || (deployable && GI_FIRE > 0) {
             self.cover_fire(now, roster, contacts, &visible);
         }
         // Short range fire control. The target token is never kept across frames.
