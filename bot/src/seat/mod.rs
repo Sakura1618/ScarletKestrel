@@ -36,6 +36,10 @@ struct Player {
     phase: Phase,
     flank: Option<(Point, i32)>,
     bypassed: bool,
+    breached: bool,
+    marshalled: bool,
+    dry: i32,
+    creep_until: i32,
     recall: i32,
     contacted: bool,
     found_base: bool,
@@ -74,6 +78,10 @@ impl Player {
             phase: Phase::Normal,
             flank: None,
             bypassed: false,
+            breached: false,
+            marshalled: false,
+            dry: 0,
+            creep_until: 0,
             recall: -300,
             contacted: false,
             found_base: false,
@@ -228,16 +236,8 @@ impl Player {
         }
         self.placement = None;
         self.place_failures = 0;
-        let mut next=roster.base.building();
-        if AIR_AT>0 && self.infantry_pressure && next==Some(Kind::Factory) && frame()<8500 {
-            if roster.base.air==0 && self.view.permitted(Kind::Air) && roster.base.reserve>=50 {
-                next=Some(Kind::Air);
-            } else if roster.base.air>0 && roster.base.miners>=1 && roster.base.jets<4 {
-                next=None;
-            }
-        }
         if self.view.own(Prop::Factory_Building_Queued) == 0
-            && let Some(k) = next
+            && let Some(k) = roster.base.building()
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
@@ -261,13 +261,8 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
-        } else if AIR_AT>0 && self.infantry_pressure && self.infantry_orders>=AIR_AT
-            && base.air>0 && base.jets<6 && base.barracks>0 && now<12000
-            && self.view.own(Prop::Factory_Infantry_Queued)==0 && self.view.permitted(Kind::Jet)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Jet))) {
-            event("SK jet",&[base.jets,base.cash]);
         } else if self.infantry_orders
-            < if AIR_AT>0 && self.infantry_pressure && now<8500 {AIR_AT} else if self.infantry_pressure {
+            < if self.infantry_pressure {
                 WAVE_LIMIT
             } else {
                 RESERVE
@@ -429,28 +424,23 @@ impl Player {
             self.dispatched = false
         }
 
-        if AIR_AT>0 && roster.base.jets>0 && now%96==4 {
-            let mut wing=[Techno(0);16];
-            let mut count=0;
-            for u in roster.iter().filter(|u|u.kind==Kind::Jet).take(wing.len()) {
-                wing[count]=u.actor;
-                count+=1;
+        if DRILL>0 && self.infantry_pressure && self.engaged && now>=self.creep_until {
+            let mut held=0;
+            let mut firing=0;
+            for u in roster.iter().filter(|u|u.kind==Kind::Gi && self.view.deployed(u)) {
+                held+=1;
+                if self.view.rearming(u) {firing+=1;}
             }
-            let target=visible.live[..visible.n].iter().filter(|v|v.contact.structure)
-                .min_by_key(|v|(match v.kind {
-                    Kind::Power=>0, Kind::Factory=>1, Kind::Yard=>2, Kind::Barracks=>3, Kind::Refinery=>4,
-                    _=>5},v.contact.at.distance2(goal),v.contact.at));
-            if let Some(v)=target && self.view.visible_enemy(v.target) {
-                self.submit(Order::attack(&wing[..count],v.target));
+            if held>=4 && firing*5<=held {
+                self.dry+=12;
+                if self.dry>=DRILL {
+                    self.dry=0;
+                    self.creep_until=now+STEP;
+                    self.last_move=now-REORDER;
+                    event("SK advance",&[held,firing]);
+                }
             } else {
-                self.submit(Order::move_to(&wing[..count],cell(goal)));
-            }
-            if now%480==4 {event("SK air",&[count as i32,target.map_or(-1,|v|v.kind as i32)]);}
-        }
-        let mut aim=[Point::default();MAX_SEEN];
-        if PRECISION>0 && self.infantry_pressure {
-            for (i,v) in visible.live[..visible.n].iter().enumerate() {
-                aim[i]=self.view.sixteenths(v.target,v.contact.at);
+                self.dry=0;
             }
         }
         let mut mobile = [Techno(0); 64];
@@ -487,18 +477,10 @@ impl Player {
             if deployed {
                 crew += 1;
             }
-            let hold = o.kind == Kind::Gi && if PRECISION>0 {
-                let p=self.view.sixteenths(o.actor,o.at);
-                contacts.iter().enumerate().any(|(i,c)| {
-                    if (c.structure && PRECISION==2) || (!c.structure && PRECISION==3) {
-                        c.at.distance2(o.at)<=DEPLOY_RADIUS2
-                    } else {
-                        p.distance2(aim[i])<=REACH*REACH
-                    }
-                })
-            } else {
-                contacts.iter().any(|c| c.at.distance2(o.at)<=DEPLOY_RADIUS2)
-            };
+            let hold = o.kind == Kind::Gi
+                && contacts
+                    .iter()
+                    .any(|c| (!c.structure || now>=self.creep_until) && c.at.distance2(o.at) <= if c.structure && c.priority==4 { OUTPOST2 } else { DEPLOY_RADIUS2 });
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
@@ -559,6 +541,7 @@ impl Player {
             self.last_order = Objective::Wait;
             return;
         }
+        if !self.infantry_pressure && self.attacks==0 && n < ARMOR && !self.intel.imminent { return; }
         if wave > 5 && !self.engaged && n < wave && !self.intel.imminent {
             return;
         }
@@ -633,10 +616,51 @@ impl Player {
                     event("SK turned", &[reached as i32, now - t, idle as i32]);
                 } else {
                     order = Objective::Push(bend);
+                    if ARC>0 && !self.marshalled {
+                        let dx=goal.x-home.x;
+                        let dy=goal.y-home.y;
+                        let len=home.distance2(goal).isqrt().max(1);
+                        let gate=home.shift(dx*LEG/100+dy*ARC/len,dy*LEG/100-dx*ARC/len);
+                        let assembled=roster.iter().filter(|u|u.kind==Kind::Gi && u.at.distance2(gate)<=36).count();
+                        if assembled>=JOIN || now-t>home.distance2(gate).isqrt()*30+240 || gate.x<1 || gate.y<1 {
+                            self.marshalled=true;
+                            event("SK gate",&[gate.x,gate.y,assembled as i32,now-t]);
+                        } else {
+                            order=Objective::Push(gate);
+                        }
+                    }
                 }
             }
             if self.bypassed && self.intel.clue().is_some_and(|p| p.distance2(goal) > 100) {
                 order = Objective::Push(goal);
+            }
+        }
+        if CLEAN>0 && self.infantry_pressure && self.engaged && self.found_base
+            && matches!(order, Objective::Push(_)) {
+            if !self.breached && roster.iter().filter(|u|u.kind==Kind::Gi && u.at.distance2(goal)<=144).count()>=3 {
+                self.breached=true;
+                event("SK breach",&[]);
+            }
+            if self.breached {
+                let buildings=contacts.iter().any(|v|v.structure);
+                if buildings {
+                    order=Objective::Push(self.intel.clue().unwrap_or(goal));
+                } else {
+                    let see=visible.live[..visible.n].iter();
+                    let threat=see.clone().filter(|v|v.contact.at.distance2(home)<900)
+                        .min_by_key(|v|(v.contact.at.distance2(home),v.contact.at));
+                    let economic=see.filter(|v|matches!(v.kind,Kind::Miner|Kind::Mcv))
+                        .min_by_key(|v|(v.contact.at.distance2(goal),v.contact.at));
+                    let target = if CLEAN==1 {threat.or(economic)} else {economic.or(threat)};
+                    if let Some(v)=target {
+                        order=Objective::Push(v.contact.at);
+                    } else {
+                        let (x,y)=[(0,1),(1,0),(0,-1),(-1,0)][((now/540)%4) as usize];
+                        let at=goal.shift(x*14,y*14);
+                        if at.x>0 && at.y>0 {order=Objective::Push(at);}
+                    }
+                    if now%300==4 {event("SK search",&[i32::from(threat.is_some()),i32::from(economic.is_some())]);}
+                }
             }
         }
         let destination = match order {
@@ -645,7 +669,7 @@ impl Player {
             Objective::Push(p) => p,
         };
         let elapsed = now - self.last_move;
-        if (elapsed >= REORDER || order != self.last_order && elapsed >= REDIRECT)
+        if (elapsed >= REORDER || order != self.last_order && elapsed >= REDIRECT || now < self.creep_until && elapsed>=RESUME)
             && nmobile > 0
             && self.submit(
                 if self.infantry_pressure && matches!(order, Objective::Push(_)) {
@@ -685,7 +709,7 @@ impl Player {
                 .filter(|v| v.contact.at.distance2(lead.at) <= 36)
                 .min_by_key(|v| {
                     (
-                        -v.contact.priority,
+                        -if FOCUS==1 && matches!(v.kind,Kind::Tank|Kind::Ifv) {16} else if FOCUS==2 && matches!(v.kind,Kind::Yard|Kind::Power|Kind::Refinery) {17} else {v.contact.priority},
                         v.contact.at.distance2(lead.at),
                         v.contact.at,
                     )
