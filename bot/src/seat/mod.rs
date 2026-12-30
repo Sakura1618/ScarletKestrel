@@ -23,6 +23,7 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
+    hunters: i32,
     infantry_orders: i32,
     infantry_pressure: bool,
     travelled: bool,
@@ -37,6 +38,7 @@ struct Player {
     flank: Option<(Point,i32)>,
     bypassed: bool,
     last_form: i32,
+    staged: bool,
     recall: i32,
     contacted: bool,
     found_base: bool,
@@ -62,6 +64,7 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
+            hunters: 0,
             infantry_orders: 0,
             infantry_pressure: false,
             travelled: false,
@@ -76,6 +79,7 @@ impl Player {
             flank: None,
             bypassed: false,
             last_form: -500,
+            staged: false,
             recall: -300,
             contacted: false,
             found_base: false,
@@ -257,6 +261,11 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
+        } else if self.infantry_pressure && self.hunters+1 < HUNT && now < 3300
+            && base.barracks > 0 && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Dog) && self.submit(Order::queue_production(self.view.ty(Kind::Dog))) {
+            self.hunters+=1;
+            event("SK hunter",&[self.hunters]);
         } else if self.infantry_orders
             < if self.infantry_pressure {
                 WAVE_LIMIT
@@ -406,11 +415,23 @@ impl Player {
             self.dispatched = false
         }
 
+        if self.infantry_pressure && HUNT>0 && roster.base.dogs>0 && now%60==4 {
+            for dog in roster.iter().filter(|u|u.kind==Kind::Dog) {
+                let mark=visible.live[..visible.n].iter().filter(|v|v.kind==Kind::Gi)
+                     .min_by_key(|v|(v.contact.at.distance2(dog.at),v.contact.at));
+                if let Some(v)=mark && self.view.visible_enemy(v.target) {
+                    self.submit(Order::attack(&[dog.actor],v.target));
+                } else if dog.at.distance2(goal)>36 {
+                    self.submit(Order::move_to(&[dog.actor],cell(goal)));
+                }
+            }
+        }
         let mut mobile = [Techno(0); 64];
         let mut nmobile = 0;
         let mut toggle = [Techno(0); 64];
         let mut ntoggle = 0;
         let mut crew = 0;
+        let mut shots = 0;
         let mut army = [Techno(0); 64];
         let mut n = 0;
         for o in roster
@@ -418,6 +439,10 @@ impl Player {
             .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi))
             .take(64)
         {
+            let in_bay=EXIT>0 && matches!(o.kind,Kind::Tank|Kind::Ifv)
+                && roster.iter().any(|u|u.kind==Kind::Factory && u.at.shift(2,1)==o.at);
+            if in_bay && now%120==4 {event("SK in_bay",&[o.at.x,o.at.y,o.mission as i32]);}
+            if in_bay && EXIT>=2 {continue;}
             if o.kind == Kind::Gi && !self.infantry_pressure {
                 if now > 3300 && !self.view.deployed(o) && ntoggle < 64 {
                     toggle[ntoggle] = o.actor;
@@ -433,16 +458,37 @@ impl Player {
                 && contacts
                     .iter()
                     .any(|c| c.at.distance2(o.at) <= DEPLOY_RADIUS2);
+            if deployed && hold && FIRE > 0 && now % 36 == 4 && shots<18 {
+                let shot=visible.live[..visible.n].iter().take(36)
+                    .filter(|v| v.contact.at.distance2(o.at)<=25)
+                    .filter(|v| FIRE!=3 || (v.kind==Kind::Other && v.contact.structure))
+                    .min_by_key(|v| {
+                       let c=v.contact;
+                       let value=match v.kind {
+                           Kind::Dog=>30,
+                           Kind::Other if c.structure=>if FIRE==2 {26} else {14},
+                           Kind::Gi=>22,
+                           Kind::Tank|Kind::Ifv=>18,
+                           _=>c.priority
+                       };
+                       (-value,c.at.distance2(o.at),c.at)
+                    });
+                if let Some(v)=shot && self.view.visible_enemy(v.target)
+                    && self.submit(Order::attack(&[o.actor],v.target)) {
+                    shots+=1;
+                }
+            }
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
-            } else if !hold {
+            } else if !hold && !in_bay {
                 mobile[nmobile] = o.actor;
                 nmobile += 1;
             }
             army[n] = o.actor;
             n += 1;
         }
+        if shots>0 { event("SK volley",&[shots]); }
         if now % DEPLOY_PERIOD == 4 && ntoggle > 0 {
             self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
         }
@@ -453,12 +499,14 @@ impl Player {
             .iter()
             .filter(|u| {
                 (matches!(u.kind, Kind::Tank | Kind::Ifv)
+                    && (EXIT<2 || !roster.iter().any(|f|f.kind==Kind::Factory && f.at.shift(2,1)==u.at))
                     || (self.infantry_pressure && u.kind == Kind::Gi))
                     && u.at.distance2(home) <= 144
             })
             .count();
         let prior = self.phase;
-        self.phase = self.phase.step(self.engaged, n, nearby);
+        let wave = if !self.infantry_pressure && self.attacks>0 { REFIT } else { 5 };
+        self.phase = self.phase.step_to(self.engaged, n, nearby, wave);
         if self.phase == Phase::Returning {
             self.engaged = false;
             if prior != self.phase {
@@ -484,6 +532,7 @@ impl Player {
             self.last_order = Objective::Wait;
             return;
         }
+        if wave>5 && !self.engaged && n<wave && !self.intel.imminent { return; }
         if self.infantry_pressure
             && self.infantry_orders > 0
             && self.infantry_orders < FIRST_GROUP as i32 + 4
@@ -535,6 +584,19 @@ impl Player {
                     event("SK turned", &[reached as i32,now-t,idle as i32]);
                 } else {
                     order=Objective::Push(bend);
+                }
+                if STAGE>0 && !self.staged && !self.bypassed {
+                    let along=home.distance2(bend).isqrt().max(1);
+                    let dx=bend.x-home.x;
+                    let dy=bend.y-home.y;
+                    let p=home.shift((dx*STAGE+dy*HOOK)/along,(dy*STAGE-dx*HOOK)/along);
+                    let together=roster.iter().filter(|u|u.kind==Kind::Gi && u.at.distance2(p)<=36).count();
+                    if together>=MUSTER || now-t>STAGE*32+240 || p.x<1 || p.y<1 {
+                        event("SK staged",&[together as i32,now-t]);
+                        self.staged=true;
+                    } else {
+                        order=Objective::Push(p);
+                    }
                 }
             }
             if self.bypassed && self.intel.clue().is_some_and(|p| p.distance2(goal)>100) {
