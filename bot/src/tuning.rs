@@ -30,9 +30,9 @@ pub const FIELD_RIFLES: i32 = 110;
 pub const COLUMN: usize = 5;
 pub const MINERS: i32 = 1;
 pub const SCREEN: i32 = 0;
-pub const FIRST_SQUAD: usize = 25;
+pub const FIRST_SQUAD: usize = 38;
 pub const SCOUTS: i32 = 1;
-pub const PUSH_UNTIL: i32 = 11000;
+pub const PUSH_UNTIL: i32 = 9900;
 pub const FOREIGN_LIMIT: i32 = 48;
 pub const SUPPRESSION: i32 = 36;
 pub const FIRE_TEAM: usize = 6;
@@ -56,10 +56,21 @@ pub const AIR_PERIOD: i32 = 120;
 pub const SPECIALISTS: i32 = 0;
 pub const SPECIAL_AFTER: i32 = 9;
 
-pub const EARLY_REFINERIES: i32 = 1;
+pub const EARLY_REFINERIES: i32 = 2;
 
 pub const DRONES: i32 = 0;
 pub const ORE_FIRST: i32 = 0;
 pub const WAIT_MINES: i32 = 0;
 pub const WALK: i32 = 0;
 pub const SCOUT_DEADLINE: i32 = 4800;
+
+pub const WHEEL: i32 = 0;
+pub const OFFSET: i32 = 25;
+pub const SETBACK: i32 = 12;
+pub const FORM_UP: usize = 9;
+pub const FREE_FIRE: i32 = 0;
+
+pub const ESCORT_COUNT: i32 = 1;
+pub const KEEP_MINING: i32 = 1;
+pub const DEPART: i32 = 24;
+pub const CONVOY_FRAMES: i32 = 6300;

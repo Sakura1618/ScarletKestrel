@@ -1,5 +1,6 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod air;
+mod convoy;
 mod drones;
 mod engineers;
 mod log;
@@ -47,8 +48,10 @@ struct Player {
     phase: Phase,
     line: Line,
     approach: Approach,
+    route: crate::route::Route,
     recall: i32,
     industry: Option<i32>,
+    convoy: convoy::Convoy,
     contacted: bool,
     found_base: bool,
     last_status: i32,
@@ -92,8 +95,10 @@ impl Player {
             phase: Phase::Normal,
             line: Line::default(),
             approach: Approach::default(),
+            route: crate::route::Route::default(),
             recall: -300,
             industry: None,
+            convoy: convoy::Convoy::default(),
             contacted: false,
             found_base: false,
             last_status: -600,
@@ -195,7 +200,8 @@ impl Player {
             && now - self.last_mining >= 90
         {
             for m in roster.iter().filter(|e| e.kind == Kind::Miner) {
-                if (m.mission == Mission::Guard as i64 || m.mission == Mission::Sleep as i64)
+                if (!self.convoy.active(now) || m.at.distance2(home) < 100)
+                    && (m.mission == Mission::Guard as i64 || m.mission == Mission::Sleep as i64)
                     && self.submit(Order::harvest(&[m.actor], cell(p)))
                 {
                     self.last_mining = now;
@@ -341,7 +347,7 @@ impl Player {
                 && self.view.side == Faction::Yuri
                 && ORE_FIRST > 0
                 && !self.infantry_pressure
-                && self.industry.is_none_or(|t| now-t < 240)
+                && self.industry.is_none_or(|t| now - t < 240)
                 && now < SCOUT_DEADLINE)
             && !(k == Kind::Factory
                 && self.extra_wave()
@@ -384,8 +390,7 @@ impl Player {
                 "SK engineer",
                 &[self.engineers.ordered, self.infantry_orders],
             );
-        } else if self.infantry_pressure
-            && self.view.side != Faction::Allied
+        } else if self.extra_wave()
             && self.specialists < SPECIALISTS
             && self.infantry_orders >= SPECIAL_AFTER
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
@@ -483,6 +488,22 @@ impl Player {
             committed: self.engaged,
             found: self.found_base,
         };
+        if WHEEL > 0 && self.extra_wave() {
+            use crate::route::Turn;
+            self.approach.direct();
+            match self.route.step(now, home, goal, seen, force.riflemen, idle) {
+                Turn::Direct => {}
+                Turn::Begin(p) => {
+                    event("SK arc", &[p.x, p.y]);
+                    return p;
+                }
+                Turn::Rally(p) => return p,
+                Turn::End(near, ticks) => {
+                    self.last_move = now - REORDER;
+                    event("SK grouped", &[near as i32, ticks]);
+                }
+            }
+        }
         let action = self.approach.plan(now, nominal, seen, &force);
         if let Some((p, hazard, side)) = action.flank {
             event("SK flank", &[p.x, p.y, hazard.x, hazard.y, side]);
@@ -590,7 +611,11 @@ impl Player {
         }
         let contacts = &observations[..visible.n];
         self.intel.observe(now, home, contacts);
-        if self.industry.is_none() && contacts.iter().any(|v| matches!(v.kind,Kind::Factory | Kind::Tank | Kind::Support)) {
+        if self.industry.is_none()
+            && contacts
+                .iter()
+                .any(|v| matches!(v.kind, Kind::Factory | Kind::Tank | Kind::Support))
+        {
             self.industry = Some(now);
             event("SK industry", &[]);
         }
@@ -750,6 +775,7 @@ impl Player {
             self.dispatched = false
         }
 
+        self.escort(now, roster, goal, &visible);
         self.patrol(now, roster, goal, &visible);
         self.fly(now, roster, goal, &visible);
         self.navigate(now, roster, goal, &visible);
@@ -787,11 +813,32 @@ impl Player {
                 }
                 continue;
             }
-            let deployed = deployable && o.kind == Kind::Rifle && self.view.deployed(o);
+            let deployed = deployable
+                && matches!(o.kind, Kind::Rifle | Kind::Specialist)
+                && self.view.deployed(o);
             if deployed {
                 crew += 1;
             }
-            let hold = deployable && o.kind == Kind::Rifle && self.line.deploy(now, o.at, contacts);
+            let hold = deployable
+                && match o.kind {
+                    Kind::Rifle => self.line.deploy(now, o.at, contacts),
+                    Kind::Specialist => contacts.iter().any(|v| {
+                        !v.structure
+                            && matches!(
+                                v.kind,
+                                Kind::Tank
+                                    | Kind::Support
+                                    | Kind::Miner
+                                    | Kind::Aircraft
+                                    | Kind::Drone
+                                    | Kind::Mcv
+                                    | Kind::Ship
+                                    | Kind::Heavy
+                            )
+                            && v.at.distance2(o.at) <= 64
+                    }),
+                    _ => false,
+                };
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
@@ -876,7 +923,7 @@ impl Player {
             || self.line.advancing(now) && elapsed >= RESUME)
             && nmobile > 0
             && self.submit(
-                if (deployable || WALK > 0)
+                if (deployable || WALK > 0 || self.route.active())
                     && self.infantry_pressure
                     && matches!(order, Objective::Push(_))
                 {
@@ -902,7 +949,9 @@ impl Player {
                 }
             }
         }
-        self.cover_fire(now, roster, contacts, &visible);
+        if !self.route.active() || FREE_FIRE > 0 {
+            self.cover_fire(now, roster, contacts, &visible);
+        }
         // Short range fire control. The target token is never kept across frames.
         if now - self.last_focus >= 36 {
             self.last_focus = now;

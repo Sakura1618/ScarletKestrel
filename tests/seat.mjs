@@ -107,7 +107,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       const target=w.getBigInt64(p+8,true), kind=w.getBigInt64(p+16,true);
       const ids=Array.from({length:n},(_,i)=>w.getBigInt64(p+24+8*i,true));
       assert(ids.every(id=>army.some(x=>id===x.handle)));
-      assert([0,3,4,6,9,11,12,14,17,20,26,27].includes(command));
+      assert([0,3,4,6,7,9,11,12,14,17,20,26,27].includes(command));
       if(command===3 || command===17) assert(contacts.some(x=>x.handle===target));
       trace.push([t,command,target,kind,ids]);
       return 0;

@@ -110,6 +110,11 @@ fn flank(home: Point, goal: Point, seen: &[Contact]) -> Option<(Point, Point, i3
 }
 
 impl Approach {
+    pub fn direct(&mut self) {
+        self.active = None;
+        self.turned = true;
+    }
+
     pub fn observe(&mut self, now: i32, goal: Point, seen: &[Contact]) {
         if seen
             .iter()

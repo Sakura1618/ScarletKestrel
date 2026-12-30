@@ -5,6 +5,7 @@ pub mod assault;
 pub mod economy;
 pub mod faction;
 pub mod regroup;
+pub mod route;
 pub mod strategy;
 pub mod tuning;
 pub mod volley;
