@@ -4,7 +4,7 @@ use super::{
     view::{Sight, cell},
 };
 use crate::faction::Faction;
-use crate::tuning::{BREACHERS, MARKSMEN, PARAS, READY_TEAM, TRAIN_AFTER};
+use crate::tuning::{AIRDROP_AFTER, BREACHERS, LANDING, MARKSMEN, PARAS, READY_TEAM, TRAIN_AFTER};
 use vera20k_sdk::{Command, prelude::*};
 
 #[derive(Default)]
@@ -16,7 +16,11 @@ pub(super) struct Team {
 
 impl Player {
     fn radar_support(&self) -> bool {
-        self.extra_wave() && self.view.side != Faction::Soviet && MARKSMEN > 0
+        self.extra_wave()
+            && ((self.view.side != Faction::Soviet && MARKSMEN > 0)
+                || (self.view.side == Faction::Allied
+                    && AIRDROP_AFTER > 0
+                    && self.infantry_orders >= AIRDROP_AFTER))
     }
 
     pub(super) fn special_tech(&self, roster: &Roster) -> Option<Kind> {
@@ -62,7 +66,13 @@ impl Player {
             && roster.get(Kind::Radar).is_some()
             && let Some(drop) = self.view.paradrop()
         {
-            let target = self.intel.clue().unwrap_or(goal);
+            let mark = self.intel.clue().unwrap_or(goal);
+            let origin = self.home.unwrap_or(goal);
+            let len = mark.distance2(origin).isqrt().max(1);
+            let target = mark.shift(
+                (origin.x - mark.x) * LANDING / len,
+                (origin.y - mark.y) * LANDING / len,
+            );
             if self.submit(Order::launch_super_weapon(drop, cell(target))) {
                 event("SK airborne", &[target.x, target.y]);
             }

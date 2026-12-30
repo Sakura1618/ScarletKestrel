@@ -24,7 +24,7 @@ const slots = (count, base, kind, x, y) =>
 
 export { cell, slots, ty };
 export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, swap=false,
-                         frames=172, scenario=null, economy={}, terrain=null }) {
+                         frames=172, scenario=null, economy={}, terrain=null, airborne=null }) {
   const trace=[], events=[], reads=[];
   const invisible=slots(covert,700,"E1",far,45);
   let t=0, army=[], contacts=[], neutral=[], inst;
@@ -34,6 +34,12 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
     frame(){return t;},
     log(p,n){events.push([t,text(p,n)]);},
     lookup(k,p,n,dest){
+      if(k===7) {
+        assert(airborne);
+        assert.equal(text(p,n),"AmericanParaDropSpecial");
+        view().setInt32(dest,3,true);
+        return 0;
+      }
       assert.equal(k,0);
       const idx=names.indexOf(text(p,n));
       assert(idx>=0);
@@ -45,6 +51,10 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       const val=(v,code=0)=>{w.setBigInt64(p,BigInt(v),true);return code;};
       reads.push([t,id,key]);
       if(id===globalRef) {assert.equal(key,240);return val(house);}
+      if(id===9000n && airborne) {
+        assert([0,148].includes(key));
+        return val(key===0?1n<<48n|7n<<32n|3n:Number(airborne(t)));
+      }
       if(id===house){
         if(key===188) return standard?val(0,3):val(15);
         const own={82:7000,83:200,84:80,87:0,189:0,191:0,192:1,193:0,195:0,196:0,199:0,200:0,203:0,204:1,207:0,208:0,...economy};
@@ -75,6 +85,10 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
     find(q,len,out,cap,res){
       const w=view(), i32=p=>w.getInt32(p,true), i64=p=>w.getBigInt64(p,true);
       const scope=i32(q), owner=i64(q+32), viewer=i64(q+40), count=i32(q+56);
+      if(scope===8) {
+        assert.equal(owner,house); assert(airborne);
+        w.setBigInt64(out,9000n,true);w.setInt32(res,1,true);w.setBigInt64(res+8,0n,true);return 0;
+      }
       assert.equal(viewer,house);
       assert.equal(len,64+16*count);
       const clauses=[];
@@ -114,6 +128,10 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       assert(ids.every(id=>army.some(x=>id===x.handle)));
       assert([0,3,4,6,7,9,11,12,14,17,18,19,20,26,27].includes(command));
       if(command===3 || command===18) assert(contacts.some(x=>x.handle===target));
+      if(command===19) {
+        assert(airborne && airborne(t),"attempted to use an uncharged power");
+        assert.equal(kind,1n<<48n|7n<<32n|3n);
+      }
       if(command===17) assert([...contacts,...neutral].some(x=>x.handle===target));
       trace.push([t,command,target,kind,ids]);
       return 0;
