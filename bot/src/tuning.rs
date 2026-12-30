@@ -176,3 +176,5 @@ pub const ECON_MINES: i32 = 3;
 pub const INTERCEPTORS: i32 = 1;
 pub const COUNTER_PUSH: i32 = 10500;
 pub const MILITIA: i32 = 10;
+
+pub const LIQUIDATE: i32 = 8;

@@ -145,6 +145,9 @@ impl Player {
     }
 
     pub(super) fn construct(&mut self, now: i32, roster: &Roster, home: Point) {
+        if self.retired_yard {
+            return;
+        }
         // React to late discovery through an ordinary sidebar cancellation only.
         if self.view.side == Faction::Yuri
             && self.infantry_pressure
@@ -212,6 +215,31 @@ impl Player {
         }
         self.placement = None;
         self.place_failures = 0;
+        // One-way commitment: give up construction to support existing production.
+        // Never touch another player's buildings. The engine computes any refund,
+        // surviving crew and buildability. There is no buy/sell loop.
+        let b = roster.base;
+        if LIQUIDATE > 0
+            && self.view.side == Faction::Yuri
+            && self.response.line == Some(Faction::Soviet)
+            && self.extra_wave()
+            && !self.intel.imminent
+            && b.barracks >= 2
+            && b.power > 0
+            && b.reserve >= 0
+            && b.refineries >= YURI_MINES
+            && b.miners > 0
+            && b.factories == 0
+            && self.infantry_orders >= LIQUIDATE
+            && now < 4800
+            && self.view.own(Prop::Factory_Building_Queued) == 0
+            && let Some(yard) = roster.get(Kind::Yard)
+            && self.submit(Order::sell(&[yard.actor]))
+        {
+            self.retired_yard = true;
+            event("SK sale", &[b.cash, self.infantry_orders, b.refineries]);
+            return;
+        }
         if !self.supply_front(now, roster.base)
             && self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(k) = self

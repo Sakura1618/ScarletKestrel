@@ -129,7 +129,11 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       const target=w.getBigInt64(p+8,true), kind=w.getBigInt64(p+16,true);
       const ids=Array.from({length:n},(_,i)=>w.getBigInt64(p+24+8*i,true));
       assert(ids.every(id=>army.some(x=>id===x.handle)));
-      assert([0,3,4,6,7,9,11,12,14,17,18,19,20,26,27].includes(command));
+      assert([0,3,4,6,7,9,11,12,13,14,17,18,19,20,26,27].includes(command));
+      if(command===13) {
+        assert.equal(ids.length,1);
+        assert(army.some(u=>u.handle===ids[0] && u.kind==="YACNST"));
+      }
       if(command===3 || command===18) assert(contacts.some(x=>x.handle===target));
       if(command===19) {
         assert(airborne && airborne(t),"attempted to use an uncharged power");
