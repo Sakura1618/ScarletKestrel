@@ -12,7 +12,9 @@ from .build import RUST
 from .workspace import LAB, ROOT, SDK, stamp, save, require
 
 BOUNDS = dict(sweep.RANGES, BARRACKS=(1,7), HOME_RIFLES=(0,50), FIELD_RIFLES=(0,75),
-              COLUMN=(5,18), MINERS=(1,4), SCREEN=(0,8), FIRST_SQUAD=(5,55), SCOUTS=(0,6))
+              COLUMN=(5,18), MINERS=(1,4), SCREEN=(0,8), FIRST_SQUAD=(5,55), SCOUTS=(0,6),
+              FOREIGN_LIMIT=(20,70), PUSH_UNTIL=(0,9500), SUPPRESSION=(9,100),
+              FIRE_TEAM=(1,30), VOLLEY_FRAMES=(12,168))
 
 
 def tune(text, params):

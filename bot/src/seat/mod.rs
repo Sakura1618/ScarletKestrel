@@ -26,6 +26,7 @@ struct Player {
     scouts_trained: i32,
     infantry_orders: i32,
     infantry_pressure: bool,
+    foreign_line: bool,
     travelled: bool,
     scout_contact: bool,
     intercepts: i32,
@@ -64,6 +65,7 @@ impl Player {
             scouts_trained: 0,
             infantry_orders: 0,
             infantry_pressure: false,
+            foreign_line: false,
             travelled: false,
             scout_contact: false,
             intercepts: 0,
@@ -186,6 +188,18 @@ impl Player {
         }
     }
 
+    fn extra_wave(&self) -> bool {
+        self.infantry_pressure && (self.view.side != Faction::Allied || self.foreign_line)
+    }
+
+    fn rifles(&self) -> i32 {
+        if self.view.side == Faction::Allied && self.extra_wave() {
+            FOREIGN_LIMIT
+        } else {
+            self.view.side.rifle_limit(self.infantry_pressure)
+        }
+    }
+
     fn construct(&mut self, now: i32, roster: &Roster, home: Point) {
         if self.view.own(Prop::Factory_Building_Ready) != 0 {
             let k = self.view.kind(self.view.own(Prop::Factory_Building_Type));
@@ -236,6 +250,10 @@ impl Player {
                 self.view
                     .side
                     .building(roster.base, now, self.infantry_pressure, self.attacks > 0)
+            && !(k == Kind::Factory
+                && self.extra_wave()
+                && now < PUSH_UNTIL
+                && self.infantry_orders < self.rifles())
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
@@ -259,7 +277,7 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
-        } else if self.infantry_orders < self.view.side.rifle_limit(self.infantry_pressure)
+        } else if self.infantry_orders < self.rifles()
             && base.barracks > 0
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
             && self.view.permitted(Kind::Rifle)
@@ -370,6 +388,55 @@ impl Player {
         }
     }
 
+    fn cover_fire(
+        &mut self,
+        now: i32,
+        roster: &Roster,
+        contacts: &[Contact],
+        visible: &view::Sight,
+    ) {
+        use crate::volley::{Assignments, SHOOTERS, TARGETS};
+        if self.view.side == Faction::Allied || !self.infantry_pressure || now % VOLLEY_FRAMES != 4
+        {
+            return;
+        }
+        let mut plan = Assignments::default();
+        let mut assigned = [(Techno(0), TARGETS); SHOOTERS];
+        let mut used = 0;
+        let mut targets = 0u32;
+        for o in roster
+            .iter()
+            .filter(|v| v.kind == Kind::Rifle)
+            .take(SHOOTERS)
+        {
+            if let Some(i) = plan.pick(o.at, contacts) {
+                targets |= 1 << i;
+                assigned[used] = (o.actor, i);
+                used += 1;
+            }
+        }
+        if used > 0 && now % 120 == 4 {
+            event("SK volley", &[used as i32, targets.count_ones() as i32]);
+        }
+        while targets != 0 {
+            let i = targets.trailing_zeros() as usize;
+            targets &= targets - 1;
+            let target = visible.live[i].target;
+            if !self.view.visible_enemy(target) {
+                continue;
+            }
+            let mut group = [Techno(0); SHOOTERS];
+            let mut count = 0;
+            for &(unit, index) in &assigned[..used] {
+                if index == i {
+                    group[count] = unit;
+                    count += 1;
+                }
+            }
+            self.submit(Order::attack(&group[..count], target));
+        }
+    }
+
     fn maneuver(&mut self, now: i32, roster: &Roster, home: Point) {
         let Some(goal) = self.frontier else {
             return;
@@ -394,6 +461,13 @@ impl Player {
             && now <= 3300
         {
             self.infantry_pressure = true;
+            self.foreign_line = visible.live[..visible.n].iter().any(|v| {
+                v.contact.kind == Kind::Rifle
+                    && matches!(v.family, Some(Faction::Soviet | Faction::Yuri))
+            });
+            if self.extra_wave() {
+                event("SK reserve", &[self.rifles()]);
+            }
             event(
                 "SK line",
                 &[riflemen as i32, self.infantry_orders, roster.base.cash],
@@ -441,6 +515,18 @@ impl Player {
                 }] += 1;
             }
             event("SK spotted", &opponents);
+            let mut structures = [0; 6];
+            for v in contacts.iter().filter(|c| c.structure) {
+                structures[match v.kind {
+                    Kind::Yard => 0,
+                    Kind::Barracks => 1,
+                    Kind::Factory => 2,
+                    Kind::Refinery => 3,
+                    Kind::Power => 4,
+                    _ => 5,
+                }] += 1;
+            }
+            event("SK sites", &structures);
         }
         if !self.contacted && !contacts.is_empty() {
             self.contacted = true;
@@ -642,6 +728,7 @@ impl Player {
                 }
             }
         }
+        self.cover_fire(now, roster, contacts, &visible);
         // Short range fire control. The target token is never kept across frames.
         if now - self.last_focus >= 36 {
             self.last_focus = now;

@@ -34,6 +34,7 @@ impl Roster {
 
 #[derive(Copy, Clone)]
 pub struct Live {
+    pub family: Option<Faction>,
     pub target: Techno,
     pub contact: Contact,
 }
@@ -187,6 +188,7 @@ impl View {
     pub fn enemies(&self) -> Sight {
         let mut out = Sight {
             live: [Live {
+                family: None,
                 target: Techno(0),
                 contact: Contact::default(),
             }; MAX_SEEN],
@@ -212,7 +214,8 @@ impl View {
                 ) else {
                     continue;
                 };
-                let kind = self.kind(t);
+                let role = self.role(t);
+                let kind = role.map_or(Kind::Other, |(_, k)| k);
                 let structure = category == Category::Building as i64;
                 let priority = if structure {
                     building_score(kind)
@@ -225,6 +228,7 @@ impl View {
                     }
                 };
                 out.live[out.n] = Live {
+                    family: role.map(|v| v.0),
                     target,
                     contact: Contact {
                         kind,

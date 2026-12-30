@@ -7,6 +7,7 @@ pub mod faction;
 pub mod regroup;
 pub mod strategy;
 pub mod tuning;
+pub mod volley;
 
 #[cfg(target_arch = "wasm32")]
 mod seat;
