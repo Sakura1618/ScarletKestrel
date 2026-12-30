@@ -163,7 +163,10 @@ pub const ENGINEER_GAP: i32 = 2;
 pub const ENGINEER_RESERVE: i32 = 350;
 pub const CAPTURE_D2: i32 = 400;
 pub const FIRST_RAID: i32 = 0;
-pub const FIELD_CREW: i32 = 1;
+pub const FIELD_CREW: i32 = 0;
+pub const RETREAT_COUNT: usize = 7;
+pub const REJOIN_COUNT: usize = 12;
+pub const REBUILD_WAIT: i32 = 3000;
 pub const CREW_AFTER: i32 = 0;
 
 pub const BRAWL: i32 = 1;

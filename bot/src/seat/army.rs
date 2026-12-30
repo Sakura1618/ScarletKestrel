@@ -122,7 +122,44 @@ impl Player {
             })
             .count();
         let prior = self.phase;
-        self.phase = self.phase.step(self.engaged, n, nearby);
+        self.phase = if RETREAT_COUNT > 0
+            && self.retired_yard
+            && self.view.side == Faction::Yuri
+            && self.extra_wave()
+            && matches!(self.response.line, Some(Faction::Yuri | Faction::Soviet))
+        {
+            // A last, unopposed structure in current reach deserves one more volley.
+            let mut structures = contacts.iter().filter(|v| v.structure);
+            let finishing = self.breached
+                && structures.next().is_some_and(|target| {
+                    structures.next().is_none()
+                        && !contacts
+                            .iter()
+                            .any(|v| !v.structure && v.at.distance2(target.at) < 100)
+                        && roster
+                            .iter()
+                            .any(|u| u.kind == Kind::Rifle && u.at.distance2(target.at) < 49)
+                });
+            let funded = roster.base.barracks > 0
+                && (roster.base.miners > 0 || roster.base.cash >= 400)
+                && self.infantry_orders < self.rifles();
+            self.replacements.phase(
+                crate::regroup::Field {
+                    now,
+                    committed: self.engaged,
+                    live: n,
+                    nearby,
+                    threatened: self.intel.imminent,
+                    funded,
+                    finishing,
+                },
+                RETREAT_COUNT,
+                REJOIN_COUNT,
+                REBUILD_WAIT,
+            )
+        } else {
+            self.phase.step(self.engaged, n, nearby)
+        };
         if self.phase == Phase::Returning {
             self.engaged = false;
             if prior != self.phase {
@@ -132,7 +169,7 @@ impl Player {
                 self.recall = now - 180;
             }
             if !self.intel.imminent {
-                if now - self.recall >= 120 && nearby < n {
+                if now - self.recall >= 120 && nearby < n && n > 0 {
                     let rally = self.view.rally(home, goal);
                     if self.submit(Order::move_to(&army[..n], cell(rally))) {
                         self.recall = now;
