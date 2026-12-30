@@ -69,7 +69,7 @@ pub const YURI_WHEEL: i32 = 3;
 
 pub const MARKSMEN: i32 = 0;
 pub const TRAIN_AFTER: i32 = 14;
-pub const PARAS: i32 = 1;
+pub const PARAS: i32 = 0;
 pub const BREACHERS: i32 = 1;
 pub const READY_TEAM: i32 = 36;
 
@@ -177,4 +177,7 @@ pub const INTERCEPTORS: i32 = 1;
 pub const COUNTER_PUSH: i32 = 10500;
 pub const MILITIA: i32 = 10;
 
-pub const LIQUIDATE: i32 = 8;
+pub const LIQUIDATE: i32 = 0;
+pub const ROCKETS: i32 = 6;
+pub const PATROL: usize = 2;
+pub const FLIGHT_ROLE: i32 = 1;
