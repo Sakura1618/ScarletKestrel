@@ -237,6 +237,7 @@ impl Player {
             && self.extra_wave()
             && !self.intel.imminent
             && b.barracks >= 2
+            && (self.view.side != Faction::Yuri || b.barracks >= YURI_REINFORCE)
             && b.power > 0
             && b.reserve >= 0
             && b.refineries >= self.response.mines(self.view.side)

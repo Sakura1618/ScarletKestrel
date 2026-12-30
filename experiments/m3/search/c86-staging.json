@@ -1,0 +1,99 @@
+{
+  "label": "c86-staging",
+  "groups": "YS",
+  "base": {
+    "REINFORCED_SQUAD": 35,
+    "YURI_REINFORCE": 2,
+    "LIQUIDATE": 8,
+    "YURI_MINES": 1,
+    "REPLACEMENT_CAP": 360
+  },
+  "question": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact.",
+  "variants": [
+    {},
+    {
+      "REINFORCED_SQUAD": 22
+    },
+    {
+      "REINFORCED_SQUAD": 26
+    },
+    {
+      "REINFORCED_SQUAD": 31
+    },
+    {
+      "REINFORCED_SQUAD": 33
+    },
+    {
+      "REINFORCED_SQUAD": 36
+    },
+    {
+      "REINFORCED_SQUAD": 38
+    },
+    {
+      "REINFORCED_SQUAD": 40
+    },
+    {
+      "REINFORCED_SQUAD": 43
+    },
+    {
+      "YURI_REINFORCE": 3
+    },
+    {
+      "YURI_REINFORCE": 3,
+      "REINFORCED_SQUAD": 30
+    },
+    {
+      "YURI_REINFORCE": 3,
+      "REINFORCED_SQUAD": 38
+    },
+    {
+      "YURI_REINFORCE": 4,
+      "REINFORCED_SQUAD": 34
+    },
+    {
+      "YURI_MINES": 2
+    },
+    {
+      "YURI_MINES": 2,
+      "REINFORCED_SQUAD": 28
+    },
+    {
+      "LIQUIDATE": 25
+    },
+    {
+      "YURI_WHEEL": 0
+    },
+    {
+      "YURI_WHEEL": 1,
+      "FREE_FIRE": 1
+    },
+    {
+      "YURI_WHEEL": 2,
+      "FREE_FIRE": 1
+    },
+    {
+      "MUSTER_GAP": 11
+    },
+    {
+      "AIM_STYLE": 2
+    },
+    {
+      "AIM_STYLE": 0
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "5,6,27,28,37,38,49,50,87,88",
+      "advance": 7
+    },
+    {
+      "selection": "1,2,13,14,25,26,39,40,51,52,53,54,61,62,73,74,89,90",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
