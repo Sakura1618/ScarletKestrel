@@ -1,5 +1,7 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod log;
+mod tuning;
+use tuning::*;
 mod view;
 
 use self::log::event;
@@ -247,7 +249,12 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
-        } else if self.infantry_orders < if self.infantry_pressure { 36 } else { 7 }
+        } else if self.infantry_orders
+            < if self.infantry_pressure {
+                WAVE_LIMIT
+            } else {
+                RESERVE
+            }
             && base.barracks > 0
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
             && self.view.permitted(Kind::Gi)
@@ -289,7 +296,7 @@ impl Player {
             .filter(|v| v.kind == Kind::Gi)
             .count();
         if !self.infantry_pressure
-            && riflemen >= 2
+            && riflemen >= CONTACTS
             && roster.base.factories == 0
             && self.attacks == 0
             && now <= 3300
@@ -397,7 +404,10 @@ impl Player {
             if deployed {
                 crew += 1;
             }
-            let hold = o.kind == Kind::Gi && contacts.iter().any(|c| c.at.distance2(o.at) <= 25);
+            let hold = o.kind == Kind::Gi
+                && contacts
+                    .iter()
+                    .any(|c| c.at.distance2(o.at) <= DEPLOY_RADIUS2);
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
@@ -408,7 +418,7 @@ impl Player {
             army[n] = o.actor;
             n += 1;
         }
-        if now % 24 == 4 && ntoggle > 0 {
+        if now % DEPLOY_PERIOD == 4 && ntoggle > 0 {
             self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
         }
         if now % 300 == 4 && self.infantry_orders > 0 {
@@ -451,8 +461,8 @@ impl Player {
         }
         if self.infantry_pressure
             && self.infantry_orders > 0
-            && self.infantry_orders < 24
-            && n < 20
+            && self.infantry_orders < FIRST_GROUP as i32 + 4
+            && n < FIRST_GROUP
             && !self.engaged
             && !self.intel.imminent
         {
@@ -465,7 +475,7 @@ impl Player {
             Objective::Push(p) => p,
         };
         let elapsed = now - self.last_move;
-        if (elapsed >= 135 || order != self.last_order && elapsed >= 60)
+        if (elapsed >= REORDER || order != self.last_order && elapsed >= REDIRECT)
             && nmobile > 0
             && self.submit(Order::attack_move(&mobile[..nmobile], cell(destination)))
         {

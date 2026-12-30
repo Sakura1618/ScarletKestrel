@@ -102,18 +102,18 @@ def rows_to_scores(rows):
     return [dict(outcome=r["result"],opponent=schedule(r["id"])[0]["opponent"]) for r in rows]
 
 
-def run(label,selection,change,jobs,source=CANDIDATE):
+def run(label,selection,change,jobs,source=CANDIDATE,code=ROOT/"bot",parameters=None):
     ids=select(selection)
     with profiles():
-        root=arena.new_run("m2-"+label)
+        root=arena.new_run("m2-"+label,code)
         print(root,flush=True)
         bot=pin(source)
         sha=digest(bot)
         shutil.copyfile(bot,root/CANDIDATE.name)
         spec=dict(schedule=ids,change=change,sha256=sha,bench=digest(SIM),module=wasm.inspect(bot),
-                  condition=label,selection=selection,profile=digest(FROZEN))
+                  condition=label,selection=selection,profile=digest(FROZEN),parameters=parameters)
         save(root/"m2.json",spec)
-        shutil.copytree(ROOT/"bot",root/"source",ignore=shutil.ignore_patterns("target"))
+        shutil.copytree(code,root/"source",ignore=shutil.ignore_patterns("target"))
         arena.paired_check(root)
         rows=arena.parallel(lambda i:match(root,i,bot,spec),ids,jobs)
         check(SIM,spec["bench"])

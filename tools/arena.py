@@ -13,19 +13,20 @@ from . import audit, wasm
 from .build import validate_sources
 
 
-def new_run(kind):
+def new_run(kind, code=None):
     require(re.fullmatch("[A-Za-z0-9_-]+", kind), "invalid run name")
     verify_retail()
     validate_sources()
+    code = code or ROOT/"bot"
     root = ROOT / "runs" / (kind + "-" + stamp())
     root.mkdir()
     files = [SIM, SKY, CONFIG / "battle.json", *sorted((ROOT / "tools").glob("*.py")),
              *sorted((ROOT / "patches").glob("*.patch"))]
     save(root / "environment.json", dict(
         dirty=output(["git", "status", "--porcelain", "--", "bot", "tools", "patches", "evaluation"]),
-        source_files={str(p.relative_to(ROOT)):digest(p) for p in [
-            ROOT / "bot/Cargo.toml", ROOT / "bot/Cargo.lock", ROOT / "bot/.cargo/config.toml",
-            *sorted((ROOT/"bot/src").rglob("*.rs"))] if p.exists()},
+        source_files={str(Path("bot")/p.relative_to(code)):digest(p) for p in [
+            code/"Cargo.toml", code/"Cargo.lock", code/".cargo/config.toml",
+            *sorted((code/"src").rglob("*.rs"))] if p.exists()},
         inputs=INPUT, sources=SOURCES, git=output(["git", "rev-parse", "HEAD"]),
         engine=output(["git", "rev-parse", "HEAD"], ENGINE),
         sdk=output(["git", "rev-parse", "HEAD"], SDK), rust=output(["rustc", "-vV"]),
