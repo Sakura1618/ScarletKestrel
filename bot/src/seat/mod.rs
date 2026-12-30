@@ -21,13 +21,13 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
+    infantry_orders: i32,
     travelled: bool,
     scout_contact: bool,
     intercepts: i32,
     production_idle: i32,
     queue_checks: i32,
     last_move: i32,
-    air_alert_until: i32,
     last_order: Objective,
     engaged: bool,
     phase: Phase,
@@ -56,13 +56,13 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
+            infantry_orders: 0,
             travelled: false,
             scout_contact: false,
             intercepts: 0,
             production_idle: 0,
             queue_checks: 0,
             last_move: -500,
-            air_alert_until: 0,
             last_order: Objective::Wait,
             engaged: false,
             phase: Phase::Normal,
@@ -245,6 +245,13 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
+        } else if self.infantry_orders < 36
+            && base.barracks > 0
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Gi)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Gi)))
+        {
+            self.infantry_orders += 1;
         }
         if base.factories > 0 {
             self.queue_checks += 1;
@@ -257,11 +264,7 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let k = if now < self.air_alert_until && base.miners >= 2 && base.ifvs < 4 {
-                Kind::Ifv
-            } else {
-                base.vehicle(self.intel.imminent)
-            };
+            let k = base.vehicle(self.intel.imminent);
             if self.view.permitted(k) {
                 self.submit(Order::queue_production(self.view.ty(k)));
             }
@@ -279,15 +282,6 @@ impl Player {
         }
         let contacts = &observations[..visible.n];
         self.intel.observe(now, home, contacts);
-        if visible.live[..visible.n]
-            .iter()
-            .any(|v| matches!(v.kind, Kind::Orca | Kind::Jet))
-        {
-            if self.air_alert_until <= now {
-                event("SK air_alert", &[]);
-            }
-            self.air_alert_until = now + 1500;
-        }
         if !self.contacted && !contacts.is_empty() {
             self.contacted = true;
             event(
@@ -348,97 +342,43 @@ impl Player {
             self.dispatched = false
         }
 
-        if now % 300 == 4 {
-            let mut special = [0; 6];
-            for v in &visible.live[..visible.n] {
-                match v.kind {
-                    Kind::Prism => special[0] += 1,
-                    Kind::Mirage => special[1] += 1,
-                    Kind::Fort => special[2] += 1,
-                    Kind::Orca => special[3] += 1,
-                    Kind::Miner => special[4] += 1,
-                    Kind::Seal => special[5] += 1,
-                    _ => {}
-                }
-            }
-            event("SK visible", &special);
-            let mut types = [0; 6];
-            for v in &visible.live[..visible.n] {
-                if v.contact.structure {
-                    continue;
-                }
-                types[match v.kind {
-                    Kind::Gi => 0,
-                    Kind::Guardian => 1,
-                    Kind::Tank => 2,
-                    Kind::Ifv => 3,
-                    Kind::Jet => 4,
-                    _ => 5,
-                }] += 1;
-            }
-            event("SK seen", &types);
-            event(
-                "SK tech",
-                &[
-                    roster.base.air,
-                    roster.base.labs,
-                    roster.base.prisms,
-                    roster.base.mirages,
-                ],
-            );
-            let guards = roster
-                .iter()
-                .filter(|o| matches!(o.kind, Kind::Gi | Kind::Guardian))
-                .count();
-            let nearest = contacts
-                .iter()
-                .filter(|v| !v.structure)
-                .map(|v| v.at.distance2(home))
-                .min()
-                .unwrap_or(-1);
-            event("SK defense", &[guards as i32, nearest, roster.base.tanks]);
-        }
-        if now % 60 == 4
-            && roster.base.air > 0
-            && let Some(sw) = self.view.paradrop()
-        {
-            let target = self.view.rally(home, goal);
-            if self.submit(Order::launch_super_weapon(sw, cell(target))) {
-                event("SK para", &[]);
-            }
-        }
-        if now % 60 == 4 {
-            let mut gunners = [Techno(0); 32];
-            let mut count = 0;
-            for o in roster
-                .iter()
-                .filter(|o| matches!(o.kind, Kind::Gi | Kind::Guardian))
-                .take(32)
-            {
-                if !self.view.deployed(o) {
-                    gunners[count] = o.actor;
-                    count += 1;
-                }
-            }
-            if count > 0 {
-                self.submit(Order::toggle_infantry_deploy(&gunners[..count]));
-            }
-        }
+        let mut mobile = [Techno(0); 64];
+        let mut nmobile = 0;
+        let mut toggle = [Techno(0); 64];
+        let mut ntoggle = 0;
+        let mut crew = 0;
         let mut army = [Techno(0); 64];
         let mut n = 0;
         for o in roster
             .iter()
-            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Prism | Kind::Mirage))
+            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi))
             .take(64)
         {
+            let deployed = o.kind == Kind::Gi && self.view.deployed(o);
+            if deployed {
+                crew += 1;
+            }
+            let hold = o.kind == Kind::Gi && contacts.iter().any(|c| c.at.distance2(o.at) <= 25);
+            if hold != deployed {
+                toggle[ntoggle] = o.actor;
+                ntoggle += 1;
+            } else if !hold {
+                mobile[nmobile] = o.actor;
+                nmobile += 1;
+            }
             army[n] = o.actor;
             n += 1;
+        }
+        if now % 36 == 4 && ntoggle > 0 {
+            self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
+        }
+        if now % 300 == 4 && self.infantry_orders > 0 {
+            event("SK platoon", &[n as i32, crew, ntoggle as i32]);
         }
         let nearby = roster
             .iter()
             .filter(|u| {
-                matches!(u.kind, Kind::Tank | Kind::Ifv | Kind::Prism | Kind::Mirage)
-                    && u.at.distance2(home) <= 144
+                matches!(u.kind, Kind::Tank | Kind::Ifv | Kind::Gi) && u.at.distance2(home) <= 144
             })
             .count();
         let prior = self.phase;
@@ -468,7 +408,12 @@ impl Player {
             self.last_order = Objective::Wait;
             return;
         }
-        if roster.base.labs > 0 && !self.engaged && !self.intel.imminent && n < 9 {
+        if self.infantry_orders > 0
+            && self.infantry_orders < 24
+            && n < 20
+            && !self.engaged
+            && !self.intel.imminent
+        {
             return;
         }
         let order = self.intel.objective(home, goal, n, self.engaged, contacts);
@@ -479,7 +424,8 @@ impl Player {
         };
         let elapsed = now - self.last_move;
         if (elapsed >= 135 || order != self.last_order && elapsed >= 60)
-            && self.submit(Order::attack_move(&army[..n], cell(destination)))
+            && nmobile > 0
+            && self.submit(Order::attack_move(&mobile[..nmobile], cell(destination)))
         {
             self.last_move = now;
             self.last_order = order;
@@ -495,34 +441,6 @@ impl Player {
                 if self.attacks == 1 || self.attacks % 12 == 0 {
                     event("SK assault", &[n as i32, visible.n as i32, self.attacks]);
                 }
-            }
-        }
-        // Use ordinary movement through a visible line of crushable infantry.
-        // Never inspect a unit after it has left the current sight page.
-        if now - self.last_focus >= 24 {
-            let mut through = 0;
-            for tank in roster.iter().filter(|o| o.kind == Kind::Tank).take(18) {
-                let victim = visible.live[..visible.n]
-                    .iter()
-                    .filter(|v| {
-                        matches!(v.kind, Kind::Gi | Kind::Seal | Kind::Engineer)
-                            && tank.at.distance2(v.contact.at) <= 64
-                    })
-                    .min_by_key(|v| (tank.at.distance2(v.contact.at), v.contact.at));
-                if let Some(v) = victim {
-                    let p = v.contact.at;
-                    let q = p.shift((p.x - tank.at.x).signum(), (p.y - tank.at.y).signum());
-                    if self.submit(Order::move_to(&[tank.actor], cell(q))) {
-                        through += 1;
-                    }
-                }
-            }
-            if through > 0 {
-                self.last_focus = now;
-                if now % 120 == 4 {
-                    event("SK cross", &[through]);
-                }
-                return;
             }
         }
         // Short range fire control. The target token is never kept across frames.

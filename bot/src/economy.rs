@@ -14,30 +14,15 @@ pub enum Kind {
     Tank,
     Ifv,
     Gi,
-    Air,
-    Jet,
-    Guardian,
-    Patriot,
-    Pill,
-    Seal,
-    Lab,
-    Prism,
-    Mirage,
-    Fort,
-    Engineer,
-    Orca,
-    Purifier,
     Other,
 }
 
-pub const TYPES: [&str; 24] = [
+pub const TYPES: [&str; 11] = [
     "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV", "E1",
-    "AMRADR", "JUMPJET", "GGI", "NASAM", "GAPILL", "GHOST", "GATECH", "SREF", "MGTK", "BFRT",
-    "ENGINEER", "ORCA", "GAOREP",
 ];
 
 impl Kind {
-    pub const ALL: [Self; 24] = [
+    pub const ALL: [Self; 11] = [
         Self::Mcv,
         Self::Yard,
         Self::Power,
@@ -49,19 +34,6 @@ impl Kind {
         Self::Tank,
         Self::Ifv,
         Self::Gi,
-        Self::Air,
-        Self::Jet,
-        Self::Guardian,
-        Self::Patriot,
-        Self::Pill,
-        Self::Seal,
-        Self::Lab,
-        Self::Prism,
-        Self::Mirage,
-        Self::Fort,
-        Self::Engineer,
-        Self::Orca,
-        Self::Purifier,
     ];
 }
 
@@ -75,12 +47,6 @@ pub struct Base {
     pub tanks: i32,
     pub dogs: i32,
     pub ifvs: i32,
-    pub air: i32,
-    pub jets: i32,
-    pub labs: i32,
-    pub prisms: i32,
-    pub mirages: i32,
-    pub purifiers: i32,
     pub reserve: i32,
     pub cash: i32,
 }
@@ -96,12 +62,6 @@ impl Base {
             Kind::Tank => self.tanks += 1,
             Kind::Dog => self.dogs += 1,
             Kind::Ifv => self.ifvs += 1,
-            Kind::Air => self.air += 1,
-            Kind::Jet => self.jets += 1,
-            Kind::Lab => self.labs += 1,
-            Kind::Prism => self.prisms += 1,
-            Kind::Mirage => self.mirages += 1,
-            Kind::Purifier => self.purifiers += 1,
             _ => {}
         }
     }
@@ -120,19 +80,10 @@ impl Base {
         if self.factories == 0 {
             return Some(Factory);
         }
-        if self.refineries < 2 {
+        if self.refineries < 2 || (self.refineries < 3 && self.miners < 4 && self.cash >= 1200) {
             return Some(if self.reserve < 50 { Power } else { Refinery });
         }
-        if self.tanks < 4 && self.air == 0 {
-            return None;
-        }
-        if self.air == 0 {
-            return Some(Air);
-        }
-        if self.refineries < 3 && self.miners < 4 && self.cash >= 1600 {
-            return Some(if self.reserve < 50 { Power } else { Refinery });
-        }
-        if self.miners >= 3 && self.factories < 3 && self.cash >= 2200 {
+        if self.miners >= 3 && self.factories < 2 && self.cash >= 1600 {
             return Some(if self.reserve < 25 { Power } else { Factory });
         }
         None
@@ -140,16 +91,10 @@ impl Base {
 
     pub fn vehicle(self, imminent: bool) -> Kind {
         if self.miners == 0
-            || (!imminent && self.miners < 3 && self.tanks >= 4)
-            || (!imminent && self.miners < 4 && self.tanks >= 5 && self.cash > 1100)
+            || (!imminent && self.miners < 2)
+            || (!imminent && self.miners < 4 && self.tanks >= 3 && self.cash > 1100)
         {
             Kind::Miner
-        } else if self.labs > 0 {
-            if self.mirages < 2 * (self.prisms + 1) {
-                Kind::Mirage
-            } else {
-                Kind::Prism
-            }
         } else if self.tanks >= 6 && self.ifvs == 0 && self.cash > 600 {
             Kind::Ifv
         } else {

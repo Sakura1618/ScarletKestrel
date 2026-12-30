@@ -35,7 +35,6 @@ impl Roster {
 pub struct Live {
     pub target: Techno,
     pub contact: Contact,
-    pub kind: Kind,
 }
 
 pub struct Sight {
@@ -68,7 +67,7 @@ impl View {
         }
         let mut types = [TypeRef(0); TYPES.len()];
         for (i, name) in TYPES.iter().enumerate() {
-            types[i] = TypeRef::techno_type(name).unwrap_or_default();
+            types[i] = TypeRef::techno_type(name).ok()?;
         }
         Some(Self { me, types })
     }
@@ -83,16 +82,13 @@ impl View {
         self.types.get(k as usize).copied().unwrap_or_default()
     }
     pub fn kind(&self, ty: i64) -> Kind {
-        if ty == 0 {
-            return Kind::Other;
-        }
         self.types
             .iter()
             .position(|t| t.0 == ty)
             .map_or(Kind::Other, |i| Kind::ALL[i])
     }
     pub fn permitted(&self, k: Kind) -> bool {
-        k != Kind::Other && !self.ty(k).is_none() && get(self.ty(k), Prop::Buildable) == Ok(1)
+        k != Kind::Other && get(self.ty(k), Prop::Buildable) == Ok(1)
     }
 
     pub fn roster(&self) -> Roster {
@@ -158,7 +154,6 @@ impl View {
             live: [Live {
                 target: Techno(0),
                 contact: Contact::default(),
-                kind: Kind::Other,
             }; MAX_SEEN],
             n: 0,
         };
@@ -196,7 +191,6 @@ impl View {
                 };
                 out.live[out.n] = Live {
                     target,
-                    kind,
                     contact: Contact {
                         at: point(Cell(c)),
                         structure,
@@ -213,41 +207,6 @@ impl View {
         get(o.actor, Prop::Deployed) == Ok(1)
     }
 
-    pub fn paradrop(&self) -> Option<TypeRef> {
-        let mut slots = [0; 8];
-        let mut q = Find::super_weapons().owned_by(self.me);
-        let (n, _) = q.page(&mut slots, 0).ok()?;
-        for &raw in &slots[..n] {
-            let ty = TypeRef(get(Techno(raw), Prop::Type).ok()?);
-            let ready = get(Techno(raw), Prop::Ready).unwrap_or(0);
-            let idx = [
-                "AmerParaDropSpecial",
-                "AmericanParaDropSpecial",
-                "ParaDropSpecial",
-            ]
-            .iter()
-            .position(|id| TypeRef::super_weapon(id) == Ok(ty));
-            if frame() % 600 == 4 {
-                super::log::event(
-                    "SK charge",
-                    &[
-                        n as i32,
-                        ty.id(),
-                        idx.map_or(-1, |i| i as i32),
-                        ready as i32,
-                        get(Techno(raw), Prop::ChargePercent).unwrap_or(-1) as i32,
-                    ],
-                );
-            }
-            if ready == 1 && idx.is_some() {
-                return Some(ty);
-            }
-        }
-        if n == 0 && frame() % 600 == 4 {
-            super::log::event("SK nocharge", &[]);
-        }
-        None
-    }
     pub fn visible_enemy(&self, t: Techno) -> bool {
         get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Enemy as i64)
     }
@@ -305,8 +264,6 @@ impl View {
         let (w, h) = match k {
             Kind::Power | Kind::Barracks => (2, 2),
             Kind::Factory => (3, 5),
-            Kind::Air => (4, 3),
-            Kind::Lab | Kind::Purifier => (3, 3),
             Kind::Refinery => (4, 3),
             _ => return false,
         };
