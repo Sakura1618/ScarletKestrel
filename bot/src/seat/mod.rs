@@ -30,6 +30,7 @@ struct Player {
     navy: navy::Fleet,
     wing: air::Wing,
     engineers: engineers::Team,
+    specialists: i32,
     infantry_orders: i32,
     infantry_pressure: bool,
     foreign_line: bool,
@@ -72,6 +73,7 @@ impl Player {
             navy: navy::Fleet::default(),
             wing: air::Wing::default(),
             engineers: engineers::Team::default(),
+            specialists: 0,
             infantry_orders: 0,
             infantry_pressure: false,
             foreign_line: false,
@@ -210,6 +212,47 @@ impl Player {
         }
     }
 
+    fn fund_pressure(&self, roster: &Roster, now: i32) -> Option<Kind> {
+        let b = roster.base;
+        if self.view.side != Faction::Allied
+            && self.extra_wave()
+            && b.barracks > 0
+            && b.power > 0
+            && b.refineries > 0
+            && b.refineries < EARLY_REFINERIES
+            && now < PUSH_UNTIL
+        {
+            let power_need = if self.view.side == Faction::Yuri {
+                0
+            } else {
+                50
+            };
+            return Some(if b.reserve < power_need {
+                Kind::Power
+            } else {
+                Kind::Refinery
+            });
+        }
+        None
+    }
+
+    fn specialist_tech(&self, roster: &Roster) -> Option<Kind> {
+        if SPECIALISTS > 0
+            && self.view.side == Faction::Yuri
+            && roster.base.refineries > 0
+            && self.infantry_pressure
+            && roster.get(Kind::Radar).is_none()
+            && self.view.permitted(Kind::Radar)
+        {
+            return Some(if roster.base.reserve < 50 {
+                Kind::Power
+            } else {
+                Kind::Radar
+            });
+        }
+        None
+    }
+
     fn construct(&mut self, now: i32, roster: &Roster, home: Point) {
         if self.view.own(Prop::Factory_Building_Ready) != 0 {
             let k = self.view.kind(self.view.own(Prop::Factory_Building_Type));
@@ -264,7 +307,9 @@ impl Player {
         self.place_failures = 0;
         if self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(k) = self
-                .tech_plan(roster)
+                .fund_pressure(roster, now)
+                .or_else(|| self.specialist_tech(roster))
+                .or_else(|| self.tech_plan(roster))
                 .or_else(|| self.naval_plan(now, roster))
                 .or_else(|| {
                     self.view.side.building(
@@ -315,8 +360,20 @@ impl Player {
                 "SK engineer",
                 &[self.engineers.ordered, self.infantry_orders],
             );
+        } else if self.infantry_pressure
+            && self.view.side != Faction::Allied
+            && self.specialists < SPECIALISTS
+            && self.infantry_orders >= SPECIAL_AFTER
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Specialist)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Specialist)))
+        {
+            self.specialists += 1;
+            event("SK specialist", &[self.specialists, self.infantry_orders]);
         } else if self.infantry_orders < self.rifles()
             && base.barracks > 0
+            && (self.infantry_orders < 60
+                || roster.iter().filter(|u| u.kind == Kind::Rifle).count() < 60)
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
             && self.view.permitted(Kind::Rifle)
             && self.submit(Order::queue_production(self.view.ty(Kind::Rifle)))
@@ -500,7 +557,9 @@ impl Player {
             .count();
         if !self.infantry_pressure
             && self.view.side.rifle_limit(true) > 0
-            && riflemen >= CONTACTS
+            && (riflemen >= CONTACTS
+                || (self.view.side != Faction::Allied
+                    && contacts.iter().filter(|v| v.kind == Kind::Scout).count() >= 2))
             && roster.base.factories == 0
             && self.attacks == 0
             && now <= 3300
@@ -548,6 +607,15 @@ impl Player {
                 counts[5] += i32::from(u.at.distance2(home) < 225);
             }
             event("SK ranks", &counts);
+            if self.specialists > 0 {
+                let mut n = 0;
+                let mut rearm = 0;
+                for s in roster.iter().filter(|u| u.kind == Kind::Specialist) {
+                    n += 1;
+                    rearm += i32::from(self.view.rearming(s));
+                }
+                event("SK cadre", &[n, rearm]);
+            }
             let mut opponents = [0; 6];
             for v in contacts {
                 opponents[match v.kind {
@@ -647,7 +715,12 @@ impl Player {
         let mut n = 0;
         for o in roster
             .iter()
-            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Support | Kind::Rifle))
+            .filter(|e| {
+                matches!(
+                    e.kind,
+                    Kind::Tank | Kind::Support | Kind::Rifle | Kind::Specialist
+                )
+            })
             .take(64)
         {
             let in_bay = matches!(o.kind, Kind::Tank | Kind::Support)
@@ -689,7 +762,7 @@ impl Player {
             .iter()
             .filter(|u| {
                 (matches!(u.kind, Kind::Tank | Kind::Support)
-                    || (self.infantry_pressure && u.kind == Kind::Rifle))
+                    || (self.infantry_pressure && matches!(u.kind, Kind::Rifle | Kind::Specialist)))
                     && u.at.distance2(home) <= 144
             })
             .count();
