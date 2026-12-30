@@ -254,6 +254,19 @@ impl View {
         out
     }
 
+    pub fn paradrop(&self) -> Option<TypeRef> {
+        let ty = TypeRef::super_weapon("AmericanParaDropSpecial").ok()?;
+        let mut raw = [0; 8];
+        let mut q = Find::super_weapons().owned_by(self.me);
+        let (n, _) = q.page(&mut raw, 0).ok()?;
+        raw[..n]
+            .iter()
+            .any(|&id| {
+                get(Techno(id), Prop::Type) == Ok(ty.0) && get(Techno(id), Prop::Ready) == Ok(1)
+            })
+            .then_some(ty)
+    }
+
     pub fn rearming(&self, o: &Own) -> bool {
         get(o.actor, Prop::WeaponReady) == Ok(0)
     }

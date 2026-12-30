@@ -3,6 +3,7 @@ mod army;
 mod log;
 mod logistics;
 mod navy;
+mod support;
 use crate::assault::{Approach, Force, Line, armor_priority, at_exit};
 use crate::tuning::*;
 mod view;
@@ -33,6 +34,7 @@ struct Player {
     infantry_orders: i32,
     infantry_pressure: bool,
     foreign_line: bool,
+    anti_foot: support::Team,
     travelled: bool,
     scout_contact: bool,
     intercepts: i32,
@@ -78,6 +80,7 @@ impl Player {
             infantry_orders: 0,
             infantry_pressure: false,
             foreign_line: false,
+            anti_foot: support::Team::default(),
             travelled: false,
             scout_contact: false,
             intercepts: 0,

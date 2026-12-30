@@ -58,12 +58,16 @@ impl Player {
                 return Some(Kind::Barracks);
             }
         }
-        if self.view.side != Faction::Allied
-            && self.extra_wave()
+        let mines = if self.view.side == Faction::Allied {
+            ALLIED_MINES
+        } else {
+            EARLY_REFINERIES
+        };
+        if self.extra_wave()
             && b.barracks > 0
             && b.power > 0
             && b.refineries > 0
-            && b.refineries < EARLY_REFINERIES
+            && b.refineries < mines
             && now < self.view.side.push_until()
         {
             let power_need = if self.view.side == Faction::Yuri {
@@ -135,6 +139,7 @@ impl Player {
         if self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(k) = self
                 .fund_pressure(roster, now)
+                .or_else(|| self.special_tech(roster))
                 .or_else(|| self.naval_plan(now, roster))
                 .or_else(|| {
                     self.view.side.building(
@@ -178,8 +183,16 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
+        } else if self.need_support(now, roster) {
+            self.recruit(roster);
         } else if self.infantry_orders < self.rifles()
             && base.barracks > 0
+            && (self.view.side != Faction::Allied
+                || !self.extra_wave()
+                || base.refineries >= ALLIED_MINES
+                || self.infantry_orders < GI_RESERVE
+                || now >= ALLIED_RESUME
+                || self.intel.imminent)
             && (self.view.side != Faction::Yuri
                 || base.refineries >= WAIT_MINES
                 || now >= 5300

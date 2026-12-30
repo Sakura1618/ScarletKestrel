@@ -17,7 +17,7 @@ const cell = (x,y) => 2n<<48n | BigInt(x)<<16n | BigInt(y);
 const names = ["AMCV","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","CMIN","ADOG","MTNK","FV","E1","POST",
   "SMCV","NACNST","NAPOWR","NAHAND","NAREFN","NAWEAP","HARV","DOG","HTNK","HTK","E2",
   "PCV","YACNST","YAPOWR","YABRCK","YAREFN","YAWEAP","SMIN","BRUTE","LTNK","YTNK","INIT","ENGINEER","SENGINEER","YENGINEER","GAYARD","DEST","AMRADR","NAYARD","HYD","NARADR","YAYARD","BSUB","NAPSIS",
-  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI","ROBO","DRON","CAOS","SREF","V3","TELE"];
+  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI","ROBO","DRON","CAOS","SREF","V3","TELE","GHOST","BORIS","VIRUS"];
 const ty = name => 1n<<48n | BigInt(names.indexOf(name)+1);
 const slots = (count, base, kind, x, y) =>
   Array.from({length:count},(_,k)=>({handle:BigInt(base+k),kind,pos:cell(x+k%3,y+Math.floor(k/3))}));
@@ -107,8 +107,8 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       const target=w.getBigInt64(p+8,true), kind=w.getBigInt64(p+16,true);
       const ids=Array.from({length:n},(_,i)=>w.getBigInt64(p+24+8*i,true));
       assert(ids.every(id=>army.some(x=>id===x.handle)));
-      assert([0,3,4,6,7,9,11,12,14,17,20,26,27].includes(command));
-      if(command===3 || command===17) assert(contacts.some(x=>x.handle===target));
+      assert([0,3,4,6,7,9,11,12,14,17,18,19,20,26,27].includes(command));
+      if(command===3 || command===17 || command===18) assert(contacts.some(x=>x.handle===target));
       trace.push([t,command,target,kind,ids]);
       return 0;
     },

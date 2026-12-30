@@ -16,7 +16,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
     [
         "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV",
         "E1", "ENGINEER", "GAYARD", "DEST", "AMRADR", "GATECH", "CARRIER", "SHAD", "GGI", "ROBO",
-        "SREF",
+        "SREF", "GHOST",
     ],
     [
         "SMCV",
@@ -40,6 +40,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "SHK",
         "DRON",
         "V3",
+        "BORIS",
     ],
     [
         "PCV",
@@ -63,6 +64,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "YURI",
         "CAOS",
         "TELE",
+        "VIRUS",
     ],
 ];
 

@@ -66,3 +66,13 @@ pub const YURI_FIELD: i32 = 86;
 pub const YURI_SQUAD: usize = 24;
 pub const SOVIET_WHEEL: i32 = 0;
 pub const YURI_WHEEL: i32 = 3;
+
+pub const MARKSMEN: i32 = 0;
+pub const TRAIN_AFTER: i32 = 14;
+pub const PARAS: i32 = 1;
+pub const BREACHERS: i32 = 1;
+pub const READY_TEAM: i32 = 36;
+
+pub const ALLIED_MINES: i32 = 2;
+pub const GI_RESERVE: i32 = 14;
+pub const ALLIED_RESUME: i32 = 5200;

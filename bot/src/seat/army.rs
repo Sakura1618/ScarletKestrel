@@ -311,6 +311,7 @@ impl Player {
             self.dispatched = false
         }
 
+        self.direct_team(now, roster, goal, &visible);
         self.watch_sea(now, &visible);
         self.navigate(now, roster, goal, &visible);
         self.check_line(now, roster);
