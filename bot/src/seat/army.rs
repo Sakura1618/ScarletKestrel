@@ -455,9 +455,18 @@ impl Player {
             .iter()
             .filter(|v| v.contact.kind == Kind::Rifle)
             .count();
+        let brutes = if BRAWL > 0 && !self.infantry_pressure && self.view.side != Faction::Allied {
+            visible.live[..visible.n]
+                .iter()
+                .filter(|u| u.family == Some(Faction::Yuri) && u.contact.kind == Kind::Scout)
+                .count()
+        } else {
+            0
+        };
         if !self.infantry_pressure
             && self.view.side.rifle_limit(true) > 0
             && (riflemen >= CONTACTS
+                || (BRAWL == 2 && brutes > 0 && brutes + riflemen >= CONTACTS)
                 || (EARLY_WARNING > 0
                     && self.view.side == Faction::Allied
                     && visible.live[..visible.n].iter().any(|v| {
@@ -483,7 +492,20 @@ impl Player {
                     composition[f as usize] += 1;
                 }
             }
+            if riflemen == 0 && brutes >= 2 {
+                composition[Faction::Yuri as usize] = brutes;
+                event("SK brutes", &[brutes as i32]);
+            }
             self.response.identify(composition);
+            if self.view.side == Faction::Yuri
+                && roster.base.factories > 0
+                && self.response.line == Some(Faction::Yuri)
+                && LATE_PRESSURE > 0
+            {
+                self.supply_lock = true;
+                self.combined = true;
+                event("SK late_line", &[roster.base.cash]);
+            }
             self.foreign_line = visible.live[..visible.n].iter().any(|v| {
                 v.contact.kind == Kind::Rifle
                     && matches!(v.family, Some(Faction::Soviet | Faction::Yuri))

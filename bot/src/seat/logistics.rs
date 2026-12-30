@@ -173,7 +173,10 @@ impl Player {
             return;
         }
         // React to late discovery through an ordinary sidebar cancellation only.
-        if self.view.side == Faction::Yuri
+        if (self.view.side == Faction::Yuri
+            || (BRAWL_REPLAN > 0
+                && self.view.side == Faction::Soviet
+                && self.response.line == Some(Faction::Yuri)))
             && !self.harbor_first(now)
             && self.infantry_pressure
             && now < REPLAN_UNTIL
@@ -397,6 +400,15 @@ impl Player {
                 && base.miners >= 2
                 && base.cash < 3500
                 && roster.get(Kind::Heavy).is_none()
+            {
+                return;
+            }
+            if LATE_PRESSURE == 2
+                && self.view.side == Faction::Yuri
+                && self.infantry_pressure
+                && self.supply_front(now, base)
+                && base.miners > 0
+                && base.cash < 1300
             {
                 return;
             }

@@ -2,7 +2,7 @@
 use super::{Kind, Player, Point, Roster, event};
 use crate::{
     faction::Faction,
-    tuning::{OIL_HOLD, OIL_LIMIT, OIL_RANGE},
+    tuning::{BRAWL_OIL, OIL_HOLD, OIL_LIMIT, OIL_RANGE},
 };
 use vera20k_sdk::prelude::*;
 
@@ -55,7 +55,9 @@ impl Player {
             return;
         };
         if !(self.view.side == Faction::Allied
-            || (self.view.side == Faction::Soviet && self.response.line == Some(Faction::Yuri)))
+            || ((self.view.side == Faction::Soviet
+                || (BRAWL_OIL > 0 && self.view.side == Faction::Yuri))
+                && self.response.line == Some(Faction::Yuri)))
         {
             return;
         }
