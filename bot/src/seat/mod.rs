@@ -196,8 +196,9 @@ impl Player {
     }
 
     fn construct(&mut self, roster: &Roster, home: Point) {
-        if self.view.own(Prop::Factory_Building_Ready) != 0 {
-            let k = self.view.kind(self.view.own(Prop::Factory_Building_Type));
+        let defense=STORM>0 && self.view.own(Prop::Factory_Defense_Ready)!=0;
+        if defense || self.view.own(Prop::Factory_Building_Ready) != 0 {
+            let k = self.view.kind(self.view.own(if defense {Prop::Factory_Defense_Type} else {Prop::Factory_Building_Type}));
             if k == Kind::Other {
                 return;
             }
@@ -240,8 +241,21 @@ impl Player {
         }
         self.placement = None;
         self.place_failures = 0;
+        let b=roster.base;
+        let mut next=b.building();
+        if (TECH>0 || STORM>0) && !self.infantry_pressure && self.routs>=2 && b.miners>=2 && b.factories>0 && b.labs==0 {
+            if b.air==0 && self.view.permitted(Kind::Air) {
+                next=Some(if b.reserve<50 {Kind::Power}else{Kind::Air});
+            } else if b.air>0 && self.view.permitted(Kind::Lab) {
+                next=Some(if b.reserve<100 {Kind::Power}else{Kind::Lab});
+            }
+        }
+        if STORM>0 && !self.infantry_pressure && self.routs>=2 && b.labs>0 && b.weather==0 && b.miners>=2 && self.view.permitted(Kind::Weather) {
+            next=Some(if b.reserve<200 {Kind::Power}else{Kind::Weather});
+        }
         if self.view.own(Prop::Factory_Building_Queued) == 0
-            && let Some(k) = roster.base.building()
+            && let Some(k) = next
+            && (k!=Kind::Weather || self.view.own(Prop::Factory_Defense_Queued)==0 && frame()%60==0)
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
@@ -289,7 +303,20 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let k = base.vehicle(self.intel.imminent);
+            if STORM==2 && self.routs>=2 && base.weather==0 && base.cash<2500 && base.miners>=2 && !self.intel.imminent && now<26000 {return;}
+            let mut k = base.vehicle(self.intel.imminent);
+            if TECH>0 && base.labs>0 && base.miners>1 {
+                let spec= match TECH {
+                    1=>Kind::Prism,
+                    2=>Kind::Mirage,
+                    3=>if base.prisms<=base.mirages {Kind::Prism}else{Kind::Mirage},
+                    _=>if base.tanks>base.prisms {Kind::Prism}else{Kind::Tank}
+                };
+                if self.view.permitted(spec) {
+                   k=spec;
+                   event("SK tech",&[k as i32,base.tanks,base.prisms,base.mirages]);
+                }
+            }
             if self.view.permitted(k) {
                 self.submit(Order::queue_production(self.view.ty(k)));
             }
@@ -318,7 +345,7 @@ impl Player {
             let mut size = 0;
             for u in roster
                 .iter()
-                .filter(|u| matches!(u.kind, Kind::Gi | Kind::Tank | Kind::Ifv | Kind::Dog))
+                .filter(|u| matches!(u.kind, Kind::Gi | Kind::Tank | Kind::Ifv | Kind::Dog|Kind::Prism|Kind::Mirage))
                 .take(64)
             {
                 let mode = if u.kind == Kind::Gi && self.view.deployed(u) {
@@ -339,6 +366,19 @@ impl Player {
             }
             for chunk in packed[..visible.n].chunks(6) {
                 event("SK seen", chunk);
+            }
+        }
+        if STORM>0 && roster.base.weather>0 && now%120==4 &&
+            let Some(storm)=self.view.charged_storm() {
+            let mut best=None;
+            for t in contacts.iter().filter(|c|c.structure).take(24) {
+                if roster.iter().any(|u|u.at.distance2(t.at)<100) {continue;}
+                let value:i32=contacts.iter().filter(|c|c.at.distance2(t.at)<=36)
+                    .map(|c|if c.structure {c.priority} else {2}).sum();
+                if best.is_none_or(|row|(-value,t.at)<row) {best=Some((-value,t.at));}
+            }
+            if let Some((cost,at))=best && self.submit(Order::launch_super_weapon(storm,cell(at))) {
+                event("SK storm",&[at.x,at.y,-cost]);
             }
         }
         let riflemen = visible.live[..visible.n]
@@ -460,11 +500,11 @@ impl Player {
         let mut n = 0;
         for o in roster
             .iter()
-            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi))
+            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi|Kind::Prism|Kind::Mirage))
             .take(64)
         {
             let in_bay = EXIT > 0
-                && matches!(o.kind, Kind::Tank | Kind::Ifv)
+                && matches!(o.kind, Kind::Tank | Kind::Ifv|Kind::Prism|Kind::Mirage)
                 && roster
                     .iter()
                     .any(|u| u.kind == Kind::Factory && u.at.shift(2, 1) == o.at);
@@ -510,7 +550,7 @@ impl Player {
         let nearby = roster
             .iter()
             .filter(|u| {
-                (matches!(u.kind, Kind::Tank | Kind::Ifv)
+                (matches!(u.kind, Kind::Tank | Kind::Ifv|Kind::Prism|Kind::Mirage)
                     && (EXIT < 2
                         || !roster
                             .iter()
@@ -594,9 +634,16 @@ impl Player {
                     } else {
                         -1
                     };
+                    // When power or production is visible off the direct line, avoid
+                    // crossing its defended center from the other side.
+                    let exposed=contacts.iter().any(|c| c.structure && matches!(c.priority,5|6)
+                        && (c.at.y-goal.y)*dx-(c.at.x-goal.x)*dy >= 3*len);
+                    let (sign,width,back)=if TURN>0 && exposed {
+                        (1,TURN,DEPTH)
+                    } else { (sign,WIDTH,BACK-DEEP) };
                     let bend = goal.shift(
-                        (-dx * BACK - sign * dy * WIDTH) / len,
-                        (-dy * BACK + sign * dx * WIDTH) / len,
+                        (-dx * back - sign * dy * width) / len,
+                        (-dy * back + sign * dx * width) / len,
                     );
                     if bend.x > 0 && bend.y > 0 {
                         self.flank = Some((bend, now));

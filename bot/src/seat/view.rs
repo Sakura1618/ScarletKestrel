@@ -209,6 +209,18 @@ impl View {
         out
     }
 
+    pub fn charged_storm(&self)->Option<TypeRef> {
+        let storm=TypeRef::super_weapon("LightningStormSpecial").ok()?;
+        let mut slots=[0;8];
+        let mut q=Find::super_weapons().owned_by(self.me);
+        let (n,_)=q.page(&mut slots,0).ok()?;
+        for &raw in &slots[..n] {
+            if get(Techno(raw),Prop::Type)==Ok(storm.0) && get(Techno(raw),Prop::Ready)==Ok(1) {
+                return Some(storm);
+            }
+        }
+        None
+    }
     pub fn rearming(&self, o:&Own)->bool {
         get(o.actor,Prop::WeaponReady) == Ok(0)
     }
@@ -274,7 +286,8 @@ impl View {
         let (w, h) = match k {
             Kind::Power | Kind::Barracks => (2, 2),
             Kind::Factory => (3, 5),
-            Kind::Refinery => (4, 3),
+            Kind::Refinery | Kind::Air => (4, 3),
+            Kind::Lab | Kind::Weather => (3, 3),
             _ => return false,
         };
         // Conservative footprint including approaches.
