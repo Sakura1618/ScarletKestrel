@@ -71,7 +71,7 @@ impl Base {
         if self.power == 0 || self.reserve < 0 {
             return Some(Power);
         }
-        if self.barracks < 3 && (self.refineries == 0 || self.barracks == 0) {
+        if self.barracks == 0 {
             return Some(Barracks);
         }
         if self.refineries == 0 {
@@ -131,8 +131,6 @@ mod tests {
         };
         for item in [
             Kind::Power,
-            Kind::Barracks,
-            Kind::Barracks,
             Kind::Barracks,
             Kind::Refinery,
             Kind::Factory,
