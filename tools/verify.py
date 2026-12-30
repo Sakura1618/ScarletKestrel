@@ -40,7 +40,7 @@ def replay(directory, row):
     return cert
 
 
-def verify_single(directory, number, sha, bench, kind):
+def verify_single(directory, number, sha, bench, kind, candidate=CANDIDATE):
     config = read(directory / "config.json")
     slot, board = schedule(number)
     require(config["id"] == number and config["kind"] == kind and config["match"] == slot
@@ -52,8 +52,8 @@ def verify_single(directory, number, sha, bench, kind):
         str(SIM), "--scenario", "skirmish", "--map", board["file"], "--ra2-dir", str(ROOT/"lab/retail"),
         "--computers", "2", "--watchers", "1", "--difficulty", "vera", "--country", "America",
         "--seed", str(slot["seed"]), "--sk-first", str(slot["candidate_start"]), "--threads", "2",
-        "--ticks", "40000", "--bot", "1="+str(CANDIDATE), "--standard-bot", "1",
-        *(["--bot", "2="+str(SKY)] if slot["opponent"] == "skylyn" else []),
+        "--ticks", "40000", "--bot", "1="+str(candidate), "--standard-bot", "1",
+        *(["--bot", "2="+str(candidate.with_name(SKY.name))] if slot["opponent"] == "skylyn" else []),
         "--frame-hashes", "frames.txt"], "unapproved command")
     calculated = audit.review(directory, config)
     require(calculated == read(directory / "result.json"), "score report mismatch")

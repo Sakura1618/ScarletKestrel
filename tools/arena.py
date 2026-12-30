@@ -44,7 +44,7 @@ def command(number, candidate, ticks):
     if candidate:
         cmd += ["--bot", "1="+str(candidate), "--standard-bot", "1"]
     if candidate is None or slot["opponent"] == "skylyn":
-        cmd += ["--bot", "2="+str(SKY)]
+        cmd += ["--bot", "2="+str(candidate.with_name(SKY.name) if candidate else SKY)]
     return cmd
 
 
