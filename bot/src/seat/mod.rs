@@ -40,6 +40,9 @@ struct Player {
     marshalled: bool,
     dry: i32,
     routs: i32,
+    staging: Option<Point>,
+    waiting: i32,
+    combined: bool,
     core_seen: i32,
     creep_until: i32,
     recall: i32,
@@ -84,6 +87,9 @@ impl Player {
             marshalled: false,
             dry: 0,
             routs: 0,
+            staging: None,
+            waiting: 0,
+            combined: false,
             core_seen: -1,
             creep_until: 0,
             recall: -300,
@@ -570,6 +576,8 @@ impl Player {
             self.engaged = false;
             if prior != self.phase {
                 self.routs += 1;
+                self.waiting=0;
+                self.combined=false;
                 event("SK regroup", &[n as i32, nearby as i32]);
                 self.last_order = Objective::Wait;
                 self.recall = now - 180;
@@ -741,12 +749,51 @@ impl Player {
                 if now%240==4 {event("SK raid",&[target as i32,self.routs]);}
             }
         }
+        if FRONT>0 && !self.infantry_pressure && matches!(order,Objective::Push(_)) {
+            if self.routs<2 {
+                if let Some(u)=roster.iter().filter(|o|o.kind==Kind::Tank && o.at.distance2(home)>225)
+                    .min_by_key(|o|((o.at.distance2(goal)-FRONT*FRONT).abs(),o.at))
+                    && self.staging.is_none_or(|p| (u.at.distance2(goal)-FRONT*FRONT).abs()<(p.distance2(goal)-FRONT*FRONT).abs()) {
+                    self.staging=Some(u.at);
+                }
+            } else if let Some(p)=self.staging && !self.combined {
+                if self.waiting==0 {self.waiting=now;}
+                let close=roster.iter().filter(|o|matches!(o.kind,Kind::Tank|Kind::Ifv) && o.at.distance2(p)<=36).count();
+                if close>=MASS || now-self.waiting>=1680 {
+                    self.combined=true;
+                    self.last_move=now-REORDER;
+                    event("SK joined",&[self.routs,close as i32,p.x,p.y,now-self.waiting]);
+                } else {order=Objective::Push(p);}
+            }
+        }
         let destination = match order {
             Objective::Wait => return,
             Objective::Intercept(p) => p,
             Objective::Push(p) => p,
         };
         let elapsed = now - self.last_move;
+        if COMMIT>0 && !self.infantry_pressure && self.routs>=2 && matches!(order,Objective::Push(_))
+            && let Some(v)=visible.live[..visible.n].iter()
+               .filter(|v| v.contact.structure || (COMMIT==3 && matches!(v.kind, Kind::Tank|Kind::Ifv)) || (COMMIT==4 && v.kind==Kind::Miner))
+               .min_by_key(|v| {
+                   let value=match v.kind {
+                       Kind::Yard if COMMIT==1=>20, Kind::Power if COMMIT==2=>20,
+                       Kind::Miner|Kind::Tank|Kind::Ifv=>20,
+                       _=>v.contact.priority
+                   };
+                   (-value,v.contact.at.distance2(home),v.contact.at)
+               })
+        {
+            if (elapsed>=120 || self.last_order!=Objective::Push(v.contact.at) && elapsed>=36)
+                && nmobile>0 && self.view.visible_enemy(v.target)
+                && self.submit(Order::attack(&mobile[..nmobile],v.target)) {
+                self.last_move=now;self.last_order=Objective::Push(v.contact.at);
+                self.engaged=true;
+                self.attacks+=1;
+                event("SK siege",&[nmobile as i32,v.kind as i32,v.contact.at.x,v.contact.at.y]);
+            }
+            return;
+        }
         if (elapsed >= REORDER || order != self.last_order && elapsed >= REDIRECT || now < self.creep_until && elapsed>=RESUME)
             && nmobile > 0
             && self.submit(
