@@ -96,7 +96,7 @@ impl Player {
         }
         if self.view.own(Prop::Factory_Naval_Ready) != 0 {
             self.submit(Order::take_product(4));
-        } else if self.navy.commissioned < SHIPS
+        } else if SHIPS.saturating_sub(self.navy.commissioned) > 0
             && self.view.own(Prop::Factory_Naval_Queued) == 0
             && self.view.permitted(self.warship())
             && self.submit(Order::queue_production(self.view.ty(self.warship())))

@@ -12,7 +12,7 @@ from .build import RUST
 from .workspace import LAB, ROOT, SDK, stamp, save, require
 
 BOUNDS = dict(sweep.RANGES, BARRACKS=(1,7), HOME_RIFLES=(0,50), FIELD_RIFLES=(0,250),
-              COLUMN=(5,18), MINERS=(1,4), SCREEN=(0,8), FIRST_SQUAD=(5,55), SCOUTS=(0,6),
+              COLUMN=(3,18), MINERS=(1,4), SCREEN=(0,8), FIRST_SQUAD=(5,55), SCOUTS=(0,6),
               FOREIGN_LIMIT=(20,70), PUSH_UNTIL=(0,25000), SUPPRESSION=(9,100),
               FIRE_TEAM=(1,30), VOLLEY_FRAMES=(12,168), ENGINEERS=(0,5), INFILTRATE=(0,45),
               CAPTURE_D2=(64,20000), FIRST_RAID=(0,1), YARD_WEIGHT=(0,10000),
@@ -21,7 +21,8 @@ BOUNDS = dict(sweep.RANGES, BARRACKS=(1,7), HOME_RIFLES=(0,50), FIELD_RIFLES=(0,
               SPECIALISTS=(0,14), SPECIAL_AFTER=(0,45), EARLY_REFINERIES=(1,4), DRONES=(0,20),
               ORE_FIRST=(0,3), WAIT_MINES=(0,3), WALK=(0,1), SCOUT_DEADLINE=(2500,8000),
               OFFSET=(6,48), SETBACK=(0,50), FORM_UP=(1,40), WHEEL=(0,3), FREE_FIRE=(0,1),
-              ESCORT_COUNT=(0,5), KEEP_MINING=(0,4), DEPART=(0,65), CONVOY_FRAMES=(600,20000))
+              ESCORT_COUNT=(0,5), KEEP_MINING=(0,4), DEPART=(0,65), CONVOY_FRAMES=(600,20000),
+              RICH_MINES=(0,1), OVERLAP=(0,2000), CHARGE=(0,180), DRIVE=(12,144))
 
 
 def tune(text, params):

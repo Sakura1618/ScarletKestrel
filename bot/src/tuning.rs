@@ -70,7 +70,13 @@ pub const SETBACK: i32 = 12;
 pub const FORM_UP: usize = 9;
 pub const FREE_FIRE: i32 = 0;
 
-pub const ESCORT_COUNT: i32 = 1;
+pub const ESCORT_COUNT: i32 = 0;
 pub const KEEP_MINING: i32 = 1;
 pub const DEPART: i32 = 24;
 pub const CONVOY_FRAMES: i32 = 6300;
+
+pub const RICH_MINES: i32 = 1;
+pub const OVERLAP: i32 = 240;
+
+pub const CHARGE: i32 = 64;
+pub const DRIVE: i32 = 36;

@@ -287,6 +287,40 @@ impl View {
             .unwrap_or(home)
     }
 
+    pub fn rich_ore(&self, home: Point, roster: &Roster) -> Option<(Point, i32)> {
+        use crate::ore::{CELLS, field};
+        let mut raw = [0; CELLS];
+        let mut q = Find::cells()
+            .near(cell(home), 14 * 256)
+            .seen_by(self.me)
+            .where_prop(Prop::Revealed, Op::Eq, 1)
+            .where_prop(Prop::Ore, Op::Gt, 0);
+        let (n, _) = q.page(&mut raw, 0).ok()?;
+        let mut values = [(Point::default(), 0); CELLS];
+        let mut count = 0;
+        for &id in &raw[..n] {
+            if let Ok(v) = get(Cell(id), Prop::Ore)
+                && v > 0
+            {
+                values[count] = (point(Cell(id)), v.min(2048) as i32);
+                count += 1;
+            }
+        }
+        let mut mines = [Point::default(); 4];
+        let mut m = 0;
+        for u in roster
+            .iter()
+            .filter(|o| matches!(o.kind, Kind::Miner | Kind::Refinery))
+            .take(4)
+        {
+            if u.kind == Kind::Refinery || self.side == Faction::Yuri {
+                mines[m] = u.at.shift(1, 1);
+                m += 1;
+            }
+        }
+        field(home, &values[..count], &mines[..m], crate::tuning::OVERLAP)
+    }
+
     pub fn ore(&self, home: Point) -> Option<Point> {
         let mut cells = [0; 160];
         let mut q = Find::cells()

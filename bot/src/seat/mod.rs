@@ -22,6 +22,8 @@ struct Player {
     home: Option<Point>,
     frontier: Option<Point>,
     ore: Option<Point>,
+    ore_survey: i32,
+    mines_seen: i32,
     intel: Intel,
     last_deploy: i32,
     placement: Option<(Kind, Point)>,
@@ -69,6 +71,8 @@ impl Player {
             home: None,
             frontier: None,
             ore: None,
+            ore_survey: 0,
+            mines_seen: -1,
             intel: Intel::default(),
             last_deploy: -90,
             placement: None,
@@ -192,7 +196,18 @@ impl Player {
     }
 
     fn mining(&mut self, now: i32, roster: &Roster, home: Point) {
-        if self.ore.is_none_or(|p| !self.view.known_ore(p)) {
+        if self.view.side == Faction::Yuri && RICH_MINES > 0 {
+            if now >= self.ore_survey || self.mines_seen != roster.base.refineries {
+                self.ore_survey = now + 900;
+                self.mines_seen = roster.base.refineries;
+                if let Some((at, score)) = self.view.rich_ore(home, roster) {
+                    self.ore = Some(at);
+                    event("SK minerals", &[at.x, at.y, score, self.mines_seen]);
+                } else {
+                    self.ore = None;
+                }
+            }
+        } else if self.ore.is_none_or(|p| !self.view.known_ore(p)) {
             self.ore = self.view.ore(home);
         }
         if self.view.side != Faction::Yuri
@@ -907,6 +922,13 @@ impl Player {
             return;
         }
         let mut order = self.intel.objective(home, goal, n, self.engaged, contacts);
+        if order == Objective::Wait
+            && !self.infantry_pressure
+            && self.view.side != Faction::Allied
+            && n >= self.view.side.column()
+        {
+            order = Objective::Push(self.intel.clue().unwrap_or(goal));
+        }
         if self.infantry_pressure
             && let Objective::Push(p) = order
         {
@@ -951,6 +973,24 @@ impl Player {
         }
         if !self.route.active() || FREE_FIRE > 0 {
             self.cover_fire(now, roster, contacts, &visible);
+        }
+        if CHARGE > 0 && self.view.side != Faction::Allied && !self.infantry_pressure {
+            let mut taken = 0;
+            let mut moving = 0;
+            for u in roster.iter().filter(|u| u.kind == Kind::Tank).take(12) {
+                if let Some(p) = crate::charge::pass(u.at, goal, contacts, &mut taken, CHARGE) {
+                    if now % DRIVE == 4 || self.last_move == now {
+                        self.submit(Order::move_to(&[u.actor], cell(p)));
+                    }
+                    moving += 1;
+                }
+            }
+            if moving > 0 {
+                if now % 120 == 4 {
+                    event("SK pass", &[moving]);
+                }
+                return;
+            }
         }
         // Short range fire control. The target token is never kept across frames.
         if now - self.last_focus >= 36 {
