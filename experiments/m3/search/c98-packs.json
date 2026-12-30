@@ -1,0 +1,98 @@
+{
+  "label": "c98-packs",
+  "groups": "SS",
+  "question": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell.",
+  "base": {
+    "RUSH_SQUAD": 28,
+    "FAST_SCREEN": 3,
+    "FAST_AFTER": 10,
+    "SCREEN_DELAY": 540
+  },
+  "variants": [
+    {},
+    {
+      "RUSH_SQUAD": 18
+    },
+    {
+      "RUSH_SQUAD": 22
+    },
+    {
+      "RUSH_SQUAD": 25
+    },
+    {
+      "RUSH_SQUAD": 26
+    },
+    {
+      "RUSH_SQUAD": 30
+    },
+    {
+      "RUSH_SQUAD": 32
+    },
+    {
+      "RUSH_SQUAD": 35
+    },
+    {
+      "RUSH_SQUAD": 38
+    },
+    {
+      "RUSH_SQUAD": 42
+    },
+    {
+      "RUSH_SQUAD": 48
+    },
+    {
+      "FAST_SCREEN": 0
+    },
+    {
+      "FAST_SCREEN": 1
+    },
+    {
+      "FAST_SCREEN": 2
+    },
+    {
+      "FAST_SCREEN": 4
+    },
+    {
+      "FAST_SCREEN": 5
+    },
+    {
+      "FAST_SCREEN": 6
+    },
+    {
+      "FAST_SCREEN": 8
+    },
+    {
+      "FAST_AFTER": 16
+    },
+    {
+      "FAST_AFTER": 22
+    },
+    {
+      "FAST_AFTER": 26
+    },
+    {
+      "SCREEN_DELAY": 0
+    },
+    {
+      "SCREEN_DELAY": 240
+    },
+    {
+      "SCREEN_DELAY": 840
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,5,6,39,40",
+      "advance": 6
+    },
+    {
+      "selection": "13,14,25,26,37,38,41,42,49,50,61,62,73,74,87,88",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
