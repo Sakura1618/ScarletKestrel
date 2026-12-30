@@ -1,0 +1,29 @@
+test_assistance_disqualifies (test_audit.AdmissionTests.test_assistance_disqualifies) ... ok
+test_full_manifest_partition (test_audit.AdmissionTests.test_full_manifest_partition) ... ok
+test_measured_timeout_and_real_trap (test_audit.AdmissionTests.test_measured_timeout_and_real_trap) ... ok
+test_missing_invalid_and_forged (test_audit.AdmissionTests.test_missing_invalid_and_forged) ... ok
+test_outcomes (test_audit.AdmissionTests.test_outcomes) ... ok
+test_probe_cannot_be_scored (test_audit.AdmissionTests.test_probe_cannot_be_scored) ... ok
+test_transient_fallback (test_audit.AdmissionTests.test_transient_fallback) ... ok
+test_complete_mirrored_schedule (test_m2.DevelopmentTests.test_complete_mirrored_schedule) ... ok
+test_configuration_does_not_accept_context_keys (test_m2.DevelopmentTests.test_configuration_does_not_accept_context_keys) ... ok
+test_independent_threshold_and_integrity (test_m2.DevelopmentTests.test_independent_threshold_and_integrity) ... ok
+test_no_scenario_metadata_in_gameplay (test_m2.DevelopmentTests.test_no_scenario_metadata_in_gameplay) ... ok
+test_registry_does_not_unlock_holdout (test_m2.DevelopmentTests.test_registry_does_not_unlock_holdout) ... ok
+test_reject_unpaired_and_duplicate (test_m2.DevelopmentTests.test_reject_unpaired_and_duplicate) ... ok
+test_diagnostics_cannot_mask_an_order_timing_change (test_m2plus.ReinforcementTests.test_diagnostics_cannot_mask_an_order_timing_change) ... ok
+test_legacy_artifact_is_preserved (test_m2plus.ReinforcementTests.test_legacy_artifact_is_preserved) ... ok
+test_new_wins_require_wins (test_m2plus.ReinforcementTests.test_new_wins_require_wins) ... ok
+test_only_original_development_schedule (test_m2plus.ReinforcementTests.test_only_original_development_schedule) ... ok
+test_opponent_takeover_is_never_restored (test_m2plus.ReinforcementTests.test_opponent_takeover_is_never_restored) ... ok
+test_pure_policy_has_no_simulation_imports (test_m2plus.ReinforcementTests.test_pure_policy_has_no_simulation_imports) ... ok
+test_report_needs_a_real_pair (test_m2plus.ReinforcementTests.test_report_needs_a_real_pair) ... ok
+test_sweep_only_accepts_named_global_integers (test_m2plus.ReinforcementTests.test_sweep_only_accepts_named_global_integers) ... ok
+test_frozen_a (test_verification.RoundTests.test_frozen_a) ... ok
+test_missing_supplement_blocks_complete_claim (test_verification.RoundTests.test_missing_supplement_blocks_complete_claim) ... ok
+test_player_log_scope (test_verification.RoundTests.test_player_log_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.715s
+
+OK

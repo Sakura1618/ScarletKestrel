@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';base-uri 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';form-action 'none'">
+<title>绯隼 AI · 美军镜像开发集对照</title>
+<style>
+:root{color-scheme:light dark;--paper:#faf9f5;--card:#fff;--ink:#202925;--dim:#54615b;--stroke:#d7ddd6;--accent:#a62938;--win:#0c624d;--soft:#e4f2e9;--hot:#14644f;--onhot:#fff;--link:#205a79;--gap:clamp(14px,2.4vw,28px)}
+@media(prefers-color-scheme:dark){:root{--paper:#151918;--card:#1c2221;--ink:#f4f4ee;--dim:#b2bfb7;--stroke:#3e4946;--accent:#ff9c9f;--win:#8de0b0;--soft:#213c31;--hot:#83dbb1;--onhot:#0b3626;--link:#97d6fa}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1210px;margin:auto;padding:24px var(--gap) 40px}header,.row,.links,.key{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+header{padding-bottom:13px;border-bottom:1px solid var(--stroke)}.wordmark{color:var(--accent);font-weight:700;letter-spacing:.15em;font-size:12px}h1,h2,h3,p{margin:0}h1{margin:22px 0 6px;font-size:clamp(24px,3.4vw,36px);line-height:1.3;letter-spacing:-.02em}h2{font-size:20px}h3{font-size:18px}small,.minor,footer{color:var(--dim);font-size:13px}
+button{font:inherit;border:0;color:inherit;padding:0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+#scores{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 24px}
+.tab,.box{border:1px solid var(--stroke);border-radius:11px;background:var(--card);min-width:0}
+.tab{padding:16px 20px;text-align:left;position:relative}.tab[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent);border-color:var(--accent)}
+.tab strong{font-size:17px}.tab .flag{font-size:12px;color:var(--accent);font-weight:650}
+.big{font-size:clamp(29px,4vw,44px);font-weight:650;line-height:1.25;margin:6px 0}.big span{font-size:16px;font-weight:500;color:var(--dim)}.gain{color:var(--win);font-weight:600}
+.layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(355px,1fr);gap:16px;align-items:start}
+.box{padding:18px}.note{margin:5px 0 12px}.matrix{display:grid;gap:6px}.series{display:grid;grid-template-columns:minmax(92px,1.8fr) repeat(6,minmax(38px,1fr)) minmax(72px,1.4fr);align-items:center;gap:4px;font-size:14px}.head{font-size:12px;color:var(--dim);padding-bottom:3px}.head div{grid-column:span 2;text-align:center;border-bottom:2px solid var(--stroke);padding-bottom:3px}
+.unit{height:39px;border-radius:5px;background:var(--soft);color:var(--win);font-weight:600;min-width:0}.unit.plus{background:var(--hot);color:var(--onhot)}.unit.miss{background:var(--accent);color:var(--paper)}
+.unit[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:1px;text-decoration:underline;text-underline-offset:3px}
+.unit:hover{filter:brightness(.89)}.series strong{font-weight:550}.end{text-align:right;white-space:nowrap}.key,.links{justify-content:flex-start;font-size:13px}.key{margin-top:15px;color:var(--dim)}
+.swatch{display:inline-block;width:13px;height:13px;border-radius:3px;vertical-align:-2px;margin-right:5px;background:var(--soft)}.swatch.plus{background:var(--hot)}.swatch.miss{background:var(--accent)}
+.tag{font:600 13px/1.4 Consolas,monospace;color:var(--accent)}#detail{border-top:4px solid var(--accent)}.verdict{font-size:18px;font-weight:650;margin:15px 0 8px;color:var(--win)}.stats{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px 10px;border-top:1px solid var(--stroke);padding:11px 0}.stats span:nth-child(3n),.stats span:nth-child(3n+2){text-align:right}.stats span:nth-child(-n+3){color:var(--dim);font-size:13px}.events{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;line-height:1.65;margin:8px 0 12px}
+#detail .links{padding:12px 0;border-top:1px solid var(--stroke)}a{color:var(--link);text-underline-offset:.22em}a:hover{color:var(--accent)}
+.audit{margin:20px 0 16px;padding:16px 0;border-top:1px solid var(--stroke);border-bottom:1px solid var(--stroke)}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}.metrics strong{font-size:21px;display:block}.hash{font:12px/1.5 Consolas,monospace;overflow-wrap:anywhere;margin-top:12px}
+@media(max-width:990px){.layout{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){main{padding-top:12px}.box,.tab{padding:12px}.tab strong{font-size:15px}.tab .minor{font-size:12px}.big span{font-size:14px}#scores{gap:8px}.series{grid-template-columns:repeat(6,minmax(0,1fr));font-size:13px}.series strong{grid-row:1;grid-column:1/5}.series .end{grid-row:1;grid-column:5/7}.unit{height:44px}.matrix{gap:8px}.head>span{display:none}.head{position:sticky;top:0;background:var(--card);padding:8px 0;z-index:1}.tab .row{gap:4px}.tab .flag{display:none}.key{gap:6px}.links a{line-height:2}.metrics strong{font-size:18px}}
+@media(max-width:420px){#scores{grid-template-columns:1fr}.big{margin:2px 0}.tab .flag{display:inline}.tab strong{font-size:14px}.stats{font-size:14px}}
+@media print{body{print-color-adjust:exact}.links{display:none}main{padding:0}.box{break-inside:avoid}}
+</style></head>
+<body><main>
+<header><span class="wordmark">SCARLET KESTREL　/　M2+</span><small id="version"></small></header>
+<h1>绯隼 AI · 96 局开发集对照</h1>
+<p class="minor">《尤里的复仇》1.001　·　VERA20K 0.5.4　·　美国镜像 1v1　·　8 张开发图，3 个种子，互换起点</p>
+<nav id="scores" aria-label="切换对手"></nav>
+<div class="layout">
+<section class="box">
+<div class="row"><h2 id="op"></h2><small id="pairs"></small></div>
+<p class="minor note">点击编号查看证据。每个种子的左格为起点 0，右格为起点 1。</p>
+<div class="matrix" id="matrix"></div>
+<div class="key"><span><i class="swatch"></i>两版均胜</span><span><i class="swatch plus"></i>本轮转胜 ＋</span><span id="other"><i class="swatch miss"></i>本轮未胜</span><span id="hint"></span></div>
+</section>
+<section id="detail" class="box" aria-live="polite"></section>
+</div>
+<section class="audit"><div class="row"><h2>公平性与复现</h2><strong class="gain">StandardPlayer　·　四域全程自管</strong></div>
+<div id="metrics" class="metrics"></div>
+<p class="minor">胜负由引擎判定，40,000 步超时保留在分母。独立复跑和重放只用于核验。所有结果来自开发集，留出、复验和预留地图均未启用。</p></section>
+<footer><div class="links"><a href="matches.csv" download>逐局 CSV</a><a href="summary.json">汇总 JSON</a><a href="../trials.csv">实验台账</a><a id="paired">同观测测试</a><a id="proof">逐帧复验凭据</a><a href="../../m2/report/index.html">E29 原始战报</a></div>
+<div id="hash" class="hash"></div></footer>
+</main>
+<script>
+"use strict";
+const data=@@DATA@@;
+const get=id=>document.getElementById(id),fmt=n=>n==null?"—":n.toLocaleString("zh-CN"), no=id=>String(id).padStart(3,"0");
+const opponents={vera:"VERA AI · Adaptive",skylyn:"SkyLyn Experimental 0.1.3"};
+const verdict={win:"胜",timeout:"超时",loss:"负",draw:"平"};const games=data.rows;
+const ages=["E29",data.label].join(" → ");
+get("version").textContent="v"+data.version+"　·　"+ages+"　·　仅开发集";
+get("hash").textContent="WASM / "+fmt(data.module_size)+" 字节　·　SHA-256 "+data.module;
+get("proof").href=data.links.proof+"/verified.json";
+get("paired").href=data.links.round+"/paired-test.txt";
+const metric=(label,value)=>'<div><small>'+label+'</small><strong>'+value+'</strong></div>';
+get("metrics").innerHTML=metric("逐帧重放一致",fmt(games.reduce((s,r)=>s+r.replayed,0))+" 步")+metric("最高单局 P99",fmt(data.tally.max_p99))+metric("单帧峰值 / 预算",fmt(data.tally.peak)+" / 500,000")+metric("援助 / 停机或接管",fmt(games.reduce((s,r)=>s+r.assists,0))+" / "+games.filter(r=>r.stopped||r.opponent_stopped).length);
+let selected;
+function pick(id){
+ const r=games.find(x=>x.id===id);if(!r)return;
+ if(selected!==r.opponent)select(r.opponent,false);
+ document.querySelectorAll("[data-no]").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.no===id)));
+ const root=data.links.round+"/"+no(id)+"/", replay=data.links.proof+"/repeat-"+no(id)+"/replay/";
+ const old=data.links.baseline+"/"+no(id)+"/";
+ const detail=[["首次进攻",r.e29_first_push,r.first_push],["结束步数",r.e29_ticks,r.ticks],["重整次数",r.e29_regroups,r.regroups]];
+ const actions=[["侦察",r.scout],["回矿",r.ore_paid],["步兵增援",r.pressure],["绕行",r.flank],["紧急改道",r.diverted],["恢复行军",r.advance],["抵近目标",r.breach],["搜索",r.search],["二矿下单",r.second_refinery_order]].filter(v=>v[1]!=null).sort((a,b)=>a[1]-b[1]);
+ const links=[["本局配置",root+"config.json"],["计分日志",root+"stdout.txt"],["审计与判决",root+"result.json"],["帧哈希",root+"frames.txt"],["回放文件",replay+"match.json"],["复核凭据",replay+"verified.json"],["E29 同局",old+"result.json"]];
+ get("detail").innerHTML='<div class="row"><h3><span class="tag">#'+no(id)+'</span>　'+r.name+'</h3><small>'+r.seed+'　/　起点 '+r.start+'</small></div>'+
+ '<p class="minor">'+opponents[r.opponent]+'　·　'+(r.pressure?"步兵增援":"驻防转装甲")+'</p>'+
+ '<p class="verdict">E29 '+verdict[r.e29_outcome]+'　→　'+data.label+' '+verdict[r.outcome]+'</p>'+
+ '<div class="stats"><span>指标</span><span>E29</span><span>'+data.label+'</span>'+detail.flat().map(v=>'<span>'+fmt(v)+'</span>').join("")+'</div>'+
+ '<small>己方首次记录 · 模拟步</small><div class="events">'+actions.map(([k,t])=>'<span>'+k+' '+fmt(t)+'</span>').join("")+'</div>'+
+ '<div class="links">'+links.map(([k,url])=>'<a href="'+url+'">'+k+'</a>').join("")+'</div>'+
+ '<p class="minor">重放匹配 '+fmt(r.replayed)+' 步　·　P99 '+fmt(r.p99)+'　·　峰值 '+fmt(r.peak)+'</p><p class="hash">终局 '+r.final+'</p>';
+}
+function select(op,autopick=true){
+ selected=op;
+ const entries=games.filter(r=>r.opponent===op),d=data.detail[op];
+ document.querySelectorAll("[data-side]").forEach(b=>{
+  const on=b.dataset.side===op;b.setAttribute("aria-pressed",String(on));
+  b.querySelector(".flag").textContent=on?"正在查看":"查看逐局";
+ });
+ get("op").textContent=op==="vera"?"VERA AI 逐局结果":"SkyLyn 逐局结果";
+ get("pairs").textContent=d.pairs_won+" / "+d.pairs+" 对双胜";
+ const seeds=[...new Set(entries.map(r=>r.seed))];
+ let h='<div class="series head"><span>开发地图</span>'+seeds.map(s=>'<div>'+s+'</div>').join("")+'<span class="end">胜场变化</span></div>';
+ for(const map of new Set(entries.map(r=>r.map_id))){
+  const view=entries.filter(r=>r.map_id===map);
+  const prev=view.filter(r=>r.e29_outcome==="win").length,now=view.filter(r=>r.outcome==="win").length;
+  h+='<div class="series"><strong>'+view[0].name+'</strong>'+view.map(r=>{
+   const c=r.restored?" plus":r.outcome==="win"?"":" miss";
+   const name=r.name+"　"+r.seed+"　起点 "+r.start+"　第 "+r.id+" 局　"+verdict[r.e29_outcome]+"转"+verdict[r.outcome];
+   return '<button class="unit'+c+'" data-no="'+r.id+'" aria-label="'+name+'">'+(r.restored?"+":"")+no(r.id)+'</button>';
+  }).join("")+'<span class="end">'+prev+' → <b>'+now+'</b> / 6</span></div>';
+ }
+ get("matrix").innerHTML=h;
+ get("other").hidden=entries.every(r=>r.outcome==="win");
+ get("hint").textContent="终局中位步数　"+fmt(d.e29_median_ticks)+" → "+fmt(d.median_ticks);
+ if(autopick)pick(d.restored[0]||entries[0].id);
+}
+get("scores").innerHTML=Object.entries(opponents).map(([key,name])=>{
+ const d=data.detail[key],c=data.tally.counts[key],w=c.win||0,delta=w-d.e29_wins;
+ return '<button class="tab" data-side="'+key+'"><span class="row"><strong>'+name+'</strong><span class="flag"></span></span>'+
+ '<span class="row"><span class="big">'+w+'<span> / 48 胜</span></span><span class="gain">E29 '+d.e29_wins+' 胜　'+(delta>0?"+":"")+delta+' 胜</span></span>'+
+ '<span class="row minor"><span>'+ (c.loss||0)+' 负　'+(c.timeout||0)+' 超时</span><span>起点 0　'+d.by_start[0].win+'/24　·　起点 1　'+d.by_start[1].win+'/24</span></span></button>';
+}).join("");
+get("scores").addEventListener("click",e=>{const b=e.target.closest("button[data-side]");if(b)select(b.dataset.side);});
+get("matrix").addEventListener("click",e=>{const b=e.target.closest("button[data-no]");if(!b)return;pick(+b.dataset.no);if(matchMedia("(max-width:990px)").matches)get("detail").scrollIntoView({block:"nearest"});});
+select("vera");
+</script></body></html>

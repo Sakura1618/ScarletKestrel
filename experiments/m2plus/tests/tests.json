@@ -1,0 +1,122 @@
+{
+  "clippy-host": {
+    "cmd": [
+      "cargo",
+      "+1.99.1",
+      "clippy",
+      "--locked",
+      "--lib",
+      "--tests",
+      "--target",
+      "x86_64-pc-windows-msvc",
+      "--",
+      "-D",
+      "warnings"
+    ],
+    "code": 0,
+    "cwd": "bot",
+    "sha256": "24983ec11f294783598fff2e25ec50c4261acd13921d351bcd087aaef8c7a563"
+  },
+  "clippy-wasm": {
+    "cmd": [
+      "cargo",
+      "+1.99.1",
+      "clippy",
+      "--locked",
+      "--lib",
+      "--",
+      "-D",
+      "warnings"
+    ],
+    "code": 0,
+    "cwd": "bot",
+    "sha256": "9015c9371ee12220901fb8b8ceff3ae65248bae0a653637eec68d3ced30d2098"
+  },
+  "engine-host": {
+    "cmd": [
+      "python",
+      "-X",
+      "utf8",
+      "-m",
+      "tools.build",
+      "engine-tests"
+    ],
+    "code": 0,
+    "cwd": ".",
+    "sha256": "1204f68eb3a1890fb8dd7cfde3c632a208a2999c27322c166b03f3048343f9d3"
+  },
+  "engine-seats": {
+    "cmd": [
+      "python",
+      "-X",
+      "utf8",
+      "-m",
+      "tools.build",
+      "engine-tests"
+    ],
+    "code": 0,
+    "cwd": ".",
+    "sha256": "65ebd27d4990919276a2efaf1ddb0b9458b385c707360340b5006d40ab67fe94"
+  },
+  "prior-wasm": {
+    "cmd": [
+      "node",
+      "tests/seat.mjs",
+      "artifacts/0.2.0/ScarletKestrel.wasm"
+    ],
+    "code": 0,
+    "cwd": ".",
+    "sha256": "b8d13b877d8a51d6460385416affab7961912e9914fb37d3c917c5835cf71654"
+  },
+  "python": {
+    "cmd": [
+      "python",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "code": 0,
+    "cwd": ".",
+    "sha256": "b48e411ba8fc2026fa78e4fb5daee401f3ffcc19d0fc9d44e9ebfa339700c518"
+  },
+  "rust": {
+    "cmd": [
+      "cargo",
+      "+1.99.1",
+      "test",
+      "--locked",
+      "--target",
+      "x86_64-pc-windows-msvc",
+      "--lib"
+    ],
+    "code": 0,
+    "cwd": "bot",
+    "sha256": "66de08aebbc7cdf21e31d22d3fc5c84d15f9519f006f0f5cf864a1f8b05f32ad"
+  },
+  "rust-fmt": {
+    "cmd": [
+      "cargo",
+      "+1.99.1",
+      "fmt",
+      "--check"
+    ],
+    "code": 0,
+    "cwd": "bot",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "wasm": {
+    "cmd": [
+      "node",
+      "tests/tactics.mjs",
+      "artifacts/0.2.1/ScarletKestrel.wasm"
+    ],
+    "code": 0,
+    "cwd": ".",
+    "sha256": "226fd1b055a56d7dd87aa060c4a81619335266a766afcabb46eae1200ac6ad21"
+  }
+}

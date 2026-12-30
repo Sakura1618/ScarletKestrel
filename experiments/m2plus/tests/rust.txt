@@ -1,0 +1,22 @@
+running 16 tests
+test assault::tests::a_bend_requires_a_visible_obstacle_on_the_approach ... ok
+test assault::tests::stalled_order_and_arrival_both_finish_the_turn ... ok
+test assault::tests::new_outpost_at_bend_diverts_once ... ok
+test assault::tests::a_visible_utility_flank_rotates_and_translates_with_the_formation ... ok
+test assault::tests::search_reacts_only_to_current_threats_and_resumes_when_sight_is_lost ... ok
+test assault::tests::short_gap_in_core_sight_does_not_pull_troops_back_to_an_outpost ... ok
+test assault::tests::armor_prefers_active_threats_and_waits_for_the_factory_exit ... ok
+test assault::tests::weak_fire_must_be_sustained_and_cannot_suppress_close_defense ... ok
+test economy::tests::armor_reserve_has_a_clear_end_and_recovery_path ... ok
+test economy::tests::opening_repair_and_loss_of_power ... ok
+test regroup::tests::wait_for_actual_reinforcements ... ok
+test strategy::tests::both_starts_and_order_independence ... ok
+test strategy::tests::equal_observation_sequences_equal_action_traces ... ok
+test strategy::tests::loss_does_not_refresh_a_hidden_target ... ok
+test economy::tests::prefer_known_ore_for_refinery ... ok
+test regroup::tests::no_change_before_first_attack ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.29s
+     Running unittests src\lib.rs (target\x86_64-pc-windows-msvc\debug\deps\scarlet_kestrel-84e05d3319e6370c.exe)

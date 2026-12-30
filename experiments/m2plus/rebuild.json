@@ -1,0 +1,32 @@
+{
+  "all_equal": true,
+  "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+  "command": [
+    "cargo",
+    "+1.99.1",
+    "build",
+    "--locked",
+    "--offline",
+    "--release",
+    "--target-dir",
+    "<empty-directory>"
+  ],
+  "compiler": "rustc 1.99.1 (58cf8f9c3 2026-10-13)\nbinary: rustc\ncommit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67\ncommit-date: 2026-10-13\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.1\nLLVM version: 23.1.1",
+  "files": {
+    "bot\\.cargo\\config.toml": "f762013b199aa5adaab12585613130118462fbeb8a5164db0300c253222e0cbe",
+    "bot\\Cargo.lock": "fa21e324e3478e83a7a03d83ded9b72a6f4a14a156d2e7b2bbfa6c0c25aedf04",
+    "bot\\Cargo.toml": "8bcc4e5cfe6a594b2d7c20d9f9a44d29014dfb8dce9f6a0f59576781104d8016",
+    "bot\\src\\assault.rs": "6ccd7860ac3c2dde914b486abf4d8037b0bae00f1d90fb01343ade05afd978a9",
+    "bot\\src\\economy.rs": "3619911315f6fdec5abe2b8d36e260623e4608031a1e4a63e44e0b9db8f0bce0",
+    "bot\\src\\lib.rs": "7eb9e31f71a2508c6b252f907417f372a7b88d3b72011cc366147f8ea589c198",
+    "bot\\src\\regroup.rs": "05f2ac8b438594a014bc44c31cdf4c9f9ff594ef6a92502663c1c88a69989d29",
+    "bot\\src\\seat\\log.rs": "33859ca0e17cbdd442b7b40c783e9bdba72beda9764c8fe020a4f869fcfb7cc9",
+    "bot\\src\\seat\\mod.rs": "d8a6465f81d9fac5fb0918b67ee8d40e137791e170226ad437bf531527231d11",
+    "bot\\src\\seat\\view.rs": "6b5de5dbd0e86ad5ef8ab5f32f9d54dfd9f231216b1ae3d0c5318f1bcb842b82",
+    "bot\\src\\strategy.rs": "3c2e61fe69b638696c4f3823c4e41de66b704455188b21a73dc93ec643a93300",
+    "bot\\src\\tuning.rs": "2ad95150b27a7287d83da2aefa819c99d534665abefa1c5beac50787d06f239d"
+  },
+  "rebuild": "verify-p56-20261230T160624434792Z",
+  "sha256": "ae793f22cfd0ca8ac1c864aeb69877bb602313f2460704b2c8413c86b1ccd7d3",
+  "source": "33db56233d634c1c55ad96f5f38ce6da8490be72"
+}

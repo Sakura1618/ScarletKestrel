@@ -1,8 +1,8 @@
 # 绯隼 AI · Scarlet Kestrel
 
-**M2 通过。** 在原版《尤里的复仇》1.001 的美国镜像开发集上，0.2.0 / E29 对 VERA AI 为 34 胜 14 负，对 SkyLyn Experimental 0.1.3 为 40 胜 8 超时。每位对手的分母为 48，完整 96 局均独立复跑和重算。成绩仅覆盖开发集。留出、复验、预留及多人尚未开放。
+**0.2.1 · P56 已在开发集取得 96/96 胜。** 在原版《尤里的复仇》1.001 的美军镜像赛程上，VERA AI 与 SkyLyn Experimental 0.1.3 均为 48 胜、0 负、0 超时。8 张图全部双起点全胜。所有 969,383 步均通过独立复跑和重放核验。独立地图和其他阵营尚未验收。
 
-[当前模块](artifacts/0.2.0/ScarletKestrel.wasm)　·　[交互赛报](experiments/m2/report/index.html)　·　[完整分析](docs/M2.md)　·　[进度交接](STATUS.md)　·　[设计](docs/设计.md)
+[当前模块](artifacts/0.2.1/ScarletKestrel.wasm)　·　[交互战报](experiments/m2plus/report/index.html)　·　[强化分析](docs/M2强化.md)　·　[进度交接](STATUS.md)　·　[设计与公平边界](docs/设计.md)
 
 ## 在本机复核
 
@@ -10,22 +10,31 @@
 
 ```powershell
 Set-Location -LiteralPath 'I:\Red Alert 2\ScarletKestrel'
-python -X utf8 -m tools.m2_verify runs/m2-e29-full-20261230T103901332808Z --proof runs/m2-proof-20261230T104439424488Z
+python -X utf8 -m tools.verify_p56
 ```
 
-要用预装的独立工具重新运行完整 96 局，执行下面这条命令。每次都会建立带时间戳的新目录。
+要连同归档和重编一起验证，可加 `--archives --rebuild`。如需在修改后的开发树里只读复核历史计分与回放，使用下列命令。
 
 ```powershell
-python -X utf8 -m tools.develop reproduce all "E29 local development repeat" --jobs 6
+python -X utf8 -m tools.m2_verify runs/m2-p56-final-20261230T155750798174Z --proof runs/m2-proof-20261230T160150080884Z
+```
+
+用预装的独立工具重新运行完整 96 局时，先构建与当前源码一致的工作副本。每次都会建立带时间戳的新目录。
+
+```powershell
+python -X utf8 -m tools.build bot
+if ($LASTEXITCODE -ne 0) { throw "构建失败" }
+python -X utf8 -m tools.develop reproduce all "Local development repeat" --jobs 6
 ```
 
 如需对新一轮再独立复跑和单独重放，可将其输出目录作为 tools.m2_verify 的第一个参数并加上 --reproduce --jobs 6。完整重放入口会先检查该轮通过两个独立门槛。仅核对原始成绩时，请使用本节第一条复核命令，不重复计分。
 
 ## 如何查看数据
 
-- [逐局互动表](experiments/m2/report/index.html) 在本地浏览器中打开。选择 96 个编号之一可查看命令、日志、哈希与回放。可突出显示负局或超时局。
-- [逐局 CSV](experiments/m2/report/matches.csv) · [汇总 JSON](experiments/m2/report/summary.json) · [55 批实验台账](experiments/m2/trials.csv) · [归档与复算记录](experiments/m2/README.md)。
-- 实验文件在 runs，解释性文档和冻结压缩包在 experiments。更换工作区后需在空目录按原始相对路径恢复 scores 和 proof，才可重新校验或直接查看每局日志。命令核验还会校验本机的绝对路径。
+- [交互战报](experiments/m2plus/report/index.html) 可离线查看。选对手和编号查看日志、命令、帧哈希、复验和回放，带加号的 22 个编号从 E29 的失利或超时转为胜利。
+- [逐局 CSV](experiments/m2plus/report/matches.csv) · [汇总 JSON](experiments/m2plus/report/summary.json) · [211 批实验台账](experiments/m2plus/trials.csv) · [本机归档](experiments/m2plus/README.md)。
+- 先前的 [E29 原始报告](docs/M2.md)、[55 批试验](experiments/m2/trials.csv) 和 [历史战报](experiments/m2/report/index.html) 都保持原样。
+- 点击原始证据需要本机 runs 目录。新增 ZIP 仅留在 experiments/m2plus/archives，不随 Git 传输。复核时还会核验原始绝对路径，迁移时保留目录结构和本机证据原件。
 
 ## 运行原则
 
@@ -44,6 +53,8 @@ python -X utf8 -m tools.develop reproduce all "E29 local development repeat" --j
 | 重建工作副本 | `python -X utf8 -m tools.build bot` |
 | Rust 策略单测 | `cargo +1.99.1 test --manifest-path bot/Cargo.toml --target x86_64-pc-windows-msvc --lib --locked` |
 | Python 计分、隔离、回归 | `python -X utf8 -m unittest discover -s tests -v` |
+| 当前 Wasm 权限、改道、清场、部署和集火 | `node tests/tactics.mjs artifacts/0.2.1/ScarletKestrel.wasm` |
+| P56 证据包与重编 | `python -X utf8 -m tools.verify_p56 --archives --rebuild` |
 | E29 真实 Wasm 受控观测 | `node tests/seat.mjs artifacts/0.2.0/ScarletKestrel.wasm` |
 | 标准权限和组局测试 | `python -X utf8 -m tools.build engine-tests` |
 | M0 对照、超时与接管夹具 | `python -X utf8 -m tools.arena m0 --jobs 3` |
@@ -59,9 +70,9 @@ python -X utf8 -m tools.develop reproduce all "E29 local development repeat" --j
 | --- | --- |
 | bot、tools、tests | Rust 机器人、局外评测与测试。 |
 | evaluation、patches | [原始清单](evaluation/绯隼AI-原版评测清单.json)、[开发图准入](evaluation/development.json)、冻结规则与评测补丁。 |
-| docs、experiments | [原始规划](docs/绯隼AI-项目规划书.md)、[M0](docs/M0.md)、[M1](docs/M1.md)、[M2](docs/M2.md) 及各阶段记录。 |
+| docs、experiments | [原始规划](docs/绯隼AI-项目规划书.md)、[M0](docs/M0.md)、[M1](docs/M1.md)、[M2](docs/M2.md)、[M2 强化](docs/M2强化.md) 及各阶段记录。 |
 | external | 固定版本的引擎副本和 SDK，不进入项目外层 Git。 |
 | lab、runs | 构建目录、独立资源和原始证据。 |
-| artifacts | [M1 基线 A](artifacts/0.1.0-a/ScarletKestrel.wasm)、[M1 对照 B](artifacts/0.1.0-b/ScarletKestrel.wasm)、[M2 版本 E29](artifacts/0.2.0/ScarletKestrel.wasm)。 |
+| artifacts | [M1 基线 A](artifacts/0.1.0-a/ScarletKestrel.wasm)、[M1 对照 B](artifacts/0.1.0-b/ScarletKestrel.wasm)、[M2 版本 E29](artifacts/0.2.0/ScarletKestrel.wasm)、[M2 强化 P56](artifacts/0.2.1/ScarletKestrel.wasm)。 |
 
-M1 的旧版工具仅衡量两张图特定开局，不支持使用步兵提前取胜的 M2 功能判定。复核 M1 原始记录使用 `python -X utf8 -m tools.verify runs/round-m1-a-20261230T090229810429Z runs/proof-m1-a-20261230T090645816674Z --all-replays`。工作区只在本机维护。SDK 使用 [MIT](artifacts/LICENSE-wasm-sdk.txt)，引擎及补丁涉及的原有代码遵循 external/vera20k/LICENSE-GPL 和 LEGAL.md。禁止上传游戏资产、机器人和实验日志。
+M1 的旧版工具仅衡量两张图特定开局，不支持使用步兵提前取胜的 M2 功能判定。复核 M1 原始记录使用 `python -X utf8 -m tools.verify runs/round-m1-a-20261230T090229810429Z runs/proof-m1-a-20261230T090645816674Z --all-replays`。本轮只在本机开发，未执行外部发布。SDK 使用 [MIT](artifacts/LICENSE-wasm-sdk.txt)，引擎及补丁涉及的原有代码遵循 external/vera20k/LICENSE-GPL 和 LEGAL.md。禁止上传游戏资产、机器人和实验日志。
