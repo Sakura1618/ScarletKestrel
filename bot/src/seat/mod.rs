@@ -28,6 +28,7 @@ struct Player {
     production_idle: i32,
     queue_checks: i32,
     last_move: i32,
+    air_alert_until: i32,
     last_order: Objective,
     engaged: bool,
     phase: Phase,
@@ -63,6 +64,7 @@ impl Player {
             production_idle: 0,
             queue_checks: 0,
             last_move: -500,
+            air_alert_until: 0,
             last_order: Objective::Wait,
             engaged: false,
             phase: Phase::Normal,
@@ -272,7 +274,11 @@ impl Player {
             if base.miners >= 2 && base.labs == 0 && !self.intel.imminent {
                 return;
             }
-            let k = base.vehicle(self.intel.imminent);
+            let k = if now < self.air_alert_until && base.miners >= 2 && base.ifvs < 4 {
+                Kind::Ifv
+            } else {
+                base.vehicle(self.intel.imminent)
+            };
             if self.view.permitted(k) {
                 self.submit(Order::queue_production(self.view.ty(k)));
             }
@@ -290,6 +296,15 @@ impl Player {
         }
         let contacts = &observations[..visible.n];
         self.intel.observe(now, home, contacts);
+        if visible.live[..visible.n]
+            .iter()
+            .any(|v| matches!(v.kind, Kind::Orca | Kind::Jet))
+        {
+            if self.air_alert_until <= now {
+                event("SK air_alert", &[]);
+            }
+            self.air_alert_until = now + 1500;
+        }
         if !self.contacted && !contacts.is_empty() {
             self.contacted = true;
             event(
