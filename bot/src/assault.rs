@@ -57,8 +57,12 @@ impl Line {
     }
 
     pub fn deploy(&self, now: i32, at: Point, seen: &[Contact]) -> bool {
+        self.deploy_with_radius(now, at, seen, DEPLOY_RADIUS2)
+    }
+
+    pub fn deploy_with_radius(&self, now: i32, at: Point, seen: &[Contact], radius2: i32) -> bool {
         seen.iter()
-            .any(|c| (!c.structure || !self.advancing(now)) && c.at.distance2(at) <= DEPLOY_RADIUS2)
+            .any(|c| (!c.structure || !self.advancing(now)) && c.at.distance2(at) <= radius2)
     }
 }
 

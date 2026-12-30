@@ -43,9 +43,9 @@ impl Player {
             && (!self.harbor_first(now) || self.infantry_orders < 12)
             && base.barracks > 0
             && (self.view.side != Faction::Allied
-                || ALLIED_MINES <= 1
+                || self.early_mines() <= 1
                 || !self.extra_wave()
-                || base.refineries >= ALLIED_MINES
+                || base.refineries >= self.early_mines()
                 || self.infantry_orders < GI_RESERVE
                 || now >= ALLIED_RESUME
                 || self.intel.imminent)

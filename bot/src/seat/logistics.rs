@@ -61,6 +61,20 @@ impl Player {
         self.infantry_pressure && (self.view.side != Faction::Allied || self.foreign_line)
     }
 
+    pub(super) fn allied_screen(&self) -> bool {
+        self.view.side == Faction::Allied
+            && self.extra_wave()
+            && self.response.line == Some(Faction::Soviet)
+    }
+
+    pub(super) fn early_mines(&self) -> i32 {
+        if self.allied_screen() && self.oil.committed() {
+            WELL_REFINERIES
+        } else {
+            self.response.mines(self.view.side)
+        }
+    }
+
     pub(super) fn rifles(&self) -> i32 {
         if self.retired_yard {
             // No new buildings can be ordered. Existing barracks are the only
@@ -118,7 +132,7 @@ impl Player {
         {
             return Some(Kind::Barracks);
         }
-        let mines = self.response.mines(self.view.side);
+        let mines = self.early_mines();
         if self.extra_wave()
             && b.barracks > 0
             && b.power > 0
@@ -249,7 +263,7 @@ impl Player {
             && (self.view.side != Faction::Yuri || b.barracks >= YURI_REINFORCE)
             && b.power > 0
             && b.reserve >= 0
-            && b.refineries >= self.response.mines(self.view.side)
+            && b.refineries >= self.early_mines()
             && b.miners > 0
             && b.factories == 0
             && self.infantry_orders >= LIQUIDATE

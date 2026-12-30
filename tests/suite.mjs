@@ -24,4 +24,4 @@ function exercise(name,guest){
 }
 console.log("Candidate",id);
 for(const name of ["seat","tactics","countries","oil","retire","sea"])exercise(name,modulePath);
-if(history)for(const name of ["airborne","patrol","engineers","civic"])exercise(name);
+if(history)for(const name of ["airborne","patrol","engineers","civic","guardians"])exercise(name);

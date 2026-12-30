@@ -35,6 +35,15 @@ impl Player {
         }
         self.check_line(now, roster);
         let deployable = self.view.side == Faction::Allied;
+        let radius = if self.allied_screen() {
+            if self.oil.committed() {
+                WELL_RADIUS2
+            } else {
+                SCREEN_RADIUS2
+            }
+        } else {
+            DEPLOY_RADIUS2
+        };
         let mut mobile = [Techno(0); 64];
         let mut nmobile = 0;
         let mut toggle = [Techno(0); 64];
@@ -83,7 +92,7 @@ impl Player {
                         )
                     })
                 } else {
-                    self.line.deploy(now, o.at, contacts)
+                    self.line.deploy_with_radius(now, o.at, contacts, radius)
                 };
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
@@ -140,7 +149,13 @@ impl Player {
             self.last_order = Objective::Wait;
             return;
         }
-        let launch = if self.urban {
+        let launch = if self.allied_screen() {
+            if self.oil.committed() {
+                WELL_SQUAD
+            } else {
+                SCREEN_SQUAD
+            }
+        } else if self.urban {
             URBAN_SQUAD
         } else {
             self.response.squad(self.view.side)

@@ -70,7 +70,12 @@ pub const SOVIET_WHEEL: i32 = 0;
 pub const YURI_WHEEL: i32 = 3;
 
 pub const ALLIED_MINES: i32 = 1;
-pub const GI_RESERVE: i32 = 14;
+pub const WELL_REFINERIES: i32 = 2;
+pub const WELL_SQUAD: usize = 20;
+pub const WELL_RADIUS2: i32 = 25;
+pub const SCREEN_RADIUS2: i32 = 29;
+pub const SCREEN_SQUAD: usize = 20;
+pub const GI_RESERVE: i32 = 19;
 pub const ALLIED_RESUME: i32 = 5200;
 
 pub const GI_FIRE: i32 = 0;
@@ -163,7 +168,7 @@ pub const CONSCRIPT_OIL: i32 = 0;
 pub const OIL_AFTER: i32 = 0;
 pub const LATE_PRESSURE: i32 = 0;
 
-pub const GUARDIANS: i32 = 3;
+pub const GUARDIANS: i32 = 0;
 pub const GUARD_AFTER: i32 = 24;
 pub const GUARD_GAP: i32 = 2;
 pub const GUARD_CASH: i32 = 300;
