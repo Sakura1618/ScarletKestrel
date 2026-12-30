@@ -145,3 +145,7 @@ pub const MUSTER_SHARE: usize = 42;
 
 pub const GROUND_MINES: i32 = 0;
 pub const HARVEST_MIN: i32 = 300;
+
+pub const CLONES: i32 = 1;
+pub const PSI_NEAR: usize = 3;
+pub const CONTROL_RADIUS: i32 = 81;

@@ -5,11 +5,13 @@ use super::{
 };
 use crate::faction::Faction;
 use crate::tuning::{AIRDROP_AFTER, BREACHERS, LANDING, MARKSMEN, PARAS, READY_TEAM, TRAIN_AFTER};
+use crate::tuning::{CLONES, CONTROL_RADIUS, PSI_NEAR};
 use vera20k_sdk::{Command, prelude::*};
 
 #[derive(Default)]
 pub(super) struct Team {
     ordered: i32,
+    clones: i32,
     next: i32,
     first: bool,
 }
@@ -17,7 +19,8 @@ pub(super) struct Team {
 impl Player {
     fn radar_support(&self) -> bool {
         self.extra_wave()
-            && ((self.view.side != Faction::Soviet && MARKSMEN > 0)
+            && ((self.view.side == Faction::Yuri && CLONES > 0)
+                || (self.view.side != Faction::Soviet && MARKSMEN > 0)
                 || (self.view.side == Faction::Allied
                     && AIRDROP_AFTER > 0
                     && self.infantry_orders >= AIRDROP_AFTER))
@@ -40,13 +43,23 @@ impl Player {
 
     pub(super) fn need_support(&self, now: i32, roster: &Roster) -> bool {
         self.radar_support()
-            && self.anti_foot.ordered < MARKSMEN
+            && (self.anti_foot.ordered < MARKSMEN
+                || (self.view.side == Faction::Yuri && self.anti_foot.clones < CLONES))
             && self.infantry_orders >= TRAIN_AFTER
             && (now < 5200 || roster.get(Kind::Radar).is_some())
     }
     pub(super) fn recruit(&mut self, roster: &Roster) {
-        if roster.base.barracks > 0
-            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+        if roster.base.barracks == 0 || self.view.own(Prop::Factory_Infantry_Queued) != 0 {
+            return;
+        }
+        if self.view.side == Faction::Yuri
+            && self.anti_foot.clones < CLONES
+            && self.view.permitted(Kind::Specialist)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Specialist)))
+        {
+            self.anti_foot.clones += 1;
+            event("SK clone", &[self.anti_foot.clones, self.infantry_orders]);
+        } else if self.anti_foot.ordered < MARKSMEN
             && self.view.permitted(Kind::Marksman)
             && self.submit(Order::queue_production(self.view.ty(Kind::Marksman)))
         {
@@ -81,6 +94,9 @@ impl Player {
             return;
         }
         self.anti_foot.next = now + READY_TEAM;
+        if self.view.side == Faction::Yuri && self.anti_foot.clones > 0 {
+            self.psychic_support(roster, visible, goal);
+        }
         let mut reserved = 0u64;
         for u in roster.iter().filter(|v| v.kind == Kind::Marksman).take(8) {
             if !self.anti_foot.first {
@@ -136,6 +152,68 @@ impl Player {
                     cell(self.intel.clue().unwrap_or(goal)),
                 ));
             }
+        }
+    }
+}
+
+impl Player {
+    fn psychic_support(&mut self, roster: &Roster, visible: &Sight, goal: Point) {
+        let mut busy = 0u64;
+        let mut orders = 0;
+        for u in roster.iter().filter(|o| o.kind == Kind::Specialist).take(7) {
+            let foes = &visible.live[..visible.n];
+            // Use the unit's normal deployment when isolated in a close crowd.
+            if PSI_NEAR > 0
+                && foes
+                    .iter()
+                    .filter(|v| v.contact.kind == Kind::Rifle && v.contact.at.distance2(u.at) <= 9)
+                    .count()
+                    >= PSI_NEAR
+                && !roster
+                    .iter()
+                    .any(|v| v.actor.0 != u.actor.0 && v.at.distance2(u.at) <= 16)
+                && !self.view.rearming(u)
+                && self.submit(Order::toggle_infantry_deploy(&[u.actor]))
+            {
+                event("SK pulse", &[]);
+                continue;
+            }
+            let target = foes
+                .iter()
+                .enumerate()
+                .filter(|(i, v)| {
+                    let c = v.contact;
+                    !c.structure
+                        && matches!(
+                            c.kind,
+                            Kind::Tank | Kind::Support | Kind::Rifle | Kind::Engineer
+                        )
+                        && c.at.distance2(u.at) <= CONTROL_RADIUS
+                        && busy & (1 << i) == 0
+                })
+                .min_by_key(|(_, v)| {
+                    (
+                        i32::from(!matches!(v.contact.kind, Kind::Tank | Kind::Support)),
+                        v.contact.at.distance2(u.at),
+                        v.contact.at,
+                    )
+                });
+            if let Some((i, v)) = target
+                && self.view.visible_enemy(v.target)
+            {
+                if !self.view.rearming(u) && self.submit(Order::attack(&[u.actor], v.target)) {
+                    busy |= 1 << i;
+                    orders += 1;
+                }
+            } else if self.engaged {
+                self.submit(Order::attack_move(
+                    &[u.actor],
+                    cell(self.intel.clue().unwrap_or(goal)),
+                ));
+            }
+        }
+        if orders > 0 {
+            event("SK influence", &[orders]);
         }
     }
 }
