@@ -1,10 +1,12 @@
 # 绯隼 AI · Scarlet Kestrel
 
-**M3 三阵营开发进行中。** [C35 九组合战报](experiments/m3/c35/index.html) 已有整轮 864 局。出于 22 次对手失效，C35 仅作对照。继续开发的范围限于相同八图。详见 [跨阵营实验](docs/M3.md) 和 [进度交接](STATUS.md)。
+**M3 三阵营开发进行中。** [C67 全量战报](experiments/m3/c67/index.html) 的单一模块在 8 张开发图中取得 783/864 胜，包括 SkyLyn 432/432 和 VERA 351/432。其美军镜像 96/96。C95 正在重新整合打分，尚未冻结。详见 [跨阵营实验](docs/M3.md)、[迭代记录](experiments/m3/README.md) 和 [进度交接](STATUS.md)。
+
+构建后用 `node tests/suite.mjs --history` 验证当前模块和单独保留的历史试验。用 `python -X utf8 -m tools.m3_provenance runs/m3-c67-matrix-20261230T200459627699Z m3-c67` 对照 Git、原始日志、环境和控制权。自我博弈只用于诊断，不混入 VERA 或 SkyLyn 赛程。
 
 **0.2.1 · P56 已在开发集取得 96/96 胜。** 在原版《尤里的复仇》1.001 的美军镜像赛程上，VERA AI 与 SkyLyn Experimental 0.1.3 均为 48 胜、0 负、0 超时。8 张图全部双起点全胜。所有 969,383 步均通过独立复跑和重放核验。独立地图和其他阵营尚未验收。
 
-[当前模块](artifacts/0.2.1/ScarletKestrel.wasm)　·　[交互战报](experiments/m2plus/report/index.html)　·　[强化分析](docs/M2强化.md)　·　[进度交接](STATUS.md)　·　[设计与公平边界](docs/设计.md)
+[P56 历史冠军](artifacts/0.2.1/ScarletKestrel.wasm)　·　[交互战报](experiments/m2plus/report/index.html)　·　[强化分析](docs/M2强化.md)　·　[进度交接](STATUS.md)　·　[设计与公平边界](docs/设计.md)
 
 ## 在本机复核
 
