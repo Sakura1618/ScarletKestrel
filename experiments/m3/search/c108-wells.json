@@ -1,0 +1,104 @@
+{
+  "label": "c108-wells",
+  "groups": "AS",
+  "question": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement.",
+  "base": {
+    "WELL_REFINERIES": 2,
+    "WELL_SQUAD": 20,
+    "WELL_RADIUS2": 25,
+    "GI_RESERVE": 19
+  },
+  "variants": [
+    {},
+    {
+      "WELL_SQUAD": 12
+    },
+    {
+      "WELL_SQUAD": 15
+    },
+    {
+      "WELL_SQUAD": 18
+    },
+    {
+      "WELL_SQUAD": 22
+    },
+    {
+      "WELL_SQUAD": 25
+    },
+    {
+      "WELL_SQUAD": 28
+    },
+    {
+      "WELL_REFINERIES": 1,
+      "WELL_SQUAD": 12
+    },
+    {
+      "WELL_REFINERIES": 1,
+      "WELL_SQUAD": 15
+    },
+    {
+      "WELL_REFINERIES": 1,
+      "WELL_SQUAD": 18
+    },
+    {
+      "WELL_REFINERIES": 1,
+      "WELL_SQUAD": 20
+    },
+    {
+      "WELL_REFINERIES": 1,
+      "WELL_SQUAD": 22
+    },
+    {
+      "WELL_REFINERIES": 1,
+      "WELL_SQUAD": 25
+    },
+    {
+      "WELL_REFINERIES": 1,
+      "WELL_SQUAD": 28
+    },
+    {
+      "GI_RESERVE": 12
+    },
+    {
+      "GI_RESERVE": 16
+    },
+    {
+      "GI_RESERVE": 24
+    },
+    {
+      "WELL_RADIUS2": 29
+    },
+    {
+      "WELL_RADIUS2": 21
+    },
+    {
+      "WELL_RADIUS2": 29,
+      "WELL_REFINERIES": 1
+    },
+    {
+      "WELL_RADIUS2": 29,
+      "WELL_REFINERIES": 1,
+      "WELL_SQUAD": 15
+    },
+    {
+      "WELL_RADIUS2": 29,
+      "WELL_REFINERIES": 1,
+      "WELL_SQUAD": 24
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,5,6",
+      "advance": 4
+    },
+    {
+      "selection": "1,2,3,4,5,6,13,14,37,38,49,50,61,62,73,74",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
