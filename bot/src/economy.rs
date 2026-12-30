@@ -71,11 +71,15 @@ impl Base {
     }
 
     pub fn building(self, prioritize_armor: bool) -> Option<Kind> {
+        self.construct(prioritize_armor, 3)
+    }
+
+    pub fn construct(self, prioritize_armor: bool, barracks: i32) -> Option<Kind> {
         use Kind::*;
         if self.power == 0 || self.reserve < 0 {
             return Some(Power);
         }
-        if self.barracks < 3 && (self.refineries == 0 || self.barracks == 0) {
+        if self.barracks < barracks && (self.refineries == 0 || self.barracks == 0) {
             return Some(Barracks);
         }
         if self.refineries == 0 {

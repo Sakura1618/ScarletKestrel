@@ -1,6 +1,7 @@
 //! Country technology is identified from an owned construction vehicle or yard.
 //! Foreign unit roles are recognized solely while the unit can actually be seen.
-use crate::economy::Kind;
+use crate::economy::{Base, Kind};
+use crate::tuning::*;
 
 #[derive(Debug, Default, Copy, Clone, PartialEq, Eq)]
 pub enum Faction {
@@ -25,6 +26,67 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "INIT",
     ],
 ];
+
+impl Faction {
+    pub fn rifle_limit(self, pressure: bool) -> i32 {
+        match (self, pressure) {
+            (Self::Allied, true) => WAVE_LIMIT,
+            (Self::Allied, false) => RESERVE,
+            (_, true) => FIELD_RIFLES,
+            (_, false) => HOME_RIFLES,
+        }
+    }
+
+    pub fn column(self) -> usize {
+        if self == Self::Allied { ARMOR } else { COLUMN }
+    }
+
+    pub fn squad(self) -> usize {
+        if self == Self::Allied {
+            FIRST_GROUP
+        } else {
+            FIRST_SQUAD
+        }
+    }
+
+    pub fn scout_limit(self) -> i32 {
+        if self == Self::Allied { 3 } else { SCOUTS }
+    }
+
+    pub fn building(self, b: Base, now: i32, pressure: bool, launched: bool) -> Option<Kind> {
+        if self == Self::Allied {
+            return b.building(b.prioritize_armor(now, pressure, launched));
+        }
+        let priority = !launched && now < EXPANSION_DEADLINE;
+        if priority && b.refineries >= 1 && b.factories >= 1 && b.reserve >= 0 {
+            return None;
+        }
+        b.construct(priority, BARRACKS)
+    }
+
+    pub fn vehicle(
+        self,
+        b: Base,
+        now: i32,
+        pressure: bool,
+        launched: bool,
+        imminent: bool,
+    ) -> Kind {
+        if self == Self::Allied {
+            return b.vehicle(imminent, b.prioritize_armor(now, pressure, launched));
+        }
+        if b.miners == 0 || (b.miners < MINERS && !imminent) {
+            return Kind::Miner;
+        }
+        if b.supports < SCREEN && b.tanks < COLUMN as i32 {
+            return Kind::Support;
+        }
+        if !launched && now < EXPANSION_DEADLINE {
+            return Kind::Tank;
+        }
+        b.vehicle(imminent, false)
+    }
+}
 
 #[cfg(test)]
 mod tests {

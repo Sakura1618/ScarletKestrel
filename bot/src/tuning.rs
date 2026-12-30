@@ -22,3 +22,13 @@ pub const RESUME: i32 = 36;
 pub const SECURE: i32 = 600;
 pub const ARMOR: usize = 5;
 pub const EXPANSION_DEADLINE: i32 = 9600;
+
+// Soviet and Yuri openers. Standard training and construction queues only.
+pub const BARRACKS: i32 = 1;
+pub const HOME_RIFLES: i32 = 0;
+pub const FIELD_RIFLES: i32 = 0;
+pub const COLUMN: usize = 5;
+pub const MINERS: i32 = 1;
+pub const SCREEN: i32 = 0;
+pub const FIRST_SQUAD: usize = 20;
+pub const SCOUTS: i32 = 1;

@@ -1,0 +1,60 @@
+"""Bounded experiments. Copy source once per search and retain every parameter trial."""
+import argparse
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+
+from . import m3, sweep
+from .build import RUST
+from .workspace import LAB, ROOT, SDK, stamp, save, require
+
+BOUNDS = dict(sweep.RANGES, BARRACKS=(1,7), HOME_RIFLES=(0,50), FIELD_RIFLES=(0,75),
+              COLUMN=(5,18), MINERS=(1,4), SCREEN=(0,8), FIRST_SQUAD=(5,55), SCOUTS=(0,6))
+
+
+def tune(text, params):
+    require(type(params) is dict and params, "nonempty settings required")
+    for name, value in sorted(params.items()):
+        lo, hi = BOUNDS[name]
+        require(type(value) is int and lo<=value<=hi and (name!="DEPLOY_PERIOD" or value%12==0),
+                "parameter outside search range")
+        text, n = re.subn(r"(pub const "+name+r":\s*\w+\s*=\s*)\d+;",lambda m:m[1]+str(value)+";",text)
+        require(n==1, "ambiguous or missing "+name)
+    return text
+
+
+def series(label,groups,ids,variants,change,jobs):
+    require(re.fullmatch(r"[a-z][a-z0-9-]{1,36}",label) and variants and change.strip(), "empty search")
+    m3.select(groups,ids)
+    root = LAB/"sweeps"/("m3-"+label+"-"+stamp())
+    bot = root/"bot"
+    shutil.copytree(ROOT/"bot",bot,ignore=shutil.ignore_patterns("target"))
+    manifest = bot/"Cargo.toml"
+    relative = Path(os.path.relpath(SDK,bot)).as_posix()
+    manifest.write_text(manifest.read_text().replace("../external/wasm-sdk",relative),newline="\n")
+    path = bot/"src/tuning.rs"
+    original = path.read_text("utf8")
+    values = [tune(original,v) for v in variants]
+    require(len(set(values))==len(values),"duplicate variants")
+    save(root/"grid.json",dict(variants=variants,groups=groups,ids=ids,change=change))
+    print("Grid",root,flush=True)
+    for n,(params,text) in enumerate(zip(variants,values),1):
+        path.write_text(text,encoding="utf8",newline="\n")
+        subprocess.run(["cargo","+"+RUST,"build","--locked","--release","--offline"],cwd=bot,check=True)
+        module = bot/"target/wasm32-unknown-unknown/release/scarlet_kestrel.wasm"
+        out = m3.run(f"{label}-{n:02}",groups,ids,change,jobs,module,bot,params)
+        save(root/f"entry-{n:02}.json",dict(run=out.name,settings=params))
+
+
+if __name__=="__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("label")
+    p.add_argument("groups")
+    p.add_argument("ids")
+    p.add_argument("variants",type=json.loads)
+    p.add_argument("change")
+    p.add_argument("--jobs",type=int,choices=range(1,9),default=7)
+    series(**vars(p.parse_args()))

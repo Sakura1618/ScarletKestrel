@@ -232,11 +232,10 @@ impl Player {
         self.placement = None;
         self.place_failures = 0;
         if self.view.own(Prop::Factory_Building_Queued) == 0
-            && let Some(k) = roster.base.building(roster.base.prioritize_armor(
-                now,
-                self.infantry_pressure,
-                self.attacks > 0,
-            ))
+            && let Some(k) =
+                self.view
+                    .side
+                    .building(roster.base, now, self.infantry_pressure, self.attacks > 0)
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
@@ -250,7 +249,7 @@ impl Player {
             self.submit(Order::take_product(2));
         } else if base.barracks > 0
             && base.scouts == 0
-            && self.scouts_trained < 3
+            && self.scouts_trained < self.view.side.scout_limit()
             && !self.found_base
             && now >= self.next_scout
             && now - self.last_train > 180
@@ -260,12 +259,7 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
-        } else if self.infantry_orders
-            < if self.infantry_pressure {
-                WAVE_LIMIT
-            } else {
-                RESERVE
-            }
+        } else if self.infantry_orders < self.view.side.rifle_limit(self.infantry_pressure)
             && base.barracks > 0
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
             && self.view.permitted(Kind::Rifle)
@@ -284,9 +278,12 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let k = base.vehicle(
+            let k = self.view.side.vehicle(
+                base,
+                now,
+                self.infantry_pressure,
+                self.attacks > 0,
                 self.intel.imminent,
-                base.prioritize_armor(now, self.infantry_pressure, self.attacks > 0),
             );
             if self.view.permitted(k) {
                 self.submit(Order::queue_production(self.view.ty(k)));
@@ -390,6 +387,7 @@ impl Player {
             .filter(|v| v.contact.kind == Kind::Rifle)
             .count();
         if !self.infantry_pressure
+            && self.view.side.rifle_limit(true) > 0
             && riflemen >= CONTACTS
             && roster.base.factories == 0
             && self.attacks == 0
@@ -414,6 +412,35 @@ impl Player {
                 }] += 1;
             }
             event("SK recon", &counts);
+        }
+        if now % 300 == 4 && now > 1200 {
+            let mut counts = [0; 6];
+            for u in roster
+                .iter()
+                .filter(|u| matches!(u.kind, Kind::Rifle | Kind::Tank | Kind::Support))
+            {
+                counts[match u.kind {
+                    Kind::Rifle => 0,
+                    Kind::Tank => 1,
+                    _ => 2,
+                }] += 1;
+                counts[3] += i32::from(self.view.rearming(u));
+                counts[4] += i32::from(u.at.distance2(goal) < 225);
+                counts[5] += i32::from(u.at.distance2(home) < 225);
+            }
+            event("SK ranks", &counts);
+            let mut opponents = [0; 6];
+            for v in contacts {
+                opponents[match v.kind {
+                    Kind::Rifle => 0,
+                    Kind::Scout => 1,
+                    Kind::Tank | Kind::Support => 2,
+                    Kind::Miner => 3,
+                    _ if v.structure => 4,
+                    _ => 5,
+                }] += 1;
+            }
+            event("SK spotted", &opponents);
         }
         if !self.contacted && !contacts.is_empty() {
             self.contacted = true;
@@ -561,14 +588,18 @@ impl Player {
         }
         if self.infantry_pressure
             && self.infantry_orders > 0
-            && self.infantry_orders < FIRST_GROUP as i32 + 4
-            && n < FIRST_GROUP
+            && self.infantry_orders < self.view.side.squad() as i32 + 4
+            && n < self.view.side.squad()
             && !self.engaged
             && !self.intel.imminent
         {
             return;
         }
-        if !self.infantry_pressure && self.attacks == 0 && n < ARMOR && !self.intel.imminent {
+        if !self.infantry_pressure
+            && self.attacks == 0
+            && n < self.view.side.column()
+            && !self.intel.imminent
+        {
             return;
         }
         let mut order = self.intel.objective(home, goal, n, self.engaged, contacts);
