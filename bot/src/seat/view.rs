@@ -87,7 +87,7 @@ impl View {
             types,
             side: Faction::Allied,
             identified: false,
-            shelters: super::shelters::TYPES.map(|(name, _)| {
+            shelters: super::shelters::TYPES.map(|(name, _, _)| {
                 if crate::tuning::CLASSIFY > 0 {
                     TypeRef::techno_type(name).unwrap_or_default()
                 } else {
@@ -343,6 +343,19 @@ impl View {
             totals[kind] += 1;
         }
         totals
+    }
+
+    pub fn shelter_size(&self, v: &Live) -> Option<(i32, i32)> {
+        if !v.contact.structure || v.contact.kind != Kind::Other || !self.visible_enemy(v.target) {
+            return None;
+        }
+        let code = get(v.target, Prop::Type).ok()?;
+        if code == 0 {
+            return None;
+        }
+        let index = self.shelters.iter().position(|x| x.0 == code)?;
+        let (_, width, height) = super::shelters::TYPES[index];
+        Some((width, height))
     }
 
     pub fn neutral_sites(&self, home: Point) -> ([i32; 6], Option<Techno>) {

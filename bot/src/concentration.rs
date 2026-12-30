@@ -56,12 +56,24 @@ impl Volley {
         enemy: (usize, Contact, Option<Faction>, i32),
         policy: Policy,
     ) {
+        self.add_shaped(units, enemy, policy, None);
+    }
+    pub fn add_shaped(
+        &mut self,
+        units: &[Point],
+        enemy: (usize, Contact, Option<Faction>, i32),
+        policy: Policy,
+        occupied: Option<(i32, i32, i32)>,
+    ) {
         let (index, c, tree, hp) = enemy;
         if hp <= 0 || index >= TARGETS || self.count >= TARGETS || c.kind == Kind::Aircraft {
             return;
         }
         let (w, h) = if c.structure {
-            tree.and_then(|s| s.foundation(c.kind)).unwrap_or((1, 1))
+            occupied
+                .map(|v| (v.0, v.1))
+                .or_else(|| tree.and_then(|s| s.foundation(c.kind)))
+                .unwrap_or((1, 1))
         } else {
             (1, 1)
         };
@@ -81,7 +93,9 @@ impl Volley {
         if close == 0 {
             return;
         }
-        let (weight, hit) = priority(c, tree, policy.style);
+        let (weight, hit) = occupied
+            .map(|v| (v.2, 12))
+            .unwrap_or_else(|| priority(c, tree, policy.style));
         let shots =
             ((100 * hp + hit * policy.margin - 1) / (hit * policy.margin).max(1)).max(1) as usize;
         let available = ready.count_ones() as usize;

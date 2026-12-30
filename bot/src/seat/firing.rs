@@ -42,10 +42,18 @@ impl Player {
             margin: FIRE_MARGIN,
         };
         for (i, v) in visible.live[..visible.n].iter().take(TARGETS).enumerate() {
-            volley.add(
+            let shelter = if SHELTER_WEIGHT > 0 {
+                self.view
+                    .shelter_size(v)
+                    .map(|(w, h)| (w, h, SHELTER_WEIGHT))
+            } else {
+                None
+            };
+            volley.add_shaped(
                 &points[..n],
                 (i, v.contact, v.family, self.view.health_in_sight(v.target)),
                 policy,
+                shelter,
             );
         }
         let (mut used, mut targets) = (0, 0);
