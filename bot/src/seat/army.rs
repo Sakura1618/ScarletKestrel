@@ -590,7 +590,9 @@ impl Player {
                 &[roster.base.tanks, roster.base.scouts, visible.n as i32],
             );
         }
-        if let Some(dog) = roster.get(Kind::Scout) {
+        if self.inspect_shore(now, roster, home) {
+            self.dispatched = false;
+        } else if let Some(dog) = roster.get(Kind::Scout) {
             let away = dog.at.distance2(home);
             if self.dispatched && away >= 144 {
                 if !self.travelled {
@@ -676,6 +678,13 @@ impl Player {
         self.infiltrate(now, roster, goal, &visible);
         self.watch_sea(now, &visible);
         self.navigate(now, roster, goal, &visible);
+        if self.harbor_first(now)
+            && roster.base.barracks > 0
+            && !self.engaged
+            && roster.get(Kind::Heavy).is_none()
+        {
+            return;
+        }
         self.check_line(now, roster);
         let deployable = self.view.side == Faction::Allied;
         let mut mobile = [Techno(0); 64];

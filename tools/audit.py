@@ -65,7 +65,12 @@ def admission(lines, config, *, countries=US_MIRROR):
     expected = {}
     if config["candidate"]:
         expected[1] = (config["candidate"], config["sha256"], "StandardPlayer")
-    if slot["opponent"] == "skylyn" or config["kind"] == "duel":
+    if config["kind"] == "m3_self":
+        require(slot["opponent"]=="vera" and config["candidate"]=="ScarletKestrel.wasm"
+                and config.get("scored") is False and config.get("selfplay") is True,
+                "invalid self-play mode")
+        expected[2] = (config["candidate"],config["sha256"],"StandardPlayer")
+    elif slot["opponent"] == "skylyn" or config["kind"] == "duel":
         expected[2] = (SKY.name, INPUT["skylyn_bot_sha256"], "Compatibility")
     require(set(seats) == set(expected), "unexpected bot seats")
     rows = roster(state["houses"])

@@ -86,6 +86,23 @@ impl Player {
 
     fn fund_pressure(&self, roster: &Roster, now: i32) -> Option<Kind> {
         let b = roster.base;
+        if self.harbor_first(now) && b.barracks > 0 && b.power > 0 && b.reserve >= 0 {
+            if b.refineries < 2 {
+                return Some(if b.reserve < 50 && self.view.side != Faction::Yuri {
+                    Kind::Power
+                } else {
+                    Kind::Refinery
+                });
+            }
+            if b.factories == 0 {
+                return Some(if b.reserve < 25 {
+                    Kind::Power
+                } else {
+                    Kind::Factory
+                });
+            }
+            return None;
+        }
         if self.view.side == Faction::Yuri
             && ORE_FIRST > 0
             && b.power > 0
@@ -155,6 +172,7 @@ impl Player {
         }
         // React to late discovery through an ordinary sidebar cancellation only.
         if self.view.side == Faction::Yuri
+            && !self.harbor_first(now)
             && self.infantry_pressure
             && now < REPLAN_UNTIL
             && !self.gatling()
@@ -225,6 +243,7 @@ impl Player {
         // surviving crew and buildability. There is no buy/sell loop.
         let b = roster.base;
         if LIQUIDATE > 0
+            && FLEET_FIRST == 0
             && match self.view.side {
                 Faction::Allied => self.response.line == Some(Faction::Soviet),
                 Faction::Soviet => {
@@ -275,6 +294,7 @@ impl Player {
                 && now < SCOUT_DEADLINE)
             && !(k == Kind::Factory
                 && !self.joint_push()
+                && !self.harbor_first(now)
                 && !self.invest()
                 && self.extra_wave()
                 && now < self.response.deadline(self.view.side)
@@ -327,6 +347,7 @@ impl Player {
             self.recruit(roster);
         } else if self.infantry_orders < self.rifles()
             && self.fund_infantry(now, roster)
+            && (!self.harbor_first(now) || self.infantry_orders < 12)
             && (!self.joint_push()
                 || self.infantry_orders < FOOT_SCREEN
                 || base.tanks >= SUPPORT_RESUME
@@ -370,6 +391,13 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
+            if self.harbor_first(now)
+                && base.miners >= 2
+                && base.cash < 3500
+                && roster.get(Kind::Heavy).is_none()
+            {
+                return;
+            }
             let choice = if self.invest() {
                 let Some(ty) = self.reserve_vehicle(now, roster) else {
                     return;
