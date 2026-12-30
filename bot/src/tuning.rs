@@ -43,3 +43,6 @@ pub const INFILTRATE: i32 = 21;
 pub const CAPTURE_D2: i32 = 625;
 pub const FIRST_RAID: i32 = 0;
 pub const YARD_WEIGHT: i32 = 48;
+
+pub const NAVY_AFTER: i32 = 1800;
+pub const SHIPS: usize = 1;

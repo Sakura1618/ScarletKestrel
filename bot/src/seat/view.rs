@@ -307,7 +307,10 @@ impl View {
 
     pub fn sites(&self, k: Kind, center: Point, sites: &mut [i64]) -> usize {
         let mut q = Find::cells()
-            .near(cell(center), 11 * 256)
+            .near(
+                cell(center),
+                if k == Kind::Dock { 21 * 256 } else { 11 * 256 },
+            )
             .of_type(self.ty(k))
             .seen_by(self.me)
             .where_prop(Prop::Revealed, Op::Eq, 1)
@@ -315,10 +318,51 @@ impl View {
         q.page(sites, 0).map_or(0, |v| v.0)
     }
 
+    pub fn coast(&self, home: Point) -> (usize, usize) {
+        let mut water = [0; 96];
+        let mut query = Find::cells()
+            .near(cell(home), 21 * 256)
+            .seen_by(self.me)
+            .where_prop(Prop::Revealed, Op::Eq, 1)
+            .where_prop(Prop::Passable_Float, Op::Eq, 1);
+        let count = query.page(&mut water, 0).map_or(0, |r| r.0);
+        if count < 16 {
+            return (count, 0);
+        }
+        let n = self.sites(Kind::Dock, home, &mut water);
+        let possible = water[..n]
+            .iter()
+            .take(24)
+            .filter(|&&id| self.foundation_known(Kind::Dock, point(Cell(id))))
+            .count();
+        (count, possible)
+    }
+
+    pub fn sail(&self, from: Point, goal: Point) -> Option<Point> {
+        let mut water = [0; 320];
+        let mut query = Find::cells()
+            .near(cell(from), 10 * 256)
+            .seen_by(self.me)
+            .where_prop(Prop::Revealed, Op::Eq, 1)
+            .where_prop(Prop::Passable_Float, Op::Eq, 1)
+            .where_prop(Prop::Obstructed, Op::Eq, 0);
+        let count = query.page(&mut water, 0).map_or(0, |r| r.0);
+        water[..count]
+            .iter()
+            .map(|&v| point(Cell(v)))
+            .filter(|p| p.distance2(from) > 4)
+            .min_by_key(|p| (p.distance2(goal), *p))
+    }
+
     pub fn foundation_known(&self, k: Kind, p: Point) -> bool {
         let (w, h) = match k {
-            Kind::Power | Kind::Barracks => (2, 2),
-            Kind::Factory => (3, 5),
+            Kind::Dock => (4, 4),
+            Kind::Power if self.side == Faction::Soviet => (3, 2),
+            Kind::Barracks if self.side == Faction::Yuri => (2, 3),
+            Kind::Radar if self.side == Faction::Allied => (3, 2),
+            Kind::Power | Kind::Barracks | Kind::Radar => (2, 2),
+            Kind::Factory => (5, 3),
+            Kind::Refinery if self.side == Faction::Yuri => (2, 2),
             Kind::Refinery => (4, 3),
             _ => return false,
         };

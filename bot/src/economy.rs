@@ -16,12 +16,15 @@ pub enum Kind {
     Support,
     Rifle,
     Engineer,
+    Dock,
+    Ship,
+    Radar,
     #[default]
     Other,
 }
 
 impl Kind {
-    pub const ALL: [Self; 12] = [
+    pub const ALL: [Self; 15] = [
         Self::Mcv,
         Self::Yard,
         Self::Power,
@@ -34,6 +37,9 @@ impl Kind {
         Self::Support,
         Self::Rifle,
         Self::Engineer,
+        Self::Dock,
+        Self::Ship,
+        Self::Radar,
     ];
 }
 
@@ -128,6 +134,7 @@ pub fn site_cost(kind: Kind, at: Point, home: Point, ore: Option<Point>, outward
     let radial = (d - 22).abs();
     let ore_dist = ore.map_or(80, |p| p.distance2(at.shift(1, 2)));
     match kind {
+        Kind::Dock => center.distance2(outward) + radial / 3,
         Kind::Refinery => ore_dist * 10 + radial,
         Kind::Factory => center.distance2(outward) / 8 + radial * 3 + (25 - ore_dist).max(0) * 5,
         Kind::Barracks => center.distance2(outward) / 12 + radial * 3 + (36 - ore_dist).max(0) * 4,

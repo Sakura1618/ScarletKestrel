@@ -1,6 +1,7 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod engineers;
 mod log;
+mod navy;
 use crate::assault::{Approach, Force, Line, armor_priority, at_exit};
 use crate::tuning::*;
 mod view;
@@ -25,6 +26,7 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
+    navy: navy::Fleet,
     engineers: engineers::Team,
     infantry_orders: i32,
     infantry_pressure: bool,
@@ -65,6 +67,7 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
+            navy: navy::Fleet::default(),
             engineers: engineers::Team::default(),
             infantry_orders: 0,
             infantry_pressure: false,
@@ -136,6 +139,7 @@ impl Player {
         }
         match phase {
             0 | 6 => {
+                self.survey(now, &roster, home);
                 if let Some(yard) = roster.get(Kind::Yard) {
                     self.construct(now, &roster, yard.at);
                 }
@@ -209,6 +213,13 @@ impl Player {
             if k == Kind::Other {
                 return;
             }
+            if k == Kind::Dock && self.place_failures >= 24 {
+                self.navy.retry = now + 1800;
+                if self.submit(Order::cancel_production(self.view.ty(k))) {
+                    event("SK dock_cancel", &[]);
+                }
+                return;
+            }
             let mut sites = [0; 192];
             let anchor = if self.place_failures >= 4 {
                 let choices = [Kind::Factory, Kind::Refinery, Kind::Power, Kind::Barracks];
@@ -249,10 +260,11 @@ impl Player {
         self.placement = None;
         self.place_failures = 0;
         if self.view.own(Prop::Factory_Building_Queued) == 0
-            && let Some(k) =
+            && let Some(k) = self.naval_plan(now, roster).or_else(|| {
                 self.view
                     .side
                     .building(roster.base, now, self.infantry_pressure, self.attacks > 0)
+            })
             && !(k == Kind::Factory
                 && self.extra_wave()
                 && now < PUSH_UNTIL
@@ -266,6 +278,7 @@ impl Player {
 
     fn train(&mut self, now: i32, roster: &Roster) {
         let base = roster.base;
+        self.produce_ship(roster);
         if self.view.own(Prop::Factory_Infantry_Ready) != 0 {
             self.submit(Order::take_product(2));
         } else if base.barracks > 0
@@ -604,6 +617,7 @@ impl Player {
             self.dispatched = false
         }
 
+        self.navigate(now, roster, goal, &visible);
         self.infiltrate(now, roster, goal, &visible);
         self.check_line(now, roster);
         let deployable = self.view.side == Faction::Allied;
