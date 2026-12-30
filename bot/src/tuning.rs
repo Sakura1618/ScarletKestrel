@@ -159,6 +159,12 @@ pub const FIRST_RAID: i32 = 0;
 pub const BRAWL: i32 = 1;
 pub const BRAWL_REPLAN: i32 = 1;
 pub const BRAWL_OIL: i32 = 0;
-pub const CONSCRIPT_OIL: i32 = 1;
+pub const CONSCRIPT_OIL: i32 = 0;
 pub const OIL_AFTER: i32 = 0;
 pub const LATE_PRESSURE: i32 = 0;
+
+pub const GUARDIANS: i32 = 3;
+pub const GUARD_AFTER: i32 = 24;
+pub const GUARD_GAP: i32 = 2;
+pub const GUARD_CASH: i32 = 300;
+pub const GUARD_TARGET: i32 = 1;

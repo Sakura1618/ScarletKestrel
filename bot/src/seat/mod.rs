@@ -1,4 +1,5 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
+mod antitank;
 mod army;
 mod dispatch;
 mod engineers;
@@ -38,6 +39,7 @@ struct Player {
     dispatched: bool,
     screen: escort::Screen,
     engineers: engineers::Detachment,
+    defenders: antitank::Cover,
     scouts_trained: i32,
     navy: navy::Fleet,
     infantry_orders: i32,
@@ -98,6 +100,7 @@ impl Player {
             dispatched: false,
             screen: escort::Screen::default(),
             engineers: engineers::Detachment::default(),
+            defenders: antitank::Cover::default(),
             scouts_trained: 0,
             navy: navy::Fleet::default(),
             infantry_orders: 0,

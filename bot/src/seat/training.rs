@@ -37,8 +37,8 @@ impl Player {
         {
             self.screen.trained += 1;
             event("SK runner", &[self.screen.trained]);
-        } else if self.detach(now, roster) {
-            // The infantry factory is now occupied by the engineer.
+        } else if self.detach(now, roster) || self.team_order(now, roster) {
+            // A specialist already took the infantry queue.
         } else if self.infantry_orders < self.rifles()
             && (!self.harbor_first(now) || self.infantry_orders < 12)
             && base.barracks > 0

@@ -23,6 +23,7 @@ impl Player {
         self.observe_line(now, roster, home, goal, &visible, contacts);
         self.cover_column(now, roster, &visible, goal);
         self.infiltrate(now, roster, goal, &visible);
+        self.missiles(now, roster, &visible, home, goal);
         self.watch_sea(now, &visible);
         self.navigate(now, roster, goal, &visible);
         if self.harbor_first(now)
