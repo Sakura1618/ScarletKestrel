@@ -350,13 +350,15 @@ impl View {
         water[..count]
             .iter()
             .map(|&v| point(Cell(v)))
-            .filter(|p| p.distance2(from) > 4)
+            .filter(|p| p.distance2(from) > 4 && p.distance2(goal) + 2 < from.distance2(goal))
             .min_by_key(|p| (p.distance2(goal), *p))
     }
 
     pub fn foundation_known(&self, k: Kind, p: Point) -> bool {
         let (w, h) = match k {
             Kind::Dock => (4, 4),
+            Kind::Lab if self.side == Faction::Soviet => (3, 3),
+            Kind::Lab => (3, 2),
             Kind::Power if self.side == Faction::Soviet => (3, 2),
             Kind::Barracks if self.side == Faction::Yuri => (2, 3),
             Kind::Radar if self.side == Faction::Allied => (3, 2),

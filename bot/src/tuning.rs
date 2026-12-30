@@ -46,3 +46,4 @@ pub const YARD_WEIGHT: i32 = 48;
 
 pub const NAVY_AFTER: i32 = 1800;
 pub const SHIPS: usize = 1;
+pub const HEAVY_FLEET: i32 = 1;

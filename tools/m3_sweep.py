@@ -16,7 +16,7 @@ BOUNDS = dict(sweep.RANGES, BARRACKS=(1,7), HOME_RIFLES=(0,50), FIELD_RIFLES=(0,
               FOREIGN_LIMIT=(20,70), PUSH_UNTIL=(0,9500), SUPPRESSION=(9,100),
               FIRE_TEAM=(1,30), VOLLEY_FRAMES=(12,168), ENGINEERS=(0,5), INFILTRATE=(0,45),
               CAPTURE_D2=(64,20000), FIRST_RAID=(0,1), YARD_WEIGHT=(0,10000),
-              NAVY_AFTER=(0,40000), SHIPS=(0,4))
+              NAVY_AFTER=(0,40000), SHIPS=(0,4), HEAVY_FLEET=(0,1))
 
 
 def tune(text, params):

@@ -4,7 +4,7 @@ use super::{
     view::{Sight, cell},
 };
 use crate::faction::Faction;
-use crate::tuning::{NAVY_AFTER, SHIPS};
+use crate::tuning::{HEAVY_FLEET, NAVY_AFTER, SHIPS};
 use vera20k_sdk::prelude::*;
 
 #[derive(Default)]
@@ -36,6 +36,14 @@ impl Player {
         self.navy.berth = sites > 0;
     }
 
+    fn warship(&self) -> Kind {
+        if HEAVY_FLEET > 0 || self.view.side == Faction::Yuri {
+            Kind::Heavy
+        } else {
+            Kind::Ship
+        }
+    }
+
     pub(super) fn naval_plan(&self, now: i32, roster: &Roster) -> Option<Kind> {
         let b = roster.base;
         if SHIPS == 0
@@ -57,7 +65,7 @@ impl Player {
                 },
             );
         }
-        if self.view.side != Faction::Allied
+        if (self.view.side != Faction::Allied || self.warship() == Kind::Heavy)
             && roster.get(Kind::Radar).is_none()
             && self.view.permitted(Kind::Radar)
         {
@@ -65,6 +73,18 @@ impl Player {
                 Kind::Power
             } else {
                 Kind::Radar
+            });
+        }
+        if self.warship() == Kind::Heavy
+            && self.view.side != Faction::Yuri
+            && b.factories > 0
+            && roster.get(Kind::Lab).is_none()
+            && self.view.permitted(Kind::Lab)
+        {
+            return Some(if b.reserve < 100 {
+                Kind::Power
+            } else {
+                Kind::Lab
             });
         }
         None
@@ -78,11 +98,14 @@ impl Player {
             self.submit(Order::take_product(4));
         } else if self.navy.commissioned < SHIPS
             && self.view.own(Prop::Factory_Naval_Queued) == 0
-            && self.view.permitted(Kind::Ship)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Ship)))
+            && self.view.permitted(self.warship())
+            && self.submit(Order::queue_production(self.view.ty(self.warship())))
         {
             self.navy.commissioned += 1;
-            event("SK keel", &[self.navy.commissioned as i32]);
+            event(
+                "SK keel",
+                &[self.navy.commissioned as i32, self.warship() as i32],
+            );
         }
     }
 
@@ -91,19 +114,21 @@ impl Player {
             return;
         }
         self.navy.next = now + 96;
-        let Some(lead) = roster.get(Kind::Ship) else {
+        let Some(lead) = roster.get(self.warship()) else {
             return;
         };
         let mut group = [Techno(0); 4];
         let mut n = 0;
         let mut loading = 0;
-        for u in roster.iter().filter(|o| o.kind == Kind::Ship).take(4) {
+        for u in roster.iter().filter(|o| o.kind == self.warship()).take(4) {
             group[n] = u.actor;
             n += 1;
             loading += i32::from(self.view.rearming(u));
         }
         let at = lead.at;
         let (min, max) = match self.view.side {
+            Faction::Allied if lead.kind == Kind::Heavy => (0, 625),
+            Faction::Soviet if lead.kind == Kind::Heavy => (64, 625),
             Faction::Allied => (0, 64),
             Faction::Soviet => (0, 25),
             Faction::Yuri => (64, 400),
@@ -112,14 +137,16 @@ impl Player {
             .iter()
             .filter(|v| {
                 let d = v.contact.at.distance2(at);
-                if v.contact.kind == Kind::Ship {
+                if self.view.side == Faction::Yuri
+                    && matches!(v.contact.kind, Kind::Ship | Kind::Heavy)
+                {
                     return d <= 64;
                 }
                 d >= min && d <= max
             })
             .min_by_key(|v| {
                 let c = v.contact;
-                let score = if matches!(c.kind, Kind::Dock | Kind::Ship) {
+                let score = if matches!(c.kind, Kind::Dock | Kind::Ship | Kind::Heavy) {
                     20
                 } else {
                     c.priority
