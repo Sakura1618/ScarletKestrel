@@ -1,0 +1,107 @@
+{
+  "label": "c88-town",
+  "groups": "YS",
+  "question": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes.",
+  "base": {
+    "URBAN_SQUAD": 35,
+    "URBAN_ROUTE": 3,
+    "LIQUIDATE": 8
+  },
+  "variants": [
+    {},
+    {
+      "URBAN_SQUAD": 15
+    },
+    {
+      "URBAN_SQUAD": 19
+    },
+    {
+      "URBAN_SQUAD": 24
+    },
+    {
+      "URBAN_SQUAD": 30
+    },
+    {
+      "URBAN_SQUAD": 18,
+      "URBAN_ROUTE": 0
+    },
+    {
+      "URBAN_SQUAD": 28,
+      "URBAN_ROUTE": 0
+    },
+    {
+      "URBAN_SQUAD": 35,
+      "URBAN_ROUTE": 0
+    },
+    {
+      "URBAN_SQUAD": 18,
+      "URBAN_ROUTE": 1
+    },
+    {
+      "URBAN_SQUAD": 28,
+      "URBAN_ROUTE": 1
+    },
+    {
+      "URBAN_SQUAD": 35,
+      "URBAN_ROUTE": 1
+    },
+    {
+      "URBAN_SQUAD": 18,
+      "URBAN_ROUTE": 2
+    },
+    {
+      "URBAN_SQUAD": 28,
+      "URBAN_ROUTE": 2
+    },
+    {
+      "URBAN_SQUAD": 35,
+      "URBAN_ROUTE": 2
+    },
+    {
+      "URBAN_SQUAD": 24,
+      "URBAN_ROUTE": 1,
+      "OFFSET": 14
+    },
+    {
+      "URBAN_SQUAD": 24,
+      "URBAN_ROUTE": 1,
+      "OFFSET": 20
+    },
+    {
+      "URBAN_SQUAD": 24,
+      "URBAN_ROUTE": 1,
+      "OFFSET": 32
+    },
+    {
+      "URBAN_SQUAD": 26,
+      "URBAN_ROUTE": 1,
+      "FREE_FIRE": 1
+    },
+    {
+      "URBAN_SQUAD": 22,
+      "URBAN_ROUTE": 2,
+      "FREE_FIRE": 1
+    },
+    {
+      "URBAN_SQUAD": 32,
+      "URBAN_ROUTE": 1,
+      "FORM_UP": 4,
+      "SETBACK": 6
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "5,6,37,38,49,50,87,88",
+      "advance": 6
+    },
+    {
+      "selection": "1,2,3,4,39,40,41,42,51,52,53,54,85,86,89,90",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
