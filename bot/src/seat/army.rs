@@ -65,7 +65,9 @@ impl Player {
                 } else {
                     BLIND
                 };
-            if cautious {
+            if self.urban {
+                URBAN_ROUTE
+            } else if cautious {
                 0
             } else {
                 crate::route::entry(self.view.side.wheel(), blind, seen)
@@ -489,6 +491,23 @@ impl Player {
                 &[riflemen as i32, self.infantry_orders, roster.base.cash],
             );
         }
+        // A visible hostile occupation of a town is a reason to reconsider
+        // the approach. No building identity or occupant count is retained.
+        if URBAN_SQUAD > 0
+            && !self.urban
+            && self.attacks == 0
+            && self.extra_wave()
+            && self.view.side == Faction::Yuri
+            && self.response.line == Some(Faction::Soviet)
+            && now % 60 == 4
+            && now <= SCOUT_DEADLINE
+        {
+            let known = self.view.defenses(&visible);
+            if known[2] > 0 {
+                self.urban = true;
+                event("SK sheltered", &[known[2], self.infantry_orders]);
+            }
+        }
         if now % 120 == 4 && now <= 6000 {
             let mut counts = [0; 6];
             for v in &visible.live[..visible.n] {
@@ -787,12 +806,17 @@ impl Player {
         {
             return;
         }
+        let launch = if self.urban {
+            URBAN_SQUAD
+        } else {
+            self.response.squad(self.view.side)
+        };
         if !self.joint_push()
             && !self.invest()
             && self.infantry_pressure
             && self.infantry_orders > 0
-            && self.infantry_orders < self.response.squad(self.view.side) as i32 + 4
-            && n < self.response.squad(self.view.side)
+            && self.infantry_orders < launch as i32 + 4
+            && n < launch
             && !self.engaged
             && !self.intel.imminent
         {

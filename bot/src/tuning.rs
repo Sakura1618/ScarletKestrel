@@ -189,3 +189,5 @@ pub const FIRE_MARGIN: i32 = 75;
 pub const RUN_UP: i32 = 6;
 pub const REST: i32 = 0;
 pub const CLASSIFY: i32 = 1;
+pub const URBAN_SQUAD: usize = 19;
+pub const URBAN_ROUTE: i32 = 1;
