@@ -188,6 +188,7 @@ impl Player {
         } else if self.infantry_orders < self.rifles()
             && base.barracks > 0
             && (self.view.side != Faction::Allied
+                || ALLIED_MINES <= 1
                 || !self.extra_wave()
                 || base.refineries >= ALLIED_MINES
                 || self.infantry_orders < GI_RESERVE

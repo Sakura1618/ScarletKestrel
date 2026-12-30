@@ -93,3 +93,57 @@ class CrossCountry(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     audit.admission(mutated,cfg)
 
+
+class PromotionTests(unittest.TestCase):
+    def test_only_complete_and_healthy_trials_can_lead(self):
+        from tools.m3_race import rank
+        def result(outcomes):
+            return rank([dict(key=f"SS{i:03}",result=outcome,ticks=1000)
+                         for i,outcome in enumerate(outcomes,1)])
+        self.assertLess(result(["win","win"]),result(["win","loss"]))
+        self.assertLess(result(["loss","loss"]),result(["win","opponent_failure"]))
+        self.assertLess(result(["win","win","loss","loss"]),result(["win","loss","win","loss"]))
+        with self.assertRaises(ValueError):
+            result(["win"])
+
+    def test_tunables_refuse_context_and_duplicate_trials(self):
+        from tools import m3_race,m3_sweep
+        text=(ROOT/"bot/src/tuning.rs").read_text("utf8")
+        for name in ("SEED","HOUSE","START","ID","MATCH","FOG","OPPONENT","MAP_NAME","MAP_ID","COUNTRY"):
+            with self.assertRaises(KeyError):
+                m3_sweep.tune(text,{name:1})
+        with self.assertRaises(ValueError):
+            m3_sweep.tune(text,{"FIRST_SQUAD":True})
+        with self.assertRaises(ValueError):
+            m3_race.prepare(dict(label="c99-check",base={"FIRST_SQUAD":17},groups="SS",variants=[{},{}],
+                                 stages=[dict(selection="1,2",advance=1)]),text)
+
+    def test_reports_require_both_real_starts(self):
+        from tools import m3_report
+        vals=[dict(start=i,opponent="vera",pair="SS",map_id=2,seed=1021,result="win",
+                   p99=500,peak=600,key=f"SS{13+i:03}",ticks=1000,guard=1001,refused=0) for i in range(2)]
+        self.assertEqual(m3_report.aggregate(vals)["doubles"],1)
+        vals[1]["result"]="opponent_failure"
+        self.assertEqual(m3_report.aggregate(vals)["doubles"],0)
+        with self.assertRaises(ValueError):
+            m3_report.aggregate(vals[:1])
+        with self.assertRaises(ValueError):
+            m3_report.aggregate(vals+vals)
+        with self.assertRaises(ValueError):
+            m3_report.standings(vals)
+
+    def test_observation_boundary(self):
+        import re
+        root=ROOT/"bot/src"
+        for p in root.rglob("*.rs"):
+            code=p.read_text("utf8").split("#[cfg(test)]")[0]
+            self.assertIsNone(re.search(r"\b(1021|2467|9733)\b",code),str(p))
+            for field in ("Prop::Country","Prop::Side","Prop::IsSpectator","Prop::DisguiseType",
+                          "Prop::BotDigest","Prop::MapId","Prop::Difficulty","Prop::NearbyEnemyCount",
+                          "Prop::Target,","get(Rules","lookup(NameKind::House","Action::"):
+                self.assertNotIn(field,code)
+            if p.parent==root:
+                self.assertNotIn("vera20k_sdk",code)
+            if p.name!="view.rs":
+                self.assertNotIn("Find::",code)
+                self.assertNotIn("vera20k_sdk::get",code)

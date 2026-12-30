@@ -1,0 +1,860 @@
+{
+  "mirror": {
+    "batch": "m3-c35-mirror-20261230T173709401363Z",
+    "games": [
+      {
+        "actual": 7243,
+        "baseline": 7243,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA001",
+        "result": "win"
+      },
+      {
+        "actual": 9053,
+        "baseline": 9053,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA002",
+        "result": "win"
+      },
+      {
+        "actual": 9419,
+        "baseline": 9419,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA003",
+        "result": "win"
+      },
+      {
+        "actual": 7799,
+        "baseline": 7799,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA004",
+        "result": "win"
+      },
+      {
+        "actual": 7449,
+        "baseline": 7449,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA005",
+        "result": "win"
+      },
+      {
+        "actual": 11993,
+        "baseline": 11993,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA006",
+        "result": "win"
+      },
+      {
+        "actual": 12038,
+        "baseline": 12038,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA007",
+        "result": "win"
+      },
+      {
+        "actual": 11491,
+        "baseline": 11491,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA008",
+        "result": "win"
+      },
+      {
+        "actual": 11747,
+        "baseline": 11747,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA009",
+        "result": "win"
+      },
+      {
+        "actual": 12501,
+        "baseline": 12501,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA010",
+        "result": "win"
+      },
+      {
+        "actual": 11802,
+        "baseline": 11802,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA011",
+        "result": "win"
+      },
+      {
+        "actual": 11593,
+        "baseline": 11593,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA012",
+        "result": "win"
+      },
+      {
+        "actual": 6349,
+        "baseline": 6349,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA013",
+        "result": "win"
+      },
+      {
+        "actual": 5273,
+        "baseline": 5273,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA014",
+        "result": "win"
+      },
+      {
+        "actual": 6241,
+        "baseline": 6241,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA015",
+        "result": "win"
+      },
+      {
+        "actual": 4972,
+        "baseline": 4972,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA016",
+        "result": "win"
+      },
+      {
+        "actual": 6359,
+        "baseline": 6359,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA017",
+        "result": "win"
+      },
+      {
+        "actual": 5021,
+        "baseline": 5021,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA018",
+        "result": "win"
+      },
+      {
+        "actual": 11572,
+        "baseline": 11572,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA019",
+        "result": "win"
+      },
+      {
+        "actual": 12365,
+        "baseline": 12365,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA020",
+        "result": "win"
+      },
+      {
+        "actual": 11499,
+        "baseline": 11499,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA021",
+        "result": "win"
+      },
+      {
+        "actual": 11550,
+        "baseline": 11472,
+        "events_equal": false,
+        "first_event_difference": {
+          "at": 75,
+          "baseline": [
+            [
+              3877,
+              "place",
+              [
+                5,
+                79,
+                39,
+                0
+              ]
+            ]
+          ],
+          "trial": [
+            [
+              3877,
+              "place",
+              [
+                5,
+                68,
+                32,
+                0
+              ]
+            ]
+          ]
+        },
+        "key": "AA022",
+        "result": "win"
+      },
+      {
+        "actual": 10969,
+        "baseline": 10969,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA023",
+        "result": "win"
+      },
+      {
+        "actual": 11535,
+        "baseline": 11535,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA024",
+        "result": "win"
+      },
+      {
+        "actual": 5397,
+        "baseline": 5397,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA025",
+        "result": "win"
+      },
+      {
+        "actual": 5189,
+        "baseline": 5189,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA026",
+        "result": "win"
+      },
+      {
+        "actual": 4722,
+        "baseline": 4722,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA027",
+        "result": "win"
+      },
+      {
+        "actual": 4723,
+        "baseline": 4723,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA028",
+        "result": "win"
+      },
+      {
+        "actual": 5278,
+        "baseline": 5278,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA029",
+        "result": "win"
+      },
+      {
+        "actual": 4742,
+        "baseline": 4742,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA030",
+        "result": "win"
+      },
+      {
+        "actual": 11600,
+        "baseline": 11600,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA031",
+        "result": "win"
+      },
+      {
+        "actual": 12363,
+        "baseline": 12363,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA032",
+        "result": "win"
+      },
+      {
+        "actual": 13357,
+        "baseline": 13357,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA033",
+        "result": "win"
+      },
+      {
+        "actual": 12031,
+        "baseline": 12031,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA034",
+        "result": "win"
+      },
+      {
+        "actual": 12636,
+        "baseline": 12636,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA035",
+        "result": "win"
+      },
+      {
+        "actual": 11708,
+        "baseline": 11708,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA036",
+        "result": "win"
+      },
+      {
+        "actual": 6630,
+        "baseline": 6630,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA037",
+        "result": "win"
+      },
+      {
+        "actual": 7119,
+        "baseline": 7119,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA038",
+        "result": "win"
+      },
+      {
+        "actual": 7636,
+        "baseline": 7636,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA039",
+        "result": "win"
+      },
+      {
+        "actual": 7857,
+        "baseline": 7857,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA040",
+        "result": "win"
+      },
+      {
+        "actual": 7186,
+        "baseline": 7186,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA041",
+        "result": "win"
+      },
+      {
+        "actual": 7135,
+        "baseline": 7135,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA042",
+        "result": "win"
+      },
+      {
+        "actual": 11806,
+        "baseline": 11806,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA043",
+        "result": "win"
+      },
+      {
+        "actual": 12151,
+        "baseline": 12151,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA044",
+        "result": "win"
+      },
+      {
+        "actual": 12483,
+        "baseline": 12483,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA045",
+        "result": "win"
+      },
+      {
+        "actual": 11747,
+        "baseline": 11747,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA046",
+        "result": "win"
+      },
+      {
+        "actual": 12470,
+        "baseline": 12470,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA047",
+        "result": "win"
+      },
+      {
+        "actual": 11491,
+        "baseline": 11491,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA048",
+        "result": "win"
+      },
+      {
+        "actual": 10470,
+        "baseline": 10470,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA049",
+        "result": "win"
+      },
+      {
+        "actual": 14963,
+        "baseline": 14963,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA050",
+        "result": "win"
+      },
+      {
+        "actual": 17189,
+        "baseline": 17189,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA051",
+        "result": "win"
+      },
+      {
+        "actual": 13643,
+        "baseline": 13643,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA052",
+        "result": "win"
+      },
+      {
+        "actual": 6895,
+        "baseline": 6895,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA053",
+        "result": "win"
+      },
+      {
+        "actual": 13343,
+        "baseline": 13343,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA054",
+        "result": "win"
+      },
+      {
+        "actual": 12269,
+        "baseline": 12269,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA055",
+        "result": "win"
+      },
+      {
+        "actual": 14875,
+        "baseline": 14875,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA056",
+        "result": "win"
+      },
+      {
+        "actual": 12649,
+        "baseline": 12649,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA057",
+        "result": "win"
+      },
+      {
+        "actual": 12863,
+        "baseline": 12863,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA058",
+        "result": "win"
+      },
+      {
+        "actual": 11911,
+        "baseline": 11911,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA059",
+        "result": "win"
+      },
+      {
+        "actual": 12703,
+        "baseline": 12703,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA060",
+        "result": "win"
+      },
+      {
+        "actual": 6479,
+        "baseline": 6479,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA061",
+        "result": "win"
+      },
+      {
+        "actual": 6060,
+        "baseline": 6060,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA062",
+        "result": "win"
+      },
+      {
+        "actual": 6370,
+        "baseline": 6370,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA063",
+        "result": "win"
+      },
+      {
+        "actual": 5944,
+        "baseline": 5944,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA064",
+        "result": "win"
+      },
+      {
+        "actual": 6158,
+        "baseline": 6158,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA065",
+        "result": "win"
+      },
+      {
+        "actual": 6142,
+        "baseline": 6142,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA066",
+        "result": "win"
+      },
+      {
+        "actual": 19062,
+        "baseline": 19062,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA067",
+        "result": "win"
+      },
+      {
+        "actual": 11649,
+        "baseline": 11649,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA068",
+        "result": "win"
+      },
+      {
+        "actual": 13030,
+        "baseline": 13030,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA069",
+        "result": "win"
+      },
+      {
+        "actual": 11601,
+        "baseline": 11601,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA070",
+        "result": "win"
+      },
+      {
+        "actual": 27036,
+        "baseline": 27036,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA071",
+        "result": "win"
+      },
+      {
+        "actual": 12485,
+        "baseline": 12485,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA072",
+        "result": "win"
+      },
+      {
+        "actual": 6649,
+        "baseline": 6649,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA073",
+        "result": "win"
+      },
+      {
+        "actual": 5486,
+        "baseline": 5486,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA074",
+        "result": "win"
+      },
+      {
+        "actual": 5919,
+        "baseline": 5919,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA075",
+        "result": "win"
+      },
+      {
+        "actual": 5909,
+        "baseline": 5909,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA076",
+        "result": "win"
+      },
+      {
+        "actual": 5497,
+        "baseline": 5497,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA077",
+        "result": "win"
+      },
+      {
+        "actual": 5609,
+        "baseline": 5609,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA078",
+        "result": "win"
+      },
+      {
+        "actual": 13128,
+        "baseline": 13128,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA079",
+        "result": "win"
+      },
+      {
+        "actual": 11914,
+        "baseline": 11914,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA080",
+        "result": "win"
+      },
+      {
+        "actual": 31264,
+        "baseline": 25860,
+        "events_equal": false,
+        "first_event_difference": {
+          "at": 209,
+          "baseline": [
+            [
+              15905,
+              "platoon",
+              [
+                5,
+                0,
+                0
+              ]
+            ]
+          ],
+          "trial": [
+            [
+              15847,
+              "offshore",
+              [
+                0,
+                2,
+                1426
+              ]
+            ]
+          ]
+        },
+        "key": "AA081",
+        "result": "win"
+      },
+      {
+        "actual": 11802,
+        "baseline": 11802,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA082",
+        "result": "win"
+      },
+      {
+        "actual": 11999,
+        "baseline": 11999,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA083",
+        "result": "win"
+      },
+      {
+        "actual": 13955,
+        "baseline": 13955,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA084",
+        "result": "win"
+      },
+      {
+        "actual": 7349,
+        "baseline": 7349,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA085",
+        "result": "win"
+      },
+      {
+        "actual": 9119,
+        "baseline": 9119,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA086",
+        "result": "win"
+      },
+      {
+        "actual": 5598,
+        "baseline": 5598,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA087",
+        "result": "win"
+      },
+      {
+        "actual": 5952,
+        "baseline": 5952,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA088",
+        "result": "win"
+      },
+      {
+        "actual": 4844,
+        "baseline": 4844,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA089",
+        "result": "win"
+      },
+      {
+        "actual": 5628,
+        "baseline": 5628,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA090",
+        "result": "win"
+      },
+      {
+        "actual": 12429,
+        "baseline": 12429,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA091",
+        "result": "win"
+      },
+      {
+        "actual": 12240,
+        "baseline": 12240,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA092",
+        "result": "win"
+      },
+      {
+        "actual": 12844,
+        "baseline": 12844,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA093",
+        "result": "win"
+      },
+      {
+        "actual": 11969,
+        "baseline": 11969,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA094",
+        "result": "win"
+      },
+      {
+        "actual": 12399,
+        "baseline": 12399,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA095",
+        "result": "win"
+      },
+      {
+        "actual": 12284,
+        "baseline": 12284,
+        "events_equal": true,
+        "first_event_difference": null,
+        "key": "AA096",
+        "result": "win"
+      }
+    ],
+    "omitted": [
+      "coast",
+      "industry",
+      "minerals",
+      "ranks",
+      "side",
+      "sites",
+      "spotted"
+    ],
+    "same_events": 94,
+    "same_ticks": 94,
+    "sha256": "4b580c07fa2c5fb0d8e0c445c5f1b3c9f16d33b7b46dfd6a9fe82091401d4691",
+    "wins": 96
+  },
+  "p56": {
+    "commit": "9feddabe41f79326d7ed1857875c96f338f9a574",
+    "files": 92,
+    "sha256": "ae793f22cfd0ca8ac1c864aeb69877bb602313f2460704b2c8413c86b1ccd7d3",
+    "tag": "v0.2.1-m2plus",
+    "tally": {
+      "counts": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "full": true,
+      "healthy": true,
+      "max_p99": 54649,
+      "peak": 73551,
+      "threshold": true,
+      "ticks": 969383
+    }
+  }
+}

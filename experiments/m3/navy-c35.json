@@ -1,0 +1,28 @@
+[
+  {
+    "batch": "m3-c35-mirror-20261230T173709401363Z",
+    "healthy": true,
+    "results": "fe28ec1b104bd7c0edbc46038b6d28aa0f587a4613e632c6fd13c27b2a4a9779",
+    "total": 96,
+    "with_shipyard": [
+      {
+        "attack_requests": 100,
+        "dock": "GAYARD",
+        "guest": "4b580c07fa2c5fb0d8e0c445c5f1b3c9f16d33b7b46dfd6a9fe82091401d4691",
+        "key": "AA081",
+        "outcome": "win",
+        "own_launches": {
+          "HORNET": 3
+        },
+        "placement": 16448,
+        "positions": 10,
+        "rearming_samples": 0,
+        "stdout": "997036f5e4205c51f3e6bf062c69f3bcf6bdcd18f92bfe50478601937f643ab1",
+        "ticks": 31264,
+        "vessels": {
+          "CARRIER": 1
+        }
+      }
+    ]
+  }
+]

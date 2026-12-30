@@ -162,6 +162,17 @@ impl Player {
         }
         let contacts = &observations[..visible.n];
         self.intel.observe(now, home, contacts);
+        // The first large formation determines whether the home infantry joins
+        // the tanks. Only fresh sightings of heavy industry enter this decision.
+        if visible.live[..visible.n].iter().any(|v| {
+            v.family == Some(Faction::Soviet)
+                && matches!(
+                    v.contact.kind,
+                    Kind::Refinery | Kind::Miner | Kind::Factory | Kind::Tank | Kind::Yard
+                )
+        }) {
+            self.armored_industry = Some(now);
+        }
         if self.industry.is_none()
             && contacts
                 .iter()
@@ -317,6 +328,18 @@ impl Player {
             self.dispatched = false
         }
 
+        if MIX_AT > 0
+            && !self.combined
+            && !self.infantry_pressure
+            && self.attacks == 0
+            && self.armored_industry.is_some_and(|seen| now - seen <= 3600)
+            && roster.base.factories > 0
+            && roster.base.tanks >= MIX_AT
+        {
+            self.combined = true;
+            event("SK combine", &[roster.base.tanks, self.infantry_orders]);
+        }
+
         self.direct_team(now, roster, goal, &visible);
         self.watch_sea(now, &visible);
         self.navigate(now, roster, goal, &visible);
@@ -341,7 +364,7 @@ impl Player {
             if in_bay && now % 120 == 4 {
                 event("SK in_bay", &[o.at.x, o.at.y, o.mission as i32]);
             }
-            if o.kind == Kind::Rifle && !self.infantry_pressure {
+            if o.kind == Kind::Rifle && !self.infantry_pressure && !self.combined {
                 if deployable && now > 3300 && !self.view.deployed(o) && ntoggle < 64 {
                     toggle[ntoggle] = o.actor;
                     ntoggle += 1;
@@ -387,7 +410,7 @@ impl Player {
             .iter()
             .filter(|u| {
                 (matches!(u.kind, Kind::Tank | Kind::Support)
-                    || (self.infantry_pressure && u.kind == Kind::Rifle))
+                    || ((self.infantry_pressure || self.combined) && u.kind == Kind::Rifle))
                     && u.at.distance2(home) <= 144
             })
             .count();

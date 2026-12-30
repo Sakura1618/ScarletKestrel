@@ -1,0 +1,98 @@
+{
+  "label": "c40-depth",
+  "groups": "SS",
+  "question": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35.",
+  "base": {
+    "PUSH_UNTIL": 9900,
+    "FIELD_RIFLES": 110,
+    "EARLY_REFINERIES": 2,
+    "FIRST_SQUAD": 38
+  },
+  "variants": [
+    {},
+    {
+      "PUSH_UNTIL": 18000,
+      "FIELD_RIFLES": 200
+    },
+    {
+      "PUSH_UNTIL": 18000,
+      "FIELD_RIFLES": 200,
+      "EARLY_REFINERIES": 3
+    },
+    {
+      "PUSH_UNTIL": 18000,
+      "FIELD_RIFLES": 200,
+      "FIRST_SQUAD": 50
+    },
+    {
+      "PUSH_UNTIL": 18000,
+      "FIELD_RIFLES": 200,
+      "EARLY_REFINERIES": 1,
+      "FIRST_SQUAD": 28
+    },
+    {
+      "EARLY_REFINERIES": 1,
+      "FIRST_SQUAD": 25
+    },
+    {
+      "EARLY_REFINERIES": 2,
+      "FIRST_SQUAD": 45
+    },
+    {
+      "EARLY_REFINERIES": 2,
+      "FIRST_SQUAD": 52
+    },
+    {
+      "EARLY_REFINERIES": 2,
+      "FIRST_SQUAD": 32
+    },
+    {
+      "SOVIET_WHEEL": 3
+    },
+    {
+      "SOVIET_WHEEL": 1
+    },
+    {
+      "SOVIET_WHEEL": 2
+    },
+    {
+      "BARRACKS": 3
+    },
+    {
+      "FIRE_TEAM": 10
+    },
+    {
+      "FIRE_TEAM": 3
+    },
+    {
+      "VOLLEY_FRAMES": 48
+    },
+    {
+      "SUPPRESSION": 20
+    },
+    {
+      "SUPPRESSION": 49
+    },
+    {
+      "WALK": 1
+    },
+    {
+      "REORDER": 240,
+      "VOLLEY_FRAMES": 36
+    }
+  ],
+  "stages": [
+    {
+      "selection": "3,4,37,38,49,50",
+      "advance": 6
+    },
+    {
+      "selection": "1,2,5,6,39,40,41,42,51,52,53,54,73,74",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}

@@ -78,5 +78,7 @@ pub const GI_RESERVE: i32 = 14;
 pub const ALLIED_RESUME: i32 = 5200;
 
 pub const GI_FIRE: i32 = 0;
-pub const SIGHT_RANGE: i32 = 1;
+pub const SIGHT_RANGE: i32 = 0;
 pub const MARGIN: i32 = 2;
+
+pub const MIX_AT: i32 = 3;

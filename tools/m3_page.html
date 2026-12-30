@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+<title>绯隼 · 三阵营开发战报</title>
+<style>
+:root{--paper:#f6f5ef;--panel:#fffefa;--ink:#182426;--muted:#536468;--rule:#d5dcd8;--accent:#ba303e;--deep:#102d32;--blue:#3462b1;--win:#086754;--win-bg:#d6eee4;--loss:#ac2733;--loss-bg:#ffe0dc;--late:#835500;--late-bg:#ffebbc;--other:#68439a;--other-bg:#eee4fd;--pale:#edf0eb;--wash:#f1f4ef}
+@media(prefers-color-scheme:dark){:root{--paper:#10191c;--panel:#192528;--ink:#f2f0e6;--muted:#adbfbe;--rule:#3f5051;--accent:#ff8991;--deep:#f2f0e6;--blue:#a9c4ff;--win:#80e0c4;--win-bg:#18493f;--loss:#ff9c98;--loss-bg:#562932;--late:#ffd081;--late-bg:#503a1a;--other:#d6b5fc;--other-bg:#493962;--pale:#2d3b3d;--wash:#1f3033}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.6 "Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,footer{width:min(1170px,94%);margin:auto}
+header,nav,.head,.row,.title,.sub,.legend,.stats,.links,.identity{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,.head,.title,.row{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding:22px 0 17px}
+.logo{height:41px;width:52px;flex:none}
+.identity{gap:11px;font-weight:700;font-size:18px;letter-spacing:.08em}
+.name{display:block;font-size:10px;letter-spacing:.21em;font-weight:600;color:var(--muted)}
+nav{font-size:13px;gap:20px}
+a{color:var(--blue);text-underline-offset:4px;text-decoration-thickness:1px}
+nav a{color:var(--ink);text-decoration:none}
+a:hover{text-decoration:underline}
+.title{align-items:flex-end;padding:27px 0 21px}
+small,.small,.sub,.eyebrow{font-size:12px;color:var(--muted)}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.1em}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(24px,4vw,37px);font-weight:700;letter-spacing:-.04em;line-height:1.2;margin:7px 0 9px}
+h2{font-size:18px;letter-spacing:.01em}
+h3{font-size:15px}
+.total{font-size:32px;color:var(--deep);font-weight:700;line-height:1.2}
+.total span{font-size:18px;letter-spacing:0;font-weight:500;color:var(--muted)}
+.sub{gap:6px 16px}
+.boards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.sheet{min-width:0;background:var(--panel);padding:21px 23px 18px;border-radius:13px;border:1px solid var(--rule)}
+.head{gap:5px 10px;align-items:flex-start}
+.head p{font-size:12px;color:var(--muted);margin-top:3px}
+.metric{font-size:22px;line-height:1.4;font-weight:700;color:var(--deep)}
+.metric span{font-size:13px;color:var(--muted);font-weight:500}
+.grid{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));gap:6px;align-items:center;margin:13px 0 16px;text-align:center}
+.grid label,.grid .label{color:var(--muted);font-size:12px}
+.axis{font-weight:600;font-size:13px;text-align:left}
+button{font:inherit;color:inherit;padding:0;border:0;background:none;cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button:hover{filter:brightness(.94)}
+.tile{display:flex;min-height:53px;padding:7px;justify-content:center;gap:6px;align-items:baseline;background:var(--wash);border-radius:7px;font-size:21px;font-weight:650;position:relative}
+.tile em{font:inherit;font-size:12px;color:var(--muted);font-weight:400}
+.tile.perfect{background:var(--win-bg);color:var(--win)}
+.tile.shaky{background:var(--late-bg);color:var(--late)}
+.tile.poor{background:var(--loss-bg);color:var(--loss)}
+.tile[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--ink)}
+.tile[aria-pressed=true]:before{content:"";position:absolute;top:6px;left:6px;width:5px;height:5px;background:currentColor;border-radius:100%}
+.summary{padding-top:11px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+.explain{display:flex;gap:6px 15px;flex-wrap:wrap;align-items:center;margin:10px 0 24px;color:var(--muted);font-size:12px}
+.explain b{font-weight:500}
+.detail{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:18px}
+.detail .sheet{padding:20px}
+.legend{font-size:12px;gap:10px;color:var(--muted);margin:11px 0}
+.legend b{font-weight:600}
+.win{color:var(--win)}.loss{color:var(--loss)}.late{color:var(--late)}.other{color:var(--other)}
+button.win,.status.win{background:var(--win-bg)}
+button.loss,.status.loss{background:var(--loss-bg)}
+button.late,.status.late{background:var(--late-bg)}
+button.other,.status.other{background:var(--other-bg)}
+.games{display:grid;grid-template-columns:minmax(97px,1fr) repeat(3,minmax(0,1fr));gap:7px;align-items:center;margin-top:13px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.game{font:600 13px/1.2 ui-monospace,Consolas,monospace;min-height:36px;border-radius:5px}
+.game[aria-pressed=true]{background:var(--deep);color:var(--panel);text-decoration:underline;text-underline-offset:4px}
+.seed{font-size:12px;color:var(--muted);font-weight:600;text-align:center}
+.map{display:flex;gap:4px 6px;align-items:baseline;flex-wrap:wrap;justify-content:space-between;font-size:13px}
+.map span{color:var(--muted);font-size:12px}
+.rule{height:1px;background:var(--rule);margin:16px 0}
+#detail{display:flex;flex-direction:column;justify-content:flex-start}
+.status{display:inline-block;font-size:13px;font-weight:600;border-radius:6px;padding:4px 10px}
+.code{font-family:ui-monospace,Consolas,monospace;font-size:12px;overflow-wrap:anywhere;user-select:all}
+#detail h2{font-size:22px}
+#meta{margin-top:3px;overflow-wrap:anywhere}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:15px 0 7px}
+dt{font-size:12px;color:var(--muted)}
+dd{font-size:16px;font-weight:600;margin:0}
+.links{font-size:13px;gap:7px 16px;margin-top:9px}
+.audit{padding:17px 20px;margin:18px 0;background:var(--pale);border-radius:11px}
+.audit p{color:var(--muted);margin-top:7px;font-size:13px}
+.stats{margin-top:9px;color:var(--ink);gap:5px 21px}
+footer{border-top:1px solid var(--rule);padding:15px 0 28px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+footer a{display:inline-block}
+@media(max-width:930px){.detail{grid-template-columns:1fr}.sheet{padding:17px 14px}.grid{grid-template-columns:48px repeat(3,minmax(0,1fr))}.tile{font-size:19px;gap:3px}.tile em{font-size:11px}.boards,.detail{gap:12px}}
+@media(max-width:720px){.boards{grid-template-columns:1fr}.title{padding-top:17px}.title>div:last-child{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.total{font-size:25px}nav{gap:14px}header{padding:14px 0}.tile{min-height:46px}.grid{grid-template-columns:52px repeat(3,minmax(0,1fr))}.explain{margin:12px 0 16px}}
+@media(max-width:520px){.detail .sheet{padding:15px 11px}.game{font-size:12px;min-height:42px}.games{grid-template-columns:77px repeat(3,minmax(0,1fr));gap:5px}.map{font-size:12px;line-height:1.15}.map span{display:none}.grid{gap:4px}.tile{gap:2px;align-items:center;padding:4px}.tile em{font-size:10px}.identity{font-size:16px}.legend{gap:4px 9px}.audit{padding:13px}.stats{font-size:13px}nav{font-size:12px}.row h2{font-size:16px}}
+@media(max-width:380px){.tile em{display:none}.game{font-size:11px}.games{grid-template-columns:67px repeat(3,minmax(0,1fr));gap:4px}.sheet{padding:13px 11px}h2{font-size:16px}.grid{grid-template-columns:42px repeat(3,minmax(0,1fr))}.metric{font-size:20px}.sub{font-size:11px}.pair{gap:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.tile,.game,.status{-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet{break-inside:avoid}nav{display:none}body{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="identity"><svg aria-hidden="true" class="logo" viewBox="0 0 62 48"><path fill="var(--accent)" d="M1 3l29 9 9 12-7 3-11-8 6 7-16-7 19 17-11 9 18-6 8-13 14-7-5-5-11 1-7-7-6 2z"/><path fill="var(--ink)" d="M4 24l16 5 6 6-7 3zm36 12l7-9 8-3-6 9zM19 0l15 4 6 7-7-4z"/><path fill="var(--panel)" d="M44 18l8-1-6 4z"/></svg><div>绯隼 AI<span class="name">SCARLET KESTREL</span></div></div>
+ <nav aria-label="报告文件"><a href="matches.csv">逐局 CSV</a><a href="summary.json">汇总 JSON</a><a id="lab">实验记录</a><a id="protocol">评测方法</a></nav>
+</header>
+<section class="title">
+ <div><p class="eyebrow" id="batch"></p><h1>三阵营 · 九种对阵</h1><p class="sub">原版尤里的复仇 1v1　8 张开发图　3 个种子　互换出生点</p></div>
+ <div><div class="total" id="total"></div><div class="small" id="scope"></div></div>
+</section>
+<div id="boards" class="boards"></div>
+<div class="explain">行是绯隼，列是对手。每格满分 48 胜，点选后可查配对。<b class="win">全胜</b><b>40–47 胜</b><b class="late">34–39 胜</b><b class="loss">少于 34 胜</b></div>
+<section class="detail" id="inspection">
+ <div class="sheet">
+    <div class="row"><h2 id="series"></h2><strong id="subtotal"></strong></div>
+    <p class="small" id="pairStats"></p>
+    <div class="legend"><b class="win">✓ 胜</b><b class="loss">× 负</b><b class="late">○ 超时</b><b class="other">! 异常</b><span>每对从左到右为起点 0、1</span></div>
+    <div id="games" class="games"></div>
+ </div>
+ <div class="sheet" id="detail" aria-live="polite"></div>
+</section>
+<section class="audit"><h3 id="security"></h3><div class="stats" id="checks"></div><p id="tier"></p></section>
+</main>
+<footer><div id="identity" class="code"></div><p>本机独立评测 · 仅限 development。胜率按计划场次计算。配对结果具有相关性，不代表新地图胜率。未进行 M4 独立验收。</p></footer>
+<script id="dataset" type="application/json">__MATRIX__</script>
+
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("dataset").textContent);
+const {meta,rows,paths}=data,all=meta.stats.total;
+const $=s=>document.querySelector(s);
+const count=x=>Number(x).toLocaleString("zh-CN");
+const tick=x=>x==null?"—":count(x);
+const sides={A:"美军",S:"苏军",Y:"尤里"};
+const names={vera:"VERA AI",skylyn:"SkyLyn"};
+const state={win:["胜","win","✓"],loss:["负","loss","×"],timeout:["超时","late","○"],draw:["平局","late","="],
+ opponent_failure:["对手失效","other","!"],technical_loss:["技术负","other","!"],disqualified:["取消资格","other","!"]};
+const pct=(n,d)=>(100*n/d).toFixed(1)+"%";
+const node=(tag,cls="",text="")=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
+const link=(el,name,href)=>{const a=node("a","",name);a.href=href;el.append(a)};
+const title=p=>sides[p[0]]+" 对 "+sides[p[1]];
+const three=v=>String(v).padStart(3,"0");
+const matrix=meta.stats.by_opponent;
+const lost=s=>Object.entries(s.results).filter(([k])=>k!=="win").map(([k,n])=>n+" "+state[k][0]).join(" · ")||"全部获胜";
+$("#lab").href=paths.log;$("#protocol").href=paths.design;
+$("#batch").textContent="M3  /  "+meta.label.toUpperCase()+"  /  开发集";
+$("#total").innerHTML=all.wins+' <span>/ '+all.planned+' 胜</span>';
+$("#scope").textContent=pct(all.wins,all.planned)+" · "+lost(all);
+$("#identity").textContent="Wasm SHA-256  "+meta.sha256+"   ·   Git "+meta.source_commit.slice(0,12);
+$("#security").textContent=meta.healthy?"计分审计通过":"存在异常，本轮不能通过完整性检查";
+$("#checks").replaceChildren(...["StandardPlayer · 四域自管","守护检查 "+count(all.guards)+" 次",
+ "单局最高 P99 "+count(all.max_p99),"单帧峰值 "+count(all.peak)+" / 500,000"].map(s=>node("span","",s)));
+$("#tier").textContent=(meta.proof?"另有全量复跑与独立重放，校验 "+count(all.ticks)+" 步。":"当前计分证据未附全量重放。")+
+"六项援助均须为零。VERA 保留原生 Adaptive，SkyLyn 使用原始 Compatibility 权限。超时或对手失效均不计胜。";
+const tiles=[];
+for(const op of Object.keys(names)) {
+ const board=node("section","sheet");
+ const info=matrix[op],s=info.total;
+ const header=node("div","head"),labels=node("div");
+ labels.append(node("h2","",names[op]),node("p","",op==="vera"?"原生 Adaptive":"Experimental 0.1.3"));
+ const headline=node("div","metric");
+ headline.append(s.wins,node("span",""," / "+s.planned+" 胜  ·  "+pct(s.wins,s.planned)));
+ header.append(labels,headline);board.append(header);
+ const grid=node("div","grid");
+ grid.append(node("span","label","对手 →"));
+ for(const country of Object.values(sides))grid.append(node("span","label",country));
+ for(const own of Object.keys(sides)){
+    grid.append(node("span","axis",sides[own]));
+    for(const other of Object.keys(sides)){
+        const pair=own+other,score=info.matchups[pair],w=score.wins;
+        const b=node("button","tile "+(w===48?"perfect":w<34?"poor":w<40?"shaky":""),String(w));
+        b.type="button";b.dataset.op=op;b.dataset.pair=pair;
+        b.append(node("em",""," / 48"));
+        b.setAttribute("aria-label",names[op]+"，"+title(pair)+"，"+w+" 胜，共 48 局");
+        b.setAttribute("aria-controls","inspection");
+        b.addEventListener("click",()=>selectSeries(op,pair));
+        grid.append(b);tiles.push(b);
+    }
+ }
+ board.append(grid,node("div","summary row"));
+ const note=board.lastElementChild;
+ note.append(node("span","","双胜 "+s.doubles+" / "+s.pairs+" 对"),node("span","","中位 "+count(s.median)+" 步"),node("span","",lost(s)));
+ $("#boards").append(board);
+}
+function show(row) {
+ for(const g of document.querySelectorAll(".game"))g.setAttribute("aria-pressed",String(g.dataset.key===row.key));
+ const detail=$("#detail"),[verdict,cls]=state[row.result];
+ const bar=node("div","row"),code=node("h2","",row.key+"　"+row.name);
+ bar.append(code,node("span","status "+cls,verdict));
+ const info=node("div","small",names[row.opponent]+"  ·  "+title(row.pair)+"  ·  起点 "+row.start+"  ·  种子 "+row.seed);
+ info.id="meta";
+ detail.replaceChildren(bar,info);
+ const details=node("dl");
+ for(const [label,value] of [["终局步数",count(row.ticks)],["首次目击",tick(row.sight)],["主动进攻",tick(row.assault)],
+     ["重整次数",row.regroup],["每帧操作 P99",count(row.p99)],["单帧峰值",count(row.peak)]]){
+     const item=node("div");item.append(node("dt","",label),node("dd","",String(value)));details.append(item);
+ }
+ detail.append(details);
+ if(row.prior)detail.append(node("p","small","C35 同场  ·  "+state[row.prior][0]+"  ·  "+count(row.prior_ticks)+" 步"));
+ if(row.ships)detail.append(node("p","small","己方舰艇及舰载单位  ·  "+row.ships));
+ detail.append(node("div","rule"));
+ const own=row.policy==="StandardPlayer" && row.mask===15 && !row.aid && !row.dropout && row.guard===row.ticks+1;
+ detail.append(node("p",own?"win":"other",own?"✓ 绯隼全程自管，六项援助为零":"! 绯隼审计异常"));
+ if(row.opponent_stop)detail.append(node("p","other","对手中断或失控，本局不计胜"));
+ detail.append(node("p","small","守护检查 "+count(row.guard)+" 次  ·  即时拒绝计数 "+row.refused));
+ detail.append(node("div","code","终局  "+row.final));
+ const links=node("div","links"),base=paths.source+"/"+row.key+"/";
+ for(const [label,file] of [["命令","cmd.json"],["原始日志","stdout.txt"],["判决","result.json"],["逐步哈希","frames.txt"]])link(links,label,base+file);
+ if(paths.proof){
+    const ref=paths.proof+"/repeat-"+row.key+"/";
+    link(links,"独立复跑",ref+"result.json");link(links,"重放",ref+"replay/match.json");
+    link(links,"重算凭据",ref+"replay/verified.json");
+ }
+ if(paths.base)link(links,"C35 对照",paths.base+"/"+row.key+"/result.json");
+ detail.append(links);
+}
+function selectSeries(op,pair) {
+ for(const t of tiles)t.setAttribute("aria-pressed",String(t.dataset.op===op&&t.dataset.pair===pair));
+ const s=matrix[op].matchups[pair];
+ $("#series").textContent=names[op]+"  ·  "+title(pair);
+ $("#subtotal").textContent=s.wins+" / 48 胜";
+ $("#pairStats").textContent="双胜 "+s.doubles+" / 24 对　起点 0 有 "+s.by_start[0]+" 胜　起点 1 有 "+s.by_start[1]+" 胜";
+ const body=$("#games"),items=rows.filter(r=>r.opponent===op&&r.pair===pair);
+ const seeds=Array.from(new Set(items.map(r=>r.seed)));
+ body.replaceChildren(node("span","small","地图 / 种子"));
+ for(const seed of seeds)body.append(node("span","seed",seed));
+ for(const id of new Set(items.map(r=>r.map_id))){
+    const board=items.filter(r=>r.map_id===id);
+    const map=node("div","map",board[0].name);
+    map.append(node("span","",board.filter(r=>r.result==="win").length+"/6"));
+    body.append(map);
+    for(const seed of seeds){
+        const duo=node("div","pair");
+        for(const r of board.filter(v=>v.seed===seed).sort((a,b)=>a.start-b.start)){
+            const [verdict,cls,icon]=state[r.result];
+            const b=node("button","game "+cls,icon+three(r.id));b.type="button";
+            b.setAttribute("aria-label",r.key+" "+r.name+" 起点"+r.start+" 种子"+r.seed+" "+verdict);
+            b.dataset.key=r.key;b.addEventListener("click",()=>show(r));duo.append(b);
+        }
+        body.append(duo);
+    }
+ }
+ show(items.find(r=>r.result!=="win")||items.find(r=>r.ships)||items[0]);
+}
+const weakest=tiles.reduce((a,b)=>Number(a.firstChild.nodeValue)<=Number(b.firstChild.nodeValue)?a:b);
+selectSeries(weakest.dataset.op,weakest.dataset.pair);
+</script>
+</body></html>
