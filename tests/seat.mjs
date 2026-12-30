@@ -14,12 +14,14 @@ const capabilities = WebAssembly.Module.imports(module).map(d => {
 assert.deepEqual(capabilities.sort(), ["find","frame","get","log","lookup","order"]);
 const house = (1n<<47n)|1n, globalRef = 4n<<48n;
 const cell = (x,y) => 2n<<48n | BigInt(x)<<16n | BigInt(y);
-const names = ["AMCV","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","CMIN","ADOG","MTNK","FV","E1"];
+const names = ["AMCV","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","CMIN","ADOG","MTNK","FV","E1","POST"];
 const ty = name => 1n<<48n | BigInt(names.indexOf(name)+1);
 const slots = (count, base, kind, x, y) =>
   Array.from({length:count},(_,k)=>({handle:BigInt(base+k),kind,pos:cell(x+k%3,y+Math.floor(k/3))}));
 
-function replay({ visible=2, covert=0, far=32, balance=0, standard=true, swap=false }) {
+export { cell, slots };
+export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, swap=false,
+                         frames=172, scenario=null }) {
   const trace=[], events=[], reads=[];
   const invisible=slots(covert,700,"E1",far,45);
   let t=0, army=[], contacts=[], inst;
@@ -59,7 +61,9 @@ function replay({ visible=2, covert=0, far=32, balance=0, standard=true, swap=fa
       const actor=ally ?? contacts.find(x=>x.handle===id);
       assert(actor,"queried a stale or hidden reference");
       if(!ally) assert([156,32,9,2,0].includes(key),"private enemy field "+key);
-      const fields={0:ty(actor.kind),2:actor.kind==="E1"?0:1,9:actor.pos,12:5,32:ally?0:2,156:1,183:0};
+      const type=actor.kind.startsWith("GA") || actor.kind==="POST"?3:actor.kind==="E1"?0:1;
+      const fields={0:ty(actor.kind),2:type,9:actor.pos,12:actor.mission??5,32:ally?0:2,
+                    156:1,182:actor.ready??1,183:actor.deployed??0};
       assert(Object.hasOwn(fields,key));
       return val(fields[key]);
     },
@@ -99,7 +103,7 @@ function replay({ visible=2, covert=0, far=32, balance=0, standard=true, swap=fa
       const target=w.getBigInt64(p+8,true), kind=w.getBigInt64(p+16,true);
       const ids=Array.from({length:n},(_,i)=>w.getBigInt64(p+24+8*i,true));
       assert(ids.every(id=>army.some(x=>id===x.handle)));
-      assert([0,3,4,9,14,27].includes(command));
+      assert([0,3,4,9,14,20,27].includes(command));
       if(command===3) assert(contacts.some(x=>x.handle===target));
       trace.push([t,command,target,kind,ids]);
       return 0;
@@ -107,7 +111,7 @@ function replay({ visible=2, covert=0, far=32, balance=0, standard=true, swap=fa
   };
   inst=new WebAssembly.Instance(module,{"vera:sim@1.0":api});
   inst.exports.on_scenario_start();
-  for(t=0;t<=172;t++){
+  for(t=0;t<=frames;t++){
     const active=t>=4&&t<16;
     contacts=active?slots(visible,500,"E1",45,35):[];
     const distance=t>=16&&t<64;
@@ -115,6 +119,7 @@ function replay({ visible=2, covert=0, far=32, balance=0, standard=true, swap=fa
     army=[...slots(1,1,"GACNST",8,8), ...slots(1,2,"GAPILE",9,10),
           ...slots(1,3,"ADOG",8,10), ...slots(force,20,"E1",distance?28:8,10)];
     if(visible<2) army.push(...slots(6,100,"MTNK",9,9));
+    if(scenario) ({army,contacts}=scenario(t));
     inst.exports.on_frame();
   }
   return {trace,events,reads};
