@@ -271,6 +271,7 @@ impl View {
             Kind::Power | Kind::Barracks => (2, 2),
             Kind::Factory => (3, 5),
             Kind::Air => (4, 3),
+            Kind::Lab | Kind::Purifier => (3, 3),
             Kind::Refinery => (4, 3),
             _ => return false,
         };

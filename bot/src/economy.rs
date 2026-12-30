@@ -20,16 +20,24 @@ pub enum Kind {
     Patriot,
     Pill,
     Seal,
+    Lab,
+    Prism,
+    Mirage,
+    Fort,
+    Engineer,
+    Orca,
+    Purifier,
     Other,
 }
 
-pub const TYPES: [&str; 17] = [
+pub const TYPES: [&str; 24] = [
     "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV", "E1",
-    "AMRADR", "JUMPJET", "GGI", "NASAM", "GAPILL", "GHOST",
+    "AMRADR", "JUMPJET", "GGI", "NASAM", "GAPILL", "GHOST", "GATECH", "SREF", "MGTK", "BFRT",
+    "ENGINEER", "ORCA", "GAOREP",
 ];
 
 impl Kind {
-    pub const ALL: [Self; 17] = [
+    pub const ALL: [Self; 24] = [
         Self::Mcv,
         Self::Yard,
         Self::Power,
@@ -47,6 +55,13 @@ impl Kind {
         Self::Patriot,
         Self::Pill,
         Self::Seal,
+        Self::Lab,
+        Self::Prism,
+        Self::Mirage,
+        Self::Fort,
+        Self::Engineer,
+        Self::Orca,
+        Self::Purifier,
     ];
 }
 
@@ -62,6 +77,10 @@ pub struct Base {
     pub ifvs: i32,
     pub air: i32,
     pub jets: i32,
+    pub labs: i32,
+    pub prisms: i32,
+    pub mirages: i32,
+    pub purifiers: i32,
     pub reserve: i32,
     pub cash: i32,
 }
@@ -79,6 +98,10 @@ impl Base {
             Kind::Ifv => self.ifvs += 1,
             Kind::Air => self.air += 1,
             Kind::Jet => self.jets += 1,
+            Kind::Lab => self.labs += 1,
+            Kind::Prism => self.prisms += 1,
+            Kind::Mirage => self.mirages += 1,
+            Kind::Purifier => self.purifiers += 1,
             _ => {}
         }
     }
@@ -97,6 +120,12 @@ impl Base {
         if self.factories == 0 {
             return Some(Factory);
         }
+        if self.air == 0 {
+            return Some(Air);
+        }
+        if self.labs == 0 {
+            return Some(if self.reserve < 100 { Power } else { Lab });
+        }
         if self.refineries < 2 || (self.refineries < 3 && self.miners < 4 && self.cash >= 1200) {
             return Some(if self.reserve < 50 { Power } else { Refinery });
         }
@@ -112,6 +141,8 @@ impl Base {
             || (!imminent && self.miners < 4 && self.tanks >= 3 && self.cash > 1100)
         {
             Kind::Miner
+        } else if self.labs > 0 {
+            Kind::Prism
         } else if self.tanks >= 6 && self.ifvs == 0 && self.cash > 600 {
             Kind::Ifv
         } else {
@@ -151,7 +182,7 @@ mod tests {
             Kind::Barracks,
             Kind::Refinery,
             Kind::Factory,
-            Kind::Refinery,
+            Kind::Air,
         ] {
             assert_eq!(b.building(), Some(item));
             b.add(item);

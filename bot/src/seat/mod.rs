@@ -269,6 +269,9 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
+            if base.miners >= 2 && base.labs == 0 && !self.intel.imminent {
+                return;
+            }
             let k = base.vehicle(self.intel.imminent);
             if self.view.permitted(k) {
                 self.submit(Order::queue_production(self.view.ty(k)));
@@ -363,6 +366,15 @@ impl Player {
                 }] += 1;
             }
             event("SK seen", &types);
+            event(
+                "SK tech",
+                &[
+                    roster.base.air,
+                    roster.base.labs,
+                    roster.base.prisms,
+                    roster.base.mirages,
+                ],
+            );
             let guards = roster
                 .iter()
                 .filter(|o| matches!(o.kind, Kind::Gi | Kind::Guardian))
@@ -396,7 +408,7 @@ impl Player {
         let mut n = 0;
         for o in roster
             .iter()
-            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv))
+            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Prism | Kind::Mirage))
             .take(64)
         {
             army[n] = o.actor;
@@ -404,7 +416,10 @@ impl Player {
         }
         let nearby = roster
             .iter()
-            .filter(|u| matches!(u.kind, Kind::Tank | Kind::Ifv) && u.at.distance2(home) <= 144)
+            .filter(|u| {
+                matches!(u.kind, Kind::Tank | Kind::Ifv | Kind::Prism | Kind::Mirage)
+                    && u.at.distance2(home) <= 144
+            })
             .count();
         let prior = self.phase;
         self.phase = self.phase.step(self.engaged, n, nearby);
