@@ -105,6 +105,8 @@ pub const REPLACE_BY: i32 = 9400;
 
 pub const YURI_REPLACE: i32 = 9000;
 pub const RUSH_SQUAD: usize = 22;
+pub const COVERED_GROUP: usize = 28;
+pub const SCREEN_MODE: i32 = 2;
 pub const RUSH_MINES: i32 = 1;
 pub const RUSH_END: i32 = 18000;
 pub const RUSH_LIMIT: i32 = 200;

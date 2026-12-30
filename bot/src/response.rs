@@ -6,6 +6,7 @@ use crate::{faction::Faction, tuning::*};
 pub struct Response {
     pub line: Option<Faction>,
     production_seen: Option<bool>,
+    protected_front: Option<bool>,
 }
 
 impl Response {
@@ -50,6 +51,15 @@ impl Response {
         }
     }
 
+    /// A screening position with no exposed power source is harder to rush.
+    /// Commit once rather than changing the departure target as sight fluctuates.
+    pub fn screen(&mut self, own: Faction, live: usize, screen: bool, power: bool) -> bool {
+        if !self.conscripts(own) || live < RUSH_SQUAD || self.protected_front.is_some() {
+            return false;
+        }
+        self.protected_front = Some(screen && !power);
+        true
+    }
     pub fn squad(self, own: Faction) -> usize {
         if self.initiates(own) {
             if self.production_seen == Some(false) {
@@ -60,7 +70,11 @@ impl Response {
         } else if own == Faction::Yuri && self.line == Some(Faction::Soviet) {
             REINFORCED_SQUAD
         } else if self.conscripts(own) {
-            RUSH_SQUAD
+            if self.protected_front == Some(true) {
+                COVERED_GROUP
+            } else {
+                RUSH_SQUAD
+            }
         } else {
             own.squad()
         }
@@ -101,6 +115,21 @@ mod tests {
         assert_eq!(prepared.squad(Faction::Yuri), BUILDUP_GROUP);
         assert_eq!(prepared.initiate_fire(), BUILDUP_FIRE);
         assert_eq!(prepared.squad(Faction::Allied), FIRST_GROUP);
+    }
+    #[test]
+    fn an_exposed_power_plant_leaves_the_soviet_rush_open() {
+        let mut c = Response::default();
+        c.identify([0, 2, 0]);
+        let mut rush = c;
+        let mut plain = c;
+        assert!(!c.screen(Faction::Soviet, RUSH_SQUAD - 1, true, false));
+        assert!(c.screen(Faction::Soviet, RUSH_SQUAD, true, false));
+        assert_eq!(c.squad(Faction::Soviet), COVERED_GROUP);
+        assert!(!c.screen(Faction::Soviet, COVERED_GROUP, true, true));
+        assert!(rush.screen(Faction::Soviet, RUSH_SQUAD, true, true));
+        assert!(plain.screen(Faction::Soviet, RUSH_SQUAD, false, false));
+        assert_eq!(rush.squad(Faction::Soviet), RUSH_SQUAD);
+        assert_eq!(plain.squad(Faction::Soviet), RUSH_SQUAD);
     }
     #[test]
     fn observations_do_not_change_other_trees() {

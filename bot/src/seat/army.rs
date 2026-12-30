@@ -164,6 +164,24 @@ impl Player {
                 ],
             );
         }
+        if self.response.conscripts(self.view.side) && self.attacks == 0 {
+            let screen = contacts
+                .iter()
+                .any(|c| c.structure && (SCREEN_MODE == 1 || c.kind == Kind::Other));
+            let power = contacts
+                .iter()
+                .any(|c| c.structure && c.kind == Kind::Power);
+            if self.response.screen(self.view.side, n, screen, power) {
+                event(
+                    "SK screened",
+                    &[
+                        i32::from(screen),
+                        i32::from(power),
+                        self.response.squad(self.view.side) as i32,
+                    ],
+                );
+            }
+        }
         let launch = if self.allied_screen() {
             if self.oil.committed() {
                 WELL_SQUAD
