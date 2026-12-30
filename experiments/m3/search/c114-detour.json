@@ -1,0 +1,102 @@
+{
+  "label": "c114-detour",
+  "groups": "SS",
+  "question": "How should a Soviet attack approach observed defenses? Compare the initial turn, backoff, alternative arcs and progress limits with the same income and dog-screen policy. Keep the yard for conventional production in this group.",
+  "base": {
+    "RUSH_SQUAD": 28,
+    "CONSCRIPT_OIL": 1,
+    "STALL_DELAY": 0,
+    "SOVIET_WHEEL": 0
+  },
+  "variants": [
+    {},
+    {
+      "WIDTH": 9
+    },
+    {
+      "WIDTH": 12
+    },
+    {
+      "WIDTH": 15
+    },
+    {
+      "WIDTH": 21
+    },
+    {
+      "WIDTH": 24
+    },
+    {
+      "WIDTH": 28
+    },
+    {
+      "WIDTH": 32
+    },
+    {
+      "BACK": 0
+    },
+    {
+      "BACK": 10
+    },
+    {
+      "BACK": 14
+    },
+    {
+      "BACK": 19
+    },
+    {
+      "WIDTH": 24,
+      "BACK": 16
+    },
+    {
+      "WIDTH": 12,
+      "BACK": 14
+    },
+    {
+      "BAND": 2
+    },
+    {
+      "BAND": 10
+    },
+    {
+      "SOVIET_WHEEL": 1
+    },
+    {
+      "SOVIET_WHEEL": 2
+    },
+    {
+      "SOVIET_WHEEL": 3
+    },
+    {
+      "SOVIET_WHEEL": 1,
+      "FREE_FIRE": 1
+    },
+    {
+      "SOVIET_WHEEL": 2,
+      "FREE_FIRE": 1
+    },
+    {
+      "STALL_DELAY": 150
+    },
+    {
+      "STALL_DELAY": 420
+    },
+    {
+      "STALL_DELAY": 576
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "37,38,39,40,41,42,51,52",
+      "advance": 6
+    },
+    {
+      "selection": "1,2,3,4,5,6,37,38,39,40,41,42,49,50,51,52,53,54,73,74,87,88",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
