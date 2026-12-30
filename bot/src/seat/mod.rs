@@ -21,7 +21,6 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
-    defenders: i32,
     travelled: bool,
     scout_contact: bool,
     intercepts: i32,
@@ -56,7 +55,6 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
-            defenders: 0,
             travelled: false,
             scout_contact: false,
             intercepts: 0,
@@ -245,18 +243,6 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
-        } else if base.barracks > 0
-            && self.defenders < 6
-            && self.view.own(Prop::Factory_Infantry_Queued) == 0
-        {
-            let k = if self.defenders % 2 == 1 {
-                Kind::Guardian
-            } else {
-                Kind::Gi
-            };
-            if self.view.permitted(k) && self.submit(Order::queue_production(self.view.ty(k))) {
-                self.defenders += 1;
-            }
         }
         if base.factories > 0 {
             self.queue_checks += 1;
@@ -269,7 +255,7 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            if base.miners >= 2 && base.labs == 0 && !self.intel.imminent {
+            if base.miners >= 3 && base.labs == 0 && !self.intel.imminent {
                 return;
             }
             let k = base.vehicle(self.intel.imminent);
