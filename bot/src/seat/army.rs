@@ -34,6 +34,7 @@ impl Player {
             found: self.found_base,
         };
         if MUSTER_GAP > 0
+            && self.rifle_style() != 1
             && self.extra_wave()
             && self.view.side == Faction::Yuri
             && self.response.line == Some(Faction::Soviet)
@@ -198,8 +199,17 @@ impl Player {
         }
     }
 
+    fn rifle_style(&self) -> i32 {
+        if self.urban { TOWN_STYLE } else { OPEN_STYLE }
+    }
+
+    fn reload_policy(&self) -> i32 {
+        if self.rifle_style() == 2 { 2 } else { REST }
+    }
+
     fn concentrate(&self) -> bool {
         PRIORITY > 0
+            && self.rifle_style() != 1
             && self.infantry_pressure
             && self.view.side == Faction::Yuri
             && self.response.line == Some(Faction::Soviet)
@@ -212,7 +222,7 @@ impl Player {
         let mut points = [Point::default(); SHOOTERS];
         let mut n = 0;
         for o in r.iter().filter(|o| o.kind == Kind::Rifle).take(SHOOTERS) {
-            if REST > 0 && self.view.rearming(o) {
+            if self.reload_policy() > 0 && self.view.rearming(o) {
                 continue;
             }
             units[n] = o.actor;
@@ -279,7 +289,11 @@ impl Player {
         use crate::volley::{Assignments, SHOOTERS, TARGETS};
         let allied = self.view.side == Faction::Allied;
         let interval = if self.concentrate() {
-            FOCUS_FRAMES
+            if self.rifle_style() == 2 {
+                12
+            } else {
+                FOCUS_FRAMES
+            }
         } else {
             VOLLEY_FRAMES
         };
@@ -773,7 +787,7 @@ impl Player {
                 ntoggle += 1;
             } else if !hold
                 && !in_bay
-                && !(REST == 2 && self.concentrate() && self.view.rearming(o))
+                && !(self.reload_policy() == 2 && self.concentrate() && self.view.rearming(o))
             {
                 positions[nmobile] = o.at;
                 mobile[nmobile] = o.actor;

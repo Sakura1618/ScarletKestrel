@@ -41,7 +41,7 @@ pub const VOLLEY_FRAMES: i32 = 24;
 pub const NAVY_AFTER: i32 = 14500;
 pub const SHIPS: usize = 1;
 pub const HEAVY_FLEET: i32 = 1;
-pub const FLEET_FIRST: i32 = 1;
+pub const FLEET_FIRST: i32 = 0;
 pub const DOCK_PATIENCE: usize = 8;
 
 pub const EARLY_REFINERIES: i32 = 2;
@@ -181,7 +181,7 @@ pub const MILITIA: i32 = 10;
 
 pub const LIQUIDATE: i32 = 8;
 pub const REPLACEMENT_CAP: i32 = 360;
-pub const REINFORCED_SQUAD: usize = 31;
+pub const REINFORCED_SQUAD: usize = 35;
 pub const ROCKETS: i32 = 0;
 pub const PATROL: usize = 2;
 pub const FLIGHT_ROLE: i32 = 1;
@@ -191,9 +191,12 @@ pub const FOCUS_FRAMES: i32 = 24;
 pub const FIRE_MARGIN: i32 = 75;
 pub const RUN_UP: i32 = 6;
 pub const REST: i32 = 0;
-pub const CLASSIFY: i32 = 0;
-pub const URBAN_SQUAD: usize = 0;
-pub const URBAN_ROUTE: i32 = 1;
+pub const CLASSIFY: i32 = 1;
+pub const URBAN_SQUAD: usize = 31;
+pub const URBAN_ROUTE: i32 = 3;
+// 0 coordinated volleys, 1 direct attack, 2 protect units in mid-reload.
+pub const OPEN_STYLE: i32 = 1;
+pub const TOWN_STYLE: i32 = 0;
 
 pub const ENGINEERS: i32 = 0;
 pub const INFILTRATE: i32 = 38;
