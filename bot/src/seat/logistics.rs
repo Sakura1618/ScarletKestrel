@@ -70,7 +70,13 @@ impl Player {
     }
 
     pub(super) fn joint_push(&self) -> bool {
-        ARMOR_LEAD > 0 && self.extra_wave()
+        (ARMOR_LEAD > 0 && self.extra_wave()) || self.gatling()
+    }
+    pub(super) fn gatling(&self) -> bool {
+        GUNS > 0
+            && self.view.side == Faction::Yuri
+            && self.response.line == Some(Faction::Soviet)
+            && self.infantry_pressure
     }
 
     fn fund_pressure(&self, roster: &Roster, now: i32) -> Option<Kind> {
@@ -140,6 +146,7 @@ impl Player {
         if self.view.side == Faction::Yuri
             && self.infantry_pressure
             && now < REPLAN_UNTIL
+            && !self.gatling()
             && !self.replanned
             && self.view.own(Prop::Factory_Building_Ready) == 0
             && self.view.own(Prop::Factory_Building_Queued) > 0
@@ -308,19 +315,24 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let choice = if self.supply_front(now, base) {
-                Kind::Tank
-            } else {
-                self.view.side.vehicle(
-                    base,
-                    now,
-                    self.infantry_pressure,
-                    self.attacks > 0,
-                    self.intel.imminent,
-                )
-            };
-            if self.view.permitted(choice) {
-                self.submit(Order::queue_production(self.view.ty(choice)));
+            let choice =
+                if self.gatling() && base.miners > 0 && base.supports < GUNS && now < GUN_END {
+                    Kind::Support
+                } else if self.supply_front(now, base) {
+                    Kind::Tank
+                } else {
+                    self.view.side.vehicle(
+                        base,
+                        now,
+                        self.infantry_pressure,
+                        self.attacks > 0,
+                        self.intel.imminent,
+                    )
+                };
+            let queued = self.view.permitted(choice)
+                && self.submit(Order::queue_production(self.view.ty(choice)));
+            if queued && self.gatling() && choice == Kind::Support {
+                event("SK rapid", &[base.supports, base.tanks, base.cash]);
             }
         }
     }

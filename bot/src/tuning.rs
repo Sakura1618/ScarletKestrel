@@ -113,10 +113,10 @@ pub const REPLAN_UNTIL: i32 = 3000;
 pub const REPLACE_BY: i32 = 9400;
 
 pub const ARMOR_LEAD: i32 = 0;
-pub const FOOT_SCREEN: i32 = 12;
+pub const FOOT_SCREEN: i32 = 8;
 pub const SUPPORT_RESUME: i32 = 1;
 
-pub const YURI_REPLACE: i32 = 0;
+pub const YURI_REPLACE: i32 = 9000;
 pub const RUSH_SQUAD: usize = 28;
 pub const RUSH_MINES: i32 = 1;
 pub const RUSH_END: i32 = 18000;
@@ -164,4 +164,9 @@ pub const EARLY_WARNING: i32 = 0;
 pub const PIN_FIRE: i32 = 0;
 pub const IGNORE_POST: i32 = 0;
 
-pub const EMERGENCY: i32 = 1;
+pub const EMERGENCY: i32 = 0;
+
+pub const GUNS: i32 = 4;
+pub const GUN_END: i32 = 8500;
+pub const GUN_LEAD: i32 = 4;
+pub const GUN_FOCUS: i32 = 36;

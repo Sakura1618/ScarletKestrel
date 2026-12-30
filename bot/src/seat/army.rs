@@ -689,7 +689,11 @@ impl Player {
             && self.attacks == 0
             && !self.intel.imminent
             && now < 8800
-            && roster.base.tanks < ARMOR_LEAD
+            && if self.gatling() {
+                roster.base.supports + roster.base.tanks < GUN_LEAD
+            } else {
+                roster.base.tanks < ARMOR_LEAD
+            }
         {
             return;
         }
@@ -767,6 +771,26 @@ impl Player {
             self.cover_fire(now, roster, contacts, &visible);
         }
         self.home_guard(now, roster, home, contacts, n);
+        if self.gatling() && GUN_FOCUS > 0 && now % 48 == 4 {
+            for u in roster.iter().filter(|v| v.kind == Kind::Support).take(10) {
+                let enemy = visible.live[..visible.n]
+                    .iter()
+                    .filter(|v| {
+                        !v.contact.structure
+                            && matches!(
+                                v.contact.kind,
+                                Kind::Rifle | Kind::Specialist | Kind::Scout | Kind::Marksman
+                            )
+                            && v.contact.at.distance2(u.at) <= GUN_FOCUS
+                    })
+                    .min_by_key(|v| (v.contact.at.distance2(u.at), v.contact.at));
+                if let Some(v) = enemy
+                    && self.view.visible_enemy(v.target)
+                {
+                    self.submit(Order::attack(&[u.actor], v.target));
+                }
+            }
+        }
         self.occupy(now, roster, goal, contacts, n);
         // Short range fire control. The target token is never kept across frames.
         if now - self.last_focus >= 36 {
