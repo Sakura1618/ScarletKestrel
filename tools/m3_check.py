@@ -51,6 +51,15 @@ try {
         must(g.getAttribute("aria-pressed")==="true","not selected");
         const links=Array.from(detail.querySelectorAll("a"));
         must(links.length===4+(rowsHere.meta.proof?3:0)+(rowsHere.meta.base?1:0),"links "+rec.key);
+        if(rowsHere.meta.base) {
+            const [protocol,ref]=rowsHere.meta.base.split("-");
+            const name=ref.toUpperCase();
+            const dest=rowsHere.paths.base+"/"+rec.key+"/result.json";
+            const other=links.find(a=>a.getAttribute("href")===dest);
+            must(protocol==="m3"&&rowsHere.paths.base.endsWith("/"+rowsHere.meta.base),"baseline path");
+            must(!!other&&other.textContent===name+" 对照","wrong comparison link "+rec.key);
+            must(detail.textContent.includes(name+" 同场")&&detail.textContent.includes(Number(rec.prior_ticks).toLocaleString("zh-CN")+" 步"),"wrong comparison label "+rec.key);
+        }
         for(const a of links){
             const href=a.getAttribute("href");
             must(href.includes(rec.key+"/"),"wrong fixture link");

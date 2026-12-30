@@ -137,6 +137,7 @@ const link=(el,name,href)=>{const a=node("a","",name);a.href=href;el.append(a)};
 const title=p=>sides[p[0]]+" 对 "+sides[p[1]];
 const three=v=>String(v).padStart(3,"0");
 const matrix=meta.stats.by_opponent;
+const comparison=String(meta.base||"").match(/^m3-(c\d+)-/)?.[1]?.toUpperCase()||"基线";
 const lost=s=>Object.entries(s.results).filter(([k])=>k!=="win").map(([k,n])=>n+" "+state[k][0]).join(" · ")||"全部获胜";
 $("#lab").href=paths.log;$("#protocol").href=paths.design;
 $("#batch").textContent="M3  /  "+meta.label.toUpperCase()+"  /  开发集";
@@ -192,7 +193,7 @@ function show(row) {
      const item=node("div");item.append(node("dt","",label),node("dd","",String(value)));details.append(item);
  }
  detail.append(details);
- if(row.prior)detail.append(node("p","small","C35 同场  ·  "+state[row.prior][0]+"  ·  "+count(row.prior_ticks)+" 步"));
+ if(row.prior)detail.append(node("p","small",comparison+" 同场  ·  "+state[row.prior][0]+"  ·  "+count(row.prior_ticks)+" 步"));
  if(row.ships)detail.append(node("p","small","己方舰艇及舰载单位  ·  "+row.ships));
  detail.append(node("div","rule"));
  const own=row.policy==="StandardPlayer" && row.mask===15 && !row.aid && !row.dropout && row.guard===row.ticks+1;
@@ -207,7 +208,7 @@ function show(row) {
     link(links,"独立复跑",ref+"result.json");link(links,"重放",ref+"replay/match.json");
     link(links,"重算凭据",ref+"replay/verified.json");
  }
- if(paths.base)link(links,"C35 对照",paths.base+"/"+row.key+"/result.json");
+ if(paths.base)link(links,comparison+" 对照",paths.base+"/"+row.key+"/result.json");
  detail.append(links);
 }
 function selectSeries(op,pair) {
