@@ -15,14 +15,15 @@ def files(folder):
     for path in sorted(folder.rglob("*")):
         if path.is_file():
             require(path.resolve().is_relative_to(folder.resolve()), "evidence link outside run")
-            require(path.suffix in ALLOWED or path.name == "ScarletKestrel.wasm", "unexpected file")
+            snapshot = path.relative_to(folder).parts[0] == "source" and path.suffix in {".rs",".toml",".lock"}
+            require(path.suffix in ALLOWED or path.name == "ScarletKestrel.wasm" or snapshot, "unexpected file")
             yield path
 
 
-def preserve(name, runs):
+def preserve(name, runs, store=STORE):
     require(name.isascii() and name.replace("-","").isalnum(), "invalid archive name")
-    archive = STORE / (name + ".zip")
-    manifest = STORE / (name + ".json")
+    archive = store / (name + ".zip")
+    manifest = store / (name + ".json")
     require(not manifest.exists() and not archive.exists(), "evidence already frozen")
     inventory = {}
     with ZipFile(archive, "x", compression=ZIP_DEFLATED, compresslevel=7) as z:
