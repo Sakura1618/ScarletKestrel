@@ -3,7 +3,24 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-export const bytes = readFileSync(process.argv[2] ?? "lab/Bots/ScarletKestrel.wasm");
+import { basename } from "node:path";
+import { createHash } from "node:crypto";
+
+// Opt-in experimental policies have distinct contracts. Only these dedicated
+// scripts default to a pinned historical module. Explicit CLI paths take priority.
+const references = {
+  "airborne.mjs":["m3-c56-para-01-20261230T193850882444Z","f17359f3ab046ba3313af1680c67e8fba069d3efba14541c57975e103707a308"],
+  "patrol.mjs":["m3-c82-patrol-s1-01-20261230T210518469863Z","032928898a58e53568ecad2c236ca7b351538f16f34ae8bf6a9832610e4d9de9"],
+  "engineers.mjs":["m3-c90-escort-20261230T212213097958Z","021220edf4a15c76309afe5832a5a5361aa17381b2885b2aa952427cf2fe969f"],
+  "civic.mjs":["m3-c100-civic-20261230T220357052710Z","67ae5df2bf5ce980aa14f9b597d67c0e9e930ff074ce7b88e02ddde9b1e5dd3e"],
+};
+const reference = process.argv[2] ? undefined : references[basename(process.argv[1]??"")];
+export const bytes = readFileSync(process.argv[2] ?? (reference
+  ? `runs/${reference[0]}/ScarletKestrel.wasm` : "lab/Bots/ScarletKestrel.wasm"));
+if(reference){
+  assert.equal(createHash("sha256").update(bytes).digest("hex"),reference[1]);
+  console.log("Historical experiment",reference[0],reference[1]);
+}
 const module = new WebAssembly.Module(bytes);
 const capabilities = WebAssembly.Module.imports(module).map(d => {
   assert.equal(d.module,"vera:sim@1.0");
