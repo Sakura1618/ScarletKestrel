@@ -54,6 +54,7 @@ pub struct View {
     identified: bool,
     sites_of_interest: [TypeRef; 5],
     shelters: [TypeRef; super::shelters::TYPES.len()],
+    fortifications: [TypeRef; 8],
 }
 
 pub fn point(c: Cell) -> Point {
@@ -86,8 +87,18 @@ impl View {
             side: Faction::Allied,
             identified: false,
             shelters: super::shelters::TYPES.map(|(name, _)| {
-                if crate::tuning::OCCUPY != 0 {
+                if crate::tuning::OCCUPY != 0 || crate::tuning::CLASSIFY > 0 {
                     TypeRef::techno_type(name).unwrap_or_default()
+                } else {
+                    TypeRef(0)
+                }
+            }),
+            fortifications: [
+                "NABNKR", "NATBNK", "TESLA", "NAFLAK", "NAWALL", "GAWALL", "GASPYSAT", "ATESLA",
+            ]
+            .map(|s| {
+                if crate::tuning::CLASSIFY > 0 {
+                    TypeRef::techno_type(s).unwrap_or_default()
                 } else {
                     TypeRef(0)
                 }
@@ -295,6 +306,44 @@ impl View {
             }
         }
         out
+    }
+
+    /// Report only the public role of a currently visible building.
+    /// In particular we never inspect passengers of a foreign garrison.
+    pub fn defenses(&self, visible: &Sight) -> [i32; 6] {
+        let mut totals = [0; 6];
+        for v in visible.live[..visible.n]
+            .iter()
+            .filter(|v| v.contact.structure && v.contact.kind == Kind::Other)
+        {
+            if !self.visible_enemy(v.target) {
+                continue;
+            }
+            let Ok(ty) = get(v.target, Prop::Type) else {
+                continue;
+            };
+            if ty == 0 {
+                continue;
+            }
+            let kind = if v.family.is_some() {
+                0
+            } else if let Some(index) = self.fortifications.iter().position(|b| b.0 == ty) {
+                match index {
+                    0 | 1 => 1,
+                    2 | 7 => 0,
+                    4 | 5 => 4,
+                    _ => 5,
+                }
+            } else if self.shelters.iter().any(|b| b.0 == ty) {
+                2
+            } else if self.sites_of_interest.iter().any(|b| b.0 == ty) {
+                3
+            } else {
+                5
+            };
+            totals[kind] += 1;
+        }
+        totals
     }
 
     pub fn neutral_sites(&self, home: Point) -> ([i32; 6], Option<Techno>) {

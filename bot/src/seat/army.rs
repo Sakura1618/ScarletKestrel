@@ -548,6 +548,9 @@ impl Player {
                 .filter(|v| v.structure && v.kind == Kind::Other)
                 .count();
             event("SK defenses", &[unknown as i32]);
+            if CLASSIFY > 0 && self.extra_wave() && unknown > 0 && now <= 12300 {
+                event("SK emplacements", &self.view.defenses(&visible));
+            }
         }
         if !self.contacted && !contacts.is_empty() {
             self.contacted = true;

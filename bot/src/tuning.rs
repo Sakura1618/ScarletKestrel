@@ -188,3 +188,4 @@ pub const PRIORITY: i32 = 0;
 pub const FIRE_MARGIN: i32 = 75;
 pub const RUN_UP: i32 = 6;
 pub const REST: i32 = 0;
+pub const CLASSIFY: i32 = 1;
