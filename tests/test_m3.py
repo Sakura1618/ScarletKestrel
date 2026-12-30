@@ -320,3 +320,21 @@ class FleetIsolationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 m3_verify.verify_one(folder,"SY073",trial)
         self.assertEqual(m3_fleet.signals(folder,1)["events"]["keel"],0)
+
+class LossReportTests(unittest.TestCase):
+    def test_no_unobserved_breach_or_unsampled_zero(self):
+        from tools.m3_losses import diagnostic, group
+        blank=diagnostic({})
+        self.assertEqual(blank["stage"],"no_push")
+        self.assertIsNone(blank["last_cash"])
+        self.assertIsNone(blank["rifles_1200_later"])
+        self.assertIsNone(group([])["attacks"]["median"])
+        events={"assault":[(2000,[18,4,1])],"ranks":[(1805,[5,0,0,0,0,5]),
+               (3005,[6,1,0,4,0,1])],"base":[(3001,[0,130,1,1,0,0])],
+               "spotted":[(1805,[2,0,0,1,0,0]),(3005,[1,0,2,0,3,0])]}
+        seen=diagnostic(events)
+        self.assertEqual(seen["stage"],"no_breach")
+        self.assertEqual(seen["first_low_ranks"],3005)
+        self.assertEqual(seen["first_armor_or_miner_sample"],3005)
+        self.assertEqual(seen["last_cash"],0)
+        self.assertEqual(diagnostic(dict(events,breach=[(2800,[])]))["stage"],"post_breach")
