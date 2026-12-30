@@ -62,9 +62,7 @@ impl Player {
     }
 
     pub(super) fn rifles(&self) -> i32 {
-        if self.retired_yard
-            && !(self.view.side == Faction::Yuri && self.response.line == Some(Faction::Soviet))
-        {
+        if self.retired_yard {
             // No new buildings can be ordered. Existing barracks are the only
             // reliable route to reinforcements as long as a miner returns.
             REPLACEMENT_CAP

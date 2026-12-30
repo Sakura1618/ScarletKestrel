@@ -27,3 +27,12 @@ const sustained=replay({frames:910,economy:{192:0},scenario:t=>({
 assert.equal(sustained.trace.filter(([,cmd])=>cmd===13).length,1);
 assert(sustained.events.some(([,msg])=>msg.startsWith("SK replacements 120 ")));
 console.log("Existing Soviet barracks remain funded past 110 orders when the yard is gone.");
+
+const yuri=[...slots(1,1,"YACNST",8,8),...slots(1,2,"YAPOWR",9,6),
+  ...slots(2,3,"YABRCK",10,10),...slots(1,5,"BRUTE",11,11),
+  ...slots(1,6,"YAREFN",13,10)];
+const resupply=replay({frames:920,economy:{192:0},scenario:t=>({
+  army:t<70?yuri:yuri.slice(1),contacts:t<72?slots(4,501,"E2",36,32):[]})});
+assert.equal(resupply.trace.filter(([,cmd])=>cmd===13).length,1);
+assert(resupply.events.some(([,msg])=>msg.startsWith("SK replacements 90 ")));
+console.log("Yuri can replace losses beyond the initial 86-order allocation after the one-way sale.");
