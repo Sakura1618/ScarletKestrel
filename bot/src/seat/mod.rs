@@ -21,6 +21,8 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
+    infantry_orders: i32,
+    infantry_pressure: bool,
     travelled: bool,
     scout_contact: bool,
     intercepts: i32,
@@ -55,6 +57,8 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
+            infantry_orders: 0,
+            infantry_pressure: false,
             travelled: false,
             scout_contact: false,
             intercepts: 0,
@@ -243,6 +247,13 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
+        } else if self.infantry_orders < if self.infantry_pressure { 36 } else { 12 }
+            && base.barracks > 0
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Gi)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Gi)))
+        {
+            self.infantry_orders += 1;
         }
         if base.factories > 0 {
             self.queue_checks += 1;
@@ -273,6 +284,22 @@ impl Player {
         }
         let contacts = &observations[..visible.n];
         self.intel.observe(now, home, contacts);
+        let riflemen = visible.live[..visible.n]
+            .iter()
+            .filter(|v| v.kind == Kind::Gi)
+            .count();
+        if !self.infantry_pressure
+            && riflemen >= 2
+            && roster.base.factories == 0
+            && self.attacks == 0
+            && now <= 3300
+        {
+            self.infantry_pressure = true;
+            event(
+                "SK line",
+                &[riflemen as i32, self.infantry_orders, roster.base.cash],
+            );
+        }
         if now % 120 == 4 && now <= 6000 {
             let mut counts = [0; 6];
             for v in &visible.live[..visible.n] {
@@ -347,6 +374,11 @@ impl Player {
             self.dispatched = false
         }
 
+        let mut mobile = [Techno(0); 64];
+        let mut nmobile = 0;
+        let mut toggle = [Techno(0); 64];
+        let mut ntoggle = 0;
+        let mut crew = 0;
         let mut army = [Techno(0); 64];
         let mut n = 0;
         for o in roster
@@ -354,13 +386,40 @@ impl Player {
             .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi))
             .take(64)
         {
+            if o.kind == Kind::Gi && !self.infantry_pressure {
+                if now > 3300 && !self.view.deployed(o) && ntoggle < 64 {
+                    toggle[ntoggle] = o.actor;
+                    ntoggle += 1;
+                }
+                continue;
+            }
+            let deployed = o.kind == Kind::Gi && self.view.deployed(o);
+            if deployed {
+                crew += 1;
+            }
+            let hold = o.kind == Kind::Gi && contacts.iter().any(|c| c.at.distance2(o.at) <= 25);
+            if hold != deployed {
+                toggle[ntoggle] = o.actor;
+                ntoggle += 1;
+            } else if !hold {
+                mobile[nmobile] = o.actor;
+                nmobile += 1;
+            }
             army[n] = o.actor;
             n += 1;
+        }
+        if now % 36 == 4 && ntoggle > 0 {
+            self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
+        }
+        if now % 300 == 4 && self.infantry_orders > 0 {
+            event("SK platoon", &[n as i32, crew, ntoggle as i32]);
         }
         let nearby = roster
             .iter()
             .filter(|u| {
-                matches!(u.kind, Kind::Tank | Kind::Ifv | Kind::Gi) && u.at.distance2(home) <= 144
+                (matches!(u.kind, Kind::Tank | Kind::Ifv)
+                    || (self.infantry_pressure && u.kind == Kind::Gi))
+                    && u.at.distance2(home) <= 144
             })
             .count();
         let prior = self.phase;
@@ -390,6 +449,15 @@ impl Player {
             self.last_order = Objective::Wait;
             return;
         }
+        if self.infantry_pressure
+            && self.infantry_orders > 0
+            && self.infantry_orders < 24
+            && n < 20
+            && !self.engaged
+            && !self.intel.imminent
+        {
+            return;
+        }
         let order = self.intel.objective(home, goal, n, self.engaged, contacts);
         let destination = match order {
             Objective::Wait => return,
@@ -398,7 +466,8 @@ impl Player {
         };
         let elapsed = now - self.last_move;
         if (elapsed >= 135 || order != self.last_order && elapsed >= 60)
-            && self.submit(Order::attack_move(&army[..n], cell(destination)))
+            && nmobile > 0
+            && self.submit(Order::attack_move(&mobile[..nmobile], cell(destination)))
         {
             self.last_move = now;
             self.last_order = order;
