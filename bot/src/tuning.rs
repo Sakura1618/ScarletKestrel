@@ -37,3 +37,9 @@ pub const FOREIGN_LIMIT: i32 = 48;
 pub const SUPPRESSION: i32 = 36;
 pub const FIRE_TEAM: usize = 6;
 pub const VOLLEY_FRAMES: i32 = 24;
+
+pub const ENGINEERS: i32 = 2;
+pub const INFILTRATE: i32 = 21;
+pub const CAPTURE_D2: i32 = 625;
+pub const FIRST_RAID: i32 = 0;
+pub const YARD_WEIGHT: i32 = 48;

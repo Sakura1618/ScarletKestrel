@@ -19,7 +19,7 @@ impl Assignments {
             if (v.structure && v.kind != Kind::Other) || v.kind == Kind::Mcv {
                 continue;
             }
-            let d = unit.distance2(if v.structure {v.at.shift(1,1)} else {v.at});
+            let d = unit.distance2(if v.structure { v.at.shift(1, 1) } else { v.at });
             if d > SUPPRESSION {
                 continue;
             }

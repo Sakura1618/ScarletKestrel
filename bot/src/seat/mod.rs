@@ -1,4 +1,5 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
+mod engineers;
 mod log;
 use crate::assault::{Approach, Force, Line, armor_priority, at_exit};
 use crate::tuning::*;
@@ -24,6 +25,7 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
+    engineers: engineers::Team,
     infantry_orders: i32,
     infantry_pressure: bool,
     foreign_line: bool,
@@ -63,6 +65,7 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
+            engineers: engineers::Team::default(),
             infantry_orders: 0,
             infantry_pressure: false,
             foreign_line: false,
@@ -110,7 +113,7 @@ impl Player {
         if !matches!(phase, 0 | 2 | 4 | 6 | 8) && now % 90 != 11 {
             return;
         }
-        let roster = self.view.roster();
+        let roster = self.view.roster(self.frontier);
         if self.home.is_none() {
             let Some(anchor) = roster.get(Kind::Mcv).or_else(|| roster.get(Kind::Yard)) else {
                 return;
@@ -277,6 +280,19 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
+        } else if (self.extra_wave() || (self.view.side != Faction::Allied && FIRST_RAID > 0))
+            && self.engineers.ordered < ENGINEERS
+            && self.infantry_orders >= INFILTRATE
+            && base.barracks > 0
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Engineer)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Engineer)))
+        {
+            self.engineers.ordered += 1;
+            event(
+                "SK engineer",
+                &[self.engineers.ordered, self.infantry_orders],
+            );
         } else if self.infantry_orders < self.rifles()
             && base.barracks > 0
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
@@ -588,6 +604,7 @@ impl Player {
             self.dispatched = false
         }
 
+        self.infiltrate(now, roster, goal, &visible);
         self.check_line(now, roster);
         let deployable = self.view.side == Faction::Allied;
         let mut mobile = [Techno(0); 64];

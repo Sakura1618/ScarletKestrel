@@ -19,6 +19,7 @@ pub struct Own {
 
 pub struct Roster {
     pub base: Base,
+    pub forward_asset: Option<Point>,
     entries: [Own; MAX_OWN],
     n: usize,
 }
@@ -113,8 +114,9 @@ impl View {
         k != Kind::Other && !self.ty(k).is_none() && get(self.ty(k), Prop::Buildable) == Ok(1)
     }
 
-    pub fn roster(&mut self) -> Roster {
+    pub fn roster(&mut self, goal: Option<Point>) -> Roster {
         let mut out = Roster {
+            forward_asset: None,
             base: Base {
                 cash: self.own(Prop::Money) as i32,
                 reserve: (self.own(Prop::PowerOutput) - self.own(Prop::PowerDrain)) as i32,
@@ -150,6 +152,15 @@ impl View {
                 if !self.identified && matches!(kind, Kind::Mcv | Kind::Yard) {
                     self.side = side;
                     self.identified = true;
+                }
+                let pos = point(Cell(raw_cell));
+                if matches!(
+                    kind,
+                    Kind::Yard | Kind::Power | Kind::Barracks | Kind::Factory | Kind::Refinery
+                ) && goal.is_some_and(|p| pos.distance2(p) <= 225)
+                {
+                    out.forward_asset = Some(pos);
+                    continue;
                 }
                 if side != self.side {
                     continue;
