@@ -370,6 +370,11 @@ impl Player {
         if !self.infantry_pressure
             && self.view.side.rifle_limit(true) > 0
             && (riflemen >= CONTACTS
+                || (EARLY_WARNING > 0
+                    && self.view.side == Faction::Allied
+                    && visible.live[..visible.n].iter().any(|v| {
+                        v.contact.kind == Kind::Rifle && v.family == Some(Faction::Soviet)
+                    }))
                 || (self.view.side != Faction::Allied
                     && contacts.iter().filter(|v| v.kind == Kind::Scout).count() >= 2))
             && (roster.base.factories == 0 || self.view.side == Faction::Yuri)
@@ -604,6 +609,11 @@ impl Player {
             }
             let hold = deployable
                 && o.kind == Kind::Rifle
+                && (!self.route.active()
+                    || IGNORE_POST == 0
+                    || contacts
+                        .iter()
+                        .any(|v| !v.structure && v.at.distance2(o.at) <= 16))
                 && if self.extra_wave() && SIGHT_RANGE > 0 {
                     visible.live[..visible.n].iter().any(|v| {
                         self.line.reaches(
@@ -728,7 +738,10 @@ impl Player {
                 home,
                 order,
                 destination,
-                (deployable || WALK > 0 || self.route.active() || self.muster.active())
+                ((deployable && (!self.extra_wave() || PIN_FIRE == 0))
+                    || WALK > 0
+                    || self.route.active()
+                    || self.muster.active())
                     && self.infantry_pressure
                     && matches!(order, Objective::Push(_)),
             )

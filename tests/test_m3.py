@@ -147,3 +147,12 @@ class PromotionTests(unittest.TestCase):
             if p.name!="view.rs":
                 self.assertNotIn("Find::",code)
                 self.assertNotIn("vera20k_sdk::get",code)
+
+    def test_racing_tiebreak_is_explicit_and_uses_current_wins_first(self):
+        from tools.m3_race import selection_key
+        quick=dict(index=0,score=(0,-12,-6,60000),prior_perfect=False)
+        clean=dict(index=1,score=(0,-12,-6,62000),prior_perfect=True)
+        self.assertLess(selection_key(quick),selection_key(clean))
+        self.assertLess(selection_key(clean,True),selection_key(quick,True))
+        fewer=dict(clean,score=(0,-11,-5,45000))
+        self.assertLess(selection_key(quick,True),selection_key(fewer,True))

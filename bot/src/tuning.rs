@@ -155,7 +155,11 @@ pub const RHINO_RESERVE: i32 = 900;
 pub const OCCUPY: usize = 0;
 pub const QUARTER_RANGE: i32 = 26;
 
-pub const KITE_RADIUS: i32 = 16;
+pub const KITE_RADIUS: i32 = 0;
 pub const KITE_LENGTH: i32 = 2;
 pub const MAX_STEPS: i32 = 15;
 pub const WOUNDED: i32 = 0;
+
+pub const EARLY_WARNING: i32 = 0;
+pub const PIN_FIRE: i32 = 0;
+pub const IGNORE_POST: i32 = 0;

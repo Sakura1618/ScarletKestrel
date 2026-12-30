@@ -1,0 +1,102 @@
+{
+  "label": "c71-allied",
+  "groups": "AS",
+  "question": "Look for a robust Allied response to visible Soviet infantry by varying earliest evidence, marching fire, approach and normal airborne support. Prior perfect stages break ties before length.",
+  "perfect_tiebreak": true,
+  "base": {
+    "GROUND_MINES": 0
+  },
+  "variants": [
+    {},
+    {
+      "EARLY_WARNING": 1
+    },
+    {
+      "PIN_FIRE": 1
+    },
+    {
+      "IGNORE_POST": 1
+    },
+    {
+      "OIL_LIMIT": 1
+    },
+    {
+      "AIRDROP_AFTER": 18,
+      "WHEEL": 0
+    },
+    {
+      "AIRDROP_AFTER": 15,
+      "LANDING": 8
+    },
+    {
+      "EARLY_WARNING": 1,
+      "PIN_FIRE": 1
+    },
+    {
+      "EARLY_WARNING": 1,
+      "IGNORE_POST": 1
+    },
+    {
+      "DEPLOY_PERIOD": 12
+    },
+    {
+      "DEPLOY_PERIOD": 36
+    },
+    {
+      "GI_FIRE": 1,
+      "LEAD": 0
+    },
+    {
+      "GI_FIRE": 1,
+      "LEAD": 2,
+      "IGNORE_POST": 1
+    },
+    {
+      "WHEEL": 0,
+      "GI_FIRE": 1,
+      "EARLY_WARNING": 1
+    },
+    {
+      "SIGHT_RANGE": 1,
+      "GI_FIRE": 1,
+      "LEAD": 0
+    },
+    {
+      "WHEEL": 3,
+      "EARLY_WARNING": 1,
+      "DEPLOY_PERIOD": 12
+    },
+    {
+      "OIL_LIMIT": 1,
+      "EARLY_WARNING": 1
+    },
+    {
+      "AIRDROP_AFTER": 16,
+      "EARLY_WARNING": 1,
+      "OIL_LIMIT": 1
+    },
+    {
+      "WHEEL": 0,
+      "EARLY_WARNING": 1
+    },
+    {
+      "WHEEL": 3,
+      "PIN_FIRE": 1,
+      "EARLY_WARNING": 1
+    }
+  ],
+  "stages": [
+    {
+      "selection": "1,2,37,38,49,50",
+      "advance": 6
+    },
+    {
+      "selection": "3,4,5,6,13,14,39,40,41,42,51,52,53,54,85,86",
+      "advance": 3
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}

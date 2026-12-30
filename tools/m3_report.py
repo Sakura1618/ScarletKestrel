@@ -6,6 +6,9 @@ import json
 import os
 from pathlib import Path
 import re
+import subprocess
+import tarfile
+from io import BytesIO
 from statistics import median
 
 from . import m3, m3_verify, m3_study
@@ -72,7 +75,21 @@ def standings(rows):
     return dict(total=aggregate(rows),by_opponent=out)
 
 
-def build(root, folder, proof=None, baseline=None):
+def strategy_revision(root,tag=None):
+    env=read(root/"environment.json")
+    ref=tag or env["git"]
+    require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._/-]*", ref), "unexpected Git revision")
+    commit=subprocess.check_output(["git","rev-parse","--verify",ref+"^{commit}"],cwd=ROOT,text=True).strip()
+    snapshot=subprocess.check_output(["git","archive","--format=tar",commit,"bot"],cwd=ROOT)
+    with tarfile.open(fileobj=BytesIO(snapshot)) as archive:
+        for k in env["source_files"]:
+            name=Path(k).as_posix()
+            require(archive.extractfile(name).read()==(root/"source"/Path(k).relative_to("bot")).read_bytes(),
+                    "Wasm source not from that Git revision: "+name)
+    return commit
+
+
+def build(root, folder, proof=None, baseline=None, tag=None):
     root = root.resolve()
     folder = folder.resolve()
     require(folder.is_relative_to(BASE) and not folder.exists(),"new M3 report folder required")
@@ -90,7 +107,8 @@ def build(root, folder, proof=None, baseline=None):
             prev=past[r["key"]]
             r.update(prior=prev["result"],prior_ticks=prev["ticks"])
     meta = dict(source=root.name,sha256=digest(root/CANDIDATE.name),healthy=tally["healthy"],
-                source_commit=read(root/"environment.json")["git"],results=digest(root/"results.json"),
+                source_commit=strategy_revision(root,tag),runner_commit=read(root/"environment.json")["git"],
+                results=digest(root/"results.json"),
                 proof=proof.name if proof else None,base=baseline.name if baseline else None,
                 label=read(root/"m3.json")["label"],stats=stats)
     relative = lambda path:Path(os.path.relpath(path,folder)).as_posix() if path else None
@@ -115,6 +133,7 @@ if __name__=="__main__":
     p.add_argument("output",type=Path)
     p.add_argument("--proof",type=Path)
     p.add_argument("--baseline",type=Path)
+    p.add_argument("--tag",help="verify the strategy tree separately from the runner revision")
     a=p.parse_args()
-    build(a.round,a.output,a.proof.resolve() if a.proof else None,a.baseline.resolve() if a.baseline else None)
+    build(a.round,a.output,a.proof.resolve() if a.proof else None,a.baseline.resolve() if a.baseline else None,a.tag)
 

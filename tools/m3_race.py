@@ -1,7 +1,8 @@
 """Bounded successive elimination on paired development fixtures.
 
-Rank candidates only by terminal verdicts and final simulation length. Reset
-scores each stage. Every measured challenger has an independent immutable run.
+Rank only by terminal verdicts and simulation length. Each stage starts with
+a new fixed set of games. A predeclared optional tiebreak prefers an unbeaten
+prior history before comparing speed. No prior wins enter the current tally.
 """
 from pathlib import Path
 import argparse
@@ -29,9 +30,15 @@ def rank(outcomes):
     return (invalid,-len(wins),-doubles,sum(wins))
 
 
+def selection_key(entry, prefer_perfect=False):
+    invalid, wins, doubles, time=entry["score"]
+    return (invalid,wins,doubles,int(prefer_perfect and not entry["prior_perfect"]),time,entry["index"])
+
+
 def prepare(spec, source):
     label=spec["label"]
     require(re.fullmatch(r"c\d{2,4}-[a-z0-9-]+",label) and spec["stages"],"bad recipe")
+    require(type(spec.get("perfect_tiebreak",False)) is bool, "bad tiebreak")
     choices=[]
     known=set()
     for item in spec["variants"]:
@@ -63,6 +70,7 @@ def race(recipe,jobs,code_root=ROOT/"bot"):
     entrants=list(range(len(choices)))
     history=[]
     archives={}
+    unbeaten=set(entrants)
     for number,stage in enumerate(spec["stages"],1):
         table=[]
         for index in entrants:
@@ -83,10 +91,12 @@ def race(recipe,jobs,code_root=ROOT/"bot"):
             archives.setdefault(index,run)
             require(digest(run/CANDIDATE.name)==digest(archives[index]/CANDIDATE.name),"binary drift")
             score=rank(read(run/"results.json"))
-            row=dict(index=index,run=run.name,score=score,params=params,sha=digest(run/CANDIDATE.name))
+            row=dict(index=index,run=run.name,score=score,params=params,sha=digest(run/CANDIDATE.name),prior_perfect=index in unbeaten)
+            if -score[1]!=len(m3.select(spec["groups"],stage["selection"])):
+                unbeaten.discard(index)
             table.append(row)
             save(root/(label+".json"),row)
-        table.sort(key=lambda e:(e["score"],e["index"]))
+        table.sort(key=lambda e:selection_key(e,spec.get("perfect_tiebreak",False)))
         valid=[r for r in table if r["score"][0]==0 and read(ROOT/"runs"/r["run"]/"score.json")["healthy"]]
         entrants=[r["index"] for r in valid[:stage["advance"]]]
         history.append(dict(stage=number,table=table,advance=entrants))
