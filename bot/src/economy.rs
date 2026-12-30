@@ -123,6 +123,9 @@ impl Base {
         if self.refineries < 2 {
             return Some(if self.reserve < 50 { Power } else { Refinery });
         }
+        if self.tanks < 4 && self.air == 0 {
+            return None;
+        }
         if self.air == 0 {
             return Some(Air);
         }
@@ -137,8 +140,8 @@ impl Base {
 
     pub fn vehicle(self, imminent: bool) -> Kind {
         if self.miners == 0
-            || (!imminent && self.miners < 3)
-            || (!imminent && self.miners < 4 && self.tanks >= 3 && self.cash > 1100)
+            || (!imminent && self.miners < 3 && self.tanks >= 4)
+            || (!imminent && self.miners < 4 && self.tanks >= 5 && self.cash > 1100)
         {
             Kind::Miner
         } else if self.labs > 0 {
@@ -187,7 +190,6 @@ mod tests {
             Kind::Refinery,
             Kind::Factory,
             Kind::Refinery,
-            Kind::Air,
         ] {
             assert_eq!(b.building(), Some(item));
             b.add(item);
