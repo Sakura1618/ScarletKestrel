@@ -207,7 +207,6 @@ impl View {
         out
     }
 
-    pub fn ammo(&self,u:&Own)->i64 {get(u.actor,Prop::Ammo).unwrap_or(0)}
     pub fn rearming(&self, o: &Own) -> bool {
         get(o.actor, Prop::WeaponReady) == Ok(0)
     }
@@ -273,7 +272,7 @@ impl View {
         let (w, h) = match k {
             Kind::Power | Kind::Barracks => (2, 2),
             Kind::Factory => (3, 5),
-            Kind::Refinery | Kind::Air => (4, 3),
+            Kind::Refinery => (4, 3),
             _ => return false,
         };
         // Conservative footprint including approaches.

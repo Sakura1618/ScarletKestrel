@@ -34,8 +34,6 @@ struct Player {
     last_order: Objective,
     engaged: bool,
     phase: Phase,
-    routs: usize,
-    sortie:i32,
     line: Line,
     approach: Approach,
     recall: i32,
@@ -74,8 +72,6 @@ impl Player {
             last_order: Objective::Wait,
             engaged: false,
             phase: Phase::Normal,
-            routs: 0,
-            sortie:0,
             line: Line::default(),
             approach: Approach::default(),
             recall: -300,
@@ -232,12 +228,9 @@ impl Player {
         }
         self.placement = None;
         self.place_failures = 0;
-        let b=roster.base;
-        let next=if STRIKE>0 && !self.infantry_pressure && self.routs>=LOSS_LIMIT && b.miners>=2 && b.factories>0 && b.air==0 && self.view.permitted(Kind::Air) {
-                Some(if b.reserve<50 {Kind::Power}else{Kind::Air})
-        } else { b.building() };
         if self.view.own(Prop::Factory_Building_Queued) == 0
-            && let Some(k) = next
+            && let Some(k) = roster.base.building()
+            && !(k==Kind::Refinery && roster.base.refineries>0 && !self.infantry_pressure && self.attacks==0 && roster.base.tanks<EXPAND_AFTER && roster.base.cash<CASH_GATE && frame()<9600)
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
@@ -274,14 +267,6 @@ impl Player {
         {
             self.infantry_orders += 1;
         }
-        if STRIKE>0 && base.air>0 {
-            if self.view.own(Prop::Factory_Aircraft_Ready)!=0 {
-                self.submit(Order::take_product(5));
-            } else if base.bombers<4 && base.cash>500 && self.view.own(Prop::Factory_Aircraft_Queued)==0 &&
-                self.view.permitted(Kind::Harrier) && self.submit(Order::queue_production(self.view.ty(Kind::Harrier))) {
-                event("SK harrier",&[base.bombers,base.cash]);
-            }
-        }
         if base.factories > 0 {
             self.queue_checks += 1;
             if self.view.own(Prop::Factory_Vehicle_Queued) == 0
@@ -293,7 +278,9 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let k = base.vehicle(self.intel.imminent);
+            let k = if !self.infantry_pressure && self.attacks==0 && base.miners>=MINIMUM && base.tanks < MINER_AFTER && now<9600 {
+                Kind::Tank
+            } else { base.vehicle(self.intel.imminent) };
             if self.view.permitted(k) {
                 self.submit(Order::queue_production(self.view.ty(k)));
             }
@@ -477,27 +464,6 @@ impl Player {
             self.dispatched = false
         }
 
-        if STRIKE>0 && roster.base.bombers>0 && now-self.sortie>=240 {
-            let mut wing=[Techno(0);8];
-            let mut count=0;
-            for plane in roster.iter().filter(|u|u.kind==Kind::Harrier && self.view.ammo(u)>0).take(8) {
-                wing[count]=plane.actor; count+=1;
-            }
-            let target=visible.live[..visible.n].iter()
-                .filter(|v|v.contact.structure || matches!(v.contact.kind, Kind::Miner|Kind::Guardian|Kind::Tank|Kind::Ifv))
-                .min_by_key(|v| {
-                    let score=match (STRIKE,v.contact.kind) {
-                        (1,Kind::Guardian)=>40,(1,Kind::Tank|Kind::Ifv)=>20,
-                        (2,Kind::Power)=>30,(3,Kind::Miner)=>30,(4,Kind::Factory)=>30,
-                        (_,Kind::Yard)=>15, _=>v.contact.priority
-                    };
-                    (-score,v.contact.at.distance2(home),v.contact.at)
-                });
-            if count>=FLIGHT && let Some(v)=target && self.view.visible_enemy(v.target)
-                && self.submit(Order::attack(&wing[..count],v.target)) {
-                self.sortie=now;event("SK sortie",&[count as i32,v.contact.kind as i32,v.contact.at.x,v.contact.at.y]);
-            }
-        }
         self.check_line(now, roster);
         let mut mobile = [Techno(0); 64];
         let mut nmobile = 0;
@@ -559,7 +525,6 @@ impl Player {
         if self.phase == Phase::Returning {
             self.engaged = false;
             if prior != self.phase {
-                self.routs+=1;
                 event("SK regroup", &[n as i32, nearby as i32]);
                 self.last_order = Objective::Wait;
                 self.recall = now - 180;
@@ -635,7 +600,7 @@ impl Player {
             }
         }
         // Short range fire control. The target token is never kept across frames.
-        if now - self.last_focus >= 36 {
+        if now - self.last_focus >= AIM {
             self.last_focus = now;
             let mut group = [Techno(0); 16];
             let lead = roster
@@ -645,10 +610,10 @@ impl Player {
             let Some(lead) = lead else { return };
             let enemy = visible.live[..visible.n]
                 .iter()
-                .filter(|v| v.contact.at.distance2(lead.at) <= 36)
+                .filter(|v| v.contact.at.distance2(lead.at) <= TARGET2)
                 .min_by_key(|v| {
                     (
-                        -armor_priority(v.contact),
+                        -(armor_priority(v.contact)+if matches!((PRIORITY,v.contact.kind),(1,Kind::Tank)|(2,Kind::Ifv)){1}else{0}),
                         v.contact.at.distance2(lead.at),
                         v.contact.at,
                     )
@@ -659,7 +624,7 @@ impl Player {
                 let mut count = 0;
                 for o in roster
                     .iter()
-                    .filter(|o| o.kind == Kind::Tank && o.at.distance2(v.contact.at) <= 42)
+                    .filter(|o| o.kind == Kind::Tank && o.at.distance2(v.contact.at) <= GROUP2)
                     .take(16)
                 {
                     group[count] = o.actor;
