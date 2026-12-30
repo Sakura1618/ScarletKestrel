@@ -1,5 +1,6 @@
 """Offline match runner. Append-only evidence, with a separate replay pass."""
 import argparse
+from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import json
 import os
