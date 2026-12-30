@@ -99,7 +99,7 @@ impl Player {
     }
 
     fn supply_front(&self, now: i32, b: economy::Base) -> bool {
-        (self.combined || self.joint_push())
+        ((self.combined && self.supply_lock) || self.joint_push())
             && now
                 < match self.view.side {
                     Faction::Yuri => YURI_REPLACE,

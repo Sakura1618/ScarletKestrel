@@ -401,9 +401,15 @@ impl Player {
         }
 
         let heavy = self.armored_industry.is_some_and(|seen| now - seen <= 3600);
+        let outposts = contacts
+            .iter()
+            .filter(|c| c.structure && c.kind == Kind::Other)
+            .count();
         let mix_at = match self.view.side {
             Faction::Allied if heavy => ALLIED_MIX,
-            Faction::Soviet if heavy => MIX_AT,
+            Faction::Soviet if heavy => {
+                MIX_AT + i32::from(THICK_LINE > 0 && outposts >= THICK_LINE)
+            }
             Faction::Yuri if heavy => YURI_MIX_HEAVY,
             Faction::Yuri if self.industry.is_some() || self.intel.clue().is_some() => YURI_MIX,
             _ => 0,
@@ -416,6 +422,16 @@ impl Player {
             && roster.base.tanks >= mix_at
         {
             self.combined = true;
+            self.supply_lock =
+                self.view.side != Faction::Allied || roster.base.cash < ARMOR_RESERVE;
+            event(
+                "SK lead",
+                &[
+                    outposts as i32,
+                    roster.base.cash,
+                    i32::from(self.supply_lock),
+                ],
+            );
             event("SK combine", &[roster.base.tanks, self.infantry_orders]);
         }
 

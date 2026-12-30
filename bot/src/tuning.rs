@@ -128,5 +128,8 @@ pub const FAST_SCREEN: i32 = 0;
 pub const FAST_AFTER: i32 = 18;
 pub const SCREEN_DELAY: i32 = 200;
 
-pub const AIRDROP_AFTER: i32 = 15;
+pub const AIRDROP_AFTER: i32 = 0;
 pub const LANDING: i32 = 0;
+
+pub const ARMOR_RESERVE: i32 = 1050;
+pub const THICK_LINE: usize = 2;
