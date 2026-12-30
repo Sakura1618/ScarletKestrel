@@ -76,7 +76,7 @@ def engine(test=False):
         save(folder/"receipt.json", dict(bench=digest(SIM), patch=digest(PATCH), rust=RUST, sources=SOURCES))
 
 
-def module(probes=False):
+def module(probes=False, tank_first=False):
     require(output(["git","rev-parse","HEAD"], SDK) == SOURCES["sdk"]["commit"]
             and not output(["git","status","--porcelain"], SDK), "unapproved SDK")
     cwd = ROOT / ("tests/probe" if probes else "bot")
@@ -87,6 +87,8 @@ def module(probes=False):
             run(cmd + extra, cwd)
             shutil.copyfile(target / "seat_probe.wasm", BOTS / (name+".wasm"))
         return
+    if tank_first:
+        cmd += ["--features", "tank-first"]
     run(cmd, cwd)
     src = target / "scarlet_kestrel.wasm"
     info = inspect(src)
@@ -104,7 +106,7 @@ def module(probes=False):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("component", choices=["setup","engine","engine-tests","probe","bot"])
+    p.add_argument("component", choices=["setup","engine","engine-tests","probe","bot","tank-first"])
     which = p.parse_args().component
     if which == "setup":
         sources()
@@ -114,4 +116,4 @@ if __name__ == "__main__":
     elif which.startswith("engine"):
         engine(test=which.endswith("tests"))
     else:
-        module(which == "probe")
+        module(which == "probe", which == "tank-first")
