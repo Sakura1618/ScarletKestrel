@@ -132,7 +132,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       assert([0,3,4,6,7,9,11,12,13,14,17,18,19,20,26,27].includes(command));
       if(command===13) {
         assert.equal(ids.length,1);
-        assert(army.some(u=>u.handle===ids[0] && u.kind==="YACNST"));
+        assert(army.some(u=>u.handle===ids[0] && ["YACNST","GACNST","NACNST"].includes(u.kind)));
       }
       if(command===3 || command===18) assert(contacts.some(x=>x.handle===target));
       if(command===19) {

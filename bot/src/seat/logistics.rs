@@ -3,7 +3,8 @@ use super::*;
 impl Player {
     pub(super) fn mining(&mut self, now: i32, roster: &Roster, home: Point) {
         self.oil_plan(now, roster, home);
-        let route = GROUND_MINES > 0 && self.extra_wave() && self.view.side != Faction::Yuri;
+        let route =
+            GROUND_MINES > 0 && self.extra_wave() && self.response.conscripts(self.view.side);
         if (self.view.side == Faction::Yuri && RICH_MINES > 0) || (route && GROUND_MINES != 2) {
             if now >= self.ore_survey || self.mines_seen != roster.base.refineries {
                 self.ore_survey = now + 900;
@@ -220,14 +221,19 @@ impl Player {
         // surviving crew and buildability. There is no buy/sell loop.
         let b = roster.base;
         if LIQUIDATE > 0
-            && self.view.side == Faction::Yuri
-            && self.response.line == Some(Faction::Soviet)
+            && match self.view.side {
+                Faction::Allied => self.response.line == Some(Faction::Soviet),
+                Faction::Soviet => self.response.line.is_some(),
+                Faction::Yuri => {
+                    matches!(self.response.line, Some(Faction::Yuri | Faction::Soviet))
+                }
+            }
             && self.extra_wave()
             && !self.intel.imminent
             && b.barracks >= 2
             && b.power > 0
             && b.reserve >= 0
-            && b.refineries >= YURI_MINES
+            && b.refineries >= self.response.mines(self.view.side)
             && b.miners > 0
             && b.factories == 0
             && self.infantry_orders >= LIQUIDATE

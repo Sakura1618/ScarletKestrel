@@ -143,7 +143,7 @@ pub const BLIND: i32 = 0;
 pub const MUSTER_GAP: i32 = 11;
 pub const MUSTER_SHARE: usize = 42;
 
-pub const GROUND_MINES: i32 = 0;
+pub const GROUND_MINES: i32 = 3;
 pub const HARVEST_MIN: i32 = 300;
 
 pub const CLONES: i32 = 0;
