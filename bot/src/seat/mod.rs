@@ -247,7 +247,7 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
-        } else if self.infantry_orders < if self.infantry_pressure { 36 } else { 12 }
+        } else if self.infantry_orders < if self.infantry_pressure { 36 } else { 7 }
             && base.barracks > 0
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
             && self.view.permitted(Kind::Gi)
@@ -408,7 +408,7 @@ impl Player {
             army[n] = o.actor;
             n += 1;
         }
-        if ntoggle > 0 {
+        if now % 36 == 4 && ntoggle > 0 {
             self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
         }
         if now % 300 == 4 && self.infantry_orders > 0 {
