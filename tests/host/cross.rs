@@ -13,7 +13,7 @@ fn scarlet_m3_cross_observations() {
         "[Countries]\n0=Russians\n1=Americans\n\
          [VehicleTypes]\n0=MTNK\n1=HTNK\n2=LTNK\n\
          [InfantryTypes]\n0=ADOG\n1=E1\n2=DOG\n3=E2\n4=BRUTE\n5=INIT\n\
-         [BuildingTypes]\n0=GACNST\n1=NACNST\n2=YACNST\n3=NAWEAP\n4=NAPOWR\n5=NALASR\n\
+         [BuildingTypes]\n0=GACNST\n1=NACNST\n2=YACNST\n3=NAWEAP\n4=NAPOWR\n5=NALASR\n6=CARUS08\n\
          [MTNK]\nStrength=300\nSpeed=5\nLocomotor={4A582741-9839-11d1-B709-00A024DDAFD1}\nMovementZone=Normal\n\
          [HTNK]\nStrength=400\nSpeed=5\nLocomotor={4A582741-9839-11d1-B709-00A024DDAFD1}\nMovementZone=Normal\n\
          [LTNK]\nStrength=300\nSpeed=5\nLocomotor={4A582741-9839-11d1-B709-00A024DDAFD1}\nMovementZone=Normal\n\
@@ -24,6 +24,7 @@ fn scarlet_m3_cross_observations() {
          [YACNST]\nStrength=1000\nConstructionYard=yes\nFactory=BuildingType\nFoundation=1x1\n\
          [NAPOWR]\nStrength=600\nPower=200\nFoundation=1x1\n\
          [NALASR]\nStrength=400\nFoundation=1x1\n\
+         [CARUS08]\nStrength=800\nCanBeOccupied=yes\nFoundation=1x1\n\
          [NAWEAP]\nStrength=800\nFactory=UnitType\nFoundation=1x1\n"
     )).unwrap();
     let types = [
@@ -238,6 +239,104 @@ fn scarlet_m3_cross_observations() {
                         "log divergence {a}/{b} {variant} at {n}"
                     );
                 }
+            }
+        }
+    }
+    // This is a separate capacity probe. The simulation creates the two
+    // roster shapes, then passes normal StandardPlayer callbacks to the guest.
+    for (a, &(yard, scout, rifle, tank)) in types.iter().enumerate() {
+        for (b, &(_, _, foreign, vehicle)) in types.iter().enumerate() {
+            for town in 0..=1 {
+                let mut sim = crate::sim::arena_fixture::rival_arena(&rules, 13);
+                intern_rule_type_ids(sim.interner_mut_for_test(), &rules);
+                sim.session_mut_for_test()
+                    .install_waypoints(&std::collections::HashMap::from([
+                        (
+                            0,
+                            Waypoint {
+                                index: 0,
+                                rx: 4,
+                                ry: 4,
+                            },
+                        ),
+                        (
+                            1,
+                            Waypoint {
+                                index: 1,
+                                rx: 24,
+                                ry: 24,
+                            },
+                        ),
+                    ]));
+                let mut controlled = Vec::new();
+                controlled.push(sim.spawn_object(yard, "Russians", 4, 4, 0, &rules).unwrap());
+                controlled.push(
+                    sim.spawn_object(scout, "Russians", 6, 4, 0, &rules)
+                        .unwrap(),
+                );
+                // Full size of the bot's local roster. Distinct cells.
+                for i in 0..94 {
+                    let kind = if i < 60 { rifle } else { tank };
+                    controlled.push(
+                        sim.spawn_object(kind, "Russians", 19 - i % 10, 12 + i / 10, 0, &rules)
+                            .unwrap(),
+                    );
+                }
+                let mut fog = FogState::new(32, 32);
+                let own = sim.houses().order()[0];
+                fog.mark_visible_for_owner(own, 4, 4);
+                let mut targets = Vec::new();
+                for i in 0..64 {
+                    let kind = if i < 4 {
+                        foreign
+                    } else if town == 1 {
+                        "CARUS08"
+                    } else if i < 48 {
+                        foreign
+                    } else {
+                        vehicle
+                    };
+                    let x = 20 + i % 8;
+                    let y = 14 + i / 8;
+                    targets.push(
+                        sim.spawn_object(kind, "Americans", x, y, 0, &rules)
+                            .unwrap(),
+                    );
+                    fog.mark_visible_for_owner(own, x, y);
+                }
+                sim.resolve_type_handles(&rules);
+                assert!(
+                    sim.ext_modules_mut()
+                        .claims_mut_for_test()
+                        .seat_bot_with_policy_for_test(0, 0, BotSeatPolicy::StandardPlayer)
+                );
+                let source = ModuleSource::Bot(0);
+                sim.install_ext_module(&rules, source, &bytes).unwrap();
+                *sim.fog_mut_for_test() = fog;
+                let mut peak = 0;
+                let mut orders = 0;
+                for tick in [0, 2, 4, 11, 28, 64, 124, 304, 604, 1204, 1504, 1804] {
+                    sim.session_mut_for_test().set_binary_frame_for_test(tick);
+                    sim.run_ext_module_phase_impl(&rules, None, &mut FrameEffects::default());
+                    let status = sim.ext_modules().status();
+                    assert_eq!(
+                        status[0].1, None,
+                        "capacity profile {a}/{b} town={town} tick={tick}"
+                    );
+                    peak = peak.max(sim.ext_modules().last_frame_ops()[0]);
+                    let issued =
+                        sim.with_module_host(&rules, source, |host| std::mem::take(host.orders));
+                    for order in issued {
+                        assert!(order.units.iter().all(|unit| controlled.contains(unit)));
+                        if let OrderCommand::Attack(t) = order.command {
+                            assert!(targets.contains(&t));
+                        }
+                        orders += 1;
+                    }
+                    let _ = sim.ext_modules_mut().take_log();
+                }
+                assert!(orders > 0 && peak > 0 && peak <= 500000);
+                eprintln!("M3 load {a}/{b} town {town}: 12 samples peak {peak} orders {orders}");
             }
         }
     }

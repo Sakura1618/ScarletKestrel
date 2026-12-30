@@ -278,7 +278,7 @@ class FrozenDeliveryTests(unittest.TestCase):
 
     def test_existing_harness_detects_tampering_without_starting_an_engine(self):
         from tools import m3_checks
-        source=ROOT/"runs/m3-cross-20261230T231001431130Z"
+        source=ROOT/"runs/m3-cross-20261230T233249402284Z"
         if not source.is_dir():
             self.skipTest("requires local host fixture")
         data=read(source/"verified.json")
@@ -338,3 +338,21 @@ class LossReportTests(unittest.TestCase):
         self.assertEqual(seen["first_armor_or_miner_sample"],3005)
         self.assertEqual(seen["last_cash"],0)
         self.assertEqual(diagnostic(dict(events,breach=[(2800,[])]))["stage"],"post_breach")
+
+class CapacityTests(unittest.TestCase):
+    def test_comparison_requires_complete_and_identical_workloads(self):
+        from tools.m3_capacity import compare,measures
+        lines=[f"M3 load {a}/{b} town {n}: 12 samples peak 500000 orders 2"
+               for a in range(3) for b in range(3) for n in range(2)]
+        text="\n".join(lines)
+        result=measures(text)
+        self.assertEqual(result["samples"],216)
+        for broken in ("\n".join(lines[1:]),text+"\n"+lines[1],
+                       text.replace("500000","500001",1),text.replace("orders 2","orders 0",1)):
+            with self.assertRaises(ValueError):
+                measures(broken)
+        a=dict(result,fixture="a",host="same")
+        with self.assertRaises(ValueError):
+            compare(a,dict(a,fixture="b"))
+        with self.assertRaises(ValueError):
+            compare(a,dict(measures(text.replace("orders 2","orders 3",1)),fixture="a",host="same"))

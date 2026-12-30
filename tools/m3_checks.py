@@ -7,7 +7,7 @@ import os
 from pathlib import Path
 import subprocess
 
-from . import m3, m3_admit, m3_cross, m3_hidden, m3_report, wasm
+from . import m3, m3_admit, m3_capacity, m3_cross, m3_hidden, m3_report, wasm
 from .verify import read
 from .workspace import (ROOT, ENGINE, CANDIDATE, SOURCES, require, digest, check)
 
@@ -47,7 +47,8 @@ def probes(admission,hidden,cross,module):
     gate=m3_admit.validate(admission)
     require(json.loads(json.dumps(gate))==read(admission/"verified.json"),"admission receipt mismatch")
     return dict(permissions=len(gate["checks"]),admission=digest(admission/"verified.json"),
-                families=hidden_result(hidden,module),contacts=cross_result(cross,module))
+                families=hidden_result(hidden,module),contacts=cross_result(cross,module),
+                capacity=m3_capacity.validate(cross))
 
 
 def interface(receipts,proof,reference):

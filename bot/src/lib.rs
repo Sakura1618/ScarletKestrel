@@ -2,6 +2,7 @@
 #![deny(unsafe_op_in_unsafe_fn)]
 
 pub mod assault;
+pub mod catalog;
 pub mod concentration;
 pub mod economy;
 pub mod faction;

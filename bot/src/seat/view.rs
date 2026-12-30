@@ -1,5 +1,6 @@
 //! The only SDK read boundary. Never infer information from handle values,
 //! operation counts, pagination cursors or refused reads.
+use crate::catalog::Catalog;
 use crate::economy::{Base, Kind};
 use crate::faction::{ALL, Faction, TYPES};
 use crate::strategy::{Contact, Point, building_score, scout_goal};
@@ -53,7 +54,8 @@ pub struct View {
     pub side: Faction,
     identified: bool,
     sites_of_interest: [TypeRef; 5],
-    shelters: [TypeRef; super::shelters::TYPES.len()],
+    roles: Catalog<{ Kind::ALL.len() * ALL.len() }>,
+    shelters: Catalog<{ super::shelters::TYPES.len() }>,
     fortifications: [TypeRef; 8],
     other_ships: [TypeRef; 6],
 }
@@ -87,13 +89,16 @@ impl View {
             types,
             side: Faction::Allied,
             identified: false,
-            shelters: super::shelters::TYPES.map(|(name, _, _)| {
+            roles: Catalog::new(core::array::from_fn(|i| {
+                types[i / Kind::ALL.len()][i % Kind::ALL.len()].0
+            })),
+            shelters: Catalog::new(super::shelters::TYPES.map(|(name, _, _)| {
                 if crate::tuning::CLASSIFY > 0 {
-                    TypeRef::techno_type(name).unwrap_or_default()
+                    TypeRef::techno_type(name).unwrap_or_default().0
                 } else {
-                    TypeRef(0)
+                    0
                 }
-            }),
+            })),
             other_ships: ["SQD", "DLPH", "AEGIS", "LCRF", "SAPC", "HYD"]
                 .map(|s| TypeRef::techno_type(s).unwrap_or_default()),
             fortifications: [
@@ -127,15 +132,8 @@ impl View {
         self.role(ty).map_or(Kind::Other, |v| v.1)
     }
     fn role(&self, ty: i64) -> Option<(Faction, Kind)> {
-        if ty == 0 {
-            return None;
-        }
-        for side in ALL {
-            if let Some(i) = self.types[side as usize].iter().position(|t| t.0 == ty) {
-                return Some((side, Kind::ALL[i]));
-            }
-        }
-        None
+        let i = self.roles.find(ty)?;
+        Some((ALL[i / Kind::ALL.len()], Kind::ALL[i % Kind::ALL.len()]))
     }
     pub fn permitted(&self, k: Kind) -> bool {
         k != Kind::Other && !self.ty(k).is_none() && get(self.ty(k), Prop::Buildable) == Ok(1)
@@ -333,7 +331,7 @@ impl View {
                     4 | 5 => 4,
                     _ => 5,
                 }
-            } else if self.shelters.iter().any(|b| b.0 == ty) {
+            } else if self.shelters.find(ty).is_some() {
                 2
             } else if self.sites_of_interest.iter().any(|b| b.0 == ty) {
                 3
@@ -353,7 +351,7 @@ impl View {
         if code == 0 {
             return None;
         }
-        let index = self.shelters.iter().position(|x| x.0 == code)?;
+        let index = self.shelters.find(code)?;
         let (_, width, height) = super::shelters::TYPES[index];
         Some((width, height))
     }
