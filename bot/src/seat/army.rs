@@ -33,7 +33,11 @@ impl Player {
             committed: self.engaged,
             found: self.found_base,
         };
-        if MUSTER_GAP > 0 && self.extra_wave() {
+        if MUSTER_GAP > 0
+            && self.extra_wave()
+            && self.view.side == Faction::Yuri
+            && self.response.line == Some(Faction::Soviet)
+        {
             use crate::route::Turn;
             match self
                 .muster
@@ -195,7 +199,8 @@ impl Player {
         }
         let mut plan = Assignments::default();
         let mut damage = crate::fire_control::FirePlan::default();
-        if AIM_STYLE > 0 {
+        let precision = AIM_STYLE > 0 && self.view.side != Faction::Soviet;
+        if precision {
             for v in visible.live[..visible.n].iter().take(TARGETS) {
                 damage.observe(
                     self.view.side,
@@ -216,7 +221,7 @@ impl Player {
             if allied && GI_FIRE == 1 && !self.view.deployed(o) {
                 continue;
             }
-            let aim = if AIM_STYLE > 0 {
+            let aim = if precision {
                 damage.pick(o.at)
             } else {
                 plan.pick(o.at, contacts)
@@ -509,8 +514,11 @@ impl Player {
             && roster.base.tanks >= mix_at
         {
             self.combined = true;
-            self.supply_lock =
-                self.view.side != Faction::Allied || roster.base.cash < ARMOR_RESERVE;
+            self.supply_lock = match self.view.side {
+                Faction::Allied => roster.base.cash < ARMOR_RESERVE,
+                Faction::Soviet => roster.base.cash < RHINO_RESERVE,
+                Faction::Yuri => false,
+            };
             event(
                 "SK lead",
                 &[

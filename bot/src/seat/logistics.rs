@@ -259,6 +259,7 @@ impl Player {
         {
             self.oil.trained(now);
         } else if self.extra_wave()
+            && self.response.conscripts(self.view.side)
             && self.screen.trained < FAST_SCREEN
             && self.infantry_orders >= FAST_AFTER
             && self.view.own(Prop::Factory_Infantry_Queued) == 0

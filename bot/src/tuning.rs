@@ -122,11 +122,11 @@ pub const RUSH_MINES: i32 = 1;
 pub const RUSH_END: i32 = 18000;
 pub const RUSH_LIMIT: i32 = 200;
 
-pub const SOVIET_REPLACE: i32 = 0;
+pub const SOVIET_REPLACE: i32 = 9000;
 
-pub const FAST_SCREEN: i32 = 0;
-pub const FAST_AFTER: i32 = 18;
-pub const SCREEN_DELAY: i32 = 200;
+pub const FAST_SCREEN: i32 = 3;
+pub const FAST_AFTER: i32 = 10;
+pub const SCREEN_DELAY: i32 = 540;
 
 pub const AIRDROP_AFTER: i32 = 0;
 pub const LANDING: i32 = 0;
@@ -140,12 +140,14 @@ pub const AFTER_BREACH: i32 = 1;
 
 pub const BLIND: i32 = 0;
 
-pub const MUSTER_GAP: i32 = 0;
+pub const MUSTER_GAP: i32 = 11;
 pub const MUSTER_SHARE: usize = 42;
 
 pub const GROUND_MINES: i32 = 0;
 pub const HARVEST_MIN: i32 = 300;
 
-pub const CLONES: i32 = 1;
+pub const CLONES: i32 = 0;
 pub const PSI_NEAR: usize = 3;
 pub const CONTROL_RADIUS: i32 = 81;
+
+pub const RHINO_RESERVE: i32 = 900;
