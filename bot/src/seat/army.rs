@@ -278,9 +278,14 @@ impl Player {
     ) {
         use crate::volley::{Assignments, SHOOTERS, TARGETS};
         let allied = self.view.side == Faction::Allied;
+        let interval = if self.concentrate() {
+            FOCUS_FRAMES
+        } else {
+            VOLLEY_FRAMES
+        };
         if (allied && (GI_FIRE == 0 || !self.extra_wave()))
             || !self.infantry_pressure
-            || (!self.skirmishing() && now % VOLLEY_FRAMES != 4)
+            || (!self.skirmishing() && now % interval != 4)
         {
             return;
         }
