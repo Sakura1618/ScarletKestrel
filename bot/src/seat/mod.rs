@@ -371,6 +371,7 @@ impl Player {
         let contacts = &observations[..visible.n];
         self.intel.observe(now, home, contacts);
         self.approach.observe(now, goal, contacts);
+        if now>=7000 && now % (if now<14500 {60}else{600})==16 {self.view.sample_fight(roster,&visible);}
         let riflemen = visible.live[..visible.n]
             .iter()
             .filter(|v| v.contact.kind == Kind::Gi)
