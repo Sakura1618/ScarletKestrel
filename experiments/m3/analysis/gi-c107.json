@@ -1,0 +1,2300 @@
+{
+  "after": "m3-c107-outlay-20261230T224017525287Z",
+  "before": "m3-c85-supply-20261230T210911141910Z",
+  "evidence": [
+    {
+      "digests": [
+        "13a6ebc408aa2e9398f7cf4ebb6ee6eda33fcf31d26e7ca2f55f5d7c5aee3dc3",
+        "6048ca74e97d5d03d900412161f283ed7244ea4f4bb4669f7f0649f01594d8d6"
+      ],
+      "events": [
+        228,
+        277
+      ],
+      "first_change": {
+        "after": [
+          [
+            2629,
+            "build",
+            [
+              4
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2645,
+            "recon",
+            [
+              13,
+              0,
+              1,
+              0,
+              0,
+              5
+            ]
+          ]
+        ],
+        "index": 91
+      },
+      "key": "AS001",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        7186,
+        8224
+      ]
+    },
+    {
+      "digests": [
+        "b622104e70228fd723ac2a1183baf349912614a2890552630fb003356c68375b",
+        "c586a9d2d0b40757fef45de86a89721c784b597e2d5fabcb4682f6aa5c731e5e"
+      ],
+      "events": [
+        366,
+        444
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              12,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 86
+      },
+      "key": "AS002",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        11299,
+        12885
+      ]
+    },
+    {
+      "digests": [
+        "f23e46c72c7491f82e0d2c7d07ab24e216764d898d6fb968a38536f7fb6546cd",
+        "a4413c0f53061149d4090973a8e9ea6f128aef9acca0686f47a20102f8fe6951"
+      ],
+      "events": [
+        1220,
+        279
+      ],
+      "first_change": {
+        "after": [
+          [
+            2629,
+            "build",
+            [
+              4
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2645,
+            "recon",
+            [
+              15,
+              0,
+              1,
+              0,
+              0,
+              5
+            ]
+          ]
+        ],
+        "index": 90
+      },
+      "key": "AS003",
+      "results": [
+        "timeout",
+        "win"
+      ],
+      "ticks": [
+        40000,
+        8404
+      ]
+    },
+    {
+      "digests": [
+        "0c7f2e7ea49d80b172987c913830be1292d4d83abe7ea812e650e1bb92454f33",
+        "a82c98d9f3a937f75b692d85d7af4a522e61257d2a775caa71836f8095ace87e"
+      ],
+      "events": [
+        543,
+        417
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              13,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 87
+      },
+      "key": "AS004",
+      "results": [
+        "loss",
+        "win"
+      ],
+      "ticks": [
+        20242,
+        12195
+      ]
+    },
+    {
+      "digests": [
+        "b6ebd907f82ba238af70032357cecc1fa3290dcf0c544a2032b83aa8298f6924",
+        "731d7b0f91f018e88093e823b0ae4fa450773cfd825d6cfeedcc57ddc6003f4b"
+      ],
+      "events": [
+        395,
+        361
+      ],
+      "first_change": {
+        "after": [
+          [
+            2629,
+            "build",
+            [
+              4
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2645,
+            "recon",
+            [
+              14,
+              0,
+              1,
+              0,
+              0,
+              5
+            ]
+          ]
+        ],
+        "index": 90
+      },
+      "key": "AS005",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        12561,
+        10281
+      ]
+    },
+    {
+      "digests": [
+        "76770a6dd606ce6dba772b60621d4540580c55c57222ccdc68f21a728a95cec9",
+        "17256764bc1b3985a0e01f7a842916ed31f47bde499fc792a497f692d96f0c89"
+      ],
+      "events": [
+        577,
+        506
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              13,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 88
+      },
+      "key": "AS006",
+      "results": [
+        "loss",
+        "loss"
+      ],
+      "ticks": [
+        21012,
+        17569
+      ]
+    },
+    {
+      "digests": [
+        "23b42a824c5009dbf06aa04b02514c30fcda5386abc9028e51d169bcdf06509c",
+        "b2e14defda963a017813b5da6fe3346d0b90ccbab28ce7b7a0d5c56f04eaac87"
+      ],
+      "events": [
+        212,
+        212
+      ],
+      "first_change": {
+        "after": [
+          [
+            4085,
+            "recon",
+            [
+              18,
+              0,
+              1,
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4085,
+            "recon",
+            [
+              19,
+              0,
+              1,
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "index": 137
+      },
+      "key": "AS013",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6375,
+        6423
+      ]
+    },
+    {
+      "digests": [
+        "88bbd3b153fbffc6f083ac70e243dc00b4f79a4464e5d9291cf567467ceb5cec",
+        "fc032469c3f766cee5e3429eb91b97e30de0dca940d96ecf36a9c3ebfd590614"
+      ],
+      "events": [
+        200,
+        210
+      ],
+      "first_change": {
+        "after": [
+          [
+            3833,
+            "assault",
+            [
+              33,
+              4,
+              12
+            ]
+          ]
+        ],
+        "before": [
+          [
+            3833,
+            "assault",
+            [
+              32,
+              5,
+              12
+            ]
+          ]
+        ],
+        "index": 133
+      },
+      "key": "AS014",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5707,
+        6125
+      ]
+    },
+    {
+      "digests": [
+        "ae09dad4be1947333e702c548b5adcf7ab325a75080e3486e2b72a9c7e30c92a",
+        "ff318fdd235e51b44b2d67700df0bb8a326ec61182b381c0b438e2580137a7b0"
+      ],
+      "events": [
+        206,
+        214
+      ],
+      "first_change": {
+        "after": [
+          [
+            3905,
+            "platoon",
+            [
+              40,
+              0,
+              6
+            ]
+          ]
+        ],
+        "before": [
+          [
+            3905,
+            "platoon",
+            [
+              40,
+              0,
+              5
+            ]
+          ]
+        ],
+        "index": 135
+      },
+      "key": "AS015",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6227,
+        6441
+      ]
+    },
+    {
+      "digests": [
+        "8679b6af9584ed079df27c235d61e1c374c904440c76989b1f4f2d16e9cfc04f",
+        "a3f08e9946bdd631f2608c85f8d360abd94f019fa779d830791ed26124ce4fd0"
+      ],
+      "events": [
+        209,
+        209
+      ],
+      "first_change": {
+        "after": [
+          [
+            4205,
+            "recon",
+            [
+              15,
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4205,
+            "recon",
+            [
+              17,
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          ]
+        ],
+        "index": 145
+      },
+      "key": "AS016",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6079,
+        6234
+      ]
+    },
+    {
+      "digests": [
+        "f852e59d789e228a154ac65a90e6eb0d358e05b14b7bb3b04e5040ad84ed492f",
+        "3fc8309397f00cd67f03df6026f9c71ae12eb5d68f927023ab686c0ebab3592c"
+      ],
+      "events": [
+        212,
+        214
+      ],
+      "first_change": {
+        "after": [
+          [
+            4205,
+            "recon",
+            [
+              14,
+              0,
+              1,
+              0,
+              0,
+              2
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4205,
+            "recon",
+            [
+              15,
+              0,
+              1,
+              0,
+              0,
+              2
+            ]
+          ]
+        ],
+        "index": 141
+      },
+      "key": "AS017",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6373,
+        6426
+      ]
+    },
+    {
+      "digests": [
+        "0256b18f8ae228021de7ff6b9a190b47fc17de2e8cfa152e47a9a90bde40cc71",
+        "e54ba88964bce4ab32dca36cae85e23b66e2409291a4d308b6722ba88fe7b99e"
+      ],
+      "events": [
+        207,
+        207
+      ],
+      "first_change": {
+        "after": [
+          [
+            3845,
+            "recon",
+            [
+              15,
+              0,
+              0,
+              1,
+              2,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            3845,
+            "recon",
+            [
+              14,
+              0,
+              0,
+              1,
+              2,
+              0
+            ]
+          ]
+        ],
+        "index": 133
+      },
+      "key": "AS018",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6023,
+        6139
+      ]
+    },
+    {
+      "digests": [
+        "b8c563e8aa1583f436715821e7d3662e277cb4f9370cf76ed9a25161053c6da7",
+        "f8981e6f48937ed1e7ea6970100e3e74de0d527c94e49dca4315567b13a690af"
+      ],
+      "events": [
+        186,
+        188
+      ],
+      "first_change": {
+        "after": [
+          [
+            4085,
+            "recon",
+            [
+              18,
+              0,
+              1,
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4085,
+            "recon",
+            [
+              19,
+              0,
+              1,
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "index": 138
+      },
+      "key": "AS025",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5463,
+        5574
+      ]
+    },
+    {
+      "digests": [
+        "6645e9ffa5dad18ee326651fe67f50cdb8d714b4843169280b41b0da0fb91f0e",
+        "57935d20ded82f51878b8636fb56f162de3b0de2fbd5fae66b4cb214cf04d171"
+      ],
+      "events": [
+        201,
+        201
+      ],
+      "first_change": {
+        "after": [
+          [
+            4205,
+            "ranks",
+            [
+              38,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4205,
+            "ranks",
+            [
+              38,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 146
+      },
+      "key": "AS026",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5906,
+        5797
+      ]
+    },
+    {
+      "digests": [
+        "724aa6a6a4da95668998ae07445974a714c926b259944fea13372f6f315e783b",
+        "7fe8580f264ac15f504563d5631db2bd4bca6ae320b8b8cecd61e5c965e74d5b"
+      ],
+      "events": [
+        187,
+        191
+      ],
+      "first_change": {
+        "after": [
+          [
+            4205,
+            "recon",
+            [
+              18,
+              0,
+              1,
+              0,
+              1,
+              4
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4205,
+            "recon",
+            [
+              18,
+              0,
+              1,
+              0,
+              2,
+              4
+            ]
+          ]
+        ],
+        "index": 143
+      },
+      "key": "AS027",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5481,
+        5546
+      ]
+    },
+    {
+      "digests": [
+        "6d1fe343a3d581ecb7965a2a391bae5e7142bca1ca50c762e488bb71c9ad61a0",
+        "1aba60d6ef60d38c2deeb6034133ae11fcb371cd77078842b8e408a71b7402d8"
+      ],
+      "events": [
+        195,
+        266
+      ],
+      "first_change": {
+        "after": [
+          [
+            4505,
+            "ranks",
+            [
+              40,
+              0,
+              0,
+              2,
+              1,
+              2
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4505,
+            "ranks",
+            [
+              40,
+              0,
+              0,
+              5,
+              2,
+              2
+            ]
+          ]
+        ],
+        "index": 148
+      },
+      "key": "AS028",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5949,
+        8645
+      ]
+    },
+    {
+      "digests": [
+        "9faa8ea8cf6f4613b155cba2cc2aa5085074ff0e737f2fd9848b251e9d27b98c",
+        "f47e1229756dc5d59ed13771a4a3b3d01d842c84ff860b027df26e72f8699df6"
+      ],
+      "events": [
+        189,
+        240
+      ],
+      "first_change": {
+        "after": [
+          [
+            4505,
+            "ranks",
+            [
+              42,
+              0,
+              0,
+              15,
+              14,
+              3
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4505,
+            "ranks",
+            [
+              42,
+              0,
+              0,
+              14,
+              19,
+              3
+            ]
+          ]
+        ],
+        "index": 151
+      },
+      "key": "AS029",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5557,
+        7371
+      ]
+    },
+    {
+      "digests": [
+        "e64e9b9dd1e8fd8bac6f92c212999ba696599aa04faa4ad7bd9e2ed6cef3f36a",
+        "100a54fb4684360de6e19064fa45b9fb7ccc26066aee751eea0ca1b575309ba3"
+      ],
+      "events": [
+        204,
+        207
+      ],
+      "first_change": {
+        "after": [
+          [
+            4505,
+            "ranks",
+            [
+              41,
+              0,
+              0,
+              1,
+              4,
+              2
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4505,
+            "ranks",
+            [
+              41,
+              0,
+              0,
+              0,
+              5,
+              2
+            ]
+          ]
+        ],
+        "index": 149
+      },
+      "key": "AS030",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6199,
+        6079
+      ]
+    },
+    {
+      "digests": [
+        "de208356514ea346d249ef31062c5692aca52c2d58e5fc26def38e3115c72fdb",
+        "9b2a7249366f3598d173be9fed7ea6e01b80772431adb8c4ce6774b699ec403b"
+      ],
+      "events": [
+        491,
+        238
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              16,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 83
+      },
+      "key": "AS037",
+      "results": [
+        "loss",
+        "win"
+      ],
+      "ticks": [
+        17848,
+        7064
+      ]
+    },
+    {
+      "digests": [
+        "ccdcb2dbea37f0324be75f1f2640037d024bf75d2364e2db48d2bf8a35b4aa8a",
+        "587bdb4677eb3f4aade86628a97dd1e041f56cbd408a9de0832c3a4c09e60d05"
+      ],
+      "events": [
+        243,
+        275
+      ],
+      "first_change": {
+        "after": [
+          [
+            2705,
+            "emplacements",
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2705,
+            "platoon",
+            [
+              23,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 94
+      },
+      "key": "AS038",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        8102,
+        8418
+      ]
+    },
+    {
+      "digests": [
+        "e5f7fc295df8fa4923b783be56df2014f164b1dc6edd6cce077eeef4287e27bb",
+        "8d9466c1eefe44611d5476852a220131d66a4076fb3518cc7ecd28bc8ad3af60"
+      ],
+      "events": [
+        274,
+        256
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              16,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 84
+      },
+      "key": "AS039",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        9284,
+        7702
+      ]
+    },
+    {
+      "digests": [
+        "7ea633ec9d200748d1a9313c8d53f649df16f02ce40ecb7c69163e0a511c1f89",
+        "df12456ebc12dc59e2c5650a4840c20a3794badd924a8c06fa3e83c9a244d84d"
+      ],
+      "events": [
+        248,
+        267
+      ],
+      "first_change": {
+        "after": [
+          [
+            2705,
+            "emplacements",
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2705,
+            "platoon",
+            [
+              23,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 94
+      },
+      "key": "AS040",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        8124,
+        8217
+      ]
+    },
+    {
+      "digests": [
+        "4440faf86fdae2abf251f15b72f7008b4af5778e3c37c835c028e28c0f580fcd",
+        "a97696aac01e23909e41cb55ee290f2a61033c456cf7a1a57a91ba17d732709c"
+      ],
+      "events": [
+        273,
+        264
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              16,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 84
+      },
+      "key": "AS041",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        9128,
+        8036
+      ]
+    },
+    {
+      "digests": [
+        "bf2705b833245eccea2413f7a9ef7f301801924c73c99426b4b410713d4f24f5",
+        "9cb33215e1a16279f0652b26bbced00aad792d8b9996f7d9c7a5d69b98db2823"
+      ],
+      "events": [
+        396,
+        310
+      ],
+      "first_change": {
+        "after": [
+          [
+            2705,
+            "emplacements",
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2705,
+            "platoon",
+            [
+              19,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 92
+      },
+      "key": "AS042",
+      "results": [
+        "loss",
+        "win"
+      ],
+      "ticks": [
+        13546,
+        9701
+      ]
+    },
+    {
+      "digests": [
+        "e6575d0631122633b5f8be64598ca243d4a316b3a99291df181b126e755853c5",
+        "e532b80cc44b75a7d7288dfab89b97679623f91d80177a0366462b00b47d1efe"
+      ],
+      "events": [
+        352,
+        253
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              17,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 86
+      },
+      "key": "AS049",
+      "results": [
+        "loss",
+        "win"
+      ],
+      "ticks": [
+        11833,
+        7242
+      ]
+    },
+    {
+      "digests": [
+        "971e689a87cb5d3de45f41014f8e92166dbc244673d6ecf46f185a625c14b5a0",
+        "e0445da7cd5bc3ab19ce57aae5977bc685f164285f4fe5b16c51cc1e799a88dc"
+      ],
+      "events": [
+        513,
+        294
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              16,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 86
+      },
+      "key": "AS050",
+      "results": [
+        "loss",
+        "win"
+      ],
+      "ticks": [
+        19931,
+        9016
+      ]
+    },
+    {
+      "digests": [
+        "13595c735cbc8664dd12d52811b2165945c9a785194c81e67925e62daa11899f",
+        "015bc69e9a5f2bad59d15d76ae24fb4e5632ed59a77815b9f61b745cd93fb8b9"
+      ],
+      "events": [
+        570,
+        572
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              17,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 85
+      },
+      "key": "AS051",
+      "results": [
+        "loss",
+        "loss"
+      ],
+      "ticks": [
+        20817,
+        18951
+      ]
+    },
+    {
+      "digests": [
+        "94194f463be8679c1ce2d2068741eb9fe6524f8628f1fc8f93a74706bb111c28",
+        "522906d8e538783ff9854cbb0f3b6b7696646e92cf9b38ecd1ee245ae09dd801"
+      ],
+      "events": [
+        355,
+        372
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              16,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 84
+      },
+      "key": "AS052",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        10935,
+        10995
+      ]
+    },
+    {
+      "digests": [
+        "ce251e38e80b50a1282639ba0203546bffeca88f60840b97ec647c5a4c43d884",
+        "3937c296d2b4c8b4f01596c7f568846cd94b00281ba01e6ad55f6a3305832d95"
+      ],
+      "events": [
+        490,
+        307
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              17,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 85
+      },
+      "key": "AS053",
+      "results": [
+        "loss",
+        "win"
+      ],
+      "ticks": [
+        17409,
+        9471
+      ]
+    },
+    {
+      "digests": [
+        "67b8b8ede11d8a897e4dad8aee71e1b00cade0b0df355f9726415eaf65853c9f",
+        "9fcd3560ba811f7a272af7b93137accb1ef778d004eae47d415d477873159c36"
+      ],
+      "events": [
+        280,
+        352
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              15,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 86
+      },
+      "key": "AS054",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        9402,
+        10952
+      ]
+    },
+    {
+      "digests": [
+        "bce492f5472fa70d2092913b164903a6749050dc94bbe48e3c6f15939da0f559",
+        "917295925288bd7db0a4873a913389c57da3e6bca6c59b6bcc7196691187dd0d"
+      ],
+      "events": [
+        209,
+        214
+      ],
+      "first_change": {
+        "after": [
+          [
+            4565,
+            "recon",
+            [
+              17,
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4565,
+            "recon",
+            [
+              17,
+              0,
+              0,
+              0,
+              1,
+              3
+            ]
+          ]
+        ],
+        "index": 158
+      },
+      "key": "AS061",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6072,
+        6340
+      ]
+    },
+    {
+      "digests": [
+        "594f1d548d01983a4be4ec42dd7a191a897809e642aee967bbddc39776527ed1",
+        "f03c0145c890c5f3d8d43277742d3c83fa6744c50cbfa04ccfd671c9c85d18c7"
+      ],
+      "events": [
+        225,
+        233
+      ],
+      "first_change": {
+        "after": [
+          [
+            4205,
+            "platoon",
+            [
+              39,
+              4,
+              7
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4205,
+            "platoon",
+            [
+              39,
+              4,
+              4
+            ]
+          ]
+        ],
+        "index": 146
+      },
+      "key": "AS062",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        7107,
+        7241
+      ]
+    },
+    {
+      "digests": [
+        "b462c77b702e98b9dd422b17a02702cb9e4a1cc881fd2ab34f1b81ca42761c46",
+        "b7ee8376a417b213de2dcc6524341cf900b3578604f09176696f8072c4deca6f"
+      ],
+      "events": [
+        241,
+        247
+      ],
+      "first_change": {
+        "after": [
+          [
+            4805,
+            "recon",
+            [
+              17,
+              0,
+              0,
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4805,
+            "recon",
+            [
+              18,
+              0,
+              0,
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "index": 162
+      },
+      "key": "AS063",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        7249,
+        7579
+      ]
+    },
+    {
+      "digests": [
+        "dd510ef73487e24f78e115be4456d0a598b8eb43d7dc0ec385f9e83bccfe8caf",
+        "d42867ef1f3c1d1075991b298425f5316701150968884d5b970333d2a1d5654f"
+      ],
+      "events": [
+        198,
+        217
+      ],
+      "first_change": {
+        "after": [
+          [
+            4445,
+            "recon",
+            [
+              15,
+              0,
+              1,
+              1,
+              1,
+              5
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4445,
+            "recon",
+            [
+              15,
+              0,
+              1,
+              1,
+              0,
+              5
+            ]
+          ]
+        ],
+        "index": 150
+      },
+      "key": "AS064",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5911,
+        6538
+      ]
+    },
+    {
+      "digests": [
+        "16058f3c07766d2c01cb0cdeefe4e38856e923b78fe7803e53d76895ba2cd6b1",
+        "1cd3fff8f99c0e1dd0238d461cb77c2b4647cd0e0733d7bd3ae4826f615b0a6e"
+      ],
+      "events": [
+        214,
+        210
+      ],
+      "first_change": {
+        "after": [
+          [
+            4505,
+            "ranks",
+            [
+              42,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4505,
+            "ranks",
+            [
+              41,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 152
+      },
+      "key": "AS065",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6441,
+        6243
+      ]
+    },
+    {
+      "digests": [
+        "69b9c9ae4ee1742479e0a73525a4df3cfcff31b73c92446e97fdc486f2de3ae8",
+        "d2443bf6329f956f66c1d5c17aa10abc9d1e9a7af90d12b201884e2146faa315"
+      ],
+      "events": [
+        220,
+        229
+      ],
+      "first_change": {
+        "after": [
+          [
+            4205,
+            "platoon",
+            [
+              38,
+              1,
+              4
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4205,
+            "platoon",
+            [
+              38,
+              2,
+              5
+            ]
+          ]
+        ],
+        "index": 147
+      },
+      "key": "AS066",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6743,
+        6675
+      ]
+    },
+    {
+      "digests": [
+        "488d8724a57f0c040850727372a2939f81c18b3a24a1bb98f4e1de5707b25b87",
+        "9fe4deff0d716312a72026018042d7e8c92866362fe13e25dba0396a87aa4336"
+      ],
+      "events": [
+        197,
+        194
+      ],
+      "first_change": {
+        "after": [
+          [
+            3905,
+            "ranks",
+            [
+              38,
+              0,
+              0,
+              3,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            3905,
+            "ranks",
+            [
+              38,
+              0,
+              0,
+              4,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 132
+      },
+      "key": "AS073",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5937,
+        5719
+      ]
+    },
+    {
+      "digests": [
+        "7e8b934928be6fcb163dc11308f2cdab765936e25c64d8330b856561497f9c0f",
+        "4587d6fb4f3bc8b7d094be0355053feac2e5313dde3e4fa7cdff5827a0c71fa7"
+      ],
+      "events": [
+        235,
+        211
+      ],
+      "first_change": {
+        "after": [
+          [
+            3905,
+            "platoon",
+            [
+              38,
+              0,
+              4
+            ]
+          ]
+        ],
+        "before": [
+          [
+            3905,
+            "platoon",
+            [
+              38,
+              0,
+              3
+            ]
+          ]
+        ],
+        "index": 140
+      },
+      "key": "AS074",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        7008,
+        6239
+      ]
+    },
+    {
+      "digests": [
+        "c2ec4099595db26f45828edf3ee81c33d580795933865568230e7fcafef4efc9",
+        "fa7b7102ac0dd55941131ffaa085d56806c47e21599401d0023a653a07d86010"
+      ],
+      "events": [
+        195,
+        203
+      ],
+      "first_change": {
+        "after": [
+          [
+            3965,
+            "recon",
+            [
+              18,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        ],
+        "before": [
+          [
+            3965,
+            "recon",
+            [
+              19,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        ],
+        "index": 136
+      },
+      "key": "AS075",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5816,
+        6028
+      ]
+    },
+    {
+      "digests": [
+        "f8b1d3888f81634b07b0e2de864d3b245f968159d0fe35bb0982cd3664e1e3bd",
+        "066615e969835f106b14f9c219715b3f78740050bfd0609afbf46525f6c00201"
+      ],
+      "events": [
+        192,
+        199
+      ],
+      "first_change": {
+        "after": [
+          [
+            4205,
+            "ranks",
+            [
+              31,
+              0,
+              0,
+              9,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4205,
+            "ranks",
+            [
+              31,
+              0,
+              0,
+              11,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 146
+      },
+      "key": "AS076",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        5584,
+        5807
+      ]
+    },
+    {
+      "digests": [
+        "2caa48b83e1823efaa2d8b196def319b6f0a513d8e7b7ba2a63cd1f808f24437",
+        "155a11afad0816c7eb68d42240c7ea6ff2fe29b2d19ec07c1de83284f4526710"
+      ],
+      "events": [
+        213,
+        207
+      ],
+      "first_change": {
+        "after": [
+          [
+            3905,
+            "ranks",
+            [
+              40,
+              0,
+              0,
+              3,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            3905,
+            "ranks",
+            [
+              40,
+              0,
+              0,
+              5,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 132
+      },
+      "key": "AS077",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6321,
+        6291
+      ]
+    },
+    {
+      "digests": [
+        "f877ecc6086b380d8f3bf2a82fcdd55066abf2dc5541edf9b2af9754f56b72bc",
+        "afc1d070adaced8ace1df81101b609b207724bdc8561b7239fc65f6a669d1df1"
+      ],
+      "events": [
+        211,
+        213
+      ],
+      "first_change": {
+        "after": [
+          [
+            4205,
+            "platoon",
+            [
+              33,
+              18,
+              5
+            ]
+          ]
+        ],
+        "before": [
+          [
+            4205,
+            "platoon",
+            [
+              33,
+              18,
+              8
+            ]
+          ]
+        ],
+        "index": 151
+      },
+      "key": "AS078",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6061,
+        6167
+      ]
+    },
+    {
+      "digests": [
+        "558e28f05c570eac3008fbc16050e9a98155c7fd755df1df178f907c6b5d5270",
+        "f0ab9c1abe8512b48e1e5edcfc6549b2bf5f4d33d861cfcbbbf9b94bb9c465f2"
+      ],
+      "events": [
+        218,
+        233
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              21,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 86
+      },
+      "key": "AS085",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6625,
+        6646
+      ]
+    },
+    {
+      "digests": [
+        "aa71b2dd45eada084693007e82b40f8d1beede74a2b57dd8cd36d8c7338f668e",
+        "837fbf4734d2b80ad44abf5f0ffbba2993cdb94fc9ece0c1033bbe7bf7c1440e"
+      ],
+      "events": [
+        224,
+        252
+      ],
+      "first_change": {
+        "after": [
+          [
+            2705,
+            "emplacements",
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2705,
+            "platoon",
+            [
+              27,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 95
+      },
+      "key": "AS086",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        7054,
+        7658
+      ]
+    },
+    {
+      "digests": [
+        "02830c4a552c3f0796adf71d6cdc3911825dd97d4ee37b8592a472dcb22beff9",
+        "dd323933ab715e06448f3b1cf3565df9085eaa23cf00395d1f784f7313e4e321"
+      ],
+      "events": [
+        210,
+        219
+      ],
+      "first_change": {
+        "after": [
+          [
+            2705,
+            "emplacements",
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2705,
+            "platoon",
+            [
+              27,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 94
+      },
+      "key": "AS087",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6534,
+        6075
+      ]
+    },
+    {
+      "digests": [
+        "c63e67fc9e22ffa059a2e2a13850d420d9c376ace0ff236604832e7cee4ad873",
+        "55818c5a20c9780f53ddba897c718f2db07549cbe21625771d7c00adff887811"
+      ],
+      "events": [
+        204,
+        223
+      ],
+      "first_change": {
+        "after": [
+          [
+            2705,
+            "emplacements",
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2705,
+            "platoon",
+            [
+              26,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 95
+      },
+      "key": "AS088",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6072,
+        6406
+      ]
+    },
+    {
+      "digests": [
+        "579d454866ead5a32861639a8b862e85351ab3adcc2ba66b2f55d7d122c5ba4d",
+        "928730db34c3f188cfa436ce5f46948fc005355c96c4bad6518f6ca5ba2382a2"
+      ],
+      "events": [
+        204,
+        224
+      ],
+      "first_change": {
+        "after": [
+          [
+            2405,
+            "emplacements",
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2405,
+            "platoon",
+            [
+              21,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 85
+      },
+      "key": "AS089",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6244,
+        6540
+      ]
+    },
+    {
+      "digests": [
+        "f40a49a250c8a8c004cd2fdc1ac1efd4e895c3e2c6ba3623b9bd226134b1bcbd",
+        "7fed13c28e98214d8fec2a385ae1281e0ad852cfa6cf6dfc4fe8595b123add2f"
+      ],
+      "events": [
+        204,
+        217
+      ],
+      "first_change": {
+        "after": [
+          [
+            2705,
+            "emplacements",
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "before": [
+          [
+            2705,
+            "platoon",
+            [
+              27,
+              0,
+              0
+            ]
+          ]
+        ],
+        "index": 95
+      },
+      "key": "AS090",
+      "results": [
+        "win",
+        "win"
+      ],
+      "ticks": [
+        6069,
+        6089
+      ]
+    }
+  ],
+  "games": 48,
+  "matching_events": 0,
+  "matching_lengths": 0,
+  "matching_verdicts": 41,
+  "modules": [
+    "2fa9439692747b62dd45837a1a27a28e075bc22590ccbbadf0df8ecf6f0c458e",
+    "255a4e6b41da63e952d0ce83db355f1a57a240890c931ad4a2f5ce4a4f6f7ebc"
+  ]
+}

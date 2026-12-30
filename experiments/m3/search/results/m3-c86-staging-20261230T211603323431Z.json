@@ -1,0 +1,737 @@
+{
+  "design": {
+    "base": {
+      "LIQUIDATE": 8,
+      "REINFORCED_SQUAD": 35,
+      "REPLACEMENT_CAP": 360,
+      "YURI_MINES": 1,
+      "YURI_REINFORCE": 2
+    },
+    "groups": "YS",
+    "label": "c86-staging",
+    "perfect_tiebreak": true,
+    "question": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact.",
+    "stages": [
+      {
+        "advance": 7,
+        "selection": "5,6,27,28,37,38,49,50,87,88"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,13,14,25,26,39,40,51,52,53,54,61,62,73,74,89,90"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "REINFORCED_SQUAD": 22
+      },
+      {
+        "REINFORCED_SQUAD": 26
+      },
+      {
+        "REINFORCED_SQUAD": 31
+      },
+      {
+        "REINFORCED_SQUAD": 33
+      },
+      {
+        "REINFORCED_SQUAD": 36
+      },
+      {
+        "REINFORCED_SQUAD": 38
+      },
+      {
+        "REINFORCED_SQUAD": 40
+      },
+      {
+        "REINFORCED_SQUAD": 43
+      },
+      {
+        "YURI_REINFORCE": 3
+      },
+      {
+        "REINFORCED_SQUAD": 30,
+        "YURI_REINFORCE": 3
+      },
+      {
+        "REINFORCED_SQUAD": 38,
+        "YURI_REINFORCE": 3
+      },
+      {
+        "REINFORCED_SQUAD": 34,
+        "YURI_REINFORCE": 4
+      },
+      {
+        "YURI_MINES": 2
+      },
+      {
+        "REINFORCED_SQUAD": 28,
+        "YURI_MINES": 2
+      },
+      {
+        "LIQUIDATE": 25
+      },
+      {
+        "YURI_WHEEL": 0
+      },
+      {
+        "FREE_FIRE": 1,
+        "YURI_WHEEL": 1
+      },
+      {
+        "FREE_FIRE": 1,
+        "YURI_WHEEL": 2
+      },
+      {
+        "MUSTER_GAP": 11
+      },
+      {
+        "AIM_STYLE": 2
+      },
+      {
+        "AIM_STYLE": 0
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        18,
+        19,
+        1,
+        8,
+        6,
+        4,
+        7
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 18,
+          "params": {
+            "FREE_FIRE": 1,
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2,
+            "YURI_WHEEL": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-19-20261230T214231408584Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            60433
+          ],
+          "sha": "9ff713dabf82f82690e6180e90da3e465938dd9e50ae529c3d1c99f0c1e5fdc7"
+        },
+        {
+          "index": 19,
+          "params": {
+            "LIQUIDATE": 8,
+            "MUSTER_GAP": 11,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-20-20261230T214400161085Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            48612
+          ],
+          "sha": "0a31357eb64dea5f4ae73d13632b69b904bf9e0669d7e4385700a55226317edb"
+        },
+        {
+          "index": 1,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 22,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-02-20261230T211844265532Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            47288
+          ],
+          "sha": "64f02ab86677067e31e5f18478544211d453008a54612510b7b5657832098433"
+        },
+        {
+          "index": 8,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 43,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-09-20261230T212717323989Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            53156
+          ],
+          "sha": "99f60aa5c7e5b7d9cb0e5f873cd377e8e28d0bac044841ea86bba2acea26794e"
+        },
+        {
+          "index": 6,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 38,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-07-20261230T212444245188Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            60583
+          ],
+          "sha": "cea5c98597dc68507051ff27c26221a0a1440a408b974393094714e63eccc3a9"
+        },
+        {
+          "index": 4,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 33,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-05-20261230T212208514335Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            42223
+          ],
+          "sha": "f1129cda37e58fe2d09002dc5a0847882de13ca6cc8665de2c712f5a441812bb"
+        },
+        {
+          "index": 7,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 40,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-08-20261230T212551245514Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            44019
+          ],
+          "sha": "71ef4991c1ef4d046e980b9c385207fe132269115ac2bf7a7c0016abe55e7f03"
+        },
+        {
+          "index": 3,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 31,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-04-20261230T212054669938Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            38824
+          ],
+          "sha": "2cfe99683a0152ff26a05fe4c8e44ba74f515995c235369f0f10c7735cc35a5a"
+        },
+        {
+          "index": 5,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 36,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-06-20261230T212319649365Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            46365
+          ],
+          "sha": "e72181fe84444ebc440e4149d5dd5e35e8dee7f3300ab5f298ded745bb3389e8"
+        },
+        {
+          "index": 15,
+          "params": {
+            "LIQUIDATE": 25,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-16-20261230T213744460144Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            46516
+          ],
+          "sha": "5c6c3c38ae797d2318f18a41e3a8edba557f334feeab6f84dbf2e94979d5000b"
+        },
+        {
+          "index": 21,
+          "params": {
+            "AIM_STYLE": 0,
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-22-20261230T214706710317Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            51753
+          ],
+          "sha": "3973bfc8d9d2157925cbb1265c226fde6dc5ba5dab16fbdb0e980cb91f8ab25a"
+        },
+        {
+          "index": 2,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 26,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-03-20261230T211944036997Z",
+          "score": [
+            0,
+            -5,
+            0,
+            46465
+          ],
+          "sha": "6100660524576ebe3965080455918e7b8705455aa26cda3392e60ce2ee65a837"
+        },
+        {
+          "index": 17,
+          "params": {
+            "FREE_FIRE": 1,
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2,
+            "YURI_WHEEL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-18-20261230T214054326482Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            31346
+          ],
+          "sha": "3ebe8cd57fd4dfab905e06adf4ae5f0cc0f871739d6c06abacf672cff925a881"
+        },
+        {
+          "index": 9,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-10-20261230T212822519450Z",
+          "score": [
+            0,
+            -4,
+            0,
+            33027
+          ],
+          "sha": "64dae0dc9225aee7046f461aff2a78f69d81167b87903d498b2407d5707a12a4"
+        },
+        {
+          "index": 16,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2,
+            "YURI_WHEEL": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-17-20261230T213913860122Z",
+          "score": [
+            0,
+            -4,
+            0,
+            33193
+          ],
+          "sha": "1704ad3658f6b21395a10f976bfb76983489b078ed66c4e9946c5a26e6ffe86e"
+        },
+        {
+          "index": 10,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 30,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-11-20261230T212938747613Z",
+          "score": [
+            0,
+            -3,
+            0,
+            23104
+          ],
+          "sha": "bf8c7917f358b92031ad8672e5a0d960631877d578077762e35854b31117d7a2"
+        },
+        {
+          "index": 11,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 38,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-12-20261230T213101965574Z",
+          "score": [
+            0,
+            -3,
+            0,
+            26451
+          ],
+          "sha": "26ce4a4e52e290cd4c779fcf5b884ef135ae29831db0d84c82883059d3fcf26c"
+        },
+        {
+          "index": 12,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 34,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-13-20261230T213232710285Z",
+          "score": [
+            0,
+            -3,
+            0,
+            29765
+          ],
+          "sha": "7d17daa5d7e22fea5f92eb416e6a082eb57799dfb024b6ba47f5a24c9e6b173b"
+        },
+        {
+          "index": 14,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 28,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 2,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-15-20261230T213558595706Z",
+          "score": [
+            0,
+            -3,
+            0,
+            38207
+          ],
+          "sha": "cf9bd910540270ebf9dade070ba5fcc392c09486a6d540f4fd92b852a75d9c5a"
+        },
+        {
+          "index": 20,
+          "params": {
+            "AIM_STYLE": 2,
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-21-20261230T214525722412Z",
+          "score": [
+            0,
+            -2,
+            0,
+            15776
+          ],
+          "sha": "ee4fd7cead20c1e03a6b84160564e7921f58425247629a6e6a9ff973a29339f2"
+        },
+        {
+          "index": 0,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-01-20261230T211608280557Z",
+          "score": [
+            0,
+            -2,
+            0,
+            18402
+          ],
+          "sha": "6f75a76c96d4c4e7995b7e1d872cc0814dfc29de23666a362289d20faf04cd14"
+        },
+        {
+          "index": 13,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 2,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c86-staging-s1-14-20261230T213420301903Z",
+          "score": [
+            0,
+            -2,
+            0,
+            19977
+          ],
+          "sha": "68e73d30618d39c88dccfb5b551dfd462bfd93014796b55321a8cf9531527173"
+        }
+      ]
+    },
+    {
+      "advance": [
+        18,
+        1
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 18,
+          "params": {
+            "FREE_FIRE": 1,
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2,
+            "YURI_WHEEL": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c86-staging-s2-19-20261230T214841364927Z",
+          "score": [
+            0,
+            -10,
+            -3,
+            84041
+          ],
+          "sha": "9ff713dabf82f82690e6180e90da3e465938dd9e50ae529c3d1c99f0c1e5fdc7"
+        },
+        {
+          "index": 1,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 22,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c86-staging-s2-02-20261230T215407933911Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            62653
+          ],
+          "sha": "64f02ab86677067e31e5f18478544211d453008a54612510b7b5657832098433"
+        },
+        {
+          "index": 8,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 43,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c86-staging-s2-09-20261230T215650771357Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            79475
+          ],
+          "sha": "99f60aa5c7e5b7d9cb0e5f873cd377e8e28d0bac044841ea86bba2acea26794e"
+        },
+        {
+          "index": 6,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 38,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c86-staging-s2-07-20261230T215930983426Z",
+          "score": [
+            0,
+            -9,
+            -2,
+            75214
+          ],
+          "sha": "cea5c98597dc68507051ff27c26221a0a1440a408b974393094714e63eccc3a9"
+        },
+        {
+          "index": 19,
+          "params": {
+            "LIQUIDATE": 8,
+            "MUSTER_GAP": 11,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c86-staging-s2-20-20261230T215122298940Z",
+          "score": [
+            0,
+            -9,
+            -1,
+            72332
+          ],
+          "sha": "0a31357eb64dea5f4ae73d13632b69b904bf9e0669d7e4385700a55226317edb"
+        },
+        {
+          "index": 4,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 33,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c86-staging-s2-05-20261230T220236567701Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            42758
+          ],
+          "sha": "f1129cda37e58fe2d09002dc5a0847882de13ca6cc8665de2c712f5a441812bb"
+        },
+        {
+          "index": 7,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 40,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c86-staging-s2-08-20261230T220531150608Z",
+          "score": [
+            0,
+            -5,
+            0,
+            41105
+          ],
+          "sha": "71ef4991c1ef4d046e980b9c385207fe132269115ac2bf7a7c0016abe55e7f03"
+        }
+      ]
+    },
+    {
+      "advance": [
+        18
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 18,
+          "params": {
+            "FREE_FIRE": 1,
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 35,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2,
+            "YURI_WHEEL": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c86-staging-s3-19-20261230T220909871119Z",
+          "score": [
+            0,
+            -34,
+            -12,
+            276252
+          ],
+          "sha": "9ff713dabf82f82690e6180e90da3e465938dd9e50ae529c3d1c99f0c1e5fdc7"
+        },
+        {
+          "index": 1,
+          "params": {
+            "LIQUIDATE": 8,
+            "REINFORCED_SQUAD": 22,
+            "REPLACEMENT_CAP": 360,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c86-staging-s3-02-20261230T221442175221Z",
+          "score": [
+            0,
+            -31,
+            -10,
+            224892
+          ],
+          "sha": "64f02ab86677067e31e5f18478544211d453008a54612510b7b5657832098433"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c86-staging-20261230T211603323431Z"
+}

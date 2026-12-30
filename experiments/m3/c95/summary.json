@@ -1,0 +1,786 @@
+{
+  "base": "m3-c67-matrix-20261230T200459627699Z",
+  "healthy": true,
+  "label": "c95-matrix",
+  "proof": null,
+  "results": "cfe29ee69ceec6876841ddfb12e3eec9551ff9a0ffd91149b1bfdb44c76c9a71",
+  "runner_commit": "69e4bffd26b7c061f5d8d2ce77a9a48948cb6f5d",
+  "sha256": "5228ac7a0aaac39d27ec7756ffcea69f4540ad4fb833eaf9153b31234a0796c9",
+  "source": "m3-c95-matrix-20261230T214818362733Z",
+  "source_commit": "69e4bffd26b7c061f5d8d2ce77a9a48948cb6f5d",
+  "stats": {
+    "by_opponent": {
+      "skylyn": {
+        "boards": {
+          "1": {
+            "by_start": [
+              27,
+              27
+            ],
+            "doubles": 27,
+            "guards": 668449,
+            "heaviest": "SY008",
+            "immediate_rejections": 0,
+            "max_p99": 62098,
+            "median": 10764.0,
+            "pairs": 27,
+            "peak": 82017,
+            "planned": 54,
+            "results": {
+              "win": 54
+            },
+            "ticks": 668395,
+            "wins": 54
+          },
+          "10": {
+            "by_start": [
+              27,
+              27
+            ],
+            "doubles": 27,
+            "guards": 779016,
+            "heaviest": "YY058",
+            "immediate_rejections": 0,
+            "max_p99": 69550,
+            "median": 11250.0,
+            "pairs": 27,
+            "peak": 121106,
+            "planned": 54,
+            "results": {
+              "win": 54
+            },
+            "ticks": 778962,
+            "wins": 54
+          },
+          "11": {
+            "by_start": [
+              27,
+              27
+            ],
+            "doubles": 27,
+            "guards": 699481,
+            "heaviest": "SA071",
+            "immediate_rejections": 0,
+            "max_p99": 60210,
+            "median": 10462.0,
+            "pairs": 27,
+            "peak": 94300,
+            "planned": 54,
+            "results": {
+              "win": 54
+            },
+            "ticks": 699427,
+            "wins": 54
+          },
+          "13": {
+            "by_start": [
+              27,
+              27
+            ],
+            "doubles": 27,
+            "guards": 714574,
+            "heaviest": "YS083",
+            "immediate_rejections": 0,
+            "max_p99": 64229,
+            "median": 10583.0,
+            "pairs": 27,
+            "peak": 127967,
+            "planned": 54,
+            "results": {
+              "win": 54
+            },
+            "ticks": 714520,
+            "wins": 54
+          },
+          "2": {
+            "by_start": [
+              27,
+              27
+            ],
+            "doubles": 27,
+            "guards": 608569,
+            "heaviest": "YS022",
+            "immediate_rejections": 0,
+            "max_p99": 58448,
+            "median": 10094.5,
+            "pairs": 27,
+            "peak": 79449,
+            "planned": 54,
+            "results": {
+              "win": 54
+            },
+            "ticks": 608515,
+            "wins": 54
+          },
+          "23": {
+            "by_start": [
+              27,
+              27
+            ],
+            "doubles": 27,
+            "guards": 633498,
+            "heaviest": "YS091",
+            "immediate_rejections": 0,
+            "max_p99": 59001,
+            "median": 10902.5,
+            "pairs": 27,
+            "peak": 74691,
+            "planned": 54,
+            "results": {
+              "win": 54
+            },
+            "ticks": 633444,
+            "wins": 54
+          },
+          "4": {
+            "by_start": [
+              27,
+              27
+            ],
+            "doubles": 27,
+            "guards": 631446,
+            "heaviest": "YS036",
+            "immediate_rejections": 0,
+            "max_p99": 50468,
+            "median": 10408.5,
+            "pairs": 27,
+            "peak": 76823,
+            "planned": 54,
+            "results": {
+              "win": 54
+            },
+            "ticks": 631392,
+            "wins": 54
+          },
+          "5": {
+            "by_start": [
+              27,
+              27
+            ],
+            "doubles": 27,
+            "guards": 657169,
+            "heaviest": "YA046",
+            "immediate_rejections": 0,
+            "max_p99": 62070,
+            "median": 10918.0,
+            "pairs": 27,
+            "peak": 92502,
+            "planned": 54,
+            "results": {
+              "win": 54
+            },
+            "ticks": 657115,
+            "wins": 54
+          }
+        },
+        "matchups": {
+          "AA": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 626913,
+            "heaviest": "AA081",
+            "immediate_rejections": 0,
+            "max_p99": 46163,
+            "median": 12195.5,
+            "pairs": 24,
+            "peak": 80939,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 626865,
+            "wins": 48
+          },
+          "AS": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 801258,
+            "heaviest": "AS067",
+            "immediate_rejections": 0,
+            "max_p99": 51452,
+            "median": 13711.5,
+            "pairs": 24,
+            "peak": 83596,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 801210,
+            "wins": 48
+          },
+          "AY": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 510247,
+            "heaviest": "AY081",
+            "immediate_rejections": 0,
+            "max_p99": 43512,
+            "median": 10561.0,
+            "pairs": 24,
+            "peak": 83965,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 510199,
+            "wins": 48
+          },
+          "SA": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 519149,
+            "heaviest": "SA071",
+            "immediate_rejections": 0,
+            "max_p99": 46629,
+            "median": 10607.5,
+            "pairs": 24,
+            "peak": 94300,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 519101,
+            "wins": 48
+          },
+          "SS": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 833211,
+            "heaviest": "SS069",
+            "immediate_rejections": 0,
+            "max_p99": 55421,
+            "median": 13686.0,
+            "pairs": 24,
+            "peak": 91743,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 833163,
+            "wins": 48
+          },
+          "SY": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 453006,
+            "heaviest": "SY067",
+            "immediate_rejections": 0,
+            "max_p99": 47100,
+            "median": 9419.5,
+            "pairs": 24,
+            "peak": 87984,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 452958,
+            "wins": 48
+          },
+          "YA": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 444822,
+            "heaviest": "YA084",
+            "immediate_rejections": 0,
+            "max_p99": 53801,
+            "median": 8828.0,
+            "pairs": 24,
+            "peak": 123589,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 444774,
+            "wins": 48
+          },
+          "YS": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 802869,
+            "heaviest": "YS083",
+            "immediate_rejections": 0,
+            "max_p99": 69550,
+            "median": 15074.5,
+            "pairs": 24,
+            "peak": 127967,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 802821,
+            "wins": 48
+          },
+          "YY": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 400727,
+            "heaviest": "YY084",
+            "immediate_rejections": 0,
+            "max_p99": 52666,
+            "median": 8205.0,
+            "pairs": 24,
+            "peak": 123877,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 400679,
+            "wins": 48
+          }
+        },
+        "total": {
+          "by_start": [
+            216,
+            216
+          ],
+          "doubles": 216,
+          "guards": 5392202,
+          "heaviest": "YS083",
+          "immediate_rejections": 0,
+          "max_p99": 69550,
+          "median": 10717.5,
+          "pairs": 216,
+          "peak": 127967,
+          "planned": 432,
+          "results": {
+            "win": 432
+          },
+          "ticks": 5391770,
+          "wins": 432
+        }
+      },
+      "vera": {
+        "boards": {
+          "1": {
+            "by_start": [
+              24,
+              16
+            ],
+            "doubles": 15,
+            "guards": 682184,
+            "heaviest": "SY003",
+            "immediate_rejections": 0,
+            "max_p99": 175947,
+            "median": 10418.5,
+            "pairs": 27,
+            "peak": 228728,
+            "planned": 54,
+            "results": {
+              "loss": 12,
+              "timeout": 2,
+              "win": 40
+            },
+            "ticks": 682130,
+            "wins": 40
+          },
+          "10": {
+            "by_start": [
+              23,
+              24
+            ],
+            "doubles": 21,
+            "guards": 603748,
+            "heaviest": "SY053",
+            "immediate_rejections": 0,
+            "max_p99": 161721,
+            "median": 9622.5,
+            "pairs": 27,
+            "peak": 210038,
+            "planned": 54,
+            "results": {
+              "loss": 7,
+              "win": 47
+            },
+            "ticks": 603694,
+            "wins": 47
+          },
+          "11": {
+            "by_start": [
+              27,
+              25
+            ],
+            "doubles": 25,
+            "guards": 432082,
+            "heaviest": "SS062",
+            "immediate_rejections": 0,
+            "max_p99": 143322,
+            "median": 6895.0,
+            "pairs": 27,
+            "peak": 205418,
+            "planned": 54,
+            "results": {
+              "loss": 2,
+              "win": 52
+            },
+            "ticks": 432028,
+            "wins": 52
+          },
+          "13": {
+            "by_start": [
+              26,
+              25
+            ],
+            "doubles": 25,
+            "guards": 408220,
+            "heaviest": "SY075",
+            "immediate_rejections": 0,
+            "max_p99": 148392,
+            "median": 6614.0,
+            "pairs": 27,
+            "peak": 195442,
+            "planned": 54,
+            "results": {
+              "loss": 3,
+              "win": 51
+            },
+            "ticks": 408166,
+            "wins": 51
+          },
+          "2": {
+            "by_start": [
+              27,
+              27
+            ],
+            "doubles": 27,
+            "guards": 342033,
+            "heaviest": "SS015",
+            "immediate_rejections": 0,
+            "max_p99": 104824,
+            "median": 6354.0,
+            "pairs": 27,
+            "peak": 186999,
+            "planned": 54,
+            "results": {
+              "win": 54
+            },
+            "ticks": 341979,
+            "wins": 54
+          },
+          "23": {
+            "by_start": [
+              25,
+              22
+            ],
+            "doubles": 21,
+            "guards": 500810,
+            "heaviest": "SS090",
+            "immediate_rejections": 0,
+            "max_p99": 120786,
+            "median": 7936.5,
+            "pairs": 27,
+            "peak": 180034,
+            "planned": 54,
+            "results": {
+              "loss": 7,
+              "win": 47
+            },
+            "ticks": 500756,
+            "wins": 47
+          },
+          "4": {
+            "by_start": [
+              26,
+              27
+            ],
+            "doubles": 26,
+            "guards": 349687,
+            "heaviest": "SS029",
+            "immediate_rejections": 0,
+            "max_p99": 116384,
+            "median": 5912.5,
+            "pairs": 27,
+            "peak": 195771,
+            "planned": 54,
+            "results": {
+              "loss": 1,
+              "win": 53
+            },
+            "ticks": 349633,
+            "wins": 53
+          },
+          "5": {
+            "by_start": [
+              24,
+              21
+            ],
+            "doubles": 20,
+            "guards": 598751,
+            "heaviest": "SY037",
+            "immediate_rejections": 0,
+            "max_p99": 147236,
+            "median": 8576.5,
+            "pairs": 27,
+            "peak": 212979,
+            "planned": 54,
+            "results": {
+              "loss": 9,
+              "win": 45
+            },
+            "ticks": 598697,
+            "wins": 45
+          }
+        },
+        "matchups": {
+          "AA": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 348048,
+            "heaviest": "AA049",
+            "immediate_rejections": 0,
+            "max_p99": 64130,
+            "median": 6354.0,
+            "pairs": 24,
+            "peak": 82622,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 348000,
+            "wins": 48
+          },
+          "AS": {
+            "by_start": [
+              19,
+              20
+            ],
+            "doubles": 17,
+            "guards": 454894,
+            "heaviest": "AS086",
+            "immediate_rejections": 0,
+            "max_p99": 100258,
+            "median": 6579.5,
+            "pairs": 24,
+            "peak": 128449,
+            "planned": 48,
+            "results": {
+              "loss": 8,
+              "timeout": 1,
+              "win": 39
+            },
+            "ticks": 454846,
+            "wins": 39
+          },
+          "AY": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 313496,
+            "heaviest": "AY049",
+            "immediate_rejections": 0,
+            "max_p99": 93574,
+            "median": 6214.0,
+            "pairs": 24,
+            "peak": 125355,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 313448,
+            "wins": 48
+          },
+          "SA": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 451770,
+            "heaviest": "SA038",
+            "immediate_rejections": 0,
+            "max_p99": 136198,
+            "median": 8985.5,
+            "pairs": 24,
+            "peak": 190776,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 451722,
+            "wins": 48
+          },
+          "SS": {
+            "by_start": [
+              23,
+              18
+            ],
+            "doubles": 18,
+            "guards": 562020,
+            "heaviest": "SS062",
+            "immediate_rejections": 0,
+            "max_p99": 135813,
+            "median": 9094.5,
+            "pairs": 24,
+            "peak": 205418,
+            "planned": 48,
+            "results": {
+              "loss": 7,
+              "win": 41
+            },
+            "ticks": 561972,
+            "wins": 41
+          },
+          "SY": {
+            "by_start": [
+              23,
+              19
+            ],
+            "doubles": 18,
+            "guards": 484788,
+            "heaviest": "SY003",
+            "immediate_rejections": 0,
+            "max_p99": 175947,
+            "median": 8138.5,
+            "pairs": 24,
+            "peak": 228728,
+            "planned": 48,
+            "results": {
+              "loss": 6,
+              "win": 42
+            },
+            "ticks": 484740,
+            "wins": 42
+          },
+          "YA": {
+            "by_start": [
+              24,
+              24
+            ],
+            "doubles": 24,
+            "guards": 329943,
+            "heaviest": "YA076",
+            "immediate_rejections": 0,
+            "max_p99": 98535,
+            "median": 6505.0,
+            "pairs": 24,
+            "peak": 134597,
+            "planned": 48,
+            "results": {
+              "win": 48
+            },
+            "ticks": 329895,
+            "wins": 48
+          },
+          "YS": {
+            "by_start": [
+              19,
+              16
+            ],
+            "doubles": 14,
+            "guards": 566096,
+            "heaviest": "YS001",
+            "immediate_rejections": 0,
+            "max_p99": 133907,
+            "median": 8440.5,
+            "pairs": 24,
+            "peak": 187562,
+            "planned": 48,
+            "results": {
+              "loss": 12,
+              "timeout": 1,
+              "win": 35
+            },
+            "ticks": 566048,
+            "wins": 35
+          },
+          "YY": {
+            "by_start": [
+              22,
+              18
+            ],
+            "doubles": 17,
+            "guards": 406460,
+            "heaviest": "YY037",
+            "immediate_rejections": 0,
+            "max_p99": 136487,
+            "median": 6059.5,
+            "pairs": 24,
+            "peak": 191940,
+            "planned": 48,
+            "results": {
+              "loss": 8,
+              "win": 40
+            },
+            "ticks": 406412,
+            "wins": 40
+          }
+        },
+        "total": {
+          "by_start": [
+            202,
+            187
+          ],
+          "doubles": 180,
+          "guards": 3917515,
+          "heaviest": "SY003",
+          "immediate_rejections": 0,
+          "max_p99": 175947,
+          "median": 7292.0,
+          "pairs": 216,
+          "peak": 228728,
+          "planned": 432,
+          "results": {
+            "loss": 41,
+            "timeout": 2,
+            "win": 389
+          },
+          "ticks": 3917083,
+          "wins": 389
+        }
+      }
+    },
+    "total": {
+      "by_start": [
+        418,
+        403
+      ],
+      "doubles": 396,
+      "guards": 9309717,
+      "heaviest": "SY003",
+      "immediate_rejections": 0,
+      "max_p99": 175947,
+      "median": 9368.0,
+      "pairs": 432,
+      "peak": 228728,
+      "planned": 864,
+      "results": {
+        "loss": 41,
+        "timeout": 2,
+        "win": 821
+      },
+      "ticks": 9308853,
+      "wins": 821
+    }
+  }
+}

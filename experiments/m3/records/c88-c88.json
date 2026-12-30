@@ -1,0 +1,4594 @@
+[
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11127,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 99210,
+        "peak": 157372,
+        "ticks": 11126
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16097,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 76303,
+        "peak": 193513,
+        "ticks": 16096
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17265,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 88751,
+        "peak": 164711,
+        "ticks": 17264
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16363,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 83512,
+        "peak": 163836,
+        "ticks": 16362
+      },
+      {
+        "events": {},
+        "guards": 9055,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98699,
+        "peak": 169715,
+        "ticks": 9054
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 82376,
+        "peak": 153800,
+        "ticks": 18438
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25067,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 56956,
+        "peak": 160555,
+        "ticks": 25066
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25323,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 80170,
+        "peak": 159128,
+        "ticks": 25322
+      }
+    ],
+    "label": "c88-town-s1-01",
+    "results": "0c54945c24170d3d0db5f2e66ceb788e5949ba6c57a38a3f1d7e1cacf96c8b4c",
+    "run": "m3-c88-town-s1-01-20261230T212545311876Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 35
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "022f91da9137b14970d5f78ccf49c15c06b512de49a3a822d18cb366d5f7beb1",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99210,
+      "mirror_wins": 0,
+      "peak": 193513,
+      "ticks": 138728,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11076,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 81016,
+        "peak": 132528,
+        "ticks": 11075
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15487,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 73515,
+        "peak": 151738,
+        "ticks": 15486
+      },
+      {
+        "events": {},
+        "guards": 7175,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 96838,
+        "peak": 152935,
+        "ticks": 7174
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15482,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 69563,
+        "peak": 156389,
+        "ticks": 15481
+      },
+      {
+        "events": {},
+        "guards": 8120,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 92401,
+        "peak": 156691,
+        "ticks": 8119
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18357,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 72473,
+        "peak": 134144,
+        "ticks": 18356
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 26223,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 57834,
+        "peak": 155187,
+        "ticks": 26222
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19289,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 65780,
+        "peak": 151904,
+        "ticks": 19288
+      }
+    ],
+    "label": "c88-town-s1-02",
+    "results": "8f82259c442567c2578dc6848336c073fc4f10eab7a84e8c439ba323a4cb7551",
+    "run": "m3-c88-town-s1-02-20261230T212651096584Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 15
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "bed2b4304c8a51df81693c6491afb32fcee40073c15830fd2c5992a9907e9c4d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96838,
+      "mirror_wins": 0,
+      "peak": 156691,
+      "ticks": 121201,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10342,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 89093,
+        "peak": 134497,
+        "ticks": 10341
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15271,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 71046,
+        "peak": 155966,
+        "ticks": 15270
+      },
+      {
+        "events": {},
+        "guards": 6973,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 84938,
+        "peak": 144898,
+        "ticks": 6972
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22719,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 68861,
+        "peak": 177169,
+        "ticks": 22718
+      },
+      {
+        "events": {},
+        "guards": 7842,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 97199,
+        "peak": 148906,
+        "ticks": 7841
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16506,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 66974,
+        "peak": 140619,
+        "ticks": 16505
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 26223,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 57834,
+        "peak": 155187,
+        "ticks": 26222
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19289,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 65780,
+        "peak": 151904,
+        "ticks": 19288
+      }
+    ],
+    "label": "c88-town-s1-03",
+    "results": "261248bb9c3104721996504e0f42f9dda016d7f63e837f88151993abc73f3094",
+    "run": "m3-c88-town-s1-03-20261230T212746554510Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 19
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "8aea82f894e6235d5ffa14a1fc53aa98e429abbd1bd7f342daa80fa33320747e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97199,
+      "mirror_wins": 0,
+      "peak": 177169,
+      "ticks": 125157,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15442,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 82791,
+        "peak": 151863,
+        "ticks": 15441
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16684,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 71689,
+        "peak": 189548,
+        "ticks": 16683
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 78565,
+        "peak": 154448,
+        "ticks": 8157
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25509,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 69251,
+        "peak": 161054,
+        "ticks": 25508
+      },
+      {
+        "events": {},
+        "guards": 8016,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98712,
+        "peak": 166610,
+        "ticks": 8015
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 15764,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 73076,
+        "peak": 150817,
+        "ticks": 15763
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21225,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 59322,
+        "peak": 156854,
+        "ticks": 21224
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19827,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 71597,
+        "peak": 153444,
+        "ticks": 19826
+      }
+    ],
+    "label": "c88-town-s1-04",
+    "results": "3c2a7cb59d56a93956e50f62d40c863aeb0704f9e3cebda2540286d5b5c0b47a",
+    "run": "m3-c88-town-s1-04-20261230T212835435527Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 24
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "6fe47b1ffaadb82f33342fd0e137bab05b7d15df9575eababaa9384a2d8d757c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98712,
+      "mirror_wins": 0,
+      "peak": 189548,
+      "ticks": 130617,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18066,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 86127,
+        "peak": 161308,
+        "ticks": 18065
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18300,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 76870,
+        "peak": 169398,
+        "ticks": 18299
+      },
+      {
+        "events": {},
+        "guards": 7368,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102099,
+        "peak": 168523,
+        "ticks": 7367
+      },
+      {
+        "events": {},
+        "guards": 10844,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 83412,
+        "peak": 162308,
+        "ticks": 10843
+      },
+      {
+        "events": {},
+        "guards": 8059,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98003,
+        "peak": 159459,
+        "ticks": 8058
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18478,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 81849,
+        "peak": 152488,
+        "ticks": 18477
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 25474,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 66857,
+        "peak": 160987,
+        "ticks": 25473
+      },
+      {
+        "events": {},
+        "guards": 6591,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 88269,
+        "peak": 147980,
+        "ticks": 6590
+      }
+    ],
+    "label": "c88-town-s1-05",
+    "results": "5da1c1b469a16e8708f8295c8b44eda641385b83747086a639c44793f4c599e1",
+    "run": "m3-c88-town-s1-05-20261230T212937789361Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 30
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "fff7ff3b7511d9f26f7411f5dd582ca9fcd59986d9f58d11634ac67928fe2b17",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102099,
+      "mirror_wins": 0,
+      "peak": 169398,
+      "ticks": 113172,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11062,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 96453,
+        "peak": 152060,
+        "ticks": 11061
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15204,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 70738,
+        "peak": 168260,
+        "ticks": 15203
+      },
+      {
+        "events": {},
+        "guards": 7217,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 88121,
+        "peak": 142296,
+        "ticks": 7216
+      },
+      {
+        "events": {},
+        "guards": 9868,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 72408,
+        "peak": 172698,
+        "ticks": 9867
+      },
+      {
+        "events": {},
+        "guards": 8654,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 97500,
+        "peak": 157068,
+        "ticks": 8653
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19039,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 76844,
+        "peak": 136371,
+        "ticks": 19038
+      },
+      {
+        "events": {},
+        "guards": 6784,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 95318,
+        "peak": 145523,
+        "ticks": 6783
+      },
+      {
+        "events": {},
+        "guards": 6742,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 113413,
+        "peak": 164421,
+        "ticks": 6741
+      }
+    ],
+    "label": "c88-town-s1-06",
+    "results": "215d3fa147a71640b27b3900e74738b6ddc9c96a550afeb75e96923f926e3b73",
+    "run": "m3-c88-town-s1-06-20261230T213039517232Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "bb894b74c34a32c31f035eaba4b1aef24a479b9dfb10bee7aa7d206076dadd45",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113413,
+      "mirror_wins": 0,
+      "peak": 172698,
+      "ticks": 84562,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18543,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 76560,
+        "peak": 170305,
+        "ticks": 18542
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19105,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72673,
+        "peak": 190127,
+        "ticks": 19104
+      },
+      {
+        "events": {},
+        "guards": 11893,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 75222,
+        "peak": 174408,
+        "ticks": 11892
+      },
+      {
+        "events": {},
+        "guards": 12304,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 85063,
+        "peak": 180882,
+        "ticks": 12303
+      },
+      {
+        "events": {},
+        "guards": 8537,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 101867,
+        "peak": 149914,
+        "ticks": 8536
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19568,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 80264,
+        "peak": 148450,
+        "ticks": 19567
+      },
+      {
+        "events": {},
+        "guards": 7017,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103682,
+        "peak": 146346,
+        "ticks": 7016
+      },
+      {
+        "events": {},
+        "guards": 6774,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 91177,
+        "peak": 159369,
+        "ticks": 6773
+      }
+    ],
+    "label": "c88-town-s1-07",
+    "results": "5042f1f39f00a612ed0da944f8919bd87a21c8d2ce1125e9edcf0471f7947ca4",
+    "run": "m3-c88-town-s1-07-20261230T213128241548Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "5e9254298835b6c37de15fb23ca27725033d447033cd9166d5041286caad4b51",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103682,
+      "mirror_wins": 0,
+      "peak": 190127,
+      "ticks": 103733,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8152,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 114555,
+        "peak": 161089,
+        "ticks": 8151
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16230,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 77011,
+        "peak": 179394,
+        "ticks": 16229
+      },
+      {
+        "events": {},
+        "guards": 8852,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102406,
+        "peak": 166467,
+        "ticks": 8851
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18545,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 76895,
+        "peak": 162214,
+        "ticks": 18544
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21534,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 89326,
+        "peak": 175986,
+        "ticks": 21533
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18435,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 83948,
+        "peak": 153730,
+        "ticks": 18434
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 24292,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 61192,
+        "peak": 145873,
+        "ticks": 24291
+      },
+      {
+        "events": {},
+        "guards": 7139,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 95840,
+        "peak": 162984,
+        "ticks": 7138
+      }
+    ],
+    "label": "c88-town-s1-08",
+    "results": "5e1e3ef68ed8d91ba4740c1c2af798aca6465cfe897939cddf3f4c7d6ac282a0",
+    "run": "m3-c88-town-s1-08-20261230T213233617762Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 35
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "3023a0473509bf1f461f19bf0cb417f568b8716980215012d78cb363af25b5cc",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114555,
+      "mirror_wins": 0,
+      "peak": 179394,
+      "ticks": 123171,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19069,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 74918,
+        "peak": 153549,
+        "ticks": 19068
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13060,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75570,
+        "peak": 103156,
+        "ticks": 13059
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 15578,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 66712,
+        "peak": 109754,
+        "ticks": 15577
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17573,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 56730,
+        "peak": 107396,
+        "ticks": 17572
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17153,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 85799,
+        "peak": 176667,
+        "ticks": 17152
+      },
+      {
+        "events": {},
+        "guards": 7760,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 91459,
+        "peak": 177356,
+        "ticks": 7759
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18524,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 67751,
+        "peak": 105813,
+        "ticks": 18523
+      },
+      {
+        "events": {},
+        "guards": 7603,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 78926,
+        "peak": 163771,
+        "ticks": 7602
+      }
+    ],
+    "label": "c88-town-s1-09",
+    "results": "be9a1f4601455ed19a939e2cfd57fb7078bade2603af02ea51f5e55e5fce3f26",
+    "run": "m3-c88-town-s1-09-20261230T213352682783Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 1,
+        "URBAN_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "80615fcc2c9c3f754e995c885c66f39e52c470a9e8d6b7d88864485c7399e5d3",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 91459,
+      "mirror_wins": 0,
+      "peak": 177356,
+      "ticks": 116312,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16973,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 77365,
+        "peak": 155446,
+        "ticks": 16972
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15444,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74606,
+        "peak": 113584,
+        "ticks": 15443
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14145,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 68813,
+        "peak": 109458,
+        "ticks": 14144
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13143,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 66580,
+        "peak": 114301,
+        "ticks": 13142
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18221,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 80033,
+        "peak": 144266,
+        "ticks": 18220
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17762,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 83701,
+        "peak": 149923,
+        "ticks": 17761
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 26333,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 74641,
+        "peak": 101191,
+        "ticks": 26332
+      },
+      {
+        "events": {},
+        "guards": 7024,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 81943,
+        "peak": 148181,
+        "ticks": 7023
+      }
+    ],
+    "label": "c88-town-s1-10",
+    "results": "61859d90b12293a0e3699b7d3851a3a7108d29aa3c0e49b1ea61c7dee4b86d62",
+    "run": "m3-c88-town-s1-10-20261230T213446674934Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 1,
+        "URBAN_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "b441da0f77487b20187522feb1e845d68915fcb7a7a9d498d9696dcb04dd0ec1",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 83701,
+      "mirror_wins": 0,
+      "peak": 155446,
+      "ticks": 129037,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17747,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 82253,
+        "peak": 148512,
+        "ticks": 17746
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16001,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 77063,
+        "peak": 99876,
+        "ticks": 16000
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15687,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 74200,
+        "peak": 113249,
+        "ticks": 15686
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18528,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 65853,
+        "peak": 113892,
+        "ticks": 18527
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15150,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 81465,
+        "peak": 180826,
+        "ticks": 15149
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17133,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 87225,
+        "peak": 168403,
+        "ticks": 17132
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 26284,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 62673,
+        "peak": 102749,
+        "ticks": 26283
+      },
+      {
+        "events": {},
+        "guards": 8291,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 82317,
+        "peak": 124009,
+        "ticks": 8290
+      }
+    ],
+    "label": "c88-town-s1-11",
+    "results": "a3338d09900a9bac9c067991091039e30c3e177438b21db4411a5dddcdf9b0c0",
+    "run": "m3-c88-town-s1-11-20261230T213555726229Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 1,
+        "URBAN_SQUAD": 35
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "a7237a549c3330c41e45db00ab7b386bd5c67de4e45a853e59fecfd94a88875b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87225,
+      "mirror_wins": 0,
+      "peak": 180826,
+      "ticks": 134813,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10192,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 95975,
+        "peak": 147406,
+        "ticks": 10191
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16141,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 73204,
+        "peak": 117286,
+        "ticks": 16140
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19140,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 65766,
+        "peak": 149729,
+        "ticks": 19139
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19947,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 65902,
+        "peak": 158875,
+        "ticks": 19946
+      },
+      {
+        "events": {},
+        "guards": 8173,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 94539,
+        "peak": 177858,
+        "ticks": 8172
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19980,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 83447,
+        "peak": 135905,
+        "ticks": 19979
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29244,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 46667,
+        "peak": 129964,
+        "ticks": 29243
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19061,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 65780,
+        "peak": 104101,
+        "ticks": 19060
+      }
+    ],
+    "label": "c88-town-s1-12",
+    "results": "2b45d0f2994d871774debcaf64f0f2886c5c6d0cd1a634077bfc930c9c48a739",
+    "run": "m3-c88-town-s1-12-20261230T213705882630Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 2,
+        "URBAN_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "1a0519d0f0b06a19ff04099c45b045809b157e1a119f1b95cd1eb77e4a39329f",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95975,
+      "mirror_wins": 0,
+      "peak": 177858,
+      "ticks": 141870,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS005",
+        "outcome": "timeout",
+        "p99": 59264,
+        "peak": 154985,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16864,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 73959,
+        "peak": 111999,
+        "ticks": 16863
+      },
+      {
+        "events": {},
+        "guards": 8936,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 92702,
+        "peak": 164716,
+        "ticks": 8935
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22455,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 68654,
+        "peak": 159797,
+        "ticks": 22454
+      },
+      {
+        "events": {},
+        "guards": 8499,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 103402,
+        "peak": 177996,
+        "ticks": 8498
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16856,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 73735,
+        "peak": 139856,
+        "ticks": 16855
+      },
+      {
+        "events": {},
+        "guards": 6984,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 80775,
+        "peak": 146763,
+        "ticks": 6983
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 19673,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 69778,
+        "peak": 103538,
+        "ticks": 19672
+      }
+    ],
+    "label": "c88-town-s1-13",
+    "results": "4b4b9dbd91bdebacbca5c4cda32a1464e95ad1b4dc3ae63f5707def9793f6bb3",
+    "run": "m3-c88-town-s1-13-20261230T213810798860Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 2,
+        "URBAN_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "20857cdc8577cdf2f66e976323e469053fc4636065e2ebee46a878c1cef7c17e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103402,
+      "mirror_wins": 0,
+      "peak": 177996,
+      "ticks": 140260,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11662,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 93339,
+        "peak": 158457,
+        "ticks": 11661
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17399,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 76594,
+        "peak": 146442,
+        "ticks": 17398
+      },
+      {
+        "events": {},
+        "guards": 9009,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 95723,
+        "peak": 167801,
+        "ticks": 9008
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21682,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 78508,
+        "peak": 171825,
+        "ticks": 21681
+      },
+      {
+        "events": {},
+        "guards": 8137,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 105601,
+        "peak": 164173,
+        "ticks": 8136
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17163,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 79717,
+        "peak": 138534,
+        "ticks": 17162
+      },
+      {
+        "events": {},
+        "guards": 8702,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 79634,
+        "peak": 153177,
+        "ticks": 8701
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 27125,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 70097,
+        "peak": 113300,
+        "ticks": 27124
+      }
+    ],
+    "label": "c88-town-s1-14",
+    "results": "aad161704f544b619da4dc25224e28ea67bfb5eb3d6649b2000a3afe58098306",
+    "run": "m3-c88-town-s1-14-20261230T213923372858Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 2,
+        "URBAN_SQUAD": 35
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "35fb33d0d868ab2903a98eaefc418f2aa51c94dbe7f03bc69dfe83c406500eca",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105601,
+      "mirror_wins": 0,
+      "peak": 171825,
+      "ticks": 120871,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10102,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 88541,
+        "peak": 150463,
+        "ticks": 10101
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15697,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75859,
+        "peak": 106464,
+        "ticks": 15696
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16547,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 55383,
+        "peak": 105002,
+        "ticks": 16546
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15218,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 60619,
+        "peak": 111817,
+        "ticks": 15217
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18757,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 80557,
+        "peak": 154580,
+        "ticks": 18756
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17689,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 73433,
+        "peak": 138351,
+        "ticks": 17688
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21331,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 62489,
+        "peak": 104554,
+        "ticks": 21330
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 25844,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 64656,
+        "peak": 144407,
+        "ticks": 25843
+      }
+    ],
+    "label": "c88-town-s1-15",
+    "results": "171ebe8452e9fe1fc81c6beae07f5088b3d1b65cbb9ca9c281ac21f434485ef7",
+    "run": "m3-c88-town-s1-15-20261230T214048415199Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "OFFSET": 14,
+        "URBAN_ROUTE": 1,
+        "URBAN_SQUAD": 24
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "525cff015a0b82d829e00b92af7f6ac7face9bd8e5e13d886cb53c1f584af28e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 88541,
+      "mirror_wins": 0,
+      "peak": 154580,
+      "ticks": 141177,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14687,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 74647,
+        "peak": 107191,
+        "ticks": 14686
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13339,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 71692,
+        "peak": 107465,
+        "ticks": 13338
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16221,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 54400,
+        "peak": 105002,
+        "ticks": 16220
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13970,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 65273,
+        "peak": 111800,
+        "ticks": 13969
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16639,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 88061,
+        "peak": 170769,
+        "ticks": 16638
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16649,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 70987,
+        "peak": 141166,
+        "ticks": 16648
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25538,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 57897,
+        "peak": 152229,
+        "ticks": 25537
+      },
+      {
+        "events": {},
+        "guards": 7071,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 90973,
+        "peak": 142150,
+        "ticks": 7070
+      }
+    ],
+    "label": "c88-town-s1-16",
+    "results": "96290428ac9bf9b865456ea9000f4e743d23a997197139e88008f1f1baeffde9",
+    "run": "m3-c88-town-s1-16-20261230T214208527340Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "OFFSET": 20,
+        "URBAN_ROUTE": 1,
+        "URBAN_SQUAD": 24
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "f543b53ae73f733cf0d319676cded5ed8c030c67e816a8d88ece3eafc7ff9e43",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90973,
+      "mirror_wins": 0,
+      "peak": 170769,
+      "ticks": 124106,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13608,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 86244,
+        "peak": 165228,
+        "ticks": 13607
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18176,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 77806,
+        "peak": 175158,
+        "ticks": 18175
+      },
+      {
+        "events": {},
+        "guards": 8117,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 90662,
+        "peak": 174405,
+        "ticks": 8116
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20816,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 74083,
+        "peak": 173283,
+        "ticks": 20815
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18085,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 86819,
+        "peak": 171343,
+        "ticks": 18084
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19317,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 77593,
+        "peak": 147918,
+        "ticks": 19316
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25538,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 57897,
+        "peak": 152228,
+        "ticks": 25537
+      },
+      {
+        "events": {},
+        "guards": 7071,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 90972,
+        "peak": 142149,
+        "ticks": 7070
+      }
+    ],
+    "label": "c88-town-s1-17",
+    "results": "27578bdb495780f8bef8e4776a8bcff1fafcad1cc41709b8fddc7f140857a912",
+    "run": "m3-c88-town-s1-17-20261230T214325821322Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "OFFSET": 32,
+        "URBAN_ROUTE": 1,
+        "URBAN_SQUAD": 24
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "bc7fc6ca98dc18a781ca52217d543859ccca1987914d1f3f3bab88214455f002",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90972,
+      "mirror_wins": 0,
+      "peak": 175158,
+      "ticks": 130720,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10642,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 100383,
+        "peak": 147422,
+        "ticks": 10641
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17796,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75169,
+        "peak": 170677,
+        "ticks": 17795
+      },
+      {
+        "events": {},
+        "guards": 8902,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 85177,
+        "peak": 151132,
+        "ticks": 8901
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15159,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 93318,
+        "peak": 157450,
+        "ticks": 15158
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12453,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 95773,
+        "peak": 173522,
+        "ticks": 12452
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19172,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 89463,
+        "peak": 168114,
+        "ticks": 19171
+      },
+      {
+        "events": {},
+        "guards": 7019,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 93736,
+        "peak": 149770,
+        "ticks": 7018
+      },
+      {
+        "events": {},
+        "guards": 7428,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 95604,
+        "peak": 157777,
+        "ticks": 7427
+      }
+    ],
+    "label": "c88-town-s1-18",
+    "results": "b1c466a8ae83effa77f85c8552b05698bb1cefdb0c86f0e599bb03e22ff5d93e",
+    "run": "m3-c88-town-s1-18-20261230T214444315685Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "FREE_FIRE": 1,
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 1,
+        "URBAN_SQUAD": 26
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "a589e492e13bc86390274d778c95e86cf28e9f2c22655756935aa8371ca081ba",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100383,
+      "mirror_wins": 0,
+      "peak": 173522,
+      "ticks": 98563,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10972,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 93129,
+        "peak": 148216,
+        "ticks": 10971
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18712,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74823,
+        "peak": 184496,
+        "ticks": 18711
+      },
+      {
+        "events": {},
+        "guards": 8722,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 81558,
+        "peak": 153631,
+        "ticks": 8721
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22355,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 67409,
+        "peak": 168439,
+        "ticks": 22354
+      },
+      {
+        "events": {},
+        "guards": 8530,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 101412,
+        "peak": 164219,
+        "ticks": 8529
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16689,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 78050,
+        "peak": 143813,
+        "ticks": 16688
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 8552,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 80484,
+        "peak": 143521,
+        "ticks": 8551
+      },
+      {
+        "events": {},
+        "guards": 7617,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102699,
+        "peak": 160039,
+        "ticks": 7616
+      }
+    ],
+    "label": "c88-town-s1-19",
+    "results": "114ed7150bdc789d8f4d5c53720e61c21800a8ea1df4ebef9510a3678e18d0b6",
+    "run": "m3-c88-town-s1-19-20261230T214547809612Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "FREE_FIRE": 1,
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 2,
+        "URBAN_SQUAD": 22
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "a8558252aab2a73951d9d4f4237bab150e6dc54469d57a3e273f822bc030dd03",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102699,
+      "mirror_wins": 0,
+      "peak": 184496,
+      "ticks": 102141,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12834,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 94038,
+        "peak": 160004,
+        "ticks": 12833
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19429,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78325,
+        "peak": 171480,
+        "ticks": 19428
+      },
+      {
+        "events": {},
+        "guards": 9312,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 93293,
+        "peak": 172119,
+        "ticks": 9311
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21338,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 78282,
+        "peak": 176294,
+        "ticks": 21337
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14878,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 86655,
+        "peak": 156877,
+        "ticks": 14877
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16402,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 75798,
+        "peak": 137244,
+        "ticks": 16401
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 15986,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 67215,
+        "peak": 99282,
+        "ticks": 15985
+      },
+      {
+        "events": {},
+        "guards": 7747,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 91084,
+        "peak": 150858,
+        "ticks": 7746
+      }
+    ],
+    "label": "c88-town-s1-20",
+    "results": "d75f221c4dc19f47f4e6f36255eae4bfb720d8ed9da729a7507c555afb4eac51",
+    "run": "m3-c88-town-s1-20-20261230T214658307951Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "FORM_UP": 4,
+        "LIQUIDATE": 8,
+        "SETBACK": 6,
+        "URBAN_ROUTE": 1,
+        "URBAN_SQUAD": 32
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "456f776a7668f57fbd97ad0fa35b52bceac5a6ce64620e4ed047bc740517a6c6",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94038,
+      "mirror_wins": 0,
+      "peak": 176294,
+      "ticks": 117918,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10162,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 96527,
+        "peak": 166389,
+        "ticks": 10161
+      },
+      {
+        "events": {},
+        "guards": 7789,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 80229,
+        "peak": 148274,
+        "ticks": 7788
+      },
+      {
+        "events": {},
+        "guards": 9517,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 82970,
+        "peak": 160566,
+        "ticks": 9516
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15523,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 78997,
+        "peak": 139916,
+        "ticks": 15522
+      },
+      {
+        "events": {},
+        "guards": 7179,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 86975,
+        "peak": 144243,
+        "ticks": 7178
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17150,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 61554,
+        "peak": 164649,
+        "ticks": 17149
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15654,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 80398,
+        "peak": 143912,
+        "ticks": 15653
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26728,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 68239,
+        "peak": 145190,
+        "ticks": 26727
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17656,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 73894,
+        "peak": 143814,
+        "ticks": 17655
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18628,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 85831,
+        "peak": 140412,
+        "ticks": 18627
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17416,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 78284,
+        "peak": 154258,
+        "ticks": 17415
+      },
+      {
+        "events": {},
+        "guards": 8466,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 89936,
+        "peak": 132356,
+        "ticks": 8465
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18084,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 70127,
+        "peak": 155558,
+        "ticks": 18083
+      },
+      {
+        "events": {},
+        "guards": 6723,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 98177,
+        "peak": 136905,
+        "ticks": 6722
+      },
+      {
+        "events": {},
+        "guards": 6725,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 95034,
+        "peak": 161748,
+        "ticks": 6724
+      },
+      {
+        "events": {},
+        "guards": 7293,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 96777,
+        "peak": 154894,
+        "ticks": 7292
+      }
+    ],
+    "label": "c88-town-s2-06",
+    "results": "627b78b563812bf4b7b504600e37d4838e788440419f4f2631446330d2a81426",
+    "run": "m3-c88-town-s2-06-20261230T214801569115Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 18
+      },
+      "stage": 2,
+      "variant": 6
+    },
+    "sha256": "bb894b74c34a32c31f035eaba4b1aef24a479b9dfb10bee7aa7d206076dadd45",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98177,
+      "mirror_wins": 0,
+      "peak": 166389,
+      "ticks": 210677,
+      "total": 16,
+      "wins": 8
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16685,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 89546,
+        "peak": 175807,
+        "ticks": 16684
+      },
+      {
+        "events": {},
+        "guards": 8131,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 87122,
+        "peak": 146832,
+        "ticks": 8130
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18147,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 76539,
+        "peak": 175956,
+        "ticks": 18146
+      },
+      {
+        "events": {},
+        "guards": 9188,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 85621,
+        "peak": 140336,
+        "ticks": 9187
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 108099,
+        "peak": 163545,
+        "ticks": 7334
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16056,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 71452,
+        "peak": 174094,
+        "ticks": 16055
+      },
+      {
+        "events": {},
+        "guards": 9100,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 97177,
+        "peak": 159429,
+        "ticks": 9099
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17517,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 70734,
+        "peak": 154339,
+        "ticks": 17516
+      },
+      {
+        "events": {},
+        "guards": 8928,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 96156,
+        "peak": 153360,
+        "ticks": 8927
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17668,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90979,
+        "peak": 154289,
+        "ticks": 17667
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19393,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 84679,
+        "peak": 164642,
+        "ticks": 19392
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17363,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 88759,
+        "peak": 145071,
+        "ticks": 17362
+      },
+      {
+        "events": {},
+        "guards": 7215,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 89155,
+        "peak": 151463,
+        "ticks": 7214
+      },
+      {
+        "events": {},
+        "guards": 6890,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 92105,
+        "peak": 135209,
+        "ticks": 6889
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19379,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 63573,
+        "peak": 152909,
+        "ticks": 19378
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 27197,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 71868,
+        "peak": 172385,
+        "ticks": 27196
+      }
+    ],
+    "label": "c88-town-s2-07",
+    "results": "a488add3b317aaf3190d8fe731f4d8e04ccd8181852af807d917e21d6d939888",
+    "run": "m3-c88-town-s2-07-20261230T214951704494Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 7
+    },
+    "sha256": "5e9254298835b6c37de15fb23ca27725033d447033cd9166d5041286caad4b51",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108099,
+      "mirror_wins": 0,
+      "peak": 175956,
+      "ticks": 226176,
+      "total": 16,
+      "wins": 7
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11272,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 94094,
+        "peak": 178191,
+        "ticks": 11271
+      },
+      {
+        "events": {},
+        "guards": 8384,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86893,
+        "peak": 154956,
+        "ticks": 8383
+      },
+      {
+        "events": {},
+        "guards": 8519,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 98993,
+        "peak": 177759,
+        "ticks": 8518
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12686,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 78804,
+        "peak": 148132,
+        "ticks": 12685
+      },
+      {
+        "events": {},
+        "guards": 7762,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 101681,
+        "peak": 169904,
+        "ticks": 7761
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20884,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 69492,
+        "peak": 172385,
+        "ticks": 20883
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15842,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 75945,
+        "peak": 157753,
+        "ticks": 15841
+      },
+      {
+        "events": {},
+        "guards": 9714,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 91500,
+        "peak": 174261,
+        "ticks": 9713
+      },
+      {
+        "events": {},
+        "guards": 8528,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 104441,
+        "peak": 162003,
+        "ticks": 8527
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19921,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 98628,
+        "peak": 165407,
+        "ticks": 19920
+      },
+      {
+        "events": {},
+        "guards": 8747,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 96284,
+        "peak": 149543,
+        "ticks": 8746
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15865,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 77555,
+        "peak": 144209,
+        "ticks": 15864
+      },
+      {
+        "events": {},
+        "guards": 7038,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 87852,
+        "peak": 171816,
+        "ticks": 7037
+      },
+      {
+        "events": {},
+        "guards": 8281,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 82224,
+        "peak": 142669,
+        "ticks": 8280
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18390,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 61271,
+        "peak": 160885,
+        "ticks": 18389
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 31064,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 72598,
+        "peak": 177073,
+        "ticks": 31063
+      }
+    ],
+    "label": "c88-town-s2-05",
+    "results": "77dfb8e4571e9196791e7c6483cdc2625051800d2dc5b2a4b8b4c45e07094f22",
+    "run": "m3-c88-town-s2-05-20261230T215200655435Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 30
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "fff7ff3b7511d9f26f7411f5dd582ca9fcd59986d9f58d11634ac67928fe2b17",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104441,
+      "mirror_wins": 0,
+      "peak": 178191,
+      "ticks": 212881,
+      "total": 16,
+      "wins": 9
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18466,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 89253,
+        "peak": 159560,
+        "ticks": 18465
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16824,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 77799,
+        "peak": 143858,
+        "ticks": 16823
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14623,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 85497,
+        "peak": 157736,
+        "ticks": 14622
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16852,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 86819,
+        "peak": 171496,
+        "ticks": 16851
+      },
+      {
+        "events": {},
+        "guards": 8823,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 84717,
+        "peak": 166913,
+        "ticks": 8822
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19431,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 79308,
+        "peak": 170025,
+        "ticks": 19430
+      },
+      {
+        "events": {},
+        "guards": 8798,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 90415,
+        "peak": 162960,
+        "ticks": 8797
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19821,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 79666,
+        "peak": 162591,
+        "ticks": 19820
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 12834,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 89292,
+        "peak": 166096,
+        "ticks": 12833
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16242,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 82115,
+        "peak": 144195,
+        "ticks": 16241
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16447,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 82138,
+        "peak": 160907,
+        "ticks": 16446
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15644,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 87929,
+        "peak": 143525,
+        "ticks": 15643
+      },
+      {
+        "events": {},
+        "guards": 6557,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 101141,
+        "peak": 150259,
+        "ticks": 6556
+      },
+      {
+        "events": {},
+        "guards": 6649,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 92857,
+        "peak": 159267,
+        "ticks": 6648
+      },
+      {
+        "events": {},
+        "guards": 7918,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 80874,
+        "peak": 150257,
+        "ticks": 7917
+      },
+      {
+        "events": {},
+        "guards": 7556,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 120171,
+        "peak": 179123,
+        "ticks": 7555
+      }
+    ],
+    "label": "c88-town-s2-18",
+    "results": "da844b3399f7f02df4c901fb4126236d03fbe8733ec02d1da5189e5ae62ff055",
+    "run": "m3-c88-town-s2-18-20261230T215415867704Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "FREE_FIRE": 1,
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 1,
+        "URBAN_SQUAD": 26
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "a589e492e13bc86390274d778c95e86cf28e9f2c22655756935aa8371ca081ba",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 10,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 120171,
+      "mirror_wins": 0,
+      "peak": 179123,
+      "ticks": 213469,
+      "total": 16,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18446,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 91584,
+        "peak": 160068,
+        "ticks": 18445
+      },
+      {
+        "events": {},
+        "guards": 8340,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 80738,
+        "peak": 144695,
+        "ticks": 8339
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14335,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83357,
+        "peak": 171229,
+        "ticks": 14334
+      },
+      {
+        "events": {},
+        "guards": 8302,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 88895,
+        "peak": 153278,
+        "ticks": 8301
+      },
+      {
+        "events": {},
+        "guards": 7540,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 96678,
+        "peak": 158514,
+        "ticks": 7539
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22547,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 59055,
+        "peak": 173632,
+        "ticks": 22546
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16549,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 85357,
+        "peak": 151797,
+        "ticks": 16548
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26078,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 68548,
+        "peak": 158585,
+        "ticks": 26077
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15818,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 77724,
+        "peak": 176238,
+        "ticks": 15817
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16981,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 92723,
+        "peak": 168387,
+        "ticks": 16980
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20694,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 81668,
+        "peak": 173827,
+        "ticks": 20693
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14806,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 91759,
+        "peak": 161808,
+        "ticks": 14805
+      },
+      {
+        "events": {},
+        "guards": 8388,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 91487,
+        "peak": 150157,
+        "ticks": 8387
+      },
+      {
+        "events": {},
+        "guards": 6936,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 96852,
+        "peak": 161002,
+        "ticks": 6935
+      },
+      {
+        "events": {},
+        "guards": 6501,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 100368,
+        "peak": 150912,
+        "ticks": 6500
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23333,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 57144,
+        "peak": 157648,
+        "ticks": 23332
+      }
+    ],
+    "label": "c88-town-s2-19",
+    "results": "440d77e19661c33a9197e0c8a7f9bfd0dc6ae491581fa4d16bcde34bd5b4337f",
+    "run": "m3-c88-town-s2-19-20261230T215604696473Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "FREE_FIRE": 1,
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 2,
+        "URBAN_SQUAD": 22
+      },
+      "stage": 2,
+      "variant": 19
+    },
+    "sha256": "a8558252aab2a73951d9d4f4237bab150e6dc54469d57a3e273f822bc030dd03",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 11,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100368,
+      "mirror_wins": 0,
+      "peak": 176238,
+      "ticks": 235578,
+      "total": 16,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10972,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 107428,
+        "peak": 198156,
+        "ticks": 10971
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13924,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 73503,
+        "peak": 107167,
+        "ticks": 13923
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14127,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83946,
+        "peak": 173714,
+        "ticks": 14126
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13009,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 73895,
+        "peak": 118853,
+        "ticks": 13008
+      },
+      {
+        "events": {},
+        "guards": 10095,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 92271,
+        "peak": 165939,
+        "ticks": 10094
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21988,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 70984,
+        "peak": 168165,
+        "ticks": 21987
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18233,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 81586,
+        "peak": 158186,
+        "ticks": 18232
+      },
+      {
+        "events": {},
+        "guards": 9854,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 94616,
+        "peak": 170015,
+        "ticks": 9853
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13318,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 99310,
+        "peak": 170800,
+        "ticks": 13317
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16809,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 88589,
+        "peak": 155175,
+        "ticks": 16808
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14520,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 99831,
+        "peak": 151246,
+        "ticks": 14519
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17431,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 85538,
+        "peak": 153098,
+        "ticks": 17430
+      },
+      {
+        "events": {},
+        "guards": 8042,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 82976,
+        "peak": 162176,
+        "ticks": 8041
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 22691,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 66580,
+        "peak": 112556,
+        "ticks": 22690
+      },
+      {
+        "events": {},
+        "guards": 8077,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 77370,
+        "peak": 145406,
+        "ticks": 8076
+      },
+      {
+        "events": {
+          "regroup": 9
+        },
+        "guards": 26272,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 58672,
+        "peak": 114461,
+        "ticks": 26271
+      }
+    ],
+    "label": "c88-town-s2-14",
+    "results": "0452301948606ae1fd05471bbfed3dc1eb993e31e5e5ea2450cc159ca4f4c06c",
+    "run": "m3-c88-town-s2-14-20261230T215822043678Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 2,
+        "URBAN_SQUAD": 35
+      },
+      "stage": 2,
+      "variant": 14
+    },
+    "sha256": "35fb33d0d868ab2903a98eaefc418f2aa51c94dbe7f03bc69dfe83c406500eca",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 11,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107428,
+      "mirror_wins": 0,
+      "peak": 198156,
+      "ticks": 239346,
+      "total": 16,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 11272,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 94094,
+        "peak": 178191,
+        "ticks": 11271
+      },
+      {
+        "events": {},
+        "guards": 8384,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86893,
+        "peak": 154956,
+        "ticks": 8383
+      },
+      {
+        "events": {},
+        "guards": 8519,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 98993,
+        "peak": 177759,
+        "ticks": 8518
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12686,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 78804,
+        "peak": 148132,
+        "ticks": 12685
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18066,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 86127,
+        "peak": 161308,
+        "ticks": 18065
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18300,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 76870,
+        "peak": 169398,
+        "ticks": 18299
+      },
+      {
+        "events": {},
+        "guards": 9213,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 77252,
+        "peak": 153655,
+        "ticks": 9212
+      },
+      {
+        "events": {},
+        "guards": 7727,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 84932,
+        "peak": 160765,
+        "ticks": 7726
+      },
+      {
+        "events": {},
+        "guards": 7204,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 90076,
+        "peak": 162944,
+        "ticks": 7203
+      },
+      {
+        "events": {},
+        "guards": 7201,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 85101,
+        "peak": 154780,
+        "ticks": 7200
+      },
+      {
+        "events": {},
+        "guards": 7779,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 78815,
+        "peak": 158689,
+        "ticks": 7778
+      },
+      {
+        "events": {},
+        "guards": 6869,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 86614,
+        "peak": 149643,
+        "ticks": 6868
+      },
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 84501,
+        "peak": 169215,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 107125,
+        "peak": 170674,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 60745,
+        "peak": 159903,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 89336,
+        "peak": 180251,
+        "ticks": 9348
+      },
+      {
+        "events": {},
+        "guards": 6756,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 93254,
+        "peak": 168252,
+        "ticks": 6755
+      },
+      {
+        "events": {},
+        "guards": 6740,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 94954,
+        "peak": 170020,
+        "ticks": 6739
+      },
+      {
+        "events": {},
+        "guards": 7368,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102099,
+        "peak": 168523,
+        "ticks": 7367
+      },
+      {
+        "events": {},
+        "guards": 10844,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 83412,
+        "peak": 162308,
+        "ticks": 10843
+      },
+      {
+        "events": {},
+        "guards": 7762,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 101681,
+        "peak": 169904,
+        "ticks": 7761
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20884,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 69492,
+        "peak": 172385,
+        "ticks": 20883
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15842,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 75945,
+        "peak": 157753,
+        "ticks": 15841
+      },
+      {
+        "events": {},
+        "guards": 9714,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 91500,
+        "peak": 174261,
+        "ticks": 9713
+      },
+      {
+        "events": {},
+        "guards": 8059,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98003,
+        "peak": 159459,
+        "ticks": 8058
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18478,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 81849,
+        "peak": 152488,
+        "ticks": 18477
+      },
+      {
+        "events": {},
+        "guards": 8528,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 104441,
+        "peak": 162003,
+        "ticks": 8527
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19921,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 98628,
+        "peak": 165407,
+        "ticks": 19920
+      },
+      {
+        "events": {},
+        "guards": 8747,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 96284,
+        "peak": 149543,
+        "ticks": 8746
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15865,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 77555,
+        "peak": 144209,
+        "ticks": 15864
+      },
+      {
+        "events": {},
+        "guards": 7306,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 129296,
+        "peak": 175673,
+        "ticks": 7305
+      },
+      {
+        "events": {},
+        "guards": 10406,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 75776,
+        "peak": 154418,
+        "ticks": 10405
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 121576,
+        "peak": 158314,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 103812,
+        "peak": 145580,
+        "ticks": 7334
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 123626,
+        "peak": 174864,
+        "ticks": 7565
+      },
+      {
+        "events": {},
+        "guards": 8076,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 90801,
+        "peak": 147288,
+        "ticks": 8075
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75047,
+        "peak": 179839,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 115951,
+        "peak": 169320,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 11674,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 89355,
+        "peak": 176342,
+        "ticks": 11673
+      },
+      {
+        "events": {},
+        "guards": 7177,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 118154,
+        "peak": 167549,
+        "ticks": 7176
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 81504,
+        "peak": 167094,
+        "ticks": 7249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19864,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 67900,
+        "peak": 168708,
+        "ticks": 19863
+      },
+      {
+        "events": {},
+        "guards": 7038,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 87852,
+        "peak": 171816,
+        "ticks": 7037
+      },
+      {
+        "events": {},
+        "guards": 8281,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 82224,
+        "peak": 142669,
+        "ticks": 8280
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 25474,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 66857,
+        "peak": 160987,
+        "ticks": 25473
+      },
+      {
+        "events": {},
+        "guards": 6591,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 88269,
+        "peak": 147980,
+        "ticks": 6590
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18390,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 61271,
+        "peak": 160885,
+        "ticks": 18389
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 31064,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 72598,
+        "peak": 177073,
+        "ticks": 31063
+      }
+    ],
+    "label": "c88-town-s3-05",
+    "results": "360a66e04c17dd5cab4433eac6b9596acee09004925ab3a9a4eec5d3b8a4dfd5",
+    "run": "m3-c88-town-s3-05-20261230T220039120916Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 30
+      },
+      "stage": 3,
+      "variant": 5
+    },
+    "sha256": "fff7ff3b7511d9f26f7411f5dd582ca9fcd59986d9f58d11634ac67928fe2b17",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 14,
+            "win": 34
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 129296,
+      "mirror_wins": 0,
+      "peak": 180251,
+      "ticks": 560022,
+      "total": 48,
+      "wins": 34
+    }
+  },
+  {
+    "change": "On sight of an enemy-held occupiable structure, can the initial formation adjust its size or take a safer arc? All decisions precede commitment, with no occupant queries, other maps, or scenario attributes. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10162,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 96527,
+        "peak": 166389,
+        "ticks": 10161
+      },
+      {
+        "events": {},
+        "guards": 7789,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 80229,
+        "peak": 148274,
+        "ticks": 7788
+      },
+      {
+        "events": {},
+        "guards": 9517,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 82970,
+        "peak": 160566,
+        "ticks": 9516
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15523,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 78997,
+        "peak": 139916,
+        "ticks": 15522
+      },
+      {
+        "events": {},
+        "guards": 11062,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 96453,
+        "peak": 152060,
+        "ticks": 11061
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15204,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 70738,
+        "peak": 168260,
+        "ticks": 15203
+      },
+      {
+        "events": {},
+        "guards": 9213,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 77252,
+        "peak": 153655,
+        "ticks": 9212
+      },
+      {
+        "events": {},
+        "guards": 7727,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 84932,
+        "peak": 160765,
+        "ticks": 7726
+      },
+      {
+        "events": {},
+        "guards": 7204,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 90076,
+        "peak": 162944,
+        "ticks": 7203
+      },
+      {
+        "events": {},
+        "guards": 7201,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 85101,
+        "peak": 154780,
+        "ticks": 7200
+      },
+      {
+        "events": {},
+        "guards": 7779,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 78815,
+        "peak": 158689,
+        "ticks": 7778
+      },
+      {
+        "events": {},
+        "guards": 6869,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 86614,
+        "peak": 149643,
+        "ticks": 6868
+      },
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 84501,
+        "peak": 169215,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 107125,
+        "peak": 170674,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 60745,
+        "peak": 159903,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 89336,
+        "peak": 180251,
+        "ticks": 9348
+      },
+      {
+        "events": {},
+        "guards": 6756,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 93254,
+        "peak": 168252,
+        "ticks": 6755
+      },
+      {
+        "events": {},
+        "guards": 6740,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 94954,
+        "peak": 170020,
+        "ticks": 6739
+      },
+      {
+        "events": {},
+        "guards": 7217,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 88121,
+        "peak": 142296,
+        "ticks": 7216
+      },
+      {
+        "events": {},
+        "guards": 9868,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 72408,
+        "peak": 172698,
+        "ticks": 9867
+      },
+      {
+        "events": {},
+        "guards": 7179,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 86975,
+        "peak": 144243,
+        "ticks": 7178
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17150,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 61554,
+        "peak": 164649,
+        "ticks": 17149
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15654,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 80398,
+        "peak": 143912,
+        "ticks": 15653
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26728,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 68239,
+        "peak": 145190,
+        "ticks": 26727
+      },
+      {
+        "events": {},
+        "guards": 8654,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 97500,
+        "peak": 157068,
+        "ticks": 8653
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19039,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 76844,
+        "peak": 136371,
+        "ticks": 19038
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17656,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 73894,
+        "peak": 143814,
+        "ticks": 17655
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18628,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 85831,
+        "peak": 140412,
+        "ticks": 18627
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17416,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 78284,
+        "peak": 154258,
+        "ticks": 17415
+      },
+      {
+        "events": {},
+        "guards": 8466,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 89936,
+        "peak": 132356,
+        "ticks": 8465
+      },
+      {
+        "events": {},
+        "guards": 7306,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 129296,
+        "peak": 175673,
+        "ticks": 7305
+      },
+      {
+        "events": {},
+        "guards": 10406,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 75776,
+        "peak": 154418,
+        "ticks": 10405
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 121576,
+        "peak": 158314,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 103812,
+        "peak": 145580,
+        "ticks": 7334
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 123626,
+        "peak": 174864,
+        "ticks": 7565
+      },
+      {
+        "events": {},
+        "guards": 8076,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 90801,
+        "peak": 147288,
+        "ticks": 8075
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75047,
+        "peak": 179839,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 115951,
+        "peak": 169320,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 11674,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 89355,
+        "peak": 176342,
+        "ticks": 11673
+      },
+      {
+        "events": {},
+        "guards": 7177,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 118154,
+        "peak": 167549,
+        "ticks": 7176
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 81504,
+        "peak": 167094,
+        "ticks": 7249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19864,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 67900,
+        "peak": 168708,
+        "ticks": 19863
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18084,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 70127,
+        "peak": 155558,
+        "ticks": 18083
+      },
+      {
+        "events": {},
+        "guards": 6723,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 98177,
+        "peak": 136905,
+        "ticks": 6722
+      },
+      {
+        "events": {},
+        "guards": 6784,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 95318,
+        "peak": 145523,
+        "ticks": 6783
+      },
+      {
+        "events": {},
+        "guards": 6742,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 113413,
+        "peak": 164421,
+        "ticks": 6741
+      },
+      {
+        "events": {},
+        "guards": 6725,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 95034,
+        "peak": 161748,
+        "ticks": 6724
+      },
+      {
+        "events": {},
+        "guards": 7293,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 96777,
+        "peak": 154894,
+        "ticks": 7292
+      }
+    ],
+    "label": "c88-town-s3-06",
+    "results": "81587bbebd8ecd5da5acdb2ebcf2a9bb58e66483b8976f6f36696a0439f06606",
+    "run": "m3-c88-town-s3-06-20261230T220518628907Z",
+    "settings": {
+      "design": "3fbd7dee05c2fb40068df058bb0678f3039c160fdbec9a570ad183d40cdf4ea8",
+      "settings": {
+        "LIQUIDATE": 8,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 18
+      },
+      "stage": 3,
+      "variant": 6
+    },
+    "sha256": "bb894b74c34a32c31f035eaba4b1aef24a479b9dfb10bee7aa7d206076dadd45",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 13,
+            "win": 35
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 129296,
+      "mirror_wins": 0,
+      "peak": 180251,
+      "ticks": 529208,
+      "total": 48,
+      "wins": 35
+    }
+  }
+]

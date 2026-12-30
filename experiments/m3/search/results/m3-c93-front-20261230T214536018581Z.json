@@ -1,0 +1,719 @@
+{
+  "design": {
+    "base": {
+      "DEPLOY_RADIUS2": 25,
+      "FIRST_GROUP": 20,
+      "LIQUIDATE": 8,
+      "REPLACEMENT_CAP": 360
+    },
+    "groups": "AS",
+    "label": "c93-front",
+    "perfect_tiebreak": true,
+    "question": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "3,4,37,38,49,50,51,52"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,5,6,13,14,25,26,39,40,41,42,53,54,73,74,85,86"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "FIRST_GROUP": 12
+      },
+      {
+        "FIRST_GROUP": 15
+      },
+      {
+        "FIRST_GROUP": 18
+      },
+      {
+        "FIRST_GROUP": 22
+      },
+      {
+        "FIRST_GROUP": 24
+      },
+      {
+        "FIRST_GROUP": 26
+      },
+      {
+        "FIRST_GROUP": 29
+      },
+      {
+        "FIRST_GROUP": 32
+      },
+      {
+        "FIRST_GROUP": 35
+      },
+      {
+        "DEPLOY_RADIUS2": 16
+      },
+      {
+        "DEPLOY_RADIUS2": 20
+      },
+      {
+        "DEPLOY_RADIUS2": 23
+      },
+      {
+        "DEPLOY_RADIUS2": 29
+      },
+      {
+        "DEPLOY_RADIUS2": 33
+      },
+      {
+        "WHEEL": 0
+      },
+      {
+        "WHEEL": 2
+      },
+      {
+        "WHEEL": 3
+      },
+      {
+        "DEPLOY_PERIOD": 12
+      },
+      {
+        "DEPLOY_PERIOD": 36
+      },
+      {
+        "OIL_LIMIT": 0
+      },
+      {
+        "LIQUIDATE": 28
+      },
+      {
+        "LIQUIDATE": 36
+      },
+      {
+        "ALLIED_MINES": 2,
+        "GI_RESERVE": 19
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        13,
+        1,
+        2,
+        15,
+        3,
+        5
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 13,
+          "params": {
+            "DEPLOY_RADIUS2": 29,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-14-20261230T220510168676Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            42735
+          ],
+          "sha": "3e5b301569d02d7952f454516c1aa6a954840759b78512d79e3cab09e629e13a"
+        },
+        {
+          "index": 1,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 12,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-02-20261230T214710293083Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            43047
+          ],
+          "sha": "8e6cdf8e90ab435c3846c1e078db01fd2004b1dd38cd0db066016274229c7f01"
+        },
+        {
+          "index": 2,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 15,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-03-20261230T214830033920Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            35440
+          ],
+          "sha": "71a2532fbba798265fa3ed28212b10cd7b1959264ba731439264c1ed7fe0cb4b"
+        },
+        {
+          "index": 15,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360,
+            "WHEEL": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-16-20261230T220831307185Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            35679
+          ],
+          "sha": "097bf2a31f0c0cd2f16295f692e4e74feebb245712f1e32d4aaaeb2470f5dffe"
+        },
+        {
+          "index": 3,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 18,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-04-20261230T215001013532Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            37904
+          ],
+          "sha": "6aca0f3cad133e868c413fb582ad9cf94dcdbf5fa3c0909db0849dd0f0a84141"
+        },
+        {
+          "index": 5,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 24,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-06-20261230T215309610069Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            38073
+          ],
+          "sha": "87437024e792f341fbd02ee4d0befa1996292d6cd1b16b305a814dcd22c764a6"
+        },
+        {
+          "index": 16,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360,
+            "WHEEL": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-17-20261230T220958910054Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            38242
+          ],
+          "sha": "425034af8926a9d63c567e1c84517a2353878ff2da88795b4df12da59fd57e8a"
+        },
+        {
+          "index": 17,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360,
+            "WHEEL": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-18-20261230T221152410172Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            39422
+          ],
+          "sha": "e342beefcbb99cea571c2b6d19eb7eb89547f551140a7b4eb69fe5619629fe26"
+        },
+        {
+          "index": 14,
+          "params": {
+            "DEPLOY_RADIUS2": 33,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-15-20261230T220635447487Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27150
+          ],
+          "sha": "ba78f398028d2a64bed712902c09dd589352fae7c61c0f3468e8186fdd90436f"
+        },
+        {
+          "index": 4,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 22,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-05-20261230T215129683952Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            30101
+          ],
+          "sha": "0b9998426aca0d3b5ee1c641cde00bf6ec28f95aaf45c75e68fba455eede655b"
+        },
+        {
+          "index": 23,
+          "params": {
+            "ALLIED_MINES": 2,
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "GI_RESERVE": 19,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-24-20261230T222100609542Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            30650
+          ],
+          "sha": "c4c258a11106af5b27ceb6a854f2c9e9e8d0d94207e7abc85a4a27c4d1b5c64c"
+        },
+        {
+          "index": 19,
+          "params": {
+            "DEPLOY_PERIOD": 36,
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-20-20261230T221459796650Z",
+          "score": [
+            0,
+            -3,
+            0,
+            26447
+          ],
+          "sha": "6959ed156a73932954f58cdfacd047a927ac3bdd60c478019e66ba776dcca5fd"
+        },
+        {
+          "index": 21,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 28,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-22-20261230T221758530217Z",
+          "score": [
+            0,
+            -3,
+            0,
+            28013
+          ],
+          "sha": "c194a851d166f266c640562d6e2f11aedbeaf99b77bd264cb13bbe0409f60797"
+        },
+        {
+          "index": 7,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 29,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-08-20261230T215554595670Z",
+          "score": [
+            0,
+            -3,
+            0,
+            29893
+          ],
+          "sha": "f839c8e8100d927e27da67e37a4edb019db0608f8d75174524ed00f6792e992a"
+        },
+        {
+          "index": 6,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 26,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-07-20261230T215429061566Z",
+          "score": [
+            0,
+            -2,
+            0,
+            15050
+          ],
+          "sha": "80a46d265a8e789c9a0662b7b60ada8bc39d775725a1a4c55d9fa6288583179b"
+        },
+        {
+          "index": 11,
+          "params": {
+            "DEPLOY_RADIUS2": 20,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-12-20261230T220217468214Z",
+          "score": [
+            0,
+            -2,
+            0,
+            18933
+          ],
+          "sha": "f8161e3ad3e6e1804f995014f349c84cba2d9c369877a4ad88595a2064bb25c3"
+        },
+        {
+          "index": 12,
+          "params": {
+            "DEPLOY_RADIUS2": 23,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-13-20261230T220344730740Z",
+          "score": [
+            0,
+            -2,
+            0,
+            18933
+          ],
+          "sha": "d17795adf867342ab522f993552678559d68f6cc6434d9023eb7786ab2b36731"
+        },
+        {
+          "index": 0,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-01-20261230T214542403154Z",
+          "score": [
+            0,
+            -2,
+            0,
+            19037
+          ],
+          "sha": "65202c933b5c71df0a857d6c4cfc157b4fed734786c0e66ece4e46072307842c"
+        },
+        {
+          "index": 20,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "OIL_LIMIT": 0,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-21-20261230T221630029025Z",
+          "score": [
+            0,
+            -2,
+            0,
+            19037
+          ],
+          "sha": "488021c48327e0010743d3d471aec6a18d91c90adf1155a8c963e7536b8f81d6"
+        },
+        {
+          "index": 9,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 35,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-10-20261230T215854142033Z",
+          "score": [
+            0,
+            -2,
+            0,
+            21358
+          ],
+          "sha": "f7de6492d4694aad71366e7c6482dbf51451a0b03b1bffe682fe5844b9c97c22"
+        },
+        {
+          "index": 10,
+          "params": {
+            "DEPLOY_RADIUS2": 16,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-11-20261230T220048345352Z",
+          "score": [
+            0,
+            -1,
+            0,
+            7941
+          ],
+          "sha": "4dd5f37407f7899a69e0f95a3c19c5f2a536754426b477df2c2f3596cc4956b5"
+        },
+        {
+          "index": 22,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 36,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-23-20261230T221929111784Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8029
+          ],
+          "sha": "eca7ab856876bd179b28fb3df21f68bea6912ece9b7469b553948fa4f51e6556"
+        },
+        {
+          "index": 8,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 32,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-09-20261230T215715357588Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8561
+          ],
+          "sha": "879325b65bc1b6247d661a5112e7fd5d71928111972d64ee4323f94f4d699806"
+        },
+        {
+          "index": 18,
+          "params": {
+            "DEPLOY_PERIOD": 12,
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": true,
+          "run": "m3-c93-front-s1-19-20261230T221337594416Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "22a8e52035fd2f063ca579008c8296a5b6bbca7f0c6d5988405206316a9f048f"
+        }
+      ]
+    },
+    {
+      "advance": [
+        13,
+        5
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 13,
+          "params": {
+            "DEPLOY_RADIUS2": 29,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": false,
+          "run": "m3-c93-front-s2-14-20261230T222240105348Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            134060
+          ],
+          "sha": "3e5b301569d02d7952f454516c1aa6a954840759b78512d79e3cab09e629e13a"
+        },
+        {
+          "index": 5,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 24,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": false,
+          "run": "m3-c93-front-s2-06-20261230T223155636822Z",
+          "score": [
+            0,
+            -14,
+            -5,
+            104390
+          ],
+          "sha": "87437024e792f341fbd02ee4d0befa1996292d6cd1b16b305a814dcd22c764a6"
+        },
+        {
+          "index": 15,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360,
+            "WHEEL": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c93-front-s2-16-20261230T222759616680Z",
+          "score": [
+            0,
+            -14,
+            -5,
+            107872
+          ],
+          "sha": "097bf2a31f0c0cd2f16295f692e4e74feebb245712f1e32d4aaaeb2470f5dffe"
+        },
+        {
+          "index": 1,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 12,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": false,
+          "run": "m3-c93-front-s2-02-20261230T222401689794Z",
+          "score": [
+            0,
+            -12,
+            -4,
+            81357
+          ],
+          "sha": "8e6cdf8e90ab435c3846c1e078db01fd2004b1dd38cd0db066016274229c7f01"
+        },
+        {
+          "index": 3,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 18,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": false,
+          "run": "m3-c93-front-s2-04-20261230T222954507307Z",
+          "score": [
+            0,
+            -11,
+            -4,
+            72100
+          ],
+          "sha": "6aca0f3cad133e868c413fb582ad9cf94dcdbf5fa3c0909db0849dd0f0a84141"
+        },
+        {
+          "index": 2,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 15,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": false,
+          "run": "m3-c93-front-s2-03-20261230T222605238028Z",
+          "score": [
+            0,
+            -11,
+            -4,
+            74086
+          ],
+          "sha": "71a2532fbba798265fa3ed28212b10cd7b1959264ba731439264c1ed7fe0cb4b"
+        }
+      ]
+    },
+    {
+      "advance": [
+        13
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 13,
+          "params": {
+            "DEPLOY_RADIUS2": 29,
+            "FIRST_GROUP": 20,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": false,
+          "run": "m3-c93-front-s3-14-20261230T223337296059Z",
+          "score": [
+            0,
+            -44,
+            -21,
+            319695
+          ],
+          "sha": "3e5b301569d02d7952f454516c1aa6a954840759b78512d79e3cab09e629e13a"
+        },
+        {
+          "index": 5,
+          "params": {
+            "DEPLOY_RADIUS2": 25,
+            "FIRST_GROUP": 24,
+            "LIQUIDATE": 8,
+            "REPLACEMENT_CAP": 360
+          },
+          "prior_perfect": false,
+          "run": "m3-c93-front-s3-06-20261230T223710797364Z",
+          "score": [
+            0,
+            -40,
+            -17,
+            292387
+          ],
+          "sha": "87437024e792f341fbd02ee4d0befa1996292d6cd1b16b305a814dcd22c764a6"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c93-front-20261230T214536018581Z"
+}

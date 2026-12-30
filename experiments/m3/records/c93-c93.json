@@ -1,0 +1,5111 @@
+[
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 47965,
+        "peak": 124271,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20243,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 83918,
+        "peak": 108216,
+        "ticks": 20242
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17849,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 78822,
+        "peak": 109173,
+        "ticks": 17848
+      },
+      {
+        "events": {},
+        "guards": 8103,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79041,
+        "peak": 119128,
+        "ticks": 8102
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 11834,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 83419,
+        "peak": 119042,
+        "ticks": 11833
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19932,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 84896,
+        "peak": 127142,
+        "ticks": 19931
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20818,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 90414,
+        "peak": 124222,
+        "ticks": 20817
+      },
+      {
+        "events": {},
+        "guards": 10936,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94084,
+        "peak": 119682,
+        "ticks": 10935
+      }
+    ],
+    "label": "c93-front-s1-01",
+    "results": "74794eedc73c84ada0d215f3e973a2dc680488424821fc7d406e3a1ea82c837d",
+    "run": "m3-c93-front-s1-01-20261230T214542403154Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "65202c933b5c71df0a857d6c4cfc157b4fed734786c0e66ece4e46072307842c",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "timeout": 1,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94084,
+      "mirror_wins": 0,
+      "peak": 127142,
+      "ticks": 149708,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19950,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 67855,
+        "peak": 118212,
+        "ticks": 19949
+      },
+      {
+        "events": {},
+        "guards": 9002,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 84895,
+        "peak": 112427,
+        "ticks": 9001
+      },
+      {
+        "events": {},
+        "guards": 10097,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 75652,
+        "peak": 104848,
+        "ticks": 10096
+      },
+      {
+        "events": {},
+        "guards": 7630,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 70484,
+        "peak": 102705,
+        "ticks": 7629
+      },
+      {
+        "events": {},
+        "guards": 9500,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 81472,
+        "peak": 113362,
+        "ticks": 9499
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18961,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 81323,
+        "peak": 127181,
+        "ticks": 18960
+      },
+      {
+        "events": {},
+        "guards": 6823,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 87185,
+        "peak": 114107,
+        "ticks": 6822
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18007,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 81096,
+        "peak": 125550,
+        "ticks": 18006
+      }
+    ],
+    "label": "c93-front-s1-02",
+    "results": "b96a201462ce3f6005a52b78f4e5d2164be04c1f4d3d4e8c371d7518eaeaa283",
+    "run": "m3-c93-front-s1-02-20261230T214710293083Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 12,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "8e6cdf8e90ab435c3846c1e078db01fd2004b1dd38cd0db066016274229c7f01",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87185,
+      "mirror_wins": 0,
+      "peak": 127181,
+      "ticks": 99962,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6781,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 90269,
+        "peak": 115856,
+        "ticks": 6780
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27775,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 79477,
+        "peak": 106324,
+        "ticks": 27774
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17530,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 64506,
+        "peak": 102714,
+        "ticks": 17529
+      },
+      {
+        "events": {},
+        "guards": 7424,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 75615,
+        "peak": 109240,
+        "ticks": 7423
+      },
+      {
+        "events": {},
+        "guards": 11000,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 80119,
+        "peak": 114616,
+        "ticks": 10999
+      },
+      {
+        "events": {},
+        "guards": 10239,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 97240,
+        "peak": 121609,
+        "ticks": 10238
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17743,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 88365,
+        "peak": 119510,
+        "ticks": 17742
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21348,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 71608,
+        "peak": 127294,
+        "ticks": 21347
+      }
+    ],
+    "label": "c93-front-s1-03",
+    "results": "23771eff7ceb7d8f644937c48dfd665764afdfebe91daf12e4688dce2b82cbec",
+    "run": "m3-c93-front-s1-03-20261230T214830033920Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 15,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "71a2532fbba798265fa3ed28212b10cd7b1959264ba731439264c1ed7fe0cb4b",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97240,
+      "mirror_wins": 0,
+      "peak": 127294,
+      "ticks": 119832,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 44656,
+        "peak": 121189,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20243,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 83919,
+        "peak": 108217,
+        "ticks": 20242
+      },
+      {
+        "events": {},
+        "guards": 7052,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 83114,
+        "peak": 108264,
+        "ticks": 7051
+      },
+      {
+        "events": {},
+        "guards": 8050,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 87271,
+        "peak": 109160,
+        "ticks": 8049
+      },
+      {
+        "events": {},
+        "guards": 11090,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 83395,
+        "peak": 116660,
+        "ticks": 11089
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19263,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 86467,
+        "peak": 125897,
+        "ticks": 19262
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 17598,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80831,
+        "peak": 117410,
+        "ticks": 17597
+      },
+      {
+        "events": {},
+        "guards": 11716,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 90651,
+        "peak": 112079,
+        "ticks": 11715
+      }
+    ],
+    "label": "c93-front-s1-04",
+    "results": "8249e802fef1ca234c24dae6ae42bd24db53179534f0ec1c14d3571a108466d0",
+    "run": "m3-c93-front-s1-04-20261230T215001013532Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 18,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "6aca0f3cad133e868c413fb582ad9cf94dcdbf5fa3c0909db0849dd0f0a84141",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90651,
+      "mirror_wins": 0,
+      "peak": 125897,
+      "ticks": 135005,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 47965,
+        "peak": 124271,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18723,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 77322,
+        "peak": 108955,
+        "ticks": 18722
+      },
+      {
+        "events": {},
+        "guards": 9115,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 80156,
+        "peak": 109207,
+        "ticks": 9114
+      },
+      {
+        "events": {},
+        "guards": 8103,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79041,
+        "peak": 119128,
+        "ticks": 8102
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS049",
+        "outcome": "timeout",
+        "p99": 53985,
+        "peak": 121168,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19650,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 84780,
+        "peak": 131173,
+        "ticks": 19649
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17195,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 79721,
+        "peak": 120677,
+        "ticks": 17194
+      },
+      {
+        "events": {},
+        "guards": 12886,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 89431,
+        "peak": 118765,
+        "ticks": 12885
+      }
+    ],
+    "label": "c93-front-s1-05",
+    "results": "6aa348806d45c231c7f7939772b52a2588c03ce1e1e4423c10013d59c3273f2e",
+    "run": "m3-c93-front-s1-05-20261230T215129683952Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 22,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "0b9998426aca0d3b5ee1c641cde00bf6ec28f95aaf45c75e68fba455eede655b",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 2,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 89431,
+      "mirror_wins": 0,
+      "peak": 131173,
+      "ticks": 165666,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 56270,
+        "peak": 130005,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 14014,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 80509,
+        "peak": 101745,
+        "ticks": 14013
+      },
+      {
+        "events": {},
+        "guards": 8095,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82507,
+        "peak": 108909,
+        "ticks": 8094
+      },
+      {
+        "events": {},
+        "guards": 8415,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79535,
+        "peak": 112256,
+        "ticks": 8414
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21287,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 81212,
+        "peak": 120618,
+        "ticks": 21286
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21035,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 83219,
+        "peak": 126384,
+        "ticks": 21034
+      },
+      {
+        "events": {},
+        "guards": 7553,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 101381,
+        "peak": 119280,
+        "ticks": 7552
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16088,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 90861,
+        "peak": 122129,
+        "ticks": 16087
+      }
+    ],
+    "label": "c93-front-s1-06",
+    "results": "2b5369f3e24077504674df77b1974556e05bb80d3d1a6050c28bbd242e776750",
+    "run": "m3-c93-front-s1-06-20261230T215309610069Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 24,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "87437024e792f341fbd02ee4d0befa1996292d6cd1b16b305a814dcd22c764a6",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101381,
+      "mirror_wins": 0,
+      "peak": 130005,
+      "ticks": 136480,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6725,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 102025,
+        "peak": 131967,
+        "ticks": 6724
+      },
+      {
+        "events": {},
+        "guards": 21484,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 82235,
+        "peak": 105435,
+        "ticks": 21483
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17435,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 66365,
+        "peak": 114294,
+        "ticks": 17434
+      },
+      {
+        "events": {},
+        "guards": 8327,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 80898,
+        "peak": 117256,
+        "ticks": 8326
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24348,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 83258,
+        "peak": 129744,
+        "ticks": 24347
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20949,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 91590,
+        "peak": 125944,
+        "ticks": 20948
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19896,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77221,
+        "peak": 126192,
+        "ticks": 19895
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15846,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 85742,
+        "peak": 117658,
+        "ticks": 15845
+      }
+    ],
+    "label": "c93-front-s1-07",
+    "results": "84d45482d2b8736b30182ce70ad46f93ad99c97b541526aa463a4feed641fdf2",
+    "run": "m3-c93-front-s1-07-20261230T215429061566Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 26,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "80a46d265a8e789c9a0662b7b60ada8bc39d775725a1a4c55d9fa6288583179b",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102025,
+      "mirror_wins": 0,
+      "peak": 131967,
+      "ticks": 135002,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9286,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 97921,
+        "peak": 136036,
+        "ticks": 9285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17122,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 79881,
+        "peak": 109597,
+        "ticks": 17121
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17367,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 66312,
+        "peak": 120187,
+        "ticks": 17366
+      },
+      {
+        "events": {},
+        "guards": 8444,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 88623,
+        "peak": 128747,
+        "ticks": 8443
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23342,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 78115,
+        "peak": 125140,
+        "ticks": 23341
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20794,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 90420,
+        "peak": 123602,
+        "ticks": 20793
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20687,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 82134,
+        "peak": 125144,
+        "ticks": 20686
+      },
+      {
+        "events": {},
+        "guards": 12166,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 97135,
+        "peak": 119665,
+        "ticks": 12165
+      }
+    ],
+    "label": "c93-front-s1-08",
+    "results": "3ef59fcdfba99710f3dc98e7956e4f1b8fa7c238a4e34707c618decf4148f063",
+    "run": "m3-c93-front-s1-08-20261230T215554595670Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 29,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "f839c8e8100d927e27da67e37a4edb019db0608f8d75174524ed00f6792e992a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97921,
+      "mirror_wins": 0,
+      "peak": 136036,
+      "ticks": 129200,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 67011,
+        "peak": 138588,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22052,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 86992,
+        "peak": 112438,
+        "ticks": 22051
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18135,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 66399,
+        "peak": 122488,
+        "ticks": 18134
+      },
+      {
+        "events": {},
+        "guards": 8562,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 88998,
+        "peak": 128272,
+        "ticks": 8561
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20756,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 82039,
+        "peak": 124336,
+        "ticks": 20755
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18988,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 98320,
+        "peak": 125368,
+        "ticks": 18987
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22676,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77492,
+        "peak": 127461,
+        "ticks": 22675
+      },
+      {
+        "events": {},
+        "guards": 12108,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 97159,
+        "peak": 117128,
+        "ticks": 12107
+      }
+    ],
+    "label": "c93-front-s1-09",
+    "results": "7a5c3822ea7602a76183d2284f1c942d492c168252edf8e495c961b7447ee3b7",
+    "run": "m3-c93-front-s1-09-20261230T215715357588Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 32,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "879325b65bc1b6247d661a5112e7fd5d71928111972d64ee4323f94f4d699806",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "timeout": 1,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98320,
+      "mirror_wins": 0,
+      "peak": 138588,
+      "ticks": 163270,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 55008,
+        "peak": 145664,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 9674,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 86081,
+        "peak": 106112,
+        "ticks": 9673
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19294,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 70181,
+        "peak": 130461,
+        "ticks": 19293
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13253,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 95432,
+        "peak": 131931,
+        "ticks": 13252
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19505,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 87453,
+        "peak": 125204,
+        "ticks": 19504
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 40001,
+        "key": "AS050",
+        "outcome": "timeout",
+        "p99": 58351,
+        "peak": 121949,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19603,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 90100,
+        "peak": 123200,
+        "ticks": 19602
+      },
+      {
+        "events": {},
+        "guards": 11686,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 98883,
+        "peak": 122597,
+        "ticks": 11685
+      }
+    ],
+    "label": "c93-front-s1-10",
+    "results": "cefe3dfba109308206f67b227c162ab24b5f9fe062199b9e4ab409ae7d6ca5c3",
+    "run": "m3-c93-front-s1-10-20261230T215854142033Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 35,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "f7de6492d4694aad71366e7c6482dbf51451a0b03b1bffe682fe5844b9c97c22",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98883,
+      "mirror_wins": 0,
+      "peak": 145664,
+      "ticks": 173009,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14130,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 74127,
+        "peak": 124271,
+        "ticks": 14129
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14817,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 84970,
+        "peak": 115108,
+        "ticks": 14816
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17709,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 58509,
+        "peak": 109173,
+        "ticks": 17708
+      },
+      {
+        "events": {},
+        "guards": 7942,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 81572,
+        "peak": 114770,
+        "ticks": 7941
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18589,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 88917,
+        "peak": 122486,
+        "ticks": 18588
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18874,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 88721,
+        "peak": 127142,
+        "ticks": 18873
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17917,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 86918,
+        "peak": 124536,
+        "ticks": 17916
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16693,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 82867,
+        "peak": 119682,
+        "ticks": 16692
+      }
+    ],
+    "label": "c93-front-s1-11",
+    "results": "955b0018e022bddfbdb3320b3635578d3a4b7743aac03040c944cfc72131df62",
+    "run": "m3-c93-front-s1-11-20261230T220048345352Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 16,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "4dd5f37407f7899a69e0f95a3c19c5f2a536754426b477df2c2f3596cc4956b5",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 88917,
+      "mirror_wins": 0,
+      "peak": 127142,
+      "ticks": 126663,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12809,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 79897,
+        "peak": 124271,
+        "ticks": 12808
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20100,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 81697,
+        "peak": 108216,
+        "ticks": 20099
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16832,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 61854,
+        "peak": 109173,
+        "ticks": 16831
+      },
+      {
+        "events": {},
+        "guards": 8089,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 83748,
+        "peak": 115576,
+        "ticks": 8088
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22620,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 84675,
+        "peak": 119042,
+        "ticks": 22619
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20381,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 78852,
+        "peak": 127142,
+        "ticks": 20380
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19056,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 79882,
+        "peak": 124536,
+        "ticks": 19055
+      },
+      {
+        "events": {},
+        "guards": 10846,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94084,
+        "peak": 119682,
+        "ticks": 10845
+      }
+    ],
+    "label": "c93-front-s1-12",
+    "results": "6e1e96b7fd3ef5c519877fc39fe3a10c3f3df3a06875af477da77bcd647f1ccb",
+    "run": "m3-c93-front-s1-12-20261230T220217468214Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 20,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "f8161e3ad3e6e1804f995014f349c84cba2d9c369877a4ad88595a2064bb25c3",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94084,
+      "mirror_wins": 0,
+      "peak": 127142,
+      "ticks": 130725,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12809,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 79897,
+        "peak": 124271,
+        "ticks": 12808
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20100,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 81697,
+        "peak": 108216,
+        "ticks": 20099
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16832,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 61854,
+        "peak": 109173,
+        "ticks": 16831
+      },
+      {
+        "events": {},
+        "guards": 8089,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 83748,
+        "peak": 115576,
+        "ticks": 8088
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22620,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 84675,
+        "peak": 119042,
+        "ticks": 22619
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20381,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 78852,
+        "peak": 127142,
+        "ticks": 20380
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19056,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 79882,
+        "peak": 124536,
+        "ticks": 19055
+      },
+      {
+        "events": {},
+        "guards": 10846,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94084,
+        "peak": 119682,
+        "ticks": 10845
+      }
+    ],
+    "label": "c93-front-s1-13",
+    "results": "8de4bddcec01d596fcddbcad89bbe83f5872f605d7a4904d1e734150c8d9fb85",
+    "run": "m3-c93-front-s1-13-20261230T220344730740Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 23,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "d17795adf867342ab522f993552678559d68f6cc6434d9023eb7786ab2b36731",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94084,
+      "mirror_wins": 0,
+      "peak": 127142,
+      "ticks": 130725,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 60352,
+        "peak": 124271,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20730,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 79571,
+        "peak": 108216,
+        "ticks": 20729
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82295,
+        "peak": 109173,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79782,
+        "peak": 120175,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 94815,
+        "peak": 119042,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103094,
+        "peak": 127142,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80879,
+        "peak": 124222,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93852,
+        "peak": 119682,
+        "ticks": 10995
+      }
+    ],
+    "label": "c93-front-s1-14",
+    "results": "66b81235cd3603eb1be5e835709cd2eacc935ef46ffe3be05dfedf994fa3d32d",
+    "run": "m3-c93-front-s1-14-20261230T220510168676Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 29,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "3e5b301569d02d7952f454516c1aa6a954840759b78512d79e3cab09e629e13a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103094,
+      "mirror_wins": 0,
+      "peak": 127142,
+      "ticks": 122415,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 52181,
+        "peak": 124271,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20975,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 79412,
+        "peak": 108216,
+        "ticks": 20974
+      },
+      {
+        "events": {},
+        "guards": 6970,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82587,
+        "peak": 109173,
+        "ticks": 6969
+      },
+      {
+        "events": {},
+        "guards": 8467,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 83755,
+        "peak": 117720,
+        "ticks": 8466
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22398,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 87742,
+        "peak": 119042,
+        "ticks": 22397
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21739,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 76117,
+        "peak": 127142,
+        "ticks": 21738
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19777,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 91781,
+        "peak": 124222,
+        "ticks": 19776
+      },
+      {
+        "events": {},
+        "guards": 11716,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 92476,
+        "peak": 119682,
+        "ticks": 11715
+      }
+    ],
+    "label": "c93-front-s1-15",
+    "results": "74e17cfb36877f2960b441004ee4affd1f0cd5ae46972041a97d1a7f7acbd228",
+    "run": "m3-c93-front-s1-15-20261230T220635447487Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 33,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "ba78f398028d2a64bed712902c09dd589352fae7c61c0f3468e8186fdd90436f",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 92476,
+      "mirror_wins": 0,
+      "peak": 127142,
+      "ticks": 152035,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 47966,
+        "peak": 124272,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20243,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 83919,
+        "peak": 108217,
+        "ticks": 20242
+      },
+      {
+        "events": {},
+        "guards": 7344,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 83269,
+        "peak": 110366,
+        "ticks": 7343
+      },
+      {
+        "events": {},
+        "guards": 7393,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 74675,
+        "peak": 108264,
+        "ticks": 7392
+      },
+      {
+        "events": {},
+        "guards": 24044,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 64696,
+        "peak": 120877,
+        "ticks": 24043
+      },
+      {
+        "events": {},
+        "guards": 10430,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 77380,
+        "peak": 112760,
+        "ticks": 10429
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18773,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 91011,
+        "peak": 118600,
+        "ticks": 18772
+      },
+      {
+        "events": {},
+        "guards": 10516,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 85842,
+        "peak": 114703,
+        "ticks": 10515
+      }
+    ],
+    "label": "c93-front-s1-16",
+    "results": "79663c9335ebafa9d4e493888ed21bf15f13b491b1bb69336a09e2be4f5a31d5",
+    "run": "m3-c93-front-s1-16-20261230T220831307185Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360,
+        "WHEEL": 0
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "097bf2a31f0c0cd2f16295f692e4e74feebb245712f1e32d4aaaeb2470f5dffe",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 91011,
+      "mirror_wins": 0,
+      "peak": 124272,
+      "ticks": 138736,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 47965,
+        "peak": 124271,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20243,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 83918,
+        "peak": 108216,
+        "ticks": 20242
+      },
+      {
+        "events": {},
+        "guards": 7732,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 86149,
+        "peak": 111968,
+        "ticks": 7731
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 34477,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 51801,
+        "peak": 115030,
+        "ticks": 34476
+      },
+      {
+        "events": {},
+        "guards": 10580,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 84608,
+        "peak": 112398,
+        "ticks": 10579
+      },
+      {
+        "events": {},
+        "guards": 12470,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 93398,
+        "peak": 119090,
+        "ticks": 12469
+      },
+      {
+        "events": {},
+        "guards": 7464,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 98700,
+        "peak": 121081,
+        "ticks": 7463
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21614,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 78282,
+        "peak": 127264,
+        "ticks": 21613
+      }
+    ],
+    "label": "c93-front-s1-17",
+    "results": "e667c39a4d26a36a49015c2ba2847484aa85a3269ed0d22853acefd28974090a",
+    "run": "m3-c93-front-s1-17-20261230T220958910054Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360,
+        "WHEEL": 2
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "425034af8926a9d63c567e1c84517a2353878ff2da88795b4df12da59fd57e8a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98700,
+      "mirror_wins": 0,
+      "peak": 127264,
+      "ticks": 154573,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 47966,
+        "peak": 124272,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20243,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 83919,
+        "peak": 108217,
+        "ticks": 20242
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS037",
+        "outcome": "timeout",
+        "p99": 52720,
+        "peak": 108855,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 10970,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 68962,
+        "peak": 111991,
+        "ticks": 10969
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22910,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 65567,
+        "peak": 116733,
+        "ticks": 22909
+      },
+      {
+        "events": {},
+        "guards": 10730,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 76799,
+        "peak": 112838,
+        "ticks": 10729
+      },
+      {
+        "events": {},
+        "guards": 7030,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 91168,
+        "peak": 116732,
+        "ticks": 7029
+      },
+      {
+        "events": {},
+        "guards": 10696,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 83709,
+        "peak": 114781,
+        "ticks": 10695
+      }
+    ],
+    "label": "c93-front-s1-18",
+    "results": "f6f69a32682bf542fa68f5de508700481f2f9e25559d0f28b475a365ba289cc9",
+    "run": "m3-c93-front-s1-18-20261230T221152410172Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360,
+        "WHEEL": 3
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "e342beefcbb99cea571c2b6d19eb7eb89547f551140a7b4eb69fe5619629fe26",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "timeout": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 91168,
+      "mirror_wins": 0,
+      "peak": 124272,
+      "ticks": 162573,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15724,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 73827,
+        "peak": 124813,
+        "ticks": 15723
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14612,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 74261,
+        "peak": 108217,
+        "ticks": 14611
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18336,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 63243,
+        "peak": 109175,
+        "ticks": 18335
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17124,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 69200,
+        "peak": 118284,
+        "ticks": 17123
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17468,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 80668,
+        "peak": 119041,
+        "ticks": 17467
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17279,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 89511,
+        "peak": 127143,
+        "ticks": 17278
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14250,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80935,
+        "peak": 124221,
+        "ticks": 14249
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17958,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 81841,
+        "peak": 119684,
+        "ticks": 17957
+      }
+    ],
+    "label": "c93-front-s1-19",
+    "results": "ddbf0d9695eefad79591ef3c5c035de140581757c504b82690941d85b0845992",
+    "run": "m3-c93-front-s1-19-20261230T221337594416Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_PERIOD": 12,
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "22a8e52035fd2f063ca579008c8296a5b6bbca7f0c6d5988405206316a9f048f",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 89511,
+      "mirror_wins": 0,
+      "peak": 127143,
+      "ticks": 132743,
+      "total": 8,
+      "wins": 0
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 61953,
+        "peak": 124272,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 21143,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 84345,
+        "peak": 108217,
+        "ticks": 21142
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23325,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 68443,
+        "peak": 109172,
+        "ticks": 23324
+      },
+      {
+        "events": {},
+        "guards": 7969,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 80374,
+        "peak": 111593,
+        "ticks": 7968
+      },
+      {
+        "events": {},
+        "guards": 7905,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 92638,
+        "peak": 119038,
+        "ticks": 7904
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22949,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 81729,
+        "peak": 127140,
+        "ticks": 22948
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17868,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 76721,
+        "peak": 123901,
+        "ticks": 17867
+      },
+      {
+        "events": {},
+        "guards": 10576,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94935,
+        "peak": 119684,
+        "ticks": 10575
+      }
+    ],
+    "label": "c93-front-s1-20",
+    "results": "a21c66906b2e0f50b9e2ac3334b66f9e7a7aa8ec122c1cbea849f7dbe1023c95",
+    "run": "m3-c93-front-s1-20-20261230T221459796650Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_PERIOD": 36,
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "6959ed156a73932954f58cdfacd047a927ac3bdd60c478019e66ba776dcca5fd",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94935,
+      "mirror_wins": 0,
+      "peak": 127140,
+      "ticks": 151728,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20107,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 85570,
+        "peak": 131608,
+        "ticks": 20106
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18055,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 76470,
+        "peak": 115004,
+        "ticks": 18054
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17849,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 78822,
+        "peak": 109173,
+        "ticks": 17848
+      },
+      {
+        "events": {},
+        "guards": 8103,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79041,
+        "peak": 119128,
+        "ticks": 8102
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 11834,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 83419,
+        "peak": 119042,
+        "ticks": 11833
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19932,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 84896,
+        "peak": 127142,
+        "ticks": 19931
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20818,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 90414,
+        "peak": 124222,
+        "ticks": 20817
+      },
+      {
+        "events": {},
+        "guards": 10936,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94084,
+        "peak": 119682,
+        "ticks": 10935
+      }
+    ],
+    "label": "c93-front-s1-21",
+    "results": "453710b14acc15ec2f18e679f8e293ea5896db2e0bfd031bfab1b92d206dff92",
+    "run": "m3-c93-front-s1-21-20261230T221630029025Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "OIL_LIMIT": 0,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "488021c48327e0010743d3d471aec6a18d91c90adf1155a8c963e7536b8f81d6",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94084,
+      "mirror_wins": 0,
+      "peak": 131608,
+      "ticks": 127626,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8570,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 91912,
+        "peak": 121142,
+        "ticks": 8569
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21448,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 86997,
+        "peak": 111754,
+        "ticks": 21447
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20140,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 67395,
+        "peak": 109173,
+        "ticks": 20139
+      },
+      {
+        "events": {},
+        "guards": 7700,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 75421,
+        "peak": 98526,
+        "ticks": 7699
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24226,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 84740,
+        "peak": 119042,
+        "ticks": 24225
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20096,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 79721,
+        "peak": 128324,
+        "ticks": 20095
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17782,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83023,
+        "peak": 124222,
+        "ticks": 17781
+      },
+      {
+        "events": {},
+        "guards": 11746,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93165,
+        "peak": 118573,
+        "ticks": 11745
+      }
+    ],
+    "label": "c93-front-s1-22",
+    "results": "44ac4579f2313fa7ce32628e7dd7d73b478ef23b7119aef0f10352806d337730",
+    "run": "m3-c93-front-s1-22-20261230T221758530217Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 28,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "c194a851d166f266c640562d6e2f11aedbeaf99b77bd264cb13bbe0409f60797",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 93165,
+      "mirror_wins": 0,
+      "peak": 128324,
+      "ticks": 131700,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 61233,
+        "peak": 121142,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19854,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 84139,
+        "peak": 105286,
+        "ticks": 19853
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16893,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 51104,
+        "peak": 95803,
+        "ticks": 16892
+      },
+      {
+        "events": {},
+        "guards": 8030,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 68772,
+        "peak": 88181,
+        "ticks": 8029
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18278,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 74206,
+        "peak": 101351,
+        "ticks": 18277
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17138,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 79264,
+        "peak": 103557,
+        "ticks": 17137
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19027,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77806,
+        "peak": 105335,
+        "ticks": 19026
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18519,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 72183,
+        "peak": 100965,
+        "ticks": 18518
+      }
+    ],
+    "label": "c93-front-s1-23",
+    "results": "5b6a3207b93e2f316e9fa7bc61f4a85dee609e7d2dae4e5304a9808a3816f2a4",
+    "run": "m3-c93-front-s1-23-20261230T221929111784Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 36,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "eca7ab856876bd179b28fb3df21f68bea6912ece9b7469b553948fa4f51e6556",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "timeout": 1,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 84139,
+      "mirror_wins": 0,
+      "peak": 121142,
+      "ticks": 157732,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8405,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 94337,
+        "peak": 126443,
+        "ticks": 8404
+      },
+      {
+        "events": {},
+        "guards": 12196,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 86429,
+        "peak": 114755,
+        "ticks": 12195
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22283,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 64928,
+        "peak": 110503,
+        "ticks": 22282
+      },
+      {
+        "events": {},
+        "guards": 10052,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 91268,
+        "peak": 120804,
+        "ticks": 10051
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23820,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 85553,
+        "peak": 119828,
+        "ticks": 23819
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19820,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 82717,
+        "peak": 115854,
+        "ticks": 19819
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23548,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83825,
+        "peak": 117333,
+        "ticks": 23547
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21252,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 89444,
+        "peak": 112521,
+        "ticks": 21251
+      }
+    ],
+    "label": "c93-front-s1-24",
+    "results": "3ad7371f0ba02fd58640f89d491006687b835b86506d0c04bc1fa3275899d414",
+    "run": "m3-c93-front-s1-24-20261230T222100609542Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "ALLIED_MINES": 2,
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "GI_RESERVE": 19,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "c4c258a11106af5b27ceb6a854f2c9e9e8d0d94207e7abc85a4a27c4d1b5c64c",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94337,
+      "mirror_wins": 0,
+      "peak": 126443,
+      "ticks": 141368,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7019,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98152,
+        "peak": 128768,
+        "ticks": 7018
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17048,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 75903,
+        "peak": 119970,
+        "ticks": 17047
+      },
+      {
+        "events": {},
+        "guards": 8992,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 90101,
+        "peak": 124241,
+        "ticks": 8991
+      },
+      {
+        "events": {},
+        "guards": 13792,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 76562,
+        "peak": 106350,
+        "ticks": 13791
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91944,
+        "peak": 113059,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73859,
+        "peak": 98748,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 77039,
+        "peak": 112103,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94568,
+        "peak": 112374,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85504,
+        "peak": 114480,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78130,
+        "peak": 100030,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91829,
+        "peak": 113031,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77611,
+        "peak": 115285,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 92960,
+        "peak": 121799,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94696,
+        "peak": 120497,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86587,
+        "peak": 105592,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89723,
+        "peak": 109832,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 81961,
+        "peak": 103568,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87519,
+        "peak": 128446,
+        "ticks": 7658
+      }
+    ],
+    "label": "c93-front-s2-14",
+    "results": "5c75778337b09bcb608ff61193ad7a116bf4a7c531bbd790c6e10e50778a7b58",
+    "run": "m3-c93-front-s2-14-20261230T222240105348Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 29,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 2,
+      "variant": 14
+    },
+    "sha256": "3e5b301569d02d7952f454516c1aa6a954840759b78512d79e3cab09e629e13a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98152,
+      "mirror_wins": 0,
+      "peak": 128768,
+      "ticks": 151107,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22397,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 70415,
+        "peak": 115435,
+        "ticks": 22396
+      },
+      {
+        "events": {},
+        "guards": 19249,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 76452,
+        "peak": 96719,
+        "ticks": 19248
+      },
+      {
+        "events": {},
+        "guards": 12052,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 74416,
+        "peak": 116683,
+        "ticks": 12051
+      },
+      {
+        "events": {},
+        "guards": 7597,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 77806,
+        "peak": 95668,
+        "ticks": 7596
+      },
+      {
+        "events": {},
+        "guards": 6374,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 85261,
+        "peak": 107580,
+        "ticks": 6373
+      },
+      {
+        "events": {},
+        "guards": 5634,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 65247,
+        "peak": 83921,
+        "ticks": 5633
+      },
+      {
+        "events": {},
+        "guards": 5591,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 72449,
+        "peak": 110045,
+        "ticks": 5590
+      },
+      {
+        "events": {},
+        "guards": 5296,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 84978,
+        "peak": 110173,
+        "ticks": 5295
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16721,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 61760,
+        "peak": 112068,
+        "ticks": 16720
+      },
+      {
+        "events": {},
+        "guards": 7425,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 77603,
+        "peak": 98034,
+        "ticks": 7424
+      },
+      {
+        "events": {},
+        "guards": 6793,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 87180,
+        "peak": 113896,
+        "ticks": 6792
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS042",
+        "outcome": "timeout",
+        "p99": 53531,
+        "peak": 101709,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20197,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 84980,
+        "peak": 113236,
+        "ticks": 20196
+      },
+      {
+        "events": {},
+        "guards": 7081,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94779,
+        "peak": 118073,
+        "ticks": 7080
+      },
+      {
+        "events": {},
+        "guards": 5503,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 78324,
+        "peak": 99756,
+        "ticks": 5502
+      },
+      {
+        "events": {},
+        "guards": 6161,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 73226,
+        "peak": 102416,
+        "ticks": 6160
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23695,
+        "key": "AS085",
+        "outcome": "loss",
+        "p99": 58350,
+        "peak": 99044,
+        "ticks": 23694
+      },
+      {
+        "events": {},
+        "guards": 5862,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 63486,
+        "peak": 93701,
+        "ticks": 5861
+      }
+    ],
+    "label": "c93-front-s2-02",
+    "results": "8ac55a814c0ce0f8c041105f2fa74d07bc388a832ba4a4fdc830e8872a5412ec",
+    "run": "m3-c93-front-s2-02-20261230T222401689794Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 12,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "8e6cdf8e90ab435c3846c1e078db01fd2004b1dd38cd0db066016274229c7f01",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "timeout": 1,
+            "win": 12
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94779,
+      "mirror_wins": 0,
+      "peak": 118073,
+      "ticks": 223611,
+      "total": 18,
+      "wins": 12
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14041,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 73943,
+        "peak": 114610,
+        "ticks": 14040
+      },
+      {
+        "events": {},
+        "guards": 9578,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 77572,
+        "peak": 102756,
+        "ticks": 9577
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS005",
+        "outcome": "timeout",
+        "p99": 42439,
+        "peak": 115824,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15739,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 67300,
+        "peak": 110208,
+        "ticks": 15738
+      },
+      {
+        "events": {},
+        "guards": 6515,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 87338,
+        "peak": 111252,
+        "ticks": 6514
+      },
+      {
+        "events": {},
+        "guards": 5627,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 68463,
+        "peak": 86136,
+        "ticks": 5626
+      },
+      {
+        "events": {},
+        "guards": 5842,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 72955,
+        "peak": 111121,
+        "ticks": 5841
+      },
+      {
+        "events": {},
+        "guards": 5029,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 90030,
+        "peak": 109272,
+        "ticks": 5028
+      },
+      {
+        "events": {},
+        "guards": 7492,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85110,
+        "peak": 106709,
+        "ticks": 7491
+      },
+      {
+        "events": {},
+        "guards": 8202,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 73877,
+        "peak": 104009,
+        "ticks": 8201
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17332,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 67480,
+        "peak": 114042,
+        "ticks": 17331
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77437,
+        "peak": 112904,
+        "ticks": 8141
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20697,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 87643,
+        "peak": 116639,
+        "ticks": 20696
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20889,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 80049,
+        "peak": 119481,
+        "ticks": 20888
+      },
+      {
+        "events": {},
+        "guards": 5610,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 81317,
+        "peak": 100681,
+        "ticks": 5609
+      },
+      {
+        "events": {},
+        "guards": 5620,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 76747,
+        "peak": 98308,
+        "ticks": 5619
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19909,
+        "key": "AS085",
+        "outcome": "loss",
+        "p99": 65653,
+        "peak": 96817,
+        "ticks": 19908
+      },
+      {
+        "events": {},
+        "guards": 6440,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 65197,
+        "peak": 104219,
+        "ticks": 6439
+      }
+    ],
+    "label": "c93-front-s2-03",
+    "results": "bd5cbbded9728ab2390f84c7f67271a322b92407f6843711abd956e198791662",
+    "run": "m3-c93-front-s2-03-20261230T222605238028Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 15,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 2,
+      "variant": 3
+    },
+    "sha256": "71a2532fbba798265fa3ed28212b10cd7b1959264ba731439264c1ed7fe0cb4b",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "timeout": 1,
+            "win": 11
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90030,
+      "mirror_wins": 0,
+      "peak": 119481,
+      "ticks": 222687,
+      "total": 18,
+      "wins": 11
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7187,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98610,
+        "peak": 128317,
+        "ticks": 7186
+      },
+      {
+        "events": {},
+        "guards": 11300,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 78310,
+        "peak": 120015,
+        "ticks": 11299
+      },
+      {
+        "events": {},
+        "guards": 12562,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 83266,
+        "peak": 124242,
+        "ticks": 12561
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21013,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 73614,
+        "peak": 105233,
+        "ticks": 21012
+      },
+      {
+        "events": {},
+        "guards": 6388,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 79836,
+        "peak": 104057,
+        "ticks": 6387
+      },
+      {
+        "events": {},
+        "guards": 5387,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 71545,
+        "peak": 96360,
+        "ticks": 5386
+      },
+      {
+        "events": {},
+        "guards": 5061,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 71622,
+        "peak": 106104,
+        "ticks": 5060
+      },
+      {
+        "events": {},
+        "guards": 5679,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 79205,
+        "peak": 108252,
+        "ticks": 5678
+      },
+      {
+        "events": {},
+        "guards": 7382,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 86549,
+        "peak": 115673,
+        "ticks": 7381
+      },
+      {
+        "events": {},
+        "guards": 11000,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 70133,
+        "peak": 106141,
+        "ticks": 10999
+      },
+      {
+        "events": {},
+        "guards": 7043,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 94469,
+        "peak": 114224,
+        "ticks": 7042
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23399,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 63507,
+        "peak": 111797,
+        "ticks": 23398
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22197,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 72623,
+        "peak": 115011,
+        "ticks": 22196
+      },
+      {
+        "events": {},
+        "guards": 10846,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 78601,
+        "peak": 107742,
+        "ticks": 10845
+      },
+      {
+        "events": {},
+        "guards": 5565,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 81556,
+        "peak": 102061,
+        "ticks": 5564
+      },
+      {
+        "events": {},
+        "guards": 6222,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 79299,
+        "peak": 107989,
+        "ticks": 6221
+      },
+      {
+        "events": {},
+        "guards": 6264,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82899,
+        "peak": 104708,
+        "ticks": 6263
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23218,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 65519,
+        "peak": 95392,
+        "ticks": 23217
+      }
+    ],
+    "label": "c93-front-s2-16",
+    "results": "c62b5204448ae1eda53edb7e22081d37ae9862ad874170e071bdb2859ab839f7",
+    "run": "m3-c93-front-s2-16-20261230T222759616680Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360,
+        "WHEEL": 0
+      },
+      "stage": 2,
+      "variant": 16
+    },
+    "sha256": "097bf2a31f0c0cd2f16295f692e4e74feebb245712f1e32d4aaaeb2470f5dffe",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 14
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98610,
+      "mirror_wins": 0,
+      "peak": 128317,
+      "ticks": 197695,
+      "total": 18,
+      "wins": 14
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22021,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 75976,
+        "peak": 122121,
+        "ticks": 22020
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22581,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 82159,
+        "peak": 106326,
+        "ticks": 22580
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18824,
+        "key": "AS005",
+        "outcome": "loss",
+        "p99": 64458,
+        "peak": 123426,
+        "ticks": 18823
+      },
+      {
+        "events": {},
+        "guards": 21613,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 78471,
+        "peak": 104817,
+        "ticks": 21612
+      },
+      {
+        "events": {},
+        "guards": 6245,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 89666,
+        "peak": 109692,
+        "ticks": 6244
+      },
+      {
+        "events": {},
+        "guards": 5509,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 71856,
+        "peak": 97085,
+        "ticks": 5508
+      },
+      {
+        "events": {},
+        "guards": 5176,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 80262,
+        "peak": 106438,
+        "ticks": 5175
+      },
+      {
+        "events": {},
+        "guards": 5146,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94596,
+        "peak": 111530,
+        "ticks": 5145
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26693,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 75912,
+        "peak": 114333,
+        "ticks": 26692
+      },
+      {
+        "events": {},
+        "guards": 7838,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 77148,
+        "peak": 99181,
+        "ticks": 7837
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15858,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 69418,
+        "peak": 114383,
+        "ticks": 15857
+      },
+      {
+        "events": {},
+        "guards": 8487,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 74510,
+        "peak": 104292,
+        "ticks": 8486
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19766,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76048,
+        "peak": 118076,
+        "ticks": 19765
+      },
+      {
+        "events": {},
+        "guards": 9127,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 95441,
+        "peak": 121447,
+        "ticks": 9126
+      },
+      {
+        "events": {},
+        "guards": 5558,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 84392,
+        "peak": 105593,
+        "ticks": 5557
+      },
+      {
+        "events": {},
+        "guards": 6114,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 81443,
+        "peak": 106513,
+        "ticks": 6113
+      },
+      {
+        "events": {},
+        "guards": 6580,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 80431,
+        "peak": 102432,
+        "ticks": 6579
+      },
+      {
+        "events": {},
+        "guards": 6331,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 68516,
+        "peak": 106722,
+        "ticks": 6330
+      }
+    ],
+    "label": "c93-front-s2-04",
+    "results": "da01a5d1cd9e9ca26d54aef01eb1175b14c226f5778d4751db8d49845fcf1ade",
+    "run": "m3-c93-front-s2-04-20261230T222954507307Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 18,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 2,
+      "variant": 4
+    },
+    "sha256": "6aca0f3cad133e868c413fb582ad9cf94dcdbf5fa3c0909db0849dd0f0a84141",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 7,
+            "win": 11
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95441,
+      "mirror_wins": 0,
+      "peak": 123426,
+      "ticks": 219449,
+      "total": 18,
+      "wins": 11
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7653,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 97503,
+        "peak": 130800,
+        "ticks": 7652
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16971,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 81393,
+        "peak": 115473,
+        "ticks": 16970
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18736,
+        "key": "AS005",
+        "outcome": "loss",
+        "p99": 74604,
+        "peak": 128985,
+        "ticks": 18735
+      },
+      {
+        "events": {},
+        "guards": 13942,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 75930,
+        "peak": 107868,
+        "ticks": 13941
+      },
+      {
+        "events": {},
+        "guards": 6314,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 97208,
+        "peak": 115287,
+        "ticks": 6313
+      },
+      {
+        "events": {},
+        "guards": 6155,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 85579,
+        "peak": 103243,
+        "ticks": 6154
+      },
+      {
+        "events": {},
+        "guards": 5870,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 86952,
+        "peak": 113413,
+        "ticks": 5869
+      },
+      {
+        "events": {},
+        "guards": 5890,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 95681,
+        "peak": 111529,
+        "ticks": 5889
+      },
+      {
+        "events": {},
+        "guards": 8208,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 86008,
+        "peak": 116071,
+        "ticks": 8207
+      },
+      {
+        "events": {},
+        "guards": 8101,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 81544,
+        "peak": 110173,
+        "ticks": 8100
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22281,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 64439,
+        "peak": 117533,
+        "ticks": 22280
+      },
+      {
+        "events": {},
+        "guards": 8696,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 80913,
+        "peak": 122455,
+        "ticks": 8695
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21086,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76920,
+        "peak": 121558,
+        "ticks": 21085
+      },
+      {
+        "events": {},
+        "guards": 7784,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 99000,
+        "peak": 122556,
+        "ticks": 7783
+      },
+      {
+        "events": {},
+        "guards": 6155,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 90915,
+        "peak": 108057,
+        "ticks": 6154
+      },
+      {
+        "events": {},
+        "guards": 6125,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 93291,
+        "peak": 110734,
+        "ticks": 6124
+      },
+      {
+        "events": {},
+        "guards": 6368,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 85293,
+        "peak": 105286,
+        "ticks": 6367
+      },
+      {
+        "events": {},
+        "guards": 7143,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 92609,
+        "peak": 126309,
+        "ticks": 7142
+      }
+    ],
+    "label": "c93-front-s2-06",
+    "results": "3c059c462e44586a47a539219deaa8dd21dbe81b2caf3dbe3b6558a3f2949219",
+    "run": "m3-c93-front-s2-06-20261230T223155636822Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 24,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 2,
+      "variant": 6
+    },
+    "sha256": "87437024e792f341fbd02ee4d0befa1996292d6cd1b16b305a814dcd22c764a6",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 14
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99000,
+      "mirror_wins": 0,
+      "peak": 130800,
+      "ticks": 183460,
+      "total": 18,
+      "wins": 14
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 7019,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98152,
+        "peak": 128768,
+        "ticks": 7018
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17048,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 75903,
+        "peak": 119970,
+        "ticks": 17047
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 60352,
+        "peak": 124271,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20730,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 79571,
+        "peak": 108216,
+        "ticks": 20729
+      },
+      {
+        "events": {},
+        "guards": 8992,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 90101,
+        "peak": 124241,
+        "ticks": 8991
+      },
+      {
+        "events": {},
+        "guards": 13792,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 76562,
+        "peak": 106350,
+        "ticks": 13791
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91944,
+        "peak": 113059,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73859,
+        "peak": 98748,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6442,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 92857,
+        "peak": 116291,
+        "ticks": 6441
+      },
+      {
+        "events": {},
+        "guards": 6235,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 88098,
+        "peak": 104910,
+        "ticks": 6234
+      },
+      {
+        "events": {},
+        "guards": 6427,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91944,
+        "peak": 114457,
+        "ticks": 6426
+      },
+      {
+        "events": {},
+        "guards": 6140,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 81142,
+        "peak": 104109,
+        "ticks": 6139
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 77039,
+        "peak": 112103,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94568,
+        "peak": 112374,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 5547,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 100255,
+        "peak": 118397,
+        "ticks": 5546
+      },
+      {
+        "events": {},
+        "guards": 8646,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 93070,
+        "peak": 109126,
+        "ticks": 8645
+      },
+      {
+        "events": {},
+        "guards": 7372,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 98658,
+        "peak": 115522,
+        "ticks": 7371
+      },
+      {
+        "events": {},
+        "guards": 6080,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 95093,
+        "peak": 113436,
+        "ticks": 6079
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82295,
+        "peak": 109173,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79782,
+        "peak": 120175,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85504,
+        "peak": 114480,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78130,
+        "peak": 100030,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91829,
+        "peak": 113031,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77611,
+        "peak": 115285,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 94815,
+        "peak": 119042,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103094,
+        "peak": 127142,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80879,
+        "peak": 124222,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93852,
+        "peak": 119682,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 92960,
+        "peak": 121799,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94696,
+        "peak": 120497,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96127,
+        "peak": 121632,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81151,
+        "peak": 107503,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 7580,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 97207,
+        "peak": 122308,
+        "ticks": 7579
+      },
+      {
+        "events": {},
+        "guards": 6539,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 99529,
+        "peak": 117342,
+        "ticks": 6538
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96905,
+        "peak": 118086,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 6676,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95709,
+        "peak": 119199,
+        "ticks": 6675
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86587,
+        "peak": 105592,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89723,
+        "peak": 109832,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6029,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 85229,
+        "peak": 105148,
+        "ticks": 6028
+      },
+      {
+        "events": {},
+        "guards": 5808,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 87715,
+        "peak": 107426,
+        "ticks": 5807
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91854,
+        "peak": 114108,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6168,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 83105,
+        "peak": 107523,
+        "ticks": 6167
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 81961,
+        "peak": 103568,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87519,
+        "peak": 128446,
+        "ticks": 7658
+      },
+      {
+        "events": {},
+        "guards": 6076,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81843,
+        "peak": 101510,
+        "ticks": 6075
+      },
+      {
+        "events": {},
+        "guards": 6407,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60506,
+        "peak": 96762,
+        "ticks": 6406
+      },
+      {
+        "events": {},
+        "guards": 6541,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 84160,
+        "peak": 102359,
+        "ticks": 6540
+      },
+      {
+        "events": {},
+        "guards": 6090,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 68960,
+        "peak": 99140,
+        "ticks": 6089
+      }
+    ],
+    "label": "c93-front-s3-14",
+    "results": "17049c7664d09fbc5345a647c3337ffb2b4d229aa34628359f0620465597f542",
+    "run": "m3-c93-front-s3-14-20261230T223337296059Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 29,
+        "FIRST_GROUP": 20,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 3,
+      "variant": 14
+    },
+    "sha256": "3e5b301569d02d7952f454516c1aa6a954840759b78512d79e3cab09e629e13a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1,
+            "win": 44
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103094,
+      "mirror_wins": 0,
+      "peak": 128768,
+      "ticks": 416422,
+      "total": 48,
+      "wins": 44
+    }
+  },
+  {
+    "change": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 7653,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 97503,
+        "peak": 130800,
+        "ticks": 7652
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16971,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 81393,
+        "peak": 115473,
+        "ticks": 16970
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 56270,
+        "peak": 130005,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 14014,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 80509,
+        "peak": 101745,
+        "ticks": 14013
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18736,
+        "key": "AS005",
+        "outcome": "loss",
+        "p99": 74604,
+        "peak": 128985,
+        "ticks": 18735
+      },
+      {
+        "events": {},
+        "guards": 13942,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 75930,
+        "peak": 107868,
+        "ticks": 13941
+      },
+      {
+        "events": {},
+        "guards": 6314,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 97208,
+        "peak": 115287,
+        "ticks": 6313
+      },
+      {
+        "events": {},
+        "guards": 6155,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 85579,
+        "peak": 103243,
+        "ticks": 6154
+      },
+      {
+        "events": {},
+        "guards": 6285,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 96138,
+        "peak": 117837,
+        "ticks": 6284
+      },
+      {
+        "events": {},
+        "guards": 6194,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 91159,
+        "peak": 108835,
+        "ticks": 6193
+      },
+      {
+        "events": {},
+        "guards": 7850,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91941,
+        "peak": 115235,
+        "ticks": 7849
+      },
+      {
+        "events": {},
+        "guards": 8536,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 80005,
+        "peak": 113803,
+        "ticks": 8535
+      },
+      {
+        "events": {},
+        "guards": 5870,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 86952,
+        "peak": 113413,
+        "ticks": 5869
+      },
+      {
+        "events": {},
+        "guards": 5890,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 95681,
+        "peak": 111529,
+        "ticks": 5889
+      },
+      {
+        "events": {},
+        "guards": 5406,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 98661,
+        "peak": 117885,
+        "ticks": 5405
+      },
+      {
+        "events": {},
+        "guards": 6699,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 96118,
+        "peak": 113835,
+        "ticks": 6698
+      },
+      {
+        "events": {},
+        "guards": 5925,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 100273,
+        "peak": 118466,
+        "ticks": 5924
+      },
+      {
+        "events": {},
+        "guards": 6200,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 94596,
+        "peak": 113127,
+        "ticks": 6199
+      },
+      {
+        "events": {},
+        "guards": 8095,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82507,
+        "peak": 108909,
+        "ticks": 8094
+      },
+      {
+        "events": {},
+        "guards": 8415,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79535,
+        "peak": 112256,
+        "ticks": 8414
+      },
+      {
+        "events": {},
+        "guards": 8208,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 86008,
+        "peak": 116071,
+        "ticks": 8207
+      },
+      {
+        "events": {},
+        "guards": 8101,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 81544,
+        "peak": 110173,
+        "ticks": 8100
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22281,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 64439,
+        "peak": 117533,
+        "ticks": 22280
+      },
+      {
+        "events": {},
+        "guards": 8696,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 80913,
+        "peak": 122455,
+        "ticks": 8695
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21287,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 81212,
+        "peak": 120618,
+        "ticks": 21286
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21035,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 83219,
+        "peak": 126384,
+        "ticks": 21034
+      },
+      {
+        "events": {},
+        "guards": 7553,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 101381,
+        "peak": 119280,
+        "ticks": 7552
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16088,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 90861,
+        "peak": 122129,
+        "ticks": 16087
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21086,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76920,
+        "peak": 121558,
+        "ticks": 21085
+      },
+      {
+        "events": {},
+        "guards": 7784,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 99000,
+        "peak": 122556,
+        "ticks": 7783
+      },
+      {
+        "events": {},
+        "guards": 6395,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 99701,
+        "peak": 127734,
+        "ticks": 6394
+      },
+      {
+        "events": {},
+        "guards": 7273,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 82686,
+        "peak": 105170,
+        "ticks": 7272
+      },
+      {
+        "events": {},
+        "guards": 8690,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 98571,
+        "peak": 125527,
+        "ticks": 8689
+      },
+      {
+        "events": {},
+        "guards": 6669,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 101319,
+        "peak": 121272,
+        "ticks": 6668
+      },
+      {
+        "events": {},
+        "guards": 7558,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 92764,
+        "peak": 115123,
+        "ticks": 7557
+      },
+      {
+        "events": {},
+        "guards": 6223,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 102724,
+        "peak": 119862,
+        "ticks": 6222
+      },
+      {
+        "events": {},
+        "guards": 6155,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 90915,
+        "peak": 108057,
+        "ticks": 6154
+      },
+      {
+        "events": {},
+        "guards": 6125,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 93291,
+        "peak": 110734,
+        "ticks": 6124
+      },
+      {
+        "events": {},
+        "guards": 6266,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 88786,
+        "peak": 105795,
+        "ticks": 6265
+      },
+      {
+        "events": {},
+        "guards": 8631,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 86965,
+        "peak": 107588,
+        "ticks": 8630
+      },
+      {
+        "events": {},
+        "guards": 6360,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 95613,
+        "peak": 113125,
+        "ticks": 6359
+      },
+      {
+        "events": {},
+        "guards": 7034,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 86004,
+        "peak": 104131,
+        "ticks": 7033
+      },
+      {
+        "events": {},
+        "guards": 6368,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 85293,
+        "peak": 105286,
+        "ticks": 6367
+      },
+      {
+        "events": {},
+        "guards": 7143,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 92609,
+        "peak": 126309,
+        "ticks": 7142
+      },
+      {
+        "events": {},
+        "guards": 6136,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 85555,
+        "peak": 102966,
+        "ticks": 6135
+      },
+      {
+        "events": {},
+        "guards": 6803,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 69117,
+        "peak": 99010,
+        "ticks": 6802
+      },
+      {
+        "events": {},
+        "guards": 6524,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 86924,
+        "peak": 105660,
+        "ticks": 6523
+      },
+      {
+        "events": {},
+        "guards": 6289,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 71470,
+        "peak": 91729,
+        "ticks": 6288
+      }
+    ],
+    "label": "c93-front-s3-06",
+    "results": "842483b7f2ae2c722f00d2a2c4621a849a2e5dc35f0882df461e7b6f50b2cb45",
+    "run": "m3-c93-front-s3-06-20261230T223710797364Z",
+    "settings": {
+      "design": "cd220bad764e3b9b94db4c9d9a2f9263618629974bd5fb56450eedb3517b3ee4",
+      "settings": {
+        "DEPLOY_RADIUS2": 25,
+        "FIRST_GROUP": 24,
+        "LIQUIDATE": 8,
+        "REPLACEMENT_CAP": 360
+      },
+      "stage": 3,
+      "variant": 6
+    },
+    "sha256": "87437024e792f341fbd02ee4d0befa1996292d6cd1b16b305a814dcd22c764a6",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 7,
+            "timeout": 1,
+            "win": 40
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102724,
+      "mirror_wins": 0,
+      "peak": 130800,
+      "ticks": 469864,
+      "total": 48,
+      "wins": 40
+    }
+  }
+]

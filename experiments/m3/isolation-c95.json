@@ -1,0 +1,60 @@
+{
+  "admission": "ec87af3ca043a44ff919ec456338944c0f742a51854ee4a4f9e3f4afb5944f91",
+  "contacts": {
+    "driver": "5d694fb58fe8568451daceafc20bb757d5297aac7bee6e69e89a6dccb32b94d1",
+    "engine": "1ebc53b1a7bad5f46c19577e611f12b13ff0e1c4",
+    "log_sha256": "d976e46e464028c725c43d3314eb6e0d0034dbcd393211d4fcb900c116149c84",
+    "module": "5228ac7a0aaac39d27ec7756ffcea69f4540ad4fb833eaf9153b31234a0796c9",
+    "profiles": 9,
+    "samples": 810,
+    "scenarios": 54,
+    "states": 6,
+    "test": "ea6080b2d1f4deb269dba7dd82e5a4c78d163483ea90818fa65ede7d8ee51a93",
+    "test_sha256": "51b398f0dfee45d086684879dc73579bf0f15ec280387d689c021dee3790af6c",
+    "wasm": {
+      "bytes": 84026,
+      "exports": [
+        "on_frame",
+        "on_scenario_start"
+      ],
+      "host_max_pages": 512,
+      "imports": [
+        "find",
+        "frame",
+        "get",
+        "log",
+        "lookup",
+        "order"
+      ],
+      "initial_pages": 17
+    }
+  },
+  "families": {
+    "driver": "2d958f192a8748fe4fe24a8e6cd7164fa9c529f08d682f5caf2eeada377a9d66",
+    "engine": "1ebc53b1a7bad5f46c19577e611f12b13ff0e1c4",
+    "families": 3,
+    "log_sha256": "171dab9edaf4dd0829c3136e82a974ae1650170bf2b92d219b6b68a002b02a49",
+    "module": "5228ac7a0aaac39d27ec7756ffcea69f4540ad4fb833eaf9153b31234a0796c9",
+    "samples": 150,
+    "scenarios": 15,
+    "test_sha256": "af9637e0ca911540824bccd6153b86a9025664eef7738150699697d2c2a281e4",
+    "wasm": {
+      "bytes": 84026,
+      "exports": [
+        "on_frame",
+        "on_scenario_start"
+      ],
+      "host_max_pages": 512,
+      "imports": [
+        "find",
+        "frame",
+        "get",
+        "log",
+        "lookup",
+        "order"
+      ],
+      "initial_pages": 17
+    }
+  },
+  "permissions": 36
+}

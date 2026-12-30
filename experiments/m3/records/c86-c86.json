@@ -1,0 +1,5660 @@
+[
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11127,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 99190,
+        "peak": 157352,
+        "ticks": 11126
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16097,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 76209,
+        "peak": 190111,
+        "ticks": 16096
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 60703,
+        "peak": 159850,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 89296,
+        "peak": 180198,
+        "ticks": 9348
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17265,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 88731,
+        "peak": 161723,
+        "ticks": 17264
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16363,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 83492,
+        "peak": 163816,
+        "ticks": 16362
+      },
+      {
+        "events": {},
+        "guards": 9055,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98627,
+        "peak": 162300,
+        "ticks": 9054
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 82361,
+        "peak": 148331,
+        "ticks": 18438
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25067,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 56919,
+        "peak": 156453,
+        "ticks": 25066
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25323,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 80148,
+        "peak": 155001,
+        "ticks": 25322
+      }
+    ],
+    "label": "c86-staging-s1-01",
+    "results": "5022a2db710bd742bd3278a13ae711a27ca5000d43c10b8ae8295ec5b0e6ab1f",
+    "run": "m3-c86-staging-s1-01-20261230T211608280557Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "6f75a76c96d4c4e7995b7e1d872cc0814dfc29de23666a362289d20faf04cd14",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99190,
+      "mirror_wins": 0,
+      "peak": 190111,
+      "ticks": 179953,
+      "total": 10,
+      "wins": 2
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10522,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 91594,
+        "peak": 145266,
+        "ticks": 10521
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16487,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 77215,
+        "peak": 177370,
+        "ticks": 16486
+      },
+      {
+        "events": {},
+        "guards": 6219,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 97086,
+        "peak": 150683,
+        "ticks": 6218
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27392,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 56309,
+        "peak": 164291,
+        "ticks": 27391
+      },
+      {
+        "events": {},
+        "guards": 6954,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 88345,
+        "peak": 151614,
+        "ticks": 6953
+      },
+      {
+        "events": {},
+        "guards": 8871,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74737,
+        "peak": 159370,
+        "ticks": 8870
+      },
+      {
+        "events": {},
+        "guards": 7669,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98394,
+        "peak": 167772,
+        "ticks": 7668
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16339,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 81223,
+        "peak": 149405,
+        "ticks": 16338
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17334,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 59914,
+        "peak": 147983,
+        "ticks": 17333
+      },
+      {
+        "events": {},
+        "guards": 7059,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 96171,
+        "peak": 150349,
+        "ticks": 7058
+      }
+    ],
+    "label": "c86-staging-s1-02",
+    "results": "967fd662a35745880a4755831e15ca83ded09185e46f88d3be6e515b417cb074",
+    "run": "m3-c86-staging-s1-02-20261230T211844265532Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 22,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "64f02ab86677067e31e5f18478544211d453008a54612510b7b5657832098433",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98394,
+      "mirror_wins": 0,
+      "peak": 177370,
+      "ticks": 124836,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 14722,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 84609,
+        "peak": 145905,
+        "ticks": 14721
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17606,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74667,
+        "peak": 180381,
+        "ticks": 17605
+      },
+      {
+        "events": {},
+        "guards": 8189,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 81570,
+        "peak": 150667,
+        "ticks": 8188
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24276,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 50808,
+        "peak": 175958,
+        "ticks": 24275
+      },
+      {
+        "events": {},
+        "guards": 7950,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 89484,
+        "peak": 158923,
+        "ticks": 7949
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18627,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 79190,
+        "peak": 162564,
+        "ticks": 18626
+      },
+      {
+        "events": {},
+        "guards": 8391,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 92452,
+        "peak": 156927,
+        "ticks": 8390
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17224,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 76885,
+        "peak": 140701,
+        "ticks": 17223
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 18980,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 62050,
+        "peak": 152276,
+        "ticks": 18979
+      },
+      {
+        "events": {},
+        "guards": 7218,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 95057,
+        "peak": 144454,
+        "ticks": 7217
+      }
+    ],
+    "label": "c86-staging-s1-03",
+    "results": "dacc328f0a3cb8a0437bc150d0265cdd98a53a24a621e027bea0a93a2dedd81c",
+    "run": "m3-c86-staging-s1-03-20261230T211944036997Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 26,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "6100660524576ebe3965080455918e7b8705455aa26cda3392e60ce2ee65a837",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95057,
+      "mirror_wins": 0,
+      "peak": 180381,
+      "ticks": 143173,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11499,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 88728,
+        "peak": 154809,
+        "ticks": 11498
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15281,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72674,
+        "peak": 164257,
+        "ticks": 15280
+      },
+      {
+        "events": {},
+        "guards": 6339,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 110883,
+        "peak": 159748,
+        "ticks": 6338
+      },
+      {
+        "events": {},
+        "guards": 8548,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 87837,
+        "peak": 162801,
+        "ticks": 8547
+      },
+      {
+        "events": {},
+        "guards": 8389,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 97271,
+        "peak": 163570,
+        "ticks": 8388
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16078,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 78847,
+        "peak": 165240,
+        "ticks": 16077
+      },
+      {
+        "events": {},
+        "guards": 8195,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 100616,
+        "peak": 172757,
+        "ticks": 8194
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19136,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 82415,
+        "peak": 142798,
+        "ticks": 19135
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 31440,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 65287,
+        "peak": 158497,
+        "ticks": 31439
+      },
+      {
+        "events": {},
+        "guards": 7358,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 86573,
+        "peak": 146695,
+        "ticks": 7357
+      }
+    ],
+    "label": "c86-staging-s1-04",
+    "results": "25afbf8ea8bfa55eecb18d1ebaf174374444de69db916ae7deff4fa2e170b170",
+    "run": "m3-c86-staging-s1-04-20261230T212054669938Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 31,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "2cfe99683a0152ff26a05fe4c8e44ba74f515995c235369f0f10c7735cc35a5a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110883,
+      "mirror_wins": 0,
+      "peak": 172757,
+      "ticks": 132253,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11349,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 93851,
+        "peak": 155859,
+        "ticks": 11348
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17744,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 71919,
+        "peak": 176893,
+        "ticks": 17743
+      },
+      {
+        "events": {},
+        "guards": 6233,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 118947,
+        "peak": 164320,
+        "ticks": 6232
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26747,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 57247,
+        "peak": 164685,
+        "ticks": 26746
+      },
+      {
+        "events": {},
+        "guards": 9568,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 92637,
+        "peak": 160931,
+        "ticks": 9567
+      },
+      {
+        "events": {},
+        "guards": 8767,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 91980,
+        "peak": 170358,
+        "ticks": 8766
+      },
+      {
+        "events": {},
+        "guards": 8223,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 109665,
+        "peak": 162321,
+        "ticks": 8222
+      },
+      {
+        "events": {},
+        "guards": 9437,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 94108,
+        "peak": 146690,
+        "ticks": 9436
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 17908,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 62527,
+        "peak": 162833,
+        "ticks": 17907
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25341,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 64904,
+        "peak": 153047,
+        "ticks": 25340
+      }
+    ],
+    "label": "c86-staging-s1-05",
+    "results": "d04cc4acab7baf4f544f9b3c0c0f7f5b00c0118eea6a111ebc24051d8fc89cbd",
+    "run": "m3-c86-staging-s1-05-20261230T212208514335Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 33,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "f1129cda37e58fe2d09002dc5a0847882de13ca6cc8665de2c712f5a441812bb",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 118947,
+      "mirror_wins": 0,
+      "peak": 176893,
+      "ticks": 141307,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 13852,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 94383,
+        "peak": 160206,
+        "ticks": 13851
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11686,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 79357,
+        "peak": 170592,
+        "ticks": 11685
+      },
+      {
+        "events": {},
+        "guards": 6445,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 97744,
+        "peak": 167331,
+        "ticks": 6444
+      },
+      {
+        "events": {},
+        "guards": 7980,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 91311,
+        "peak": 179235,
+        "ticks": 7979
+      },
+      {
+        "events": {},
+        "guards": 9243,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 92251,
+        "peak": 162665,
+        "ticks": 9242
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18071,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 79809,
+        "peak": 175488,
+        "ticks": 18070
+      },
+      {
+        "events": {},
+        "guards": 8850,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 103351,
+        "peak": 162759,
+        "ticks": 8849
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15414,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 83437,
+        "peak": 141645,
+        "ticks": 15413
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17440,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 63221,
+        "peak": 152898,
+        "ticks": 17439
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21286,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 73706,
+        "peak": 144441,
+        "ticks": 21285
+      }
+    ],
+    "label": "c86-staging-s1-06",
+    "results": "c6d5a3cd3fe3d769e1aa2925f164400c63c5197140b1342bfb2586eb4e0bf9f3",
+    "run": "m3-c86-staging-s1-06-20261230T212319649365Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 36,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "e72181fe84444ebc440e4149d5dd5e35e8dee7f3300ab5f298ded745bb3389e8",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103351,
+      "mirror_wins": 0,
+      "peak": 179235,
+      "ticks": 130257,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11932,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 94318,
+        "peak": 150739,
+        "ticks": 11931
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14897,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72457,
+        "peak": 174710,
+        "ticks": 14896
+      },
+      {
+        "events": {},
+        "guards": 6704,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 92245,
+        "peak": 181986,
+        "ticks": 6703
+      },
+      {
+        "events": {},
+        "guards": 17614,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 69460,
+        "peak": 170156,
+        "ticks": 17613
+      },
+      {
+        "events": {},
+        "guards": 8950,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 95018,
+        "peak": 176263,
+        "ticks": 8949
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19276,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 80370,
+        "peak": 169851,
+        "ticks": 19275
+      },
+      {
+        "events": {},
+        "guards": 8213,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 106414,
+        "peak": 150840,
+        "ticks": 8212
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17900,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 83359,
+        "peak": 142019,
+        "ticks": 17899
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18774,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 65281,
+        "peak": 145557,
+        "ticks": 18773
+      },
+      {
+        "events": {},
+        "guards": 7176,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 83103,
+        "peak": 151357,
+        "ticks": 7175
+      }
+    ],
+    "label": "c86-staging-s1-07",
+    "results": "32c6face30ccd800387b4527d55fe621ceaaa9eb6439605d9a6ff6df105ce9ad",
+    "run": "m3-c86-staging-s1-07-20261230T212444245188Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 38,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "cea5c98597dc68507051ff27c26221a0a1440a408b974393094714e63eccc3a9",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106414,
+      "mirror_wins": 0,
+      "peak": 181986,
+      "ticks": 131426,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22085,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 73629,
+        "peak": 159833,
+        "ticks": 22084
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16919,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 79458,
+        "peak": 187379,
+        "ticks": 16918
+      },
+      {
+        "events": {},
+        "guards": 8307,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 89651,
+        "peak": 166683,
+        "ticks": 8306
+      },
+      {
+        "events": {},
+        "guards": 6932,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 93610,
+        "peak": 169200,
+        "ticks": 6931
+      },
+      {
+        "events": {},
+        "guards": 10494,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 91754,
+        "peak": 162404,
+        "ticks": 10493
+      },
+      {
+        "events": {},
+        "guards": 9268,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 101957,
+        "peak": 176768,
+        "ticks": 9267
+      },
+      {
+        "events": {},
+        "guards": 9023,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98850,
+        "peak": 168118,
+        "ticks": 9022
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18048,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 97928,
+        "peak": 142502,
+        "ticks": 18047
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16372,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 67209,
+        "peak": 140681,
+        "ticks": 16371
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25595,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 72346,
+        "peak": 156486,
+        "ticks": 25594
+      }
+    ],
+    "label": "c86-staging-s1-08",
+    "results": "11dc28955132a1f967459196a2363b055dc72c6aeda0eaaf8180e1adab235b60",
+    "run": "m3-c86-staging-s1-08-20261230T212551245514Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 40,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "71ef4991c1ef4d046e980b9c385207fe132269115ac2bf7a7c0016abe55e7f03",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101957,
+      "mirror_wins": 0,
+      "peak": 187379,
+      "ticks": 143033,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11182,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 93538,
+        "peak": 158111,
+        "ticks": 11181
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15499,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72748,
+        "peak": 177369,
+        "ticks": 15498
+      },
+      {
+        "events": {},
+        "guards": 7337,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 91580,
+        "peak": 166864,
+        "ticks": 7336
+      },
+      {
+        "events": {},
+        "guards": 7520,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 93626,
+        "peak": 169694,
+        "ticks": 7519
+      },
+      {
+        "events": {},
+        "guards": 9753,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 95043,
+        "peak": 163751,
+        "ticks": 9752
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17767,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 81654,
+        "peak": 167346,
+        "ticks": 17766
+      },
+      {
+        "events": {},
+        "guards": 9014,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 103130,
+        "peak": 158046,
+        "ticks": 9013
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18615,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 90131,
+        "peak": 146001,
+        "ticks": 18614
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14838,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 72791,
+        "peak": 154431,
+        "ticks": 14837
+      },
+      {
+        "events": {},
+        "guards": 8356,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 83245,
+        "peak": 167600,
+        "ticks": 8355
+      }
+    ],
+    "label": "c86-staging-s1-09",
+    "results": "84996fd3c7088da5bd11a98ec7b6c7c8e0c57f1004c26bb5fc07c594145423b9",
+    "run": "m3-c86-staging-s1-09-20261230T212717323989Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 43,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "99f60aa5c7e5b7d9cb0e5f873cd377e8e28d0bac044841ea86bba2acea26794e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103130,
+      "mirror_wins": 0,
+      "peak": 177369,
+      "ticks": 119871,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14028,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 85862,
+        "peak": 157195,
+        "ticks": 14027
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15736,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 80175,
+        "peak": 192825,
+        "ticks": 15735
+      },
+      {
+        "events": {},
+        "guards": 6719,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 105162,
+        "peak": 168604,
+        "ticks": 6718
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24331,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 57434,
+        "peak": 172016,
+        "ticks": 24330
+      },
+      {
+        "events": {},
+        "guards": 9560,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 91422,
+        "peak": 157832,
+        "ticks": 9559
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17793,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 74462,
+        "peak": 166236,
+        "ticks": 17792
+      },
+      {
+        "events": {},
+        "guards": 8517,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 106392,
+        "peak": 159280,
+        "ticks": 8516
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18863,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 91151,
+        "peak": 150164,
+        "ticks": 18862
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18638,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 69595,
+        "peak": 152040,
+        "ticks": 18637
+      },
+      {
+        "events": {},
+        "guards": 8235,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 84464,
+        "peak": 171219,
+        "ticks": 8234
+      }
+    ],
+    "label": "c86-staging-s1-10",
+    "results": "3e0cd4a88327f00a31cc9ca531ae9906452559ded6879184001bb43673449e32",
+    "run": "m3-c86-staging-s1-10-20261230T212822519450Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 3
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "64dae0dc9225aee7046f461aff2a78f69d81167b87903d498b2407d5707a12a4",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106392,
+      "mirror_wins": 0,
+      "peak": 192825,
+      "ticks": 142410,
+      "total": 10,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21022,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 89749,
+        "peak": 163968,
+        "ticks": 21021
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14883,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 79234,
+        "peak": 173608,
+        "ticks": 14882
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23944,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 54942,
+        "peak": 159516,
+        "ticks": 23943
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20322,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 59162,
+        "peak": 168159,
+        "ticks": 20321
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98248,
+        "peak": 164131,
+        "ticks": 7565
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22774,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 73941,
+        "peak": 162130,
+        "ticks": 22773
+      },
+      {
+        "events": {},
+        "guards": 8480,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 96571,
+        "peak": 161217,
+        "ticks": 8479
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16439,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 76203,
+        "peak": 144359,
+        "ticks": 16438
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 15858,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 62756,
+        "peak": 159196,
+        "ticks": 15857
+      },
+      {
+        "events": {},
+        "guards": 7061,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 99021,
+        "peak": 154008,
+        "ticks": 7060
+      }
+    ],
+    "label": "c86-staging-s1-11",
+    "results": "41791651b358e067e30e4d2bb48de66b92e5dc62aacf2ae0f0f63f85fa771ca4",
+    "run": "m3-c86-staging-s1-11-20261230T212938747613Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 30,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 3
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "bf8c7917f358b92031ad8672e5a0d960631877d578077762e35854b31117d7a2",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99021,
+      "mirror_wins": 0,
+      "peak": 173608,
+      "ticks": 158339,
+      "total": 10,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14815,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 85924,
+        "peak": 160561,
+        "ticks": 14814
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16965,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 80143,
+        "peak": 174074,
+        "ticks": 16964
+      },
+      {
+        "events": {},
+        "guards": 9669,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 85113,
+        "peak": 156938,
+        "ticks": 9668
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 33317,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 73328,
+        "peak": 181136,
+        "ticks": 33316
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21522,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 82285,
+        "peak": 165354,
+        "ticks": 21521
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17818,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 82094,
+        "peak": 165624,
+        "ticks": 17817
+      },
+      {
+        "events": {},
+        "guards": 9200,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98292,
+        "peak": 156905,
+        "ticks": 9199
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17906,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 80073,
+        "peak": 146105,
+        "ticks": 17905
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18728,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 73355,
+        "peak": 147417,
+        "ticks": 18727
+      },
+      {
+        "events": {},
+        "guards": 7585,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 82554,
+        "peak": 147516,
+        "ticks": 7584
+      }
+    ],
+    "label": "c86-staging-s1-12",
+    "results": "4148573dbfd7fcd21e6625dc18b7766227252234a8a9a4d2022f5321c4988d99",
+    "run": "m3-c86-staging-s1-12-20261230T213101965574Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 38,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 3
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "26ce4a4e52e290cd4c779fcf5b884ef135ae29831db0d84c82883059d3fcf26c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98292,
+      "mirror_wins": 0,
+      "peak": 181136,
+      "ticks": 167515,
+      "total": 10,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14476,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 84853,
+        "peak": 152363,
+        "ticks": 14475
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19867,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78652,
+        "peak": 174686,
+        "ticks": 19866
+      },
+      {
+        "events": {},
+        "guards": 7567,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 84425,
+        "peak": 154878,
+        "ticks": 7566
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23026,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 58766,
+        "peak": 164593,
+        "ticks": 23025
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18052,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 85748,
+        "peak": 150450,
+        "ticks": 18051
+      },
+      {
+        "events": {},
+        "guards": 13850,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 79706,
+        "peak": 153373,
+        "ticks": 13849
+      },
+      {
+        "events": {},
+        "guards": 8351,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 94445,
+        "peak": 163089,
+        "ticks": 8350
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17203,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 79849,
+        "peak": 139881,
+        "ticks": 17202
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27304,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 66000,
+        "peak": 136493,
+        "ticks": 27303
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YS088",
+        "outcome": "timeout",
+        "p99": 53687,
+        "peak": 154800,
+        "ticks": 40000
+      }
+    ],
+    "label": "c86-staging-s1-13",
+    "results": "f46370e7975ee0c78f9c9ca531a445fba1c603233490682e21130ec944abcd64",
+    "run": "m3-c86-staging-s1-13-20261230T213232710285Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 34,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 4
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "7d17daa5d7e22fea5f92eb416e6a082eb57799dfb024b6ba47f5a24c9e6b173b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "timeout": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94445,
+      "mirror_wins": 0,
+      "peak": 174686,
+      "ticks": 189687,
+      "total": 10,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11132,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 92724,
+        "peak": 166224,
+        "ticks": 11131
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18333,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78683,
+        "peak": 132868,
+        "ticks": 18332
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 28729,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 72204,
+        "peak": 173211,
+        "ticks": 28728
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21571,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 76130,
+        "peak": 176896,
+        "ticks": 21570
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17698,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 91243,
+        "peak": 164352,
+        "ticks": 17697
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19297,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 76523,
+        "peak": 170892,
+        "ticks": 19296
+      },
+      {
+        "events": {},
+        "guards": 8847,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 119195,
+        "peak": 169582,
+        "ticks": 8846
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19283,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 90615,
+        "peak": 144306,
+        "ticks": 19282
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22675,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 63138,
+        "peak": 165565,
+        "ticks": 22674
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17164,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 71099,
+        "peak": 170256,
+        "ticks": 17163
+      }
+    ],
+    "label": "c86-staging-s1-14",
+    "results": "b53d1a38b4a38697a2fce572820f1bb39a6754b7f2ba93c85d7cd6ef02072b3e",
+    "run": "m3-c86-staging-s1-14-20261230T213420301903Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 2,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "68e73d30618d39c88dccfb5b551dfd462bfd93014796b55321a8cf9531527173",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 119195,
+      "mirror_wins": 0,
+      "peak": 176896,
+      "ticks": 184719,
+      "total": 10,
+      "wins": 2
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21232,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 76175,
+        "peak": 150713,
+        "ticks": 21231
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14903,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 82971,
+        "peak": 152004,
+        "ticks": 14902
+      },
+      {
+        "events": {},
+        "guards": 8330,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 74669,
+        "peak": 133944,
+        "ticks": 8329
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18215,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 65486,
+        "peak": 137177,
+        "ticks": 18214
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17070,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 82159,
+        "peak": 168746,
+        "ticks": 17069
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16163,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 80038,
+        "peak": 155373,
+        "ticks": 16162
+      },
+      {
+        "events": {},
+        "guards": 8648,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 93535,
+        "peak": 163263,
+        "ticks": 8647
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19461,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 92007,
+        "peak": 137561,
+        "ticks": 19460
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17642,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 63134,
+        "peak": 121670,
+        "ticks": 17641
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28669,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 70602,
+        "peak": 122286,
+        "ticks": 28668
+      }
+    ],
+    "label": "c86-staging-s1-15",
+    "results": "c18c3144c27353ff20262374a6d0e4e7d06656a54a59d6ccb52d525b8c4aedc4",
+    "run": "m3-c86-staging-s1-15-20261230T213558595706Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 28,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 2,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "cf9bd910540270ebf9dade070ba5fcc392c09486a6d540f4fd92b852a75d9c5a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 93535,
+      "mirror_wins": 0,
+      "peak": 168746,
+      "ticks": 170323,
+      "total": 10,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10972,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 97287,
+        "peak": 160591,
+        "ticks": 10971
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14514,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 80223,
+        "peak": 203729,
+        "ticks": 14513
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22467,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 61421,
+        "peak": 159850,
+        "ticks": 22466
+      },
+      {
+        "events": {},
+        "guards": 8083,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90547,
+        "peak": 173933,
+        "ticks": 8082
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16671,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 81685,
+        "peak": 165503,
+        "ticks": 16670
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18752,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 77202,
+        "peak": 167620,
+        "ticks": 18751
+      },
+      {
+        "events": {},
+        "guards": 9095,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 95620,
+        "peak": 165178,
+        "ticks": 9094
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10937,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 111756,
+        "peak": 152434,
+        "ticks": 10936
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 24565,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 68398,
+        "peak": 138686,
+        "ticks": 24564
+      },
+      {
+        "events": {},
+        "guards": 7434,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 85389,
+        "peak": 155979,
+        "ticks": 7433
+      }
+    ],
+    "label": "c86-staging-s1-16",
+    "results": "f0de53e91b999f315342561332f431fee9e393555cbaf384dcefc0af1c19b388",
+    "run": "m3-c86-staging-s1-16-20261230T213744460144Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 25,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "5c6c3c38ae797d2318f18a41e3a8edba557f334feeab6f84dbf2e94979d5000b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 111756,
+      "mirror_wins": 0,
+      "peak": 203729,
+      "ticks": 143480,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8152,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 112974,
+        "peak": 161069,
+        "ticks": 8151
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16230,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 76762,
+        "peak": 176024,
+        "ticks": 16229
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31813,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 59202,
+        "peak": 160304,
+        "ticks": 31812
+      },
+      {
+        "events": {},
+        "guards": 9054,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90247,
+        "peak": 180128,
+        "ticks": 9053
+      },
+      {
+        "events": {},
+        "guards": 8852,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102386,
+        "peak": 163479,
+        "ticks": 8851
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18545,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 76448,
+        "peak": 162194,
+        "ticks": 18544
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21534,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 89304,
+        "peak": 172357,
+        "ticks": 21533
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18435,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 83928,
+        "peak": 148261,
+        "ticks": 18434
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 24292,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 61153,
+        "peak": 141379,
+        "ticks": 24291
+      },
+      {
+        "events": {},
+        "guards": 7139,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 95820,
+        "peak": 158859,
+        "ticks": 7138
+      }
+    ],
+    "label": "c86-staging-s1-17",
+    "results": "aa9aeb3c9d68fa338e7fdc844efe27d3626c2cd94786ae331e9d043e4db5ae5f",
+    "run": "m3-c86-staging-s1-17-20261230T213913860122Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2,
+        "YURI_WHEEL": 0
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "1704ad3658f6b21395a10f976bfb76983489b078ed66c4e9946c5a26e6ffe86e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 112974,
+      "mirror_wins": 0,
+      "peak": 180128,
+      "ticks": 164036,
+      "total": 10,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9332,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 99638,
+        "peak": 154059,
+        "ticks": 9331
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15980,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75340,
+        "peak": 174800,
+        "ticks": 15979
+      },
+      {
+        "events": {},
+        "guards": 6366,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 137944,
+        "peak": 196100,
+        "ticks": 6365
+      },
+      {
+        "events": {},
+        "guards": 8117,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 136429,
+        "peak": 187576,
+        "ticks": 8116
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16481,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 84010,
+        "peak": 162089,
+        "ticks": 16480
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20916,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 75820,
+        "peak": 159025,
+        "ticks": 20915
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19720,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 95223,
+        "peak": 172442,
+        "ticks": 19719
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15518,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 91227,
+        "peak": 152452,
+        "ticks": 15517
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17766,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 66911,
+        "peak": 143388,
+        "ticks": 17765
+      },
+      {
+        "events": {},
+        "guards": 7535,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 92968,
+        "peak": 188669,
+        "ticks": 7534
+      }
+    ],
+    "label": "c86-staging-s1-18",
+    "results": "3f2d2973a69ad2faa0520d746fde1eeed029dcf738db34fd2cecee3ebd6bb45b",
+    "run": "m3-c86-staging-s1-18-20261230T214054326482Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "FREE_FIRE": 1,
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2,
+        "YURI_WHEEL": 1
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "3ebe8cd57fd4dfab905e06adf4ae5f0cc0f871739d6c06abacf672cff925a881",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 137944,
+      "mirror_wins": 0,
+      "peak": 196100,
+      "ticks": 137721,
+      "total": 10,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11662,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 97408,
+        "peak": 154442,
+        "ticks": 11661
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19244,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72956,
+        "peak": 191381,
+        "ticks": 19243
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 127957,
+        "peak": 170569,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7340,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 144452,
+        "peak": 168098,
+        "ticks": 7339
+      },
+      {
+        "events": {},
+        "guards": 9009,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102305,
+        "peak": 164810,
+        "ticks": 9008
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21682,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 79095,
+        "peak": 169065,
+        "ticks": 21681
+      },
+      {
+        "events": {},
+        "guards": 8137,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 105578,
+        "peak": 158360,
+        "ticks": 8136
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17065,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 87076,
+        "peak": 146856,
+        "ticks": 17064
+      },
+      {
+        "events": {},
+        "guards": 8702,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 82233,
+        "peak": 153154,
+        "ticks": 8701
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 94171,
+        "peak": 163915,
+        "ticks": 8061
+      }
+    ],
+    "label": "c86-staging-s1-19",
+    "results": "2989eb926716956b62e885493e46ac488375bdf3f0a51d8ce32712e6f885de0b",
+    "run": "m3-c86-staging-s1-19-20261230T214231408584Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "FREE_FIRE": 1,
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2,
+        "YURI_WHEEL": 2
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "9ff713dabf82f82690e6180e90da3e465938dd9e50ae529c3d1c99f0c1e5fdc7",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 144452,
+      "mirror_wins": 0,
+      "peak": 191381,
+      "ticks": 118421,
+      "total": 10,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15426,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 78079,
+        "peak": 164070,
+        "ticks": 15425
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15609,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 77578,
+        "peak": 193528,
+        "ticks": 15608
+      },
+      {
+        "events": {},
+        "guards": 6142,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 108035,
+        "peak": 160350,
+        "ticks": 6141
+      },
+      {
+        "events": {},
+        "guards": 8532,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90671,
+        "peak": 189920,
+        "ticks": 8531
+      },
+      {
+        "events": {},
+        "guards": 8039,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 110793,
+        "peak": 162189,
+        "ticks": 8038
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16467,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 83135,
+        "peak": 162838,
+        "ticks": 16466
+      },
+      {
+        "events": {},
+        "guards": 8137,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 105647,
+        "peak": 158429,
+        "ticks": 8136
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18744,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 85728,
+        "peak": 143844,
+        "ticks": 18743
+      },
+      {
+        "events": {},
+        "guards": 10335,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 77904,
+        "peak": 143052,
+        "ticks": 10334
+      },
+      {
+        "events": {},
+        "guards": 7433,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 84983,
+        "peak": 158914,
+        "ticks": 7432
+      }
+    ],
+    "label": "c86-staging-s1-20",
+    "results": "b42fc24c309dad5489d961a2fbf7fcf19ec2fd12d42e33b9de14f44ff1d09e51",
+    "run": "m3-c86-staging-s1-20-20261230T214400161085Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "MUSTER_GAP": 11,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "0a31357eb64dea5f4ae73d13632b69b904bf9e0669d7e4385700a55226317edb",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110793,
+      "mirror_wins": 0,
+      "peak": 193528,
+      "ticks": 114854,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12145,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 90669,
+        "peak": 157352,
+        "ticks": 12144
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16097,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 76209,
+        "peak": 190111,
+        "ticks": 16096
+      },
+      {
+        "events": {},
+        "guards": 6547,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 96015,
+        "peak": 161172,
+        "ticks": 6546
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22834,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 61546,
+        "peak": 178659,
+        "ticks": 22833
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17025,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 87180,
+        "peak": 161723,
+        "ticks": 17024
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18353,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 77068,
+        "peak": 163816,
+        "ticks": 18352
+      },
+      {
+        "events": {},
+        "guards": 9231,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98048,
+        "peak": 162300,
+        "ticks": 9230
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18640,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 84836,
+        "peak": 148331,
+        "ticks": 18639
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25067,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 56919,
+        "peak": 156453,
+        "ticks": 25066
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23609,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 72901,
+        "peak": 155001,
+        "ticks": 23608
+      }
+    ],
+    "label": "c86-staging-s1-21",
+    "results": "1100e9d0a06c1b7135e7cdc1be54459adf54d271fa66bea47fd6fa3dae0904d7",
+    "run": "m3-c86-staging-s1-21-20261230T214525722412Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "AIM_STYLE": 2,
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "ee4fd7cead20c1e03a6b84160564e7921f58425247629a6e6a9ff973a29339f2",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98048,
+      "mirror_wins": 0,
+      "peak": 190111,
+      "ticks": 169538,
+      "total": 10,
+      "wins": 2
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 13042,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 88661,
+        "peak": 161797,
+        "ticks": 13041
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20326,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 69345,
+        "peak": 193570,
+        "ticks": 20325
+      },
+      {
+        "events": {},
+        "guards": 8729,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 87531,
+        "peak": 170167,
+        "ticks": 8728
+      },
+      {
+        "events": {},
+        "guards": 8803,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 89755,
+        "peak": 182180,
+        "ticks": 8802
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16097,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 79819,
+        "peak": 168455,
+        "ticks": 16096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14083,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 80486,
+        "peak": 166575,
+        "ticks": 14082
+      },
+      {
+        "events": {},
+        "guards": 9244,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 100835,
+        "peak": 169223,
+        "ticks": 9243
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16305,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 76365,
+        "peak": 153158,
+        "ticks": 16304
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 25255,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 56715,
+        "peak": 162779,
+        "ticks": 25254
+      },
+      {
+        "events": {},
+        "guards": 11940,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 77704,
+        "peak": 160069,
+        "ticks": 11939
+      }
+    ],
+    "label": "c86-staging-s1-22",
+    "results": "4f2401496a13eba529e2cadd2017d8ad79d684584fbd65aea854c848857391cf",
+    "run": "m3-c86-staging-s1-22-20261230T214706710317Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "AIM_STYLE": 0,
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "3973bfc8d9d2157925cbb1265c226fde6dc5ba5dab16fbdb0e980cb91f8ab25a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100835,
+      "mirror_wins": 0,
+      "peak": 193570,
+      "ticks": 143814,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10972,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 109156,
+        "peak": 194049,
+        "ticks": 10971
+      },
+      {
+        "events": {},
+        "guards": 8720,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 85567,
+        "peak": 168156,
+        "ticks": 8719
+      },
+      {
+        "events": {},
+        "guards": 7426,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 85382,
+        "peak": 149272,
+        "ticks": 7425
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17413,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 66446,
+        "peak": 156524,
+        "ticks": 17412
+      },
+      {
+        "events": {},
+        "guards": 6623,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 96198,
+        "peak": 183505,
+        "ticks": 6622
+      },
+      {
+        "events": {},
+        "guards": 7617,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 140344,
+        "peak": 175293,
+        "ticks": 7616
+      },
+      {
+        "events": {},
+        "guards": 10095,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 93654,
+        "peak": 163179,
+        "ticks": 10094
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21988,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 72014,
+        "peak": 168142,
+        "ticks": 21987
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13318,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 101315,
+        "peak": 164249,
+        "ticks": 13317
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15523,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90700,
+        "peak": 151457,
+        "ticks": 15522
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14520,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 100075,
+        "peak": 145481,
+        "ticks": 14519
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14118,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 101176,
+        "peak": 149764,
+        "ticks": 14117
+      },
+      {
+        "events": {},
+        "guards": 7639,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 136371,
+        "peak": 173259,
+        "ticks": 7638
+      },
+      {
+        "events": {},
+        "guards": 9981,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 75517,
+        "peak": 151633,
+        "ticks": 9980
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18661,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 93996,
+        "peak": 176298,
+        "ticks": 18660
+      },
+      {
+        "events": {},
+        "guards": 6901,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 145473,
+        "peak": 178044,
+        "ticks": 6900
+      },
+      {
+        "events": {},
+        "guards": 8077,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 81225,
+        "peak": 146831,
+        "ticks": 8076
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 20623,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 71915,
+        "peak": 173432,
+        "ticks": 20622
+      }
+    ],
+    "label": "c86-staging-s2-19",
+    "results": "d8404ec1e21ee17c69aef67e8331d0a8f7ea91106a38cfec66804d3b4eeb1a26",
+    "run": "m3-c86-staging-s2-19-20261230T214841364927Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "FREE_FIRE": 1,
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2,
+        "YURI_WHEEL": 2
+      },
+      "stage": 2,
+      "variant": 19
+    },
+    "sha256": "9ff713dabf82f82690e6180e90da3e465938dd9e50ae529c3d1c99f0c1e5fdc7",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 145473,
+      "mirror_wins": 0,
+      "peak": 194049,
+      "ticks": 220197,
+      "total": 18,
+      "wins": 10
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8589,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 100458,
+        "peak": 178438,
+        "ticks": 8588
+      },
+      {
+        "events": {},
+        "guards": 9242,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 82703,
+        "peak": 140502,
+        "ticks": 9241
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18789,
+        "key": "YS013",
+        "outcome": "loss",
+        "p99": 55655,
+        "peak": 149181,
+        "ticks": 18788
+      },
+      {
+        "events": {},
+        "guards": 6901,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 89591,
+        "peak": 161450,
+        "ticks": 6900
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 28144,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 54744,
+        "peak": 163307,
+        "ticks": 28143
+      },
+      {
+        "events": {},
+        "guards": 6573,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 93051,
+        "peak": 170304,
+        "ticks": 6572
+      },
+      {
+        "events": {},
+        "guards": 9463,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 93156,
+        "peak": 162894,
+        "ticks": 9462
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21988,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 72083,
+        "peak": 168211,
+        "ticks": 21987
+      },
+      {
+        "events": {},
+        "guards": 8831,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 107667,
+        "peak": 165780,
+        "ticks": 8830
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16984,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 89080,
+        "peak": 151198,
+        "ticks": 16983
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19475,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 78524,
+        "peak": 147186,
+        "ticks": 19474
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13375,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 106212,
+        "peak": 142713,
+        "ticks": 13374
+      },
+      {
+        "events": {},
+        "guards": 7673,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 127809,
+        "peak": 174931,
+        "ticks": 7672
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18598,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 63395,
+        "peak": 150865,
+        "ticks": 18597
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21345,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 69506,
+        "peak": 181398,
+        "ticks": 21344
+      },
+      {
+        "events": {},
+        "guards": 6901,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 145542,
+        "peak": 178113,
+        "ticks": 6900
+      },
+      {
+        "events": {},
+        "guards": 8168,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 79646,
+        "peak": 158572,
+        "ticks": 8167
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 25139,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 68728,
+        "peak": 172477,
+        "ticks": 25138
+      }
+    ],
+    "label": "c86-staging-s2-20",
+    "results": "edd01b0f0f53700b66acd85488184faa020dff2d0747360046615796e35470db",
+    "run": "m3-c86-staging-s2-20-20261230T215122298940Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "MUSTER_GAP": 11,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 2,
+      "variant": 20
+    },
+    "sha256": "0a31357eb64dea5f4ae73d13632b69b904bf9e0669d7e4385700a55226317edb",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 145542,
+      "mirror_wins": 0,
+      "peak": 181398,
+      "ticks": 256160,
+      "total": 18,
+      "wins": 9
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28227,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 68084,
+        "peak": 160368,
+        "ticks": 28226
+      },
+      {
+        "events": {},
+        "guards": 7958,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 81670,
+        "peak": 141854,
+        "ticks": 7957
+      },
+      {
+        "events": {},
+        "guards": 6297,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 79821,
+        "peak": 144779,
+        "ticks": 6296
+      },
+      {
+        "events": {},
+        "guards": 6120,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 87077,
+        "peak": 138043,
+        "ticks": 6119
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19983,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 52047,
+        "peak": 151505,
+        "ticks": 19982
+      },
+      {
+        "events": {},
+        "guards": 6566,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 93040,
+        "peak": 149696,
+        "ticks": 6565
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20140,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 61966,
+        "peak": 151051,
+        "ticks": 20139
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17579,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 59744,
+        "peak": 181237,
+        "ticks": 17578
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17622,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 74767,
+        "peak": 169181,
+        "ticks": 17621
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 16964,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 76028,
+        "peak": 153599,
+        "ticks": 16963
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16777,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 70626,
+        "peak": 140574,
+        "ticks": 16776
+      },
+      {
+        "events": {},
+        "guards": 8578,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 100314,
+        "peak": 137909,
+        "ticks": 8577
+      },
+      {
+        "events": {},
+        "guards": 6636,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 108684,
+        "peak": 174108,
+        "ticks": 6635
+      },
+      {
+        "events": {},
+        "guards": 7526,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 71917,
+        "peak": 140609,
+        "ticks": 7525
+      },
+      {
+        "events": {},
+        "guards": 6170,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 104702,
+        "peak": 159853,
+        "ticks": 6169
+      },
+      {
+        "events": {},
+        "guards": 6811,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 100794,
+        "peak": 153315,
+        "ticks": 6810
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17164,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 61334,
+        "peak": 146185,
+        "ticks": 17163
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 28936,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 62837,
+        "peak": 160730,
+        "ticks": 28935
+      }
+    ],
+    "label": "c86-staging-s2-02",
+    "results": "18853e4f831dfb45b722f488191d3157447d7c02cb7cab8896d3a48a46fc1471",
+    "run": "m3-c86-staging-s2-02-20261230T215407933911Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 22,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "64f02ab86677067e31e5f18478544211d453008a54612510b7b5657832098433",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108684,
+      "mirror_wins": 0,
+      "peak": 181237,
+      "ticks": 246036,
+      "total": 18,
+      "wins": 9
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16151,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 96571,
+        "peak": 203187,
+        "ticks": 16150
+      },
+      {
+        "events": {},
+        "guards": 9713,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 85628,
+        "peak": 159040,
+        "ticks": 9712
+      },
+      {
+        "events": {},
+        "guards": 8150,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 84468,
+        "peak": 145901,
+        "ticks": 8149
+      },
+      {
+        "events": {},
+        "guards": 8080,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 88254,
+        "peak": 158721,
+        "ticks": 8079
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19169,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 60226,
+        "peak": 171058,
+        "ticks": 19168
+      },
+      {
+        "events": {},
+        "guards": 7968,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 91773,
+        "peak": 171112,
+        "ticks": 7967
+      },
+      {
+        "events": {},
+        "guards": 9367,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 96142,
+        "peak": 162413,
+        "ticks": 9366
+      },
+      {
+        "events": {},
+        "guards": 10328,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 102848,
+        "peak": 176330,
+        "ticks": 10327
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11835,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 102355,
+        "peak": 163211,
+        "ticks": 11834
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14505,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 107541,
+        "peak": 161020,
+        "ticks": 14504
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14839,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 96384,
+        "peak": 155392,
+        "ticks": 14838
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16894,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 86639,
+        "peak": 141440,
+        "ticks": 16893
+      },
+      {
+        "events": {},
+        "guards": 7570,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 139356,
+        "peak": 175012,
+        "ticks": 7569
+      },
+      {
+        "events": {},
+        "guards": 10798,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 77725,
+        "peak": 164195,
+        "ticks": 10797
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23456,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 76842,
+        "peak": 172503,
+        "ticks": 23455
+      },
+      {
+        "events": {},
+        "guards": 7510,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 108447,
+        "peak": 176698,
+        "ticks": 7509
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18113,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 67182,
+        "peak": 165341,
+        "ticks": 18112
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 27968,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 72655,
+        "peak": 177919,
+        "ticks": 27967
+      }
+    ],
+    "label": "c86-staging-s2-09",
+    "results": "aeaf9f0083fd0fa5fa5a35e6bc17f387bb90bb3e07bd854689f8458776544ea2",
+    "run": "m3-c86-staging-s2-09-20261230T215650771357Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 43,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 2,
+      "variant": 9
+    },
+    "sha256": "99f60aa5c7e5b7d9cb0e5f873cd377e8e28d0bac044841ea86bba2acea26794e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139356,
+      "mirror_wins": 0,
+      "peak": 203187,
+      "ticks": 242396,
+      "total": 18,
+      "wins": 9
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10390,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 96684,
+        "peak": 188437,
+        "ticks": 10389
+      },
+      {
+        "events": {},
+        "guards": 8757,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 89374,
+        "peak": 162045,
+        "ticks": 8756
+      },
+      {
+        "events": {},
+        "guards": 7204,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 81979,
+        "peak": 148976,
+        "ticks": 7203
+      },
+      {
+        "events": {},
+        "guards": 7047,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 94779,
+        "peak": 155664,
+        "ticks": 7046
+      },
+      {
+        "events": {},
+        "guards": 8536,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 80480,
+        "peak": 187845,
+        "ticks": 8535
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 28034,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 57007,
+        "peak": 179750,
+        "ticks": 28033
+      },
+      {
+        "events": {},
+        "guards": 9334,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 93996,
+        "peak": 161585,
+        "ticks": 9333
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24655,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 73088,
+        "peak": 172388,
+        "ticks": 24654
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16228,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 89226,
+        "peak": 166169,
+        "ticks": 16227
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15623,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 101623,
+        "peak": 150199,
+        "ticks": 15622
+      },
+      {
+        "events": {},
+        "guards": 8970,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 100292,
+        "peak": 166337,
+        "ticks": 8969
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19996,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 93171,
+        "peak": 139996,
+        "ticks": 19995
+      },
+      {
+        "events": {},
+        "guards": 7853,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 133638,
+        "peak": 173264,
+        "ticks": 7852
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 29701,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 64610,
+        "peak": 149195,
+        "ticks": 29700
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17385,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 77741,
+        "peak": 174902,
+        "ticks": 17384
+      },
+      {
+        "events": {},
+        "guards": 7132,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 127319,
+        "peak": 168453,
+        "ticks": 7131
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19503,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 67040,
+        "peak": 155867,
+        "ticks": 19502
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 28976,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 68851,
+        "peak": 173189,
+        "ticks": 28975
+      }
+    ],
+    "label": "c86-staging-s2-07",
+    "results": "b62069c0208985fe301cad0a767d49ca7039bed046426993d2a8c4f057d7ceb1",
+    "run": "m3-c86-staging-s2-07-20261230T215930983426Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 38,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 2,
+      "variant": 7
+    },
+    "sha256": "cea5c98597dc68507051ff27c26221a0a1440a408b974393094714e63eccc3a9",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 133638,
+      "mirror_wins": 0,
+      "peak": 188437,
+      "ticks": 275306,
+      "total": 18,
+      "wins": 9
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17000,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 98151,
+        "peak": 177394,
+        "ticks": 16999
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11359,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 79494,
+        "peak": 143024,
+        "ticks": 11358
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19182,
+        "key": "YS013",
+        "outcome": "loss",
+        "p99": 49404,
+        "peak": 155991,
+        "ticks": 19181
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23896,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 62260,
+        "peak": 159226,
+        "ticks": 23895
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 20101,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 55542,
+        "peak": 164209,
+        "ticks": 20100
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23365,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 61086,
+        "peak": 163858,
+        "ticks": 23364
+      },
+      {
+        "events": {},
+        "guards": 8248,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 98920,
+        "peak": 158108,
+        "ticks": 8247
+      },
+      {
+        "events": {},
+        "guards": 9774,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 95072,
+        "peak": 179786,
+        "ticks": 9773
+      },
+      {
+        "events": {},
+        "guards": 8395,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 100347,
+        "peak": 159641,
+        "ticks": 8394
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16464,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 92136,
+        "peak": 154002,
+        "ticks": 16463
+      },
+      {
+        "events": {},
+        "guards": 8779,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 93973,
+        "peak": 154183,
+        "ticks": 8778
+      },
+      {
+        "events": {},
+        "guards": 14392,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 86069,
+        "peak": 140828,
+        "ticks": 14391
+      },
+      {
+        "events": {},
+        "guards": 7567,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 120296,
+        "peak": 172268,
+        "ticks": 7566
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18224,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 63329,
+        "peak": 145183,
+        "ticks": 18223
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18996,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 71602,
+        "peak": 167139,
+        "ticks": 18995
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13890,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 77750,
+        "peak": 168368,
+        "ticks": 13889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 9769,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 76380,
+        "peak": 163684,
+        "ticks": 9768
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21658,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 73467,
+        "peak": 171671,
+        "ticks": 21657
+      }
+    ],
+    "label": "c86-staging-s2-05",
+    "results": "c91de68505a7630f32413370b52ca47e35cbb9823e61a3f730269e3812e6eb26",
+    "run": "m3-c86-staging-s2-05-20261230T220236567701Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 33,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "f1129cda37e58fe2d09002dc5a0847882de13ca6cc8665de2c712f5a441812bb",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 13,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 120296,
+      "mirror_wins": 0,
+      "peak": 179786,
+      "ticks": 271041,
+      "total": 18,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19009,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 82805,
+        "peak": 196310,
+        "ticks": 19008
+      },
+      {
+        "events": {},
+        "guards": 8952,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 87866,
+        "peak": 152845,
+        "ticks": 8951
+      },
+      {
+        "events": {},
+        "guards": 7542,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 82249,
+        "peak": 150808,
+        "ticks": 7541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19492,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 63312,
+        "peak": 159954,
+        "ticks": 19491
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22078,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 55817,
+        "peak": 168166,
+        "ticks": 22077
+      },
+      {
+        "events": {
+          "regroup": 12
+        },
+        "guards": 40001,
+        "key": "YS026",
+        "outcome": "timeout",
+        "p99": 50995,
+        "peak": 172063,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15273,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 88029,
+        "peak": 162368,
+        "ticks": 15272
+      },
+      {
+        "events": {},
+        "guards": 9025,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 110999,
+        "peak": 192696,
+        "ticks": 9024
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20000,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 91321,
+        "peak": 161956,
+        "ticks": 19999
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17803,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90180,
+        "peak": 151158,
+        "ticks": 17802
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16304,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 77375,
+        "peak": 149829,
+        "ticks": 16303
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21645,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 98649,
+        "peak": 150211,
+        "ticks": 21644
+      },
+      {
+        "events": {},
+        "guards": 7832,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 136221,
+        "peak": 171208,
+        "ticks": 7831
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21334,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 65852,
+        "peak": 147046,
+        "ticks": 21333
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16238,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 81140,
+        "peak": 173420,
+        "ticks": 16237
+      },
+      {
+        "events": {},
+        "guards": 7759,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 97247,
+        "peak": 176327,
+        "ticks": 7758
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 28805,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 61390,
+        "peak": 151474,
+        "ticks": 28804
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 27323,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 70891,
+        "peak": 177602,
+        "ticks": 27322
+      }
+    ],
+    "label": "c86-staging-s2-08",
+    "results": "9360fbea57bf2d07ead22bf64cb0bec264030b20c4010ec2e7b775969fb898f6",
+    "run": "m3-c86-staging-s2-08-20261230T220531150608Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 40,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 2,
+      "variant": 8
+    },
+    "sha256": "71ef4991c1ef4d046e980b9c385207fe132269115ac2bf7a7c0016abe55e7f03",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 12,
+            "timeout": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 136221,
+      "mirror_wins": 0,
+      "peak": 196310,
+      "ticks": 326397,
+      "total": 18,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10972,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 109156,
+        "peak": 194049,
+        "ticks": 10971
+      },
+      {
+        "events": {},
+        "guards": 8720,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 85567,
+        "peak": 168156,
+        "ticks": 8719
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14127,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 85034,
+        "peak": 169667,
+        "ticks": 14126
+      },
+      {
+        "events": {},
+        "guards": 9619,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 88420,
+        "peak": 159579,
+        "ticks": 9618
+      },
+      {
+        "events": {},
+        "guards": 11662,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 97408,
+        "peak": 154442,
+        "ticks": 11661
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19244,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72956,
+        "peak": 191381,
+        "ticks": 19243
+      },
+      {
+        "events": {},
+        "guards": 7426,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 85382,
+        "peak": 149272,
+        "ticks": 7425
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17413,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 66446,
+        "peak": 156524,
+        "ticks": 17412
+      },
+      {
+        "events": {},
+        "guards": 7173,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 99953,
+        "peak": 171331,
+        "ticks": 7172
+      },
+      {
+        "events": {},
+        "guards": 6953,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 106224,
+        "peak": 158647,
+        "ticks": 6952
+      },
+      {
+        "events": {},
+        "guards": 7479,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 92570,
+        "peak": 148348,
+        "ticks": 7478
+      },
+      {
+        "events": {},
+        "guards": 6797,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 126432,
+        "peak": 166247,
+        "ticks": 6796
+      },
+      {
+        "events": {},
+        "guards": 6623,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 96198,
+        "peak": 183505,
+        "ticks": 6622
+      },
+      {
+        "events": {},
+        "guards": 7617,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 140344,
+        "peak": 175293,
+        "ticks": 7616
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 127957,
+        "peak": 170569,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7340,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 144452,
+        "peak": 168098,
+        "ticks": 7339
+      },
+      {
+        "events": {},
+        "guards": 6589,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 101782,
+        "peak": 178932,
+        "ticks": 6588
+      },
+      {
+        "events": {},
+        "guards": 7045,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 141039,
+        "peak": 188260,
+        "ticks": 7044
+      },
+      {
+        "events": {},
+        "guards": 9009,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102305,
+        "peak": 164810,
+        "ticks": 9008
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21682,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 79095,
+        "peak": 169065,
+        "ticks": 21681
+      },
+      {
+        "events": {},
+        "guards": 10095,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 93654,
+        "peak": 163179,
+        "ticks": 10094
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21988,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 72014,
+        "peak": 168142,
+        "ticks": 21987
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18233,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 81585,
+        "peak": 155458,
+        "ticks": 18232
+      },
+      {
+        "events": {},
+        "guards": 9854,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 96120,
+        "peak": 167783,
+        "ticks": 9853
+      },
+      {
+        "events": {},
+        "guards": 8137,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 105578,
+        "peak": 158360,
+        "ticks": 8136
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17065,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 87076,
+        "peak": 146856,
+        "ticks": 17064
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13318,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 101315,
+        "peak": 164249,
+        "ticks": 13317
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15523,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90700,
+        "peak": 151457,
+        "ticks": 15522
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14520,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 100075,
+        "peak": 145481,
+        "ticks": 14519
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14118,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 101176,
+        "peak": 149764,
+        "ticks": 14117
+      },
+      {
+        "events": {},
+        "guards": 7639,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 136371,
+        "peak": 173259,
+        "ticks": 7638
+      },
+      {
+        "events": {},
+        "guards": 9981,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 75517,
+        "peak": 151633,
+        "ticks": 9980
+      },
+      {
+        "events": {},
+        "guards": 7674,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 132446,
+        "peak": 154673,
+        "ticks": 7673
+      },
+      {
+        "events": {},
+        "guards": 7723,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 101194,
+        "peak": 136706,
+        "ticks": 7722
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16970,
+        "key": "YS065",
+        "outcome": "loss",
+        "p99": 94589,
+        "peak": 173261,
+        "ticks": 16969
+      },
+      {
+        "events": {},
+        "guards": 7024,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 95766,
+        "peak": 136297,
+        "ticks": 7023
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18661,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 93996,
+        "peak": 176298,
+        "ticks": 18660
+      },
+      {
+        "events": {},
+        "guards": 6901,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 145473,
+        "peak": 178044,
+        "ticks": 6900
+      },
+      {
+        "events": {},
+        "guards": 8604,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 140322,
+        "peak": 170126,
+        "ticks": 8603
+      },
+      {
+        "events": {},
+        "guards": 7356,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 141734,
+        "peak": 168396,
+        "ticks": 7355
+      },
+      {
+        "events": {},
+        "guards": 9106,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 103891,
+        "peak": 156802,
+        "ticks": 9105
+      },
+      {
+        "events": {},
+        "guards": 7330,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 133291,
+        "peak": 168266,
+        "ticks": 7329
+      },
+      {
+        "events": {},
+        "guards": 8042,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 86311,
+        "peak": 162153,
+        "ticks": 8041
+      },
+      {
+        "events": {},
+        "guards": 7427,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 88010,
+        "peak": 144925,
+        "ticks": 7426
+      },
+      {
+        "events": {},
+        "guards": 8702,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 82233,
+        "peak": 153154,
+        "ticks": 8701
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 94171,
+        "peak": 163915,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 8077,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 81225,
+        "peak": 146831,
+        "ticks": 8076
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 20623,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 71915,
+        "peak": 173432,
+        "ticks": 20622
+      }
+    ],
+    "label": "c86-staging-s3-19",
+    "results": "888c82a24cd8b5d29a292ca46b28843553754f19daeb2c90cc804494d6bb5f01",
+    "run": "m3-c86-staging-s3-19-20261230T220909871119Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "FREE_FIRE": 1,
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 35,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2,
+        "YURI_WHEEL": 2
+      },
+      "stage": 3,
+      "variant": 19
+    },
+    "sha256": "9ff713dabf82f82690e6180e90da3e465938dd9e50ae529c3d1c99f0c1e5fdc7",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 14,
+            "win": 34
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 145473,
+      "mirror_wins": 0,
+      "peak": 194049,
+      "ticks": 519723,
+      "total": 48,
+      "wins": 34
+    }
+  },
+  {
+    "change": "After a conscript contact and an established slave miner, compare departure from 22 to 43 rifles, a second refinery, added barracks before giving up the yard, and fire discipline. Keep the initial eight Initiates and two barracks before contact. Stage 3",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28227,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 68084,
+        "peak": 160368,
+        "ticks": 28226
+      },
+      {
+        "events": {},
+        "guards": 7958,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 81670,
+        "peak": 141854,
+        "ticks": 7957
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15141,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83275,
+        "peak": 167182,
+        "ticks": 15140
+      },
+      {
+        "events": {},
+        "guards": 8657,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 84623,
+        "peak": 158470,
+        "ticks": 8656
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10522,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 91594,
+        "peak": 145266,
+        "ticks": 10521
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16487,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 77215,
+        "peak": 177370,
+        "ticks": 16486
+      },
+      {
+        "events": {},
+        "guards": 6297,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 79821,
+        "peak": 144779,
+        "ticks": 6296
+      },
+      {
+        "events": {},
+        "guards": 6120,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 87077,
+        "peak": 138043,
+        "ticks": 6119
+      },
+      {
+        "events": {},
+        "guards": 6018,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 89751,
+        "peak": 150990,
+        "ticks": 6017
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16050,
+        "key": "YS016",
+        "outcome": "loss",
+        "p99": 50204,
+        "peak": 145758,
+        "ticks": 16049
+      },
+      {
+        "events": {},
+        "guards": 7159,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 71374,
+        "peak": 145136,
+        "ticks": 7158
+      },
+      {
+        "events": {},
+        "guards": 5837,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 86638,
+        "peak": 124119,
+        "ticks": 5836
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19983,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 52047,
+        "peak": 151505,
+        "ticks": 19982
+      },
+      {
+        "events": {},
+        "guards": 6566,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 93040,
+        "peak": 149696,
+        "ticks": 6565
+      },
+      {
+        "events": {},
+        "guards": 6219,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 97086,
+        "peak": 150683,
+        "ticks": 6218
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27392,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 56309,
+        "peak": 164291,
+        "ticks": 27391
+      },
+      {
+        "events": {},
+        "guards": 6288,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 87217,
+        "peak": 141943,
+        "ticks": 6287
+      },
+      {
+        "events": {},
+        "guards": 6510,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 88471,
+        "peak": 147694,
+        "ticks": 6509
+      },
+      {
+        "events": {},
+        "guards": 6954,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 88345,
+        "peak": 151614,
+        "ticks": 6953
+      },
+      {
+        "events": {},
+        "guards": 8871,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74737,
+        "peak": 159370,
+        "ticks": 8870
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20140,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 61966,
+        "peak": 151051,
+        "ticks": 20139
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17579,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 59744,
+        "peak": 181237,
+        "ticks": 17578
+      },
+      {
+        "events": {},
+        "guards": 10878,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 80748,
+        "peak": 151085,
+        "ticks": 10877
+      },
+      {
+        "events": {},
+        "guards": 9480,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 88186,
+        "peak": 153509,
+        "ticks": 9479
+      },
+      {
+        "events": {},
+        "guards": 7669,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98394,
+        "peak": 167772,
+        "ticks": 7668
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16339,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 81223,
+        "peak": 149405,
+        "ticks": 16338
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17622,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 74767,
+        "peak": 169181,
+        "ticks": 17621
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 16964,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 76028,
+        "peak": 153599,
+        "ticks": 16963
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16777,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 70626,
+        "peak": 140574,
+        "ticks": 16776
+      },
+      {
+        "events": {},
+        "guards": 8578,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 100314,
+        "peak": 137909,
+        "ticks": 8577
+      },
+      {
+        "events": {},
+        "guards": 6636,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 108684,
+        "peak": 174108,
+        "ticks": 6635
+      },
+      {
+        "events": {},
+        "guards": 7526,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 71917,
+        "peak": 140609,
+        "ticks": 7525
+      },
+      {
+        "events": {},
+        "guards": 6477,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 112978,
+        "peak": 161556,
+        "ticks": 6476
+      },
+      {
+        "events": {},
+        "guards": 7285,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 88662,
+        "peak": 149903,
+        "ticks": 7284
+      },
+      {
+        "events": {},
+        "guards": 6571,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 110490,
+        "peak": 155598,
+        "ticks": 6570
+      },
+      {
+        "events": {},
+        "guards": 6583,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 80230,
+        "peak": 134173,
+        "ticks": 6582
+      },
+      {
+        "events": {},
+        "guards": 6170,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 104702,
+        "peak": 159853,
+        "ticks": 6169
+      },
+      {
+        "events": {},
+        "guards": 6811,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 100794,
+        "peak": 153315,
+        "ticks": 6810
+      },
+      {
+        "events": {},
+        "guards": 7587,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 99487,
+        "peak": 156610,
+        "ticks": 7586
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14121,
+        "key": "YS076",
+        "outcome": "loss",
+        "p99": 68957,
+        "peak": 157354,
+        "ticks": 14120
+      },
+      {
+        "events": {},
+        "guards": 6165,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 76697,
+        "peak": 158577,
+        "ticks": 6164
+      },
+      {
+        "events": {},
+        "guards": 6213,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 104824,
+        "peak": 167006,
+        "ticks": 6212
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14677,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 87017,
+        "peak": 140689,
+        "ticks": 14676
+      },
+      {
+        "events": {},
+        "guards": 7259,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 94508,
+        "peak": 165860,
+        "ticks": 7258
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17334,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 59914,
+        "peak": 147983,
+        "ticks": 17333
+      },
+      {
+        "events": {},
+        "guards": 7059,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 96171,
+        "peak": 150349,
+        "ticks": 7058
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17164,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 61334,
+        "peak": 146185,
+        "ticks": 17163
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 28936,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 62837,
+        "peak": 160730,
+        "ticks": 28935
+      }
+    ],
+    "label": "c86-staging-s3-02",
+    "results": "69d049a6854f31379d016b8c4db4f060ea11bbdbdb0608f5415c4bcb5e117a42",
+    "run": "m3-c86-staging-s3-02-20261230T221442175221Z",
+    "settings": {
+      "design": "6b6791c6532e7a81fe41d280810270417dfa5356a8be2fdd4c81f4e547a46917",
+      "settings": {
+        "LIQUIDATE": 8,
+        "REINFORCED_SQUAD": 22,
+        "REPLACEMENT_CAP": 360,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 2
+      },
+      "stage": 3,
+      "variant": 2
+    },
+    "sha256": "64f02ab86677067e31e5f18478544211d453008a54612510b7b5657832098433",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 17,
+            "win": 31
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 112978,
+      "mirror_wins": 0,
+      "peak": 181237,
+      "ticks": 545808,
+      "total": 48,
+      "wins": 31
+    }
+  }
+]

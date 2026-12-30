@@ -8,6 +8,34 @@
       "sha256": "869dc6d6517756da1b76aefe61c26e7a2bc435f1f31c7fcf4cd25f1c338fa63a"
     },
     {
+      "files": 415,
+      "index": "0460dc2e2932c369fd0de1b763e0fd4e90525d4696d88954fde4c77b81e0e623",
+      "name": "c100-c100.zip",
+      "record": "5fcddd9793e86be823e631025406038376cd74efd827127d7cf898d364339387",
+      "sha256": "6ac5ede93bbb42f91c7ad0a524b44117a6549d5f6815656bcda240afa86f4f52"
+    },
+    {
+      "files": 827,
+      "index": "91e1143bdc697acff2310bd7956343cc6d251ac5227b2b61097e05d25f72711a",
+      "name": "c102-c103.zip",
+      "record": "dd670b09e2f8dd518d818610e570ffb797de352f6d0da4d764d2a9c7c4bf0889",
+      "sha256": "cd4fb0d7498be0aae22d63c91fd49d232539f63b21ff3eab6f9f259f40e278fe"
+    },
+    {
+      "files": 409,
+      "index": "e3caa3291db5f5e5bee3239d9f9432898110bb874f6f8133be1b7762642a90ee",
+      "name": "c105-c106.zip",
+      "record": "f02e9807014e8c18abf1ad844f6ccc2c6df826c4d75327440cedb91db2f89640",
+      "sha256": "256eeff27dd3bacb4d09198c1dfb6cf10bdc1c1124ba505e2b75a09f342b965e"
+    },
+    {
+      "files": 416,
+      "index": "0b7c248936f011130ae6109a41014d521394642f0248b72f9118edd17df5a010",
+      "name": "c107-c107.zip",
+      "record": "ecc5e7d9c1668025a7d540544fe21effaafb3f95d9c679a207a6b4d7fde9cf4d",
+      "sha256": "227804e53859b1c8c93bbb95f324552f5f2a1a05169b320e8420a9ddf07f55d8"
+    },
+    {
       "files": 6702,
       "index": "2d2615a002351738d60c03f9c5ca1e64dde293f23cb8f2e9a17b2c6bea067897",
       "name": "c16-c24.zip",
@@ -141,11 +169,25 @@
       "sha256": "46f1ab67ed6c53c1476250e62cb2a245a8ad588868826e6b073dfed55d9d7b4c"
     },
     {
+      "files": 5427,
+      "index": "ccf59ceea06555f71e732901b266b6a2da868f34887233f7cd211c3a501f69fc",
+      "name": "c86-c86.zip",
+      "record": "d6466be6f3d378f82d9dbe417bb9923859d375546f889f33a13a0df7c6930c69",
+      "sha256": "12143761f96aa2ae5b32a8b3f230d5638ce428e71d9a20155777aa02da142c64"
+    },
+    {
       "files": 156,
       "index": "721fe7f0aeba35c319f28800d2ab1ae32d68c2739bbc0d20f749e40662256df4",
       "name": "c87-c87.zip",
       "record": "36d61d1f5d747226ce1e414efec37a1d6e3fab09bb2069788f91e0a286ce0e7b",
       "sha256": "731ef58a539b0ee45d9e2a63b586e5f092d0042d125f90cf2d49a47e88e5aa66"
+    },
+    {
+      "files": 4583,
+      "index": "8b6b2baf8b7548ab47955d972ee242bde0ef5fb87a85bc0d2834e82ebcd39e4a",
+      "name": "c88-c88.zip",
+      "record": "7cda8101b1afd63ffbd9e59e202736eecab6c38f4fb921a0952b45650e9d0984",
+      "sha256": "bd0432a9c8d62a618bbedad3419cf7cbc8e9e9a4d071f3ab413a3d8f3873baf8"
     },
     {
       "files": 749,
@@ -169,6 +211,20 @@
       "sha256": "e6b3f5f472ab5794fc0429e392c114e6751b55babb9f4854e5c9db969906b478"
     },
     {
+      "files": 5309,
+      "index": "08628d7efc4d83e796444dd14e3ac4fa1b73d48812006f1e8105e42ad753bcd2",
+      "name": "c93-c93.zip",
+      "record": "4d1c4d9328a25dcad413d7b4ac91aadb50274fb447c244a089e1b8c9b86552ff",
+      "sha256": "534bfdbc6cb578f9eabee20120e2057341b5d60bc42210a919b56eef2531fc14"
+    },
+    {
+      "files": 6127,
+      "index": "c0ccbb161aaa9a0b0e32ce240cee54c01cf083c55b443e13ac3b9a886623f814",
+      "name": "c95-c95.zip",
+      "record": "df60688a614b7da31461e5df7e80330b7e1ff3edfd0db4da8adbbf407620c42d",
+      "sha256": "6972154ed9078a36617c889ca64437fb4685575120357709c09b7bcff3455cb4"
+    },
+    {
       "files": 401,
       "index": "2732ea1db733f15adbe464c159b8907ac4ff27932bc7af5c09380337a095283e",
       "name": "c96-c96.zip",
@@ -177,13 +233,13 @@
     }
   ],
   "totals": {
-    "batches": 425,
-    "games": 11354,
-    "guards": 156304847,
-    "loss": 3890,
+    "batches": 523,
+    "games": 13636,
+    "guards": 184668303,
+    "loss": 4540,
     "opponent_failure": 57,
-    "ticks": 156293493,
-    "timeout": 114,
-    "win": 7293
+    "ticks": 184654667,
+    "timeout": 141,
+    "win": 8898
   }
 }
