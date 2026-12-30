@@ -145,7 +145,11 @@ impl Base {
         {
             Kind::Miner
         } else if self.labs > 0 {
-            Kind::Prism
+            if self.mirages < 2 * (self.prisms + 1) {
+                Kind::Mirage
+            } else {
+                Kind::Prism
+            }
         } else if self.tanks >= 6 && self.ifvs == 0 && self.cash > 600 {
             Kind::Ifv
         } else {
