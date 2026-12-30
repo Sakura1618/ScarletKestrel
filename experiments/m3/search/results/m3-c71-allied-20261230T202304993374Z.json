@@ -1,0 +1,624 @@
+{
+  "design": {
+    "base": {
+      "GROUND_MINES": 0
+    },
+    "groups": "AS",
+    "label": "c71-allied",
+    "perfect_tiebreak": true,
+    "question": "Look for a robust Allied response to visible Soviet infantry by varying earliest evidence, marching fire, approach and normal airborne support. Prior perfect stages break ties before length.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "1,2,37,38,49,50"
+      },
+      {
+        "advance": 3,
+        "selection": "3,4,5,6,13,14,39,40,41,42,51,52,53,54,85,86"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "EARLY_WARNING": 1
+      },
+      {
+        "PIN_FIRE": 1
+      },
+      {
+        "IGNORE_POST": 1
+      },
+      {
+        "OIL_LIMIT": 1
+      },
+      {
+        "AIRDROP_AFTER": 18,
+        "WHEEL": 0
+      },
+      {
+        "AIRDROP_AFTER": 15,
+        "LANDING": 8
+      },
+      {
+        "EARLY_WARNING": 1,
+        "PIN_FIRE": 1
+      },
+      {
+        "EARLY_WARNING": 1,
+        "IGNORE_POST": 1
+      },
+      {
+        "DEPLOY_PERIOD": 12
+      },
+      {
+        "DEPLOY_PERIOD": 36
+      },
+      {
+        "GI_FIRE": 1,
+        "LEAD": 0
+      },
+      {
+        "GI_FIRE": 1,
+        "IGNORE_POST": 1,
+        "LEAD": 2
+      },
+      {
+        "EARLY_WARNING": 1,
+        "GI_FIRE": 1,
+        "WHEEL": 0
+      },
+      {
+        "GI_FIRE": 1,
+        "LEAD": 0,
+        "SIGHT_RANGE": 1
+      },
+      {
+        "DEPLOY_PERIOD": 12,
+        "EARLY_WARNING": 1,
+        "WHEEL": 3
+      },
+      {
+        "EARLY_WARNING": 1,
+        "OIL_LIMIT": 1
+      },
+      {
+        "AIRDROP_AFTER": 16,
+        "EARLY_WARNING": 1,
+        "OIL_LIMIT": 1
+      },
+      {
+        "EARLY_WARNING": 1,
+        "WHEEL": 0
+      },
+      {
+        "EARLY_WARNING": 1,
+        "PIN_FIRE": 1,
+        "WHEEL": 3
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        13,
+        18,
+        16,
+        5,
+        0,
+        4
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 13,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GI_FIRE": 1,
+            "GROUND_MINES": 0,
+            "WHEEL": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-14-20261230T203513996038Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            17974
+          ],
+          "sha": "0cb456816d25919583d318f2fdb4b4ef87ae2dc3898ed60b2ca971d1acfe8392"
+        },
+        {
+          "index": 18,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "WHEEL": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-19-20261230T204116587002Z",
+          "score": [
+            0,
+            -2,
+            0,
+            19786
+          ],
+          "sha": "184036584c47bea58eb2daa46dafd86fc8ae1f73fb39baa85127ec75fadf0f8d"
+        },
+        {
+          "index": 16,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "OIL_LIMIT": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-17-20261230T203854503714Z",
+          "score": [
+            0,
+            -2,
+            0,
+            25322
+          ],
+          "sha": "60e0eb122679030050f6381ede81071db388020ca05a92b860c0f7a648091889"
+        },
+        {
+          "index": 5,
+          "params": {
+            "AIRDROP_AFTER": 18,
+            "GROUND_MINES": 0,
+            "WHEEL": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-06-20261230T202724634325Z",
+          "score": [
+            0,
+            -2,
+            0,
+            26355
+          ],
+          "sha": "4eaf4309ce09440071b16da10280487d54f87ee4ee7ae7334c024162fc30d4fe"
+        },
+        {
+          "index": 0,
+          "params": {
+            "GROUND_MINES": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-01-20261230T202310613625Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8029
+          ],
+          "sha": "153543570db199712b9c27fa09321b544c8281df40d855af82a93dc5d1f33e0a"
+        },
+        {
+          "index": 4,
+          "params": {
+            "GROUND_MINES": 0,
+            "OIL_LIMIT": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-05-20261230T202637037154Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8029
+          ],
+          "sha": "e0fcbf6bcbe5b788bd61d3b2c3508ec05e355322af93541412b75efe9d718ad2"
+        },
+        {
+          "index": 14,
+          "params": {
+            "GI_FIRE": 1,
+            "GROUND_MINES": 0,
+            "LEAD": 0,
+            "SIGHT_RANGE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-15-20261230T203646130718Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8324
+          ],
+          "sha": "63a5ffa0f9edfe2e561dd6d56346d6a6f56b426c3b55eff778a1c9e6d52153a5"
+        },
+        {
+          "index": 11,
+          "params": {
+            "GI_FIRE": 1,
+            "GROUND_MINES": 0,
+            "LEAD": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-12-20261230T203309247682Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8615
+          ],
+          "sha": "b9ff6478360f594f68d4ca8d524dff626c6eb8600cf804875db9d8d6717c3c23"
+        },
+        {
+          "index": 12,
+          "params": {
+            "GI_FIRE": 1,
+            "GROUND_MINES": 0,
+            "IGNORE_POST": 1,
+            "LEAD": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-13-20261230T203411346326Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8664
+          ],
+          "sha": "756456cb1a01c770af0cd2c51aaec05da328b268073eca266825a826db83c74d"
+        },
+        {
+          "index": 17,
+          "params": {
+            "AIRDROP_AFTER": 16,
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "OIL_LIMIT": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-18-20261230T204003421326Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8882
+          ],
+          "sha": "54d09376b3ae3a3af7509c941755fa069f4fd620153c6ded47520db5439bdec0"
+        },
+        {
+          "index": 10,
+          "params": {
+            "DEPLOY_PERIOD": 36,
+            "GROUND_MINES": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-11-20261230T203200686642Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8898
+          ],
+          "sha": "980b8569c0f8d4e85f3fbe0ec137d9cd060c4c555f401c48d552ebdde230f563"
+        },
+        {
+          "index": 1,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-02-20261230T202402449104Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8915
+          ],
+          "sha": "ebcb7250b296a10d37252e5edbac821c2e3187de4cc94537dd8fe5285365a9f6"
+        },
+        {
+          "index": 3,
+          "params": {
+            "GROUND_MINES": 0,
+            "IGNORE_POST": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-04-20261230T202542428001Z",
+          "score": [
+            0,
+            -1,
+            0,
+            9077
+          ],
+          "sha": "e63cf772072a48676bbcb6faabed5e706249408ecc445b97da78d61ce97077a6"
+        },
+        {
+          "index": 6,
+          "params": {
+            "AIRDROP_AFTER": 15,
+            "GROUND_MINES": 0,
+            "LANDING": 8
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-07-20261230T202821817156Z",
+          "score": [
+            0,
+            -1,
+            0,
+            9493
+          ],
+          "sha": "50a104274077d0f69e652d73d0d6371346f8cbaf9c24799331205c6572193fe0"
+        },
+        {
+          "index": 2,
+          "params": {
+            "GROUND_MINES": 0,
+            "PIN_FIRE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-03-20261230T202457932926Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "2f3b6ca327ab6ac425baea55bb00dcfdb08b8c5652d5882edc9f8e39829a895d"
+        },
+        {
+          "index": 7,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "PIN_FIRE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-08-20261230T202916148862Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "66892acc91eabeff02e0c2493b3284aab03c10b116dfb791ddd483de68e67b45"
+        },
+        {
+          "index": 8,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "IGNORE_POST": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-09-20261230T203014336233Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "cb21d904288bb2b48c6bf8405a4baf38ec82e33fd8992139b8f347f57548f36a"
+        },
+        {
+          "index": 9,
+          "params": {
+            "DEPLOY_PERIOD": 12,
+            "GROUND_MINES": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-10-20261230T203110662326Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "7d93b5a6f5e92e35e85ae5a8ecba1235c1c96edca475670e01a9abefab5c69d1"
+        },
+        {
+          "index": 15,
+          "params": {
+            "DEPLOY_PERIOD": 12,
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "WHEEL": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-16-20261230T203748863386Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "f519ea777a0f5e4d44c3b4083b2308007d2ea5086679c613557ab54261414aac"
+        },
+        {
+          "index": 19,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "PIN_FIRE": 1,
+            "WHEEL": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c71-allied-s1-20-20261230T204230458158Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "1b4b03920aa31d9a238740bbb4c1e7df8c581c9cbf87476f52cc3523f595b2a6"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0,
+        4,
+        16
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "GROUND_MINES": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c71-allied-s2-01-20261230T205053752006Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            50283
+          ],
+          "sha": "153543570db199712b9c27fa09321b544c8281df40d855af82a93dc5d1f33e0a"
+        },
+        {
+          "index": 4,
+          "params": {
+            "GROUND_MINES": 0,
+            "OIL_LIMIT": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c71-allied-s2-05-20261230T205247435553Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            42854
+          ],
+          "sha": "e0fcbf6bcbe5b788bd61d3b2c3508ec05e355322af93541412b75efe9d718ad2"
+        },
+        {
+          "index": 16,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "OIL_LIMIT": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c71-allied-s2-17-20261230T204658128804Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            46363
+          ],
+          "sha": "60e0eb122679030050f6381ede81071db388020ca05a92b860c0f7a648091889"
+        },
+        {
+          "index": 5,
+          "params": {
+            "AIRDROP_AFTER": 18,
+            "GROUND_MINES": 0,
+            "WHEEL": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c71-allied-s2-06-20261230T204838465457Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            36224
+          ],
+          "sha": "4eaf4309ce09440071b16da10280487d54f87ee4ee7ae7334c024162fc30d4fe"
+        },
+        {
+          "index": 13,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GI_FIRE": 1,
+            "GROUND_MINES": 0,
+            "WHEEL": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c71-allied-s2-14-20261230T204338219332Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            36943
+          ],
+          "sha": "0cb456816d25919583d318f2fdb4b4ef87ae2dc3898ed60b2ca971d1acfe8392"
+        },
+        {
+          "index": 18,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "WHEEL": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c71-allied-s2-19-20261230T204517124585Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            26950
+          ],
+          "sha": "184036584c47bea58eb2daa46dafd86fc8ae1f73fb39baa85127ec75fadf0f8d"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "GROUND_MINES": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c71-allied-s3-01-20261230T205504037813Z",
+          "score": [
+            0,
+            -34,
+            -15,
+            228697
+          ],
+          "sha": "153543570db199712b9c27fa09321b544c8281df40d855af82a93dc5d1f33e0a"
+        },
+        {
+          "index": 16,
+          "params": {
+            "EARLY_WARNING": 1,
+            "GROUND_MINES": 0,
+            "OIL_LIMIT": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c71-allied-s3-17-20261230T210149708059Z",
+          "score": [
+            0,
+            -34,
+            -15,
+            242738
+          ],
+          "sha": "60e0eb122679030050f6381ede81071db388020ca05a92b860c0f7a648091889"
+        },
+        {
+          "index": 4,
+          "params": {
+            "GROUND_MINES": 0,
+            "OIL_LIMIT": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c71-allied-s3-05-20261230T205844136373Z",
+          "score": [
+            0,
+            -33,
+            -15,
+            221268
+          ],
+          "sha": "e0fcbf6bcbe5b788bd61d3b2c3508ec05e355322af93541412b75efe9d718ad2"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c71-allied-20261230T202304993374Z"
+}
