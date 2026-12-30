@@ -55,11 +55,24 @@ impl Player {
             if b.refineries < ORE_FIRST && self.view.permitted(Kind::Refinery) {
                 return Some(Kind::Refinery);
             }
-            if b.barracks < BARRACKS {
+            if b.barracks < YURI_BARRACKS {
                 return Some(Kind::Barracks);
             }
         }
-        let mines = if self.view.side == Faction::Allied {
+        if self.view.side == Faction::Yuri
+            && self.infantry_pressure
+            && b.power > 0
+            && b.refineries > 0
+            && b.barracks > 0
+            && b.barracks < YURI_REINFORCE
+            && b.reserve >= 10
+            && now < 5800
+        {
+            return Some(Kind::Barracks);
+        }
+        let mines = if self.view.side == Faction::Yuri {
+            YURI_MINES
+        } else if self.view.side == Faction::Allied {
             ALLIED_MINES
         } else {
             EARLY_REFINERIES
@@ -85,7 +98,30 @@ impl Player {
         None
     }
 
+    fn supply_front(&self, now: i32, b: economy::Base) -> bool {
+        self.combined
+            && now < REPLACE_BY
+            && b.miners > 0
+            && b.factories > 0
+            && b.refineries > 0
+            && b.reserve >= 0
+    }
+
     pub(super) fn construct(&mut self, now: i32, roster: &Roster, home: Point) {
+        // React to late discovery through an ordinary sidebar cancellation only.
+        if self.view.side == Faction::Yuri
+            && self.infantry_pressure
+            && now < REPLAN_UNTIL
+            && !self.replanned
+            && self.view.own(Prop::Factory_Building_Ready) == 0
+            && self.view.own(Prop::Factory_Building_Queued) > 0
+            && self.view.kind(self.view.own(Prop::Factory_Building_Type)) == Kind::Factory
+            && self.submit(Order::cancel_production(self.view.ty(Kind::Factory)))
+        {
+            self.replanned = true;
+            event("SK replan", &[roster.base.cash]);
+            return;
+        }
         if self.view.own(Prop::Factory_Building_Ready) != 0 {
             let k = self.view.kind(self.view.own(Prop::Factory_Building_Type));
             if k == Kind::Other {
@@ -137,7 +173,8 @@ impl Player {
         }
         self.placement = None;
         self.place_failures = 0;
-        if self.view.own(Prop::Factory_Building_Queued) == 0
+        if !self.supply_front(now, roster.base)
+            && self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(k) = self
                 .fund_pressure(roster, now)
                 .or_else(|| self.special_tech(roster))
@@ -227,13 +264,17 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let choice = self.view.side.vehicle(
-                base,
-                now,
-                self.infantry_pressure,
-                self.attacks > 0,
-                self.intel.imminent,
-            );
+            let choice = if self.supply_front(now, base) {
+                Kind::Tank
+            } else {
+                self.view.side.vehicle(
+                    base,
+                    now,
+                    self.infantry_pressure,
+                    self.attacks > 0,
+                    self.intel.imminent,
+                )
+            };
             if self.view.permitted(choice) {
                 self.submit(Order::queue_production(self.view.ty(choice)));
             }

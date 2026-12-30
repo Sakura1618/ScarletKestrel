@@ -140,7 +140,14 @@ impl Faction {
         if priority && b.refineries >= 1 && b.factories >= 1 && b.reserve >= 0 {
             return None;
         }
-        b.construct(priority, BARRACKS)
+        b.construct(
+            priority,
+            if self == Self::Yuri {
+                YURI_BARRACKS
+            } else {
+                BARRACKS
+            },
+        )
     }
 
     pub fn vehicle(

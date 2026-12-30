@@ -44,7 +44,7 @@ pub const HEAVY_FLEET: i32 = 1;
 
 pub const EARLY_REFINERIES: i32 = 2;
 
-pub const ORE_FIRST: i32 = 2;
+pub const ORE_FIRST: i32 = 0;
 pub const WAIT_MINES: i32 = 0;
 pub const WALK: i32 = 0;
 pub const SCOUT_DEADLINE: i32 = 6000;
@@ -61,7 +61,7 @@ pub const OVERLAP: i32 = 1000;
 // Composition is decided from our opening MCV and observed pressure.
 pub const ALLIED_PUSH: i32 = 9000;
 pub const YURI_PUSH: i32 = 10500;
-pub const YURI_HOME: i32 = 12;
+pub const YURI_HOME: i32 = 10;
 pub const YURI_FIELD: i32 = 86;
 pub const YURI_SQUAD: usize = 24;
 pub const SOVIET_WHEEL: i32 = 0;
@@ -84,8 +84,8 @@ pub const MARGIN: i32 = 2;
 pub const MIX_AT: i32 = 3;
 
 pub const ALLIED_MIX: i32 = 2;
-pub const YURI_MIX: i32 = 2;
-pub const YURI_MIX_HEAVY: i32 = 2;
+pub const YURI_MIX: i32 = 1;
+pub const YURI_MIX_HEAVY: i32 = 1;
 
 pub const OIL_LIMIT: i32 = 0;
 pub const OIL_RANGE: i32 = 576;
@@ -96,11 +96,18 @@ pub const STAND_UNTIL: i32 = 0;
 pub const FRONT: i32 = 8;
 pub const COUNTER: i32 = 0;
 
-pub const AIM_STYLE: i32 = 1;
+pub const AIM_STYLE: i32 = 0;
 pub const VOLLEYS: i32 = 1;
 pub const LEAD: i32 = 6;
 
-pub const SPREAD: i32 = 9;
+pub const SPREAD: i32 = 0;
 pub const REJOIN: i32 = 15;
 pub const SHARE: usize = 3;
 pub const FAN_ORDERS: i32 = 24;
+
+pub const YURI_BARRACKS: i32 = 1;
+pub const YURI_REINFORCE: i32 = 2;
+pub const YURI_MINES: i32 = 2;
+pub const REPLAN_UNTIL: i32 = 3000;
+
+pub const REPLACE_BY: i32 = 9400;
