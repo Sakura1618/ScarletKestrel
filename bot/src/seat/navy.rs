@@ -16,6 +16,8 @@ pub(super) struct Fleet {
     last_water: usize,
     commissioned: usize,
     sea_contact: Option<i32>,
+    escorts: usize,
+    replacement_after: i32,
     investing: bool,
 }
 
@@ -118,22 +120,51 @@ impl Player {
         None
     }
 
-    pub(super) fn produce_ship(&mut self, roster: &Roster) {
-        if roster.get(Kind::Dock).is_none() {
+    pub(super) fn produce_ship(&mut self, now: i32, roster: &Roster) {
+        if SHIPS == 0 || roster.get(Kind::Dock).is_none() {
             return;
         }
         if self.view.own(Prop::Factory_Naval_Ready) != 0 {
             self.submit(Order::take_product(4));
-        } else if SHIPS.saturating_sub(self.navy.commissioned) > 0
-            && self.view.own(Prop::Factory_Naval_Queued) == 0
-            && self.view.permitted(self.warship())
-            && self.submit(Order::queue_production(self.view.ty(self.warship())))
+            return;
+        }
+        if self.view.own(Prop::Factory_Naval_Queued) != 0 {
+            return;
+        }
+        let active = self.navy.sea_contact.is_some_and(|t| now - t <= 1200);
+        let escort = active
+            && self.view.side != Faction::Yuri
+            && self.warship() == Kind::Heavy
+            && self.navy.escorts < 2
+            && roster.get(Kind::Ship).is_none()
+            && roster.base.cash >= 1000
+            && roster.base.miners >= 2
+            && self.view.permitted(Kind::Ship)
+            && (self.navy.escorts == 0 || now >= self.navy.replacement_after);
+        let repeat = active
+            && roster.get(self.warship()).is_none()
+            && self.navy.commissioned == SHIPS
+            && now >= self.navy.replacement_after
+            && roster.base.cash >= 2000
+            && roster.base.miners >= 2;
+        let desired = if escort {
+            Kind::Ship
+        } else if self.navy.commissioned < SHIPS || repeat {
+            self.warship()
+        } else {
+            return;
+        };
+        if self.view.permitted(desired)
+            && self.submit(Order::queue_production(self.view.ty(desired)))
         {
-            self.navy.commissioned += 1;
-            event(
-                "SK keel",
-                &[self.navy.commissioned as i32, self.warship() as i32],
-            );
+            self.navy.replacement_after = now + 2400;
+            if escort {
+                self.navy.escorts += 1;
+                event("SK escort", &[self.navy.escorts as i32, roster.base.cash]);
+            } else {
+                self.navy.commissioned += 1;
+                event("SK keel", &[self.navy.commissioned as i32, desired as i32]);
+            }
         }
     }
 
@@ -142,39 +173,42 @@ impl Player {
             return;
         }
         self.navy.next = now + 96;
-        let Some(lead) = roster.get(self.warship()) else {
+        if self.warship() != Kind::Ship {
+            self.squadron(roster, goal, visible, Kind::Ship);
+        }
+        self.squadron(roster, goal, visible, self.warship());
+    }
+
+    fn squadron(&mut self, r: &Roster, goal: Point, visible: &Sight, hull: Kind) {
+        let Some(lead) = r.get(hull) else { return };
+        let Some(vessel) = crate::seaborne::Vessel::for_hull(self.view.side, hull) else {
             return;
         };
         let mut group = [Techno(0); 4];
-        let mut n = 0;
-        let mut loading = 0;
-        for u in roster.iter().filter(|o| o.kind == self.warship()).take(4) {
+        let (mut n, mut loading) = (0, 0);
+        for u in r.iter().filter(|o| o.kind == hull).take(4) {
             group[n] = u.actor;
             n += 1;
             loading += i32::from(self.view.rearming(u));
         }
         let at = lead.at;
-        let (min, max) = match self.view.side {
-            Faction::Allied if lead.kind == Kind::Heavy => (0, 625),
-            Faction::Soviet if lead.kind == Kind::Heavy => (64, 625),
-            Faction::Allied => (0, 64),
-            Faction::Soviet => (0, 25),
-            Faction::Yuri => (64, 400),
-        };
-        let candidate = visible.live[..visible.n]
+        let seen = &visible.live[..visible.n];
+        let candidate = seen
             .iter()
             .filter(|v| {
-                let d = v.contact.at.distance2(at);
-                if self.view.side == Faction::Yuri
-                    && matches!(v.contact.kind, Kind::Ship | Kind::Heavy)
-                {
-                    return d <= 64;
-                }
-                d >= min && d <= max
+                vessel.in_reach(
+                    v.contact.kind,
+                    v.underwater_type,
+                    v.contact.at.distance2(at),
+                )
             })
             .min_by_key(|v| {
                 let c = v.contact;
-                let score = if matches!(c.kind, Kind::Dock | Kind::Ship | Kind::Heavy) {
+                let score = if v.underwater_type {
+                    24
+                } else if matches!(c.kind, Kind::Heavy | Kind::Ship) {
+                    22
+                } else if c.kind == Kind::Dock {
                     20
                 } else {
                     c.priority
@@ -193,9 +227,51 @@ impl Player {
                 );
             }
         } else {
-            let destination = self.intel.clue().unwrap_or(goal);
-            if let Some(p) = self.view.sail(at, destination) {
-                self.submit(Order::attack_move(&group[..n], cell(p)));
+            let close = seen
+                .iter()
+                .filter(|v| {
+                    v.contact.structure
+                        && vessel.too_close(v.contact.kind, v.contact.at.distance2(at))
+                })
+                .min_by_key(|v| {
+                    (
+                        -v.contact.priority,
+                        v.contact.at.distance2(at),
+                        v.contact.at,
+                    )
+                });
+            let opponent = seen
+                .iter()
+                .filter(|v| {
+                    matches!(v.contact.kind, Kind::Ship | Kind::Heavy | Kind::Dock)
+                        && (hull == Kind::Ship || self.view.side == Faction::Yuri)
+                })
+                .min_by_key(|v| (v.contact.at.distance2(at), v.contact.at));
+            let (destination, back) = if let Some(v) = close {
+                (v.contact.at, true)
+            } else if let Some(v) = opponent {
+                (v.contact.at, false)
+            } else if hull == Kind::Ship
+                && let Some(heavy) = r.get(Kind::Heavy)
+            {
+                if at.distance2(heavy.at) <= 36 {
+                    return;
+                }
+                (heavy.at, false)
+            } else {
+                (self.intel.clue().unwrap_or(goal), false)
+            };
+            if let Some(p) = self.view.sail(at, destination, back) {
+                if back {
+                    if self.submit(Order::move_to(&group[..n], cell(p))) {
+                        event(
+                            "SK sea_range",
+                            &[destination.distance2(at), destination.distance2(p)],
+                        );
+                    }
+                } else {
+                    self.submit(Order::attack_move(&group[..n], cell(p)));
+                }
             }
         }
         event(

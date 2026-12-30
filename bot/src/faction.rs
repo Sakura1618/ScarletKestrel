@@ -32,7 +32,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "E2",
         "SENGINEER",
         "NAYARD",
-        "HYD",
+        "SUB",
         "NARADR",
         "NATECH",
         "DRED",

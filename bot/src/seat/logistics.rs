@@ -288,7 +288,7 @@ impl Player {
 
     pub(super) fn train(&mut self, now: i32, roster: &Roster) {
         let base = roster.base;
-        self.produce_ship(roster);
+        self.produce_ship(now, roster);
         if self.view.own(Prop::Factory_Infantry_Ready) != 0 {
             self.submit(Order::take_product(2));
         } else if base.barracks > 0

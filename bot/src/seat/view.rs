@@ -37,6 +37,7 @@ impl Roster {
 
 #[derive(Copy, Clone)]
 pub struct Live {
+    pub underwater_type: bool,
     pub family: Option<Faction>,
     pub target: Techno,
     pub contact: Contact,
@@ -55,6 +56,7 @@ pub struct View {
     sites_of_interest: [TypeRef; 5],
     shelters: [TypeRef; super::shelters::TYPES.len()],
     fortifications: [TypeRef; 8],
+    other_ships: [TypeRef; 6],
 }
 
 pub fn point(c: Cell) -> Point {
@@ -93,6 +95,8 @@ impl View {
                     TypeRef(0)
                 }
             }),
+            other_ships: ["SQD", "DLPH", "AEGIS", "LCRF", "SAPC", "HYD"]
+                .map(|s| TypeRef::techno_type(s).unwrap_or_default()),
             fortifications: [
                 "NABNKR", "NATBNK", "TESLA", "NAFLAK", "NAWALL", "GAWALL", "GASPYSAT", "ATESLA",
             ]
@@ -249,6 +253,7 @@ impl View {
     pub fn enemies(&self) -> Sight {
         let mut out = Sight {
             live: [Live {
+                underwater_type: false,
                 family: None,
                 target: Techno(0),
                 contact: Contact::default(),
@@ -276,11 +281,23 @@ impl View {
                     continue;
                 };
                 let role = self.role(t);
-                let kind =
-                    role.map_or(
-                        Kind::Other,
-                        |(_, k)| if k == Kind::Turret { Kind::Other } else { k },
-                    );
+                let hull = if role.is_none() && t != 0 {
+                    self.other_ships.iter().position(|id| id.0 == t)
+                } else {
+                    None
+                };
+                let underwater_type = matches!(
+                    role,
+                    Some((Faction::Soviet, Kind::Ship) | (Faction::Yuri, Kind::Heavy))
+                ) || matches!(hull, Some(0 | 1));
+                let kind = role.map_or(
+                    if hull.is_some() {
+                        Kind::Ship
+                    } else {
+                        Kind::Other
+                    },
+                    |(_, k)| if k == Kind::Turret { Kind::Other } else { k },
+                );
                 let structure = category == Category::Building as i64;
                 let priority = if structure {
                     building_score(kind)
@@ -293,6 +310,7 @@ impl View {
                     }
                 };
                 out.live[out.n] = Live {
+                    underwater_type,
                     family: role.map(|v| v.0),
                     target,
                     contact: Contact {
@@ -603,7 +621,7 @@ impl View {
         (count, possible)
     }
 
-    pub fn sail(&self, from: Point, goal: Point) -> Option<Point> {
+    pub fn sail(&self, from: Point, goal: Point, withdraw: bool) -> Option<Point> {
         let mut water = [0; 320];
         let mut query = Find::cells()
             .near(cell(from), 10 * 256)
@@ -615,8 +633,9 @@ impl View {
         water[..count]
             .iter()
             .map(|&v| point(Cell(v)))
-            .filter(|p| p.distance2(from) > 4 && p.distance2(goal) + 2 < from.distance2(goal))
-            .min_by_key(|p| (p.distance2(goal), *p))
+            .filter_map(|p| crate::seaborne::water_score(from, goal, p, withdraw))
+            .min()
+            .map(|v| v.1)
     }
 
     pub fn foundation_known(&self, k: Kind, p: Point) -> bool {
