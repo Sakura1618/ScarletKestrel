@@ -1,0 +1,80 @@
+{
+  "label": "c101-bridgehead",
+  "groups": "SY",
+  "question": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners.",
+  "base": {
+    "ENGINEERS": 2,
+    "INFILTRATE": 38,
+    "ENGINEER_RESERVE": 350,
+    "ENGINEER_GAP": 2
+  },
+  "variants": [
+    {},
+    {
+      "ENGINEERS": 0
+    },
+    {
+      "ENGINEERS": 1
+    },
+    {
+      "ENGINEERS": 3
+    },
+    {
+      "ENGINEER_RESERVE": 1000
+    },
+    {
+      "ENGINEER_RESERVE": 1400
+    },
+    {
+      "ENGINEER_RESERVE": 1700
+    },
+    {
+      "INFILTRATE": 30
+    },
+    {
+      "INFILTRATE": 35
+    },
+    {
+      "INFILTRATE": 40
+    },
+    {
+      "INFILTRATE": 43
+    },
+    {
+      "INFILTRATE": 48
+    },
+    {
+      "INFILTRATE": 55
+    },
+    {
+      "FIRST_RAID": 1
+    },
+    {
+      "ENGINEER_GAP": 0
+    },
+    {
+      "ENGINEER_GAP": 8
+    },
+    {
+      "CAPTURE_D2": 100
+    },
+    {
+      "CAPTURE_D2": 900
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,37,38,39,40,49,50,87,88",
+      "advance": 5
+    },
+    {
+      "selection": "13,14,25,26,41,42,51,52,53,54,61,62,73,74,85,86,89,90",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
