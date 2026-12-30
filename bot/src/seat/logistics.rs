@@ -321,6 +321,8 @@ impl Player {
         {
             self.screen.trained += 1;
             event("SK runner", &[self.screen.trained]);
+        } else if self.detach(now, roster) {
+            // The infantry factory is now occupied by the engineer.
         } else if self.need_support(now, roster) {
             self.recruit(roster);
         } else if self.infantry_orders < self.rifles()

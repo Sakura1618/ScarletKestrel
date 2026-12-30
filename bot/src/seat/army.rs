@@ -673,6 +673,7 @@ impl Player {
         self.command_advanced(now, roster, goal, &visible);
         self.cover_column(now, roster, &visible, goal);
         self.direct_team(now, roster, goal, &visible);
+        self.infiltrate(now, roster, goal, &visible);
         self.watch_sea(now, &visible);
         self.navigate(now, roster, goal, &visible);
         self.check_line(now, roster);

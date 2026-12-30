@@ -36,6 +36,9 @@ impl Player {
             self.oil.wells = roster.wells;
             event("SK wells", &[roster.wells, roster.base.cash]);
         }
+        if self.engineers.sent() || (self.oil.wells > 0 && self.oil.committed()) {
+            return;
+        }
         let engineer = roster.get(Kind::Engineer);
         if now >= 7200 && engineer.is_none() {
             return;

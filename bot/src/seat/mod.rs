@@ -1,5 +1,6 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod army;
+mod engineers;
 mod escort;
 mod expansion;
 mod fort;
@@ -36,6 +37,7 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     screen: escort::Screen,
+    engineers: engineers::Detachment,
     late: technology::Industry,
     scouts_trained: i32,
     navy: navy::Fleet,
@@ -98,6 +100,7 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             screen: escort::Screen::default(),
+            engineers: engineers::Detachment::default(),
             late: technology::Industry::default(),
             scouts_trained: 0,
             navy: navy::Fleet::default(),
