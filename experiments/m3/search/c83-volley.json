@@ -1,0 +1,86 @@
+{
+  "label": "c83-volley",
+  "groups": "YS",
+  "question": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff.",
+  "base": {
+    "PRIORITY": 1,
+    "FIRE_MARGIN": 75,
+    "REST": 0,
+    "RUN_UP": 6
+  },
+  "variants": [
+    {
+      "PRIORITY": 0
+    },
+    {},
+    {
+      "PRIORITY": 2
+    },
+    {
+      "PRIORITY": 3
+    },
+    {
+      "PRIORITY": 4
+    },
+    {
+      "PRIORITY": 5
+    },
+    {
+      "PRIORITY": 6
+    },
+    {
+      "PRIORITY": 7
+    },
+    {
+      "RUN_UP": 1
+    },
+    {
+      "RUN_UP": 12
+    },
+    {
+      "FIRE_MARGIN": 130
+    },
+    {
+      "FIRE_MARGIN": 50
+    },
+    {
+      "REST": 1
+    },
+    {
+      "REST": 2
+    },
+    {
+      "REST": 2,
+      "VOLLEY_FRAMES": 12
+    },
+    {
+      "REST": 2,
+      "VOLLEY_FRAMES": 12,
+      "LIQUIDATE": 8
+    },
+    {
+      "LIQUIDATE": 8,
+      "YURI_SQUAD": 31
+    },
+    {
+      "LIQUIDATE": 8,
+      "YURI_SQUAD": 35,
+      "MUSTER_GAP": 0
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,25,26,37,38,85,86",
+      "advance": 5
+    },
+    {
+      "selection": "3,4,13,14,27,28,39,40,49,50,61,62,73,74,87,88",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
