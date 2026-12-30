@@ -48,6 +48,7 @@ struct Player {
     line: Line,
     approach: Approach,
     recall: i32,
+    industry: Option<i32>,
     contacted: bool,
     found_base: bool,
     last_status: i32,
@@ -92,6 +93,7 @@ impl Player {
             line: Line::default(),
             approach: Approach::default(),
             recall: -300,
+            industry: None,
             contacted: false,
             found_base: false,
             last_status: -600,
@@ -217,6 +219,19 @@ impl Player {
 
     fn fund_pressure(&self, roster: &Roster, now: i32) -> Option<Kind> {
         let b = roster.base;
+        if self.view.side == Faction::Yuri
+            && ORE_FIRST > 0
+            && b.power > 0
+            && b.reserve >= 0
+            && now < 6000
+        {
+            if b.refineries < ORE_FIRST && self.view.permitted(Kind::Refinery) {
+                return Some(Kind::Refinery);
+            }
+            if b.barracks < BARRACKS {
+                return Some(Kind::Barracks);
+            }
+        }
         if self.view.side != Faction::Allied
             && self.extra_wave()
             && b.barracks > 0
@@ -323,6 +338,12 @@ impl Player {
                     )
                 })
             && !(k == Kind::Factory
+                && self.view.side == Faction::Yuri
+                && ORE_FIRST > 0
+                && !self.infantry_pressure
+                && self.industry.is_none_or(|t| now-t < 240)
+                && now < SCOUT_DEADLINE)
+            && !(k == Kind::Factory
                 && self.extra_wave()
                 && now < PUSH_UNTIL
                 && self.infantry_orders < self.rifles())
@@ -375,6 +396,11 @@ impl Player {
             event("SK specialist", &[self.specialists, self.infantry_orders]);
         } else if self.infantry_orders < self.rifles()
             && base.barracks > 0
+            && (self.view.side != Faction::Yuri
+                || base.refineries >= WAIT_MINES
+                || now >= 5300
+                || self.intel.imminent
+                || self.infantry_orders < 7)
             && (self.infantry_orders < 60
                 || roster.iter().filter(|u| u.kind == Kind::Rifle).count() < 60)
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
@@ -564,6 +590,10 @@ impl Player {
         }
         let contacts = &observations[..visible.n];
         self.intel.observe(now, home, contacts);
+        if self.industry.is_none() && contacts.iter().any(|v| matches!(v.kind,Kind::Factory | Kind::Tank | Kind::Support)) {
+            self.industry = Some(now);
+            event("SK industry", &[]);
+        }
         self.approach.observe(now, goal, contacts);
         let riflemen = visible.live[..visible.n]
             .iter()
@@ -574,9 +604,14 @@ impl Player {
             && (riflemen >= CONTACTS
                 || (self.view.side != Faction::Allied
                     && contacts.iter().filter(|v| v.kind == Kind::Scout).count() >= 2))
-            && roster.base.factories == 0
+            && (roster.base.factories == 0 || self.view.side == Faction::Yuri)
             && self.attacks == 0
-            && now <= 3300
+            && now
+                <= if self.view.side == Faction::Yuri {
+                    SCOUT_DEADLINE
+                } else {
+                    3300
+                }
         {
             self.infantry_pressure = true;
             self.foreign_line = visible.live[..visible.n].iter().any(|v| {
@@ -841,7 +876,10 @@ impl Player {
             || self.line.advancing(now) && elapsed >= RESUME)
             && nmobile > 0
             && self.submit(
-                if deployable && self.infantry_pressure && matches!(order, Objective::Push(_)) {
+                if (deployable || WALK > 0)
+                    && self.infantry_pressure
+                    && matches!(order, Objective::Push(_))
+                {
                     Order::move_to(&mobile[..nmobile], cell(destination))
                 } else {
                     Order::attack_move(&mobile[..nmobile], cell(destination))

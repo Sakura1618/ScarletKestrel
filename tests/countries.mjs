@@ -21,7 +21,7 @@ for(const [side,[mcv,yard,power,barracks,tank,rifle,factory,dock,ship]] of trees
     frames:36,economy:{192:0},
     scenario:t=>({army:slots(1,1,t<6?mcv:yard,8,8),contacts:[]})
   });
-  assert(initial.trace.some(([,,,v,units])=>v===0n && units.includes(1n)));
+  assert(initial.trace.some(([,cmd,,v,units])=>cmd===6 && v===0n && units.includes(1n)));
   assert(initial.trace.some(([,c,,v])=>c===9 && v===ty(power)));
   assert(initial.events.some(([,msg])=>msg==="SK side "+side));
   for(const enemy of trees) {
