@@ -335,6 +335,13 @@ impl View {
         get(o.actor, Prop::Deployed) == Ok(1)
     }
 
+    pub fn health_in_sight(&self, target: Techno) -> i32 {
+        if !self.visible_enemy(target) {
+            return 0;
+        }
+        get(target, Prop::Health).unwrap_or(0).clamp(0, 5000) as i32
+    }
+
     pub fn visible_enemy(&self, t: Techno) -> bool {
         get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Enemy as i64)
     }

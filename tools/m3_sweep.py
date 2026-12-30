@@ -29,7 +29,8 @@ BOUNDS = dict(sweep.RANGES, BARRACKS=(1,7), HOME_RIFLES=(0,50), FIELD_RIFLES=(0,
               SIGHT_RANGE=(0,1), GI_FIRE=(0,2), MARGIN=(0,12), MIX_AT=(0,5),
               ALLIED_MIX=(0,5),YURI_MIX=(0,5),YURI_MIX_HEAVY=(0,5),
               OIL_LIMIT=(0,4), OIL_RANGE=(64,2400), OIL_HOLD=(0,1),
-              TOWERS=(0,5), STAND_UNTIL=(0,15000), FRONT=(2,14), COUNTER=(0,1))
+              TOWERS=(0,5), STAND_UNTIL=(0,15000), FRONT=(2,14), COUNTER=(0,1),
+              AIM_STYLE=(0,4), LEAD=(0,24), VOLLEYS=(1,8))
 
 
 def tune(text, params):
@@ -43,12 +44,12 @@ def tune(text, params):
     return text
 
 
-def series(label,groups,ids,variants,change,jobs):
+def series(label,groups,ids,variants,change,jobs,code=ROOT/"bot"):
     require(re.fullmatch(r"[a-z][a-z0-9-]{1,36}",label) and variants and change.strip(), "empty search")
     m3.select(groups,ids)
     root = LAB/"sweeps"/("m3-"+label+"-"+stamp())
     bot = root/"bot"
-    shutil.copytree(ROOT/"bot",bot,ignore=shutil.ignore_patterns("target"))
+    shutil.copytree(code,bot,ignore=shutil.ignore_patterns("target"))
     manifest = bot/"Cargo.toml"
     relative = Path(os.path.relpath(SDK,bot)).as_posix()
     manifest.write_text(manifest.read_text().replace("../external/wasm-sdk",relative),newline="\n")

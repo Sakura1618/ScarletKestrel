@@ -65,9 +65,9 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       const passive=neutral.find(x=>x.handle===id);
       const actor=ally ?? passive ?? contacts.find(x=>x.handle===id);
       assert(actor,"queried a stale or hidden reference");
-      if(!ally) assert([156,32,9,2,0].includes(key),"private enemy field "+key);
+      if(!ally) assert([156,32,9,2,0,3].includes(key),"private enemy field "+key);
       const type=/^(GA|NA|YA|CA)/.test(actor.kind) || actor.kind==="POST"?3:["E1","E2","INIT","BRUTE","ADOG","DOG"].includes(actor.kind)?0:1;
-      const fields={0:ty(actor.kind),2:type,9:actor.pos,12:actor.mission??5,32:ally?0:passive?3:2,
+      const fields={0:ty(actor.kind),2:type,3:actor.hp??125,9:actor.pos,12:actor.mission??5,32:ally?0:passive?3:2,
                     156:1,182:actor.ready??1,183:actor.deployed??0};
       assert(Object.hasOwn(fields,key));
       return val(fields[key]);

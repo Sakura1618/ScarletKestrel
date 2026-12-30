@@ -112,6 +112,17 @@ impl Player {
             return;
         }
         let mut plan = Assignments::default();
+        let mut damage = crate::fire_control::FirePlan::default();
+        if AIM_STYLE > 0 {
+            for v in visible.live[..visible.n].iter().take(TARGETS) {
+                damage.observe(
+                    self.view.side,
+                    v.contact,
+                    v.family,
+                    self.view.health_in_sight(v.target),
+                );
+            }
+        }
         let mut assigned = [(Techno(0), TARGETS); SHOOTERS];
         let mut used = 0;
         let mut targets = 0u32;
@@ -123,7 +134,12 @@ impl Player {
             if allied && GI_FIRE == 1 && !self.view.deployed(o) {
                 continue;
             }
-            if let Some(i) = plan.pick(o.at, contacts) {
+            let aim = if AIM_STYLE > 0 {
+                damage.pick(o.at)
+            } else {
+                plan.pick(o.at, contacts)
+            };
+            if let Some(i) = aim {
                 targets |= 1 << i;
                 assigned[used] = (o.actor, i);
                 used += 1;
