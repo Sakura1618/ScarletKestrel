@@ -1,0 +1,139 @@
+{
+  "additional_proof": "proof-m1-a-20261230T090645816674Z",
+  "bot_source": "0b0ae4fb2b115629d556517802402854d6ee65ce",
+  "candidate": "0.1.0-a",
+  "date": "2026-12-30",
+  "files": {
+    "artifacts/0.1.0-a/ScarletKestrel.wasm": "9110c530eb8911e780f2de24067da454eae701da47e97f424e24195db19fb807",
+    "artifacts/0.1.0-b/ScarletKestrel.wasm": "c1db34bd7a17819ff3e7a3dc4f7ddcff54a03f8af293fd95883de13cd335a0ed",
+    "evaluation/battle.json": "016a6877c738e50059e12c4e81c0ef66cccde6ce8c6cbd55a07917033de41d92",
+    "evaluation/sources.json": "2dc7035d40bda0ecaa2bbe601f0d998af50777838cdb03bc1cb36cf5cbfcc677",
+    "evaluation/绯隼AI-原版评测清单.json": "870bd917aab1bc2372c4847cc7c076f7a4f3e9b747d618a2645357c56a6351ed",
+    "experiments/m0-m1-evidence.json": "861cc8205625e39d0db37a4cb965cd323916870d36637813e98f82cdc83d7e64",
+    "experiments/m0-m1-evidence.zip": "84b83deb92b25fba30c30727c3b61118e4ada137cb7a1391dda45cc223728f1d",
+    "experiments/m1/A.csv": "135f7a5bc54dbbb5ea1a7e89f0b7ef646687a2d1609cff1a7594c5934bbaed6c",
+    "experiments/m1/A.json": "8cf7f7bed34b99e558d1be388c2ee6bab048212f24aad7b9ffe3c588a5528eab",
+    "experiments/m1/B.csv": "0996ac82f362cc47b20f170f3d148301569893dc3d3c41dc71ab70711bb93c59",
+    "experiments/m1/B.json": "ab9d9a1ddfcaebffccb320cea226efbc23eada1da82d313bc30bfa0df9fec85a",
+    "experiments/m1/index.html": "c5081abd74183f513fce860cac532073de42dd0d679e3a3a940dcc8a3a4fee41",
+    "lab/Bots/SkyLyn Experimental 0.1.3.wasm": "ce4b824b302fa2e10e520978645877c5b11881f95c767f68592a6698e704705f",
+    "lab/bin/sim-bench.exe": "c34b438ba67e303a3e238c80b03d9b37db723f53ea39c7cd19a0c35ccbb1d162",
+    "patches/vera20k-v0.5.4.patch": "c29597cdf3f2f1f883b02d2c1d0e11629c989ae9c50f91a0d19aa2f8587341a7"
+  },
+  "first_round": "round-m1-a-20261230T090229810429Z",
+  "full_reproduction": "round-20261230T091127922715Z",
+  "m1_matches": [
+    {
+      "frames_sha256": "ebffd48f2bf5f987388720eced0874cfecdffaa4938be49e39e37c1f47cd371d",
+      "id": 1,
+      "opponent": "vera",
+      "result": "loss",
+      "state": "d90f1dda2141f7ac",
+      "ticks": 13769,
+      "verified_replay": "a868488ed5cb8d6d6b9d1ac1b39ebb665b4a4a759a4d43a15810173458b59fc7"
+    },
+    {
+      "frames_sha256": "7f767a4374a8e3a0a1d16285ca7e056c3d26020cceedac05de14b28f75c7da01",
+      "id": 2,
+      "opponent": "vera",
+      "result": "loss",
+      "state": "2f8e3500c3ba5413",
+      "ticks": 15357,
+      "verified_replay": "6d85feed0f60434f955309928052a12ea110cfba0805deb29406faee4192e753"
+    },
+    {
+      "frames_sha256": "db1331f8230c068fafda3e21ec80d8fde39bd2445fc00f0b46afd1567f2974b5",
+      "id": 7,
+      "opponent": "skylyn",
+      "result": "win",
+      "state": "acb7191fd0b4d39b",
+      "ticks": 10560,
+      "verified_replay": "1ef91ae10b26f10e41d45c73ac506c5ec293729e17cd04a397dcea8b7ac0053a"
+    },
+    {
+      "frames_sha256": "963a80525784207965ab243c5934620183e95ecea541260603d52fdaac5b8e32",
+      "id": 8,
+      "opponent": "skylyn",
+      "result": "win",
+      "state": "4c926d377f1060c1",
+      "ticks": 11451,
+      "verified_replay": "115f5ab431ab20a5d39023d2c10ee1a7003e6dc7d6ef948d238eab0e32f52b3c"
+    },
+    {
+      "frames_sha256": "e576812d6ba323900b94df43368d7e44282d0092949963ed0b1e8a196e19fe48",
+      "id": 13,
+      "opponent": "vera",
+      "result": "loss",
+      "state": "757998640ed04a8c",
+      "ticks": 15051,
+      "verified_replay": "1f944e216548fc429501f7ab6a7a60f501ed7f8d6bc022db46efcd806ceada4c"
+    },
+    {
+      "frames_sha256": "01dbb958fb4762557cf3ba95145fef8e4c6696d08512b411fcfe0afd4d968600",
+      "id": 14,
+      "opponent": "vera",
+      "result": "loss",
+      "state": "a6a69ee8afd745d0",
+      "ticks": 16910,
+      "verified_replay": "67d46cecd2fdd4ffc0049edf78120b947d2b8c45ac5cbff9c5633c1e4c2ca0bd"
+    },
+    {
+      "frames_sha256": "d60bece207a2ede4c5146fb4d1b52e8a09a02778a6d6531d48311984688d1d45",
+      "id": 19,
+      "opponent": "skylyn",
+      "result": "win",
+      "state": "d712146519a5fab2",
+      "ticks": 11529,
+      "verified_replay": "27b17862969a6caf0149d919c216d3fddc05609798835a502267ce6ad74b83a8"
+    },
+    {
+      "frames_sha256": "ee843423b2f94fd0d3763b5f25dc970a83ecd0151d84158ea8be4a6d6580c538",
+      "id": 20,
+      "opponent": "skylyn",
+      "result": "win",
+      "state": "36993bdcc0b8d082",
+      "ticks": 12911,
+      "verified_replay": "d62f0a6d9aba861a6556af7ded7175d446b976f6a66534fa3381761e808efb09"
+    }
+  ],
+  "modules": {
+    "0.1.0-a": {
+      "bytes": 22325,
+      "exports": [
+        "on_frame",
+        "on_scenario_start"
+      ],
+      "host_max_pages": 512,
+      "imports": [
+        "find",
+        "frame",
+        "get",
+        "log",
+        "lookup",
+        "order"
+      ],
+      "initial_pages": 17,
+      "sha256": "9110c530eb8911e780f2de24067da454eae701da47e97f424e24195db19fb807"
+    },
+    "0.1.0-b": {
+      "bytes": 22366,
+      "exports": [
+        "on_frame",
+        "on_scenario_start"
+      ],
+      "host_max_pages": 512,
+      "imports": [
+        "find",
+        "frame",
+        "get",
+        "log",
+        "lookup",
+        "order"
+      ],
+      "initial_pages": 17,
+      "sha256": "c1db34bd7a17819ff3e7a3dc4f7ddcff54a03f8af293fd95883de13cd335a0ed"
+    }
+  },
+  "release": "v0.1.0-m1",
+  "validation_source": "4617f164fbb17c37a49e57a44c2ca45e9f04dbec"
+}

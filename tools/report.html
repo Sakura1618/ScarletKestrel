@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>绯隼 AI · M1 原版 1v1 开发赛报</title>
+<style>
+:root{color-scheme:light;--ink:#1a242a;--muted:#53636b;--line:#dae0df;--red:#ae2e38;--green:#136454;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:#f2f3f0;color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1090px,96%);margin:32px auto 48px;background:var(--paper);border:1px solid var(--line);padding:32px 42px;border-top:5px solid var(--red)}
+header,.section-title,.legend,.audit,.switch,.mast{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,.mast,.section-title{justify-content:space-between}.mast{border-bottom:1px solid var(--line);padding-bottom:16px}
+.mast b{font-size:13px;letter-spacing:2px;color:var(--red)}small,.caption,footer{font-size:13px;color:var(--muted)}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,42px);letter-spacing:-1px;line-height:1.25;margin:16px 0 8px}h2{font-size:21px}
+header p{color:var(--muted);margin-bottom:16px}.switch{gap:6px;border-bottom:1px solid var(--line);margin:12px 0 22px}
+label{cursor:pointer;font-weight:600;padding:8px 14px;color:var(--muted);border-bottom:3px solid transparent}
+input[type=radio]{position:absolute;opacity:0;width:1px;height:1px}
+#tabA:checked~.switch [for=tabA],#tabB:checked~.switch [for=tabB],#tabAB:checked~.switch [for=tabAB]{border-color:var(--red);color:var(--red)}
+#tabA:focus-visible~.switch [for=tabA],#tabB:focus-visible~.switch [for=tabB],#tabAB:focus-visible~.switch [for=tabAB]{outline:2px solid var(--ink)}
+.panel{display:none}#tabA:checked~.A,#tabB:checked~.B,#tabAB:checked~.AB{display:block}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.score{display:flex;flex-direction:column;background:#f5f6f5;padding:18px 20px;border-radius:5px}
+.score span{font-weight:600}.score strong{font-size:36px;line-height:1.2;margin:7px 0 10px}.score em{font-size:16px;font-weight:500;font-style:normal}
+.track{display:flex;height:5px;background:#c45a5f;margin:2px 0 8px}.track i{background:#237c68}
+.section-title{margin:28px 0 12px}.legend{font-size:13px;margin:0 0 14px;gap:16px}
+.legend i,.event{height:10px;width:10px;border-radius:50%;display:inline-block}.legend i{margin-right:6px}
+.time-row{display:grid;grid-template-columns:130px minmax(0,1fr) 95px;align-items:center;font-size:14px;line-height:31px;gap:12px}
+.time-row:nth-child(2n){background:#fafbfa}.time-row:nth-child(6){border-top:1px solid var(--line)}
+.axis{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
+.lane{height:30px;position:relative;background:repeating-linear-gradient(90deg,#e2e7e6 0 1px,transparent 1px 25%);border-right:1px solid var(--line)}
+.lane b{position:absolute;top:13px;height:4px;left:0;background:#ced5d5;border-radius:2px}
+.event{position:absolute;top:10px;margin-left:-5px;outline:1px solid white}.e3{top:6px}.e4{top:14px}
+.caption{margin-top:12px}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}
+th,td{text-align:right;padding:10px 8px}th:first-child{text-align:left}
+thead{background:#28363e;color:white}thead th{font-weight:500}thead th:nth-child(2),thead th:nth-child(3){text-align:left}
+.AB th:not(:first-child){text-align:right}.more td{text-align:left;padding:0 8px 8px;border-bottom:1px solid var(--line);white-space:normal}
+summary{cursor:pointer;font-size:13px;color:var(--muted)}summary:hover,a:hover{color:var(--red)}
+details[open]{padding:10px;background:#f3f6f5}details p{padding-top:6px;font-size:14px}
+.tl{text-align:left}.tr{text-align:right}.win,.loss{font-weight:700}.win{color:var(--green)}.loss{color:var(--red)}
+a{color:#125974;text-underline-offset:3px}footer{border-top:1px solid var(--line);padding-top:14px;margin-top:26px;overflow-wrap:anywhere}
+.audit{background:#f1f5f4;padding:17px 14px;border-left:3px solid var(--green);justify-content:space-between;font-size:14px}
+.AB p{max-width:55em;margin:12px 0}.AB td{border-bottom:1px solid var(--line)}.note{margin:24px 0 0;padding:14px 16px;background:#f8f4ee;font-size:14px}
+@media(max-width:750px){main{margin:0;width:100%;padding:18px 14px}.mast{gap:6px}.cards{gap:5px}.score{padding:10px 8px}.score strong{font-size:24px}.score em,.score small,.score span{font-size:12px}.section-title{gap:4px}.legend{gap:10px}.time-row{grid-template-columns:88px minmax(0,1fr) 62px;gap:3px;font-size:12px}.time-row small{font-size:11px}.axis span:nth-child(even){display:none}label{font-size:13px;padding:6px}.event{width:8px;height:8px;margin-left:-4px}.e2{top:14px}.e1{top:6px}.switch{gap:2px}.audit{gap:8px}}
+@media print{main{width:100%;border:0;padding:0;margin:0}.switch,.more{display:none}.panel{display:block!important;break-after:page}.panel:before{font-size:15px;font-weight:bold}.A:before{content:"首轮 A"}.B:before{content:"对照 B"}body{background:white;print-color-adjust:exact}th,td{padding:6px 3px;font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<div class="mast"><b>SCARLET KESTREL　/　M1</b><small>2026 年 12 月 30 日　·　原版 YR 1.001　·　VERA20K 0.5.4</small></div>
+<header><div><h1>绯隼 AI 开发赛报</h1>
+<p>美国镜像 1v1　/　火线冲突、世仇　/　种子 1021　/　每对交换实际出生点</p></div></header>
+<input id="tabA" type="radio" name="round" checked><input id="tabB" type="radio" name="round"><input id="tabAB" type="radio" name="round">
+<nav class="switch" aria-label="选择开局"><label for="tabA">首轮 A · 保留</label><label for="tabB">对照 B · 先出坦克</label><label for="tabAB">开局差异</label></nav>
+@@A@@
+@@B@@
+<div class="panel AB">
+<h2>先造坦克，能否提前出击？</h2>
+<p>两套开局只改变战车工厂的第一笔订单。A 在周边没有明显威胁时先补矿车，B 在已有矿车时先出灰熊。时间差以 B 减 A 计算，负值表示 B 更早。</p>
+<div class="scroll"><table><thead><tr><th>编号</th><th>A 首车</th><th>B 首车</th><th>首车差</th><th>进攻差</th><th>终局差</th><th>胜负变化</th></tr></thead>
+<tbody>@@COMPARISON@@</tbody></table></div>
+<p>时间均以模拟步计。首车指首次观察到灰熊坦克出厂。进攻指首次向敌方方向下达集群攻击移动命令。失败局持续更久仍按负局记录。</p>
+</div>
+<div class="note"><b>开发样本</b>　每个对手仅两个互换起点的对局组。两次开局分开统计，复跑与重放不计入胜率。留出、复验、预留地图均未使用。</div>
+</main>
+</body>
+</html>

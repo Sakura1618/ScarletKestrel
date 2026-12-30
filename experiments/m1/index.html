@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>绯隼 AI · M1 原版 1v1 开发赛报</title>
+<style>
+:root{color-scheme:light;--ink:#1a242a;--muted:#53636b;--line:#dae0df;--red:#ae2e38;--green:#136454;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:#f2f3f0;color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1090px,96%);margin:32px auto 48px;background:var(--paper);border:1px solid var(--line);padding:32px 42px;border-top:5px solid var(--red)}
+header,.section-title,.legend,.audit,.switch,.mast{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,.mast,.section-title{justify-content:space-between}.mast{border-bottom:1px solid var(--line);padding-bottom:16px}
+.mast b{font-size:13px;letter-spacing:2px;color:var(--red)}small,.caption,footer{font-size:13px;color:var(--muted)}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,42px);letter-spacing:-1px;line-height:1.25;margin:16px 0 8px}h2{font-size:21px}
+header p{color:var(--muted);margin-bottom:16px}.switch{gap:6px;border-bottom:1px solid var(--line);margin:12px 0 22px}
+label{cursor:pointer;font-weight:600;padding:8px 14px;color:var(--muted);border-bottom:3px solid transparent}
+input[type=radio]{position:absolute;opacity:0;width:1px;height:1px}
+#tabA:checked~.switch [for=tabA],#tabB:checked~.switch [for=tabB],#tabAB:checked~.switch [for=tabAB]{border-color:var(--red);color:var(--red)}
+#tabA:focus-visible~.switch [for=tabA],#tabB:focus-visible~.switch [for=tabB],#tabAB:focus-visible~.switch [for=tabAB]{outline:2px solid var(--ink)}
+.panel{display:none}#tabA:checked~.A,#tabB:checked~.B,#tabAB:checked~.AB{display:block}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.score{display:flex;flex-direction:column;background:#f5f6f5;padding:18px 20px;border-radius:5px}
+.score span{font-weight:600}.score strong{font-size:36px;line-height:1.2;margin:7px 0 10px}.score em{font-size:16px;font-weight:500;font-style:normal}
+.track{display:flex;height:5px;background:#c45a5f;margin:2px 0 8px}.track i{background:#237c68}
+.section-title{margin:28px 0 12px}.legend{font-size:13px;margin:0 0 14px;gap:16px}
+.legend i,.event{height:10px;width:10px;border-radius:50%;display:inline-block}.legend i{margin-right:6px}
+.time-row{display:grid;grid-template-columns:130px minmax(0,1fr) 95px;align-items:center;font-size:14px;line-height:31px;gap:12px}
+.time-row:nth-child(2n){background:#fafbfa}.time-row:nth-child(6){border-top:1px solid var(--line)}
+.axis{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
+.lane{height:30px;position:relative;background:repeating-linear-gradient(90deg,#e2e7e6 0 1px,transparent 1px 25%);border-right:1px solid var(--line)}
+.lane b{position:absolute;top:13px;height:4px;left:0;background:#ced5d5;border-radius:2px}
+.event{position:absolute;top:10px;margin-left:-5px;outline:1px solid white}.e3{top:6px}.e4{top:14px}
+.caption{margin-top:12px}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}
+th,td{text-align:right;padding:10px 8px}th:first-child{text-align:left}
+thead{background:#28363e;color:white}thead th{font-weight:500}thead th:nth-child(2),thead th:nth-child(3){text-align:left}
+.AB th:not(:first-child){text-align:right}.more td{text-align:left;padding:0 8px 8px;border-bottom:1px solid var(--line);white-space:normal}
+summary{cursor:pointer;font-size:13px;color:var(--muted)}summary:hover,a:hover{color:var(--red)}
+details[open]{padding:10px;background:#f3f6f5}details p{padding-top:6px;font-size:14px}
+.tl{text-align:left}.tr{text-align:right}.win,.loss{font-weight:700}.win{color:var(--green)}.loss{color:var(--red)}
+a{color:#125974;text-underline-offset:3px}footer{border-top:1px solid var(--line);padding-top:14px;margin-top:26px;overflow-wrap:anywhere}
+.audit{background:#f1f5f4;padding:17px 14px;border-left:3px solid var(--green);justify-content:space-between;font-size:14px}
+.AB p{max-width:55em;margin:12px 0}.AB td{border-bottom:1px solid var(--line)}.note{margin:24px 0 0;padding:14px 16px;background:#f8f4ee;font-size:14px}
+@media(max-width:750px){main{margin:0;width:100%;padding:18px 14px}.mast{gap:6px}.cards{gap:5px}.score{padding:10px 8px}.score strong{font-size:24px}.score em,.score small,.score span{font-size:12px}.section-title{gap:4px}.legend{gap:10px}.time-row{grid-template-columns:88px minmax(0,1fr) 62px;gap:3px;font-size:12px}.time-row small{font-size:11px}.axis span:nth-child(even){display:none}label{font-size:13px;padding:6px}.event{width:8px;height:8px;margin-left:-4px}.e2{top:14px}.e1{top:6px}.switch{gap:2px}.audit{gap:8px}}
+@media print{main{width:100%;border:0;padding:0;margin:0}.switch,.more{display:none}.panel{display:block!important;break-after:page}.panel:before{font-size:15px;font-weight:bold}.A:before{content:"首轮 A"}.B:before{content:"对照 B"}body{background:white;print-color-adjust:exact}th,td{padding:6px 3px;font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<div class="mast"><b>SCARLET KESTREL　/　M1</b><small>2026 年 12 月 30 日　·　原版 YR 1.001　·　VERA20K 0.5.4</small></div>
+<header><div><h1>绯隼 AI 开发赛报</h1>
+<p>美国镜像 1v1　/　火线冲突、世仇　/　种子 1021　/　每对交换实际出生点</p></div></header>
+<input id="tabA" type="radio" name="round" checked><input id="tabB" type="radio" name="round"><input id="tabAB" type="radio" name="round">
+<nav class="switch" aria-label="选择开局"><label for="tabA">首轮 A · 保留</label><label for="tabB">对照 B · 先出坦克</label><label for="tabAB">开局差异</label></nav>
+<div class="panel A">
+      <div class="cards"><article class="score"><span>对阵 VERA AI</span>
+        <strong>0<em> 胜 </em>4<em> 负</em></strong>
+        <div class="track"><i style="width:0.0%"></i></div>
+        <small>两起点都赢的地图　0 / 2</small></article><article class="score"><span>对阵 SkyLyn</span>
+        <strong>4<em> 胜 </em>0<em> 负</em></strong>
+        <div class="track"><i style="width:100.0%"></i></div>
+        <small>两起点都赢的地图　2 / 2</small></article>
+      <article class="score"><span>功能与审计通过</span><strong>8<em> / 8 局</em></strong>
+      <small>8 局回放重算<br>107,538 个逐帧哈希一致</small></article></div>
+      <div class="section-title"><h2>接敌与出击</h2><small>模拟步 · 从开局起算</small></div>
+      <div class="legend"><span><i style="background:#337a91"></i>侦察目击</span><span><i style="background:#2c8268"></i>回矿入账</span><span><i style="background:#b77a19"></i>首辆坦克</span><span><i style="background:#a74d9f"></i>战车开火</span><span><i style="background:#c13a38"></i>主动进攻</span></div>
+      <div class="timeline"><div class="time-row"><small>场次 / 对手</small>
+      <div class="axis"><span>0</span><span>6,000</span><span>12,000</span><span>18,000</span><span>24,000</span></div><small class="tr">终局 / 胜负</small></div><div class="time-row"><span>001　VERA AI</span>
+        <div class="lane"><b style="width:57.371%"></b><i title="侦察目击 1,649" class="event e0" style="left:6.871%;background:#337a91"></i><i title="回矿入账 2,853" class="event e1" style="left:11.887%;background:#2c8268"></i><i title="首辆坦克 3,970" class="event e2" style="left:16.542%;background:#b77a19"></i><i title="战车开火 4,139" class="event e3" style="left:17.246%;background:#a74d9f"></i><i title="主动进攻 8,417" class="event e4" style="left:35.071%;background:#c13a38"></i></div>
+        <span class="tr loss">13,769　负</span></div><div class="time-row"><span>002　VERA AI</span>
+        <div class="lane"><b style="width:63.987%"></b><i title="侦察目击 2,021" class="event e0" style="left:8.421%;background:#337a91"></i><i title="回矿入账 2,835" class="event e1" style="left:11.812%;background:#2c8268"></i><i title="首辆坦克 4,846" class="event e2" style="left:20.192%;background:#b77a19"></i><i title="战车开火 5,545" class="event e3" style="left:23.104%;background:#a74d9f"></i><i title="主动进攻 8,909" class="event e4" style="left:37.121%;background:#c13a38"></i></div>
+        <span class="tr loss">15,357　负</span></div><div class="time-row"><span>007　SkyLyn</span>
+        <div class="lane"><b style="width:44.000%"></b><i title="侦察目击 1,961" class="event e0" style="left:8.171%;background:#337a91"></i><i title="回矿入账 2,849" class="event e1" style="left:11.871%;background:#2c8268"></i><i title="首辆坦克 4,846" class="event e2" style="left:20.192%;background:#b77a19"></i><i title="战车开火 8,324" class="event e3" style="left:34.683%;background:#a74d9f"></i><i title="主动进攻 7,493" class="event e4" style="left:31.221%;background:#c13a38"></i></div>
+        <span class="tr win">10,560　胜</span></div><div class="time-row"><span>008　SkyLyn</span>
+        <div class="lane"><b style="width:47.712%"></b><i title="侦察目击 2,021" class="event e0" style="left:8.421%;background:#337a91"></i><i title="回矿入账 2,827" class="event e1" style="left:11.779%;background:#2c8268"></i><i title="首辆坦克 4,846" class="event e2" style="left:20.192%;background:#b77a19"></i><i title="战车开火 8,255" class="event e3" style="left:34.396%;background:#a74d9f"></i><i title="主动进攻 7,493" class="event e4" style="left:31.221%;background:#c13a38"></i></div>
+        <span class="tr win">11,451　胜</span></div><div class="time-row"><span>013　VERA AI</span>
+        <div class="lane"><b style="width:62.712%"></b><i title="侦察目击 1,517" class="event e0" style="left:6.321%;background:#337a91"></i><i title="回矿入账 3,068" class="event e1" style="left:12.783%;background:#2c8268"></i><i title="首辆坦克 4,846" class="event e2" style="left:20.192%;background:#b77a19"></i><i title="战车开火 8,084" class="event e3" style="left:33.683%;background:#a74d9f"></i><i title="主动进攻 7,721" class="event e4" style="left:32.171%;background:#c13a38"></i></div>
+        <span class="tr loss">15,051　负</span></div><div class="time-row"><span>014　VERA AI</span>
+        <div class="lane"><b style="width:70.458%"></b><i title="侦察目击 1,469" class="event e0" style="left:6.121%;background:#337a91"></i><i title="回矿入账 2,860" class="event e1" style="left:11.917%;background:#2c8268"></i><i title="首辆坦克 4,846" class="event e2" style="left:20.192%;background:#b77a19"></i><i title="战车开火 6,219" class="event e3" style="left:25.913%;background:#a74d9f"></i><i title="主动进攻 8,573" class="event e4" style="left:35.721%;background:#c13a38"></i></div>
+        <span class="tr loss">16,910　负</span></div><div class="time-row"><span>019　SkyLyn</span>
+        <div class="lane"><b style="width:48.038%"></b><i title="侦察目击 1,601" class="event e0" style="left:6.671%;background:#337a91"></i><i title="回矿入账 3,066" class="event e1" style="left:12.775%;background:#2c8268"></i><i title="首辆坦克 4,846" class="event e2" style="left:20.192%;background:#b77a19"></i><i title="战车开火 8,146" class="event e3" style="left:33.942%;background:#a74d9f"></i><i title="主动进攻 7,661" class="event e4" style="left:31.921%;background:#c13a38"></i></div>
+        <span class="tr win">11,529　胜</span></div><div class="time-row"><span>020　SkyLyn</span>
+        <div class="lane"><b style="width:53.796%"></b><i title="侦察目击 1,589" class="event e0" style="left:6.621%;background:#337a91"></i><i title="回矿入账 2,857" class="event e1" style="left:11.904%;background:#2c8268"></i><i title="首辆坦克 4,846" class="event e2" style="left:20.192%;background:#b77a19"></i><i title="战车开火 8,184" class="event e3" style="left:34.100%;background:#a74d9f"></i><i title="主动进攻 7,649" class="event e4" style="left:31.871%;background:#c13a38"></i></div>
+        <span class="tr win">12,911　胜</span></div></div>
+      <p class="caption">每一行是一局，灰线止于终局。战车开火早于主动进攻，表示部队出击前已有交火。</p>
+      <div class="section-title"><h2>逐局记录</h2><small>单击每局下方的摘要查看细节</small></div>
+      <div class="scroll"><table><thead><tr><th>编号</th><th>地图</th><th>对手</th><th>起点</th><th>目击</th><th>回矿</th>
+      <th>首车</th><th>开火</th><th>进攻</th><th>终局</th><th>结果</th></tr></thead>
+      <tbody><tr><th>001</th><td class="tl">火线冲突</td>
+        <td class="tl">VERA AI</td><td>0</td><td>1,649</td><td>2,853</td><td>3,970</td><td>4,139</td><td>8,417</td><td>13,769</td>
+        <td class="loss">负</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 001 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,913 步　·　首次出击 6 个单位　·　坦克同时在场峰值 6 辆</p>
+        <p>累计支出 22,163　·　低电力 0 步　·　己方单位损失 28　·　建筑损失 9</p>
+        <p>P99 39,762　·　峰值 48,281　·　控制权检查 13,770 次　·　终局 <code>d90f1dda2141f7ac</code></p>
+        <p><a href="../../runs/round-m1-a-20261230T090229810429Z/001/stdout.txt">日志</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/001/result.json">审计</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/001/frames.txt">帧哈希</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/repeat-001/replay/match.json">回放</a></p></details></td></tr><tr><th>002</th><td class="tl">火线冲突</td>
+        <td class="tl">VERA AI</td><td>1</td><td>2,021</td><td>2,835</td><td>4,846</td><td>5,545</td><td>8,909</td><td>15,357</td>
+        <td class="loss">负</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 002 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 2,021 步　·　首次出击 5 个单位　·　坦克同时在场峰值 5 辆</p>
+        <p>累计支出 24,522　·　低电力 0 步　·　己方单位损失 30　·　建筑损失 10</p>
+        <p>P99 41,941　·　峰值 77,451　·　控制权检查 15,358 次　·　终局 <code>2f8e3500c3ba5413</code></p>
+        <p><a href="../../runs/round-m1-a-20261230T090229810429Z/002/stdout.txt">日志</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/002/result.json">审计</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/002/frames.txt">帧哈希</a>　<a href="../../runs/proof-m1-a-20261230T090645816674Z/repeat-002/replay/match.json">回放</a></p></details></td></tr><tr><th>007</th><td class="tl">火线冲突</td>
+        <td class="tl">SkyLyn</td><td>0</td><td>1,961</td><td>2,849</td><td>4,846</td><td>8,324</td><td>7,493</td><td>10,560</td>
+        <td class="win">胜</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 007 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,961 步　·　首次出击 5 个单位　·　坦克同时在场峰值 9 辆</p>
+        <p>累计支出 21,094　·　低电力 0 步　·　己方单位损失 1　·　建筑损失 0</p>
+        <p>P99 23,155　·　峰值 45,986　·　控制权检查 10,561 次　·　终局 <code>acb7191fd0b4d39b</code></p>
+        <p><a href="../../runs/round-m1-a-20261230T090229810429Z/007/stdout.txt">日志</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/007/result.json">审计</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/007/frames.txt">帧哈希</a>　<a href="../../runs/proof-m1-a-20261230T090645816674Z/repeat-007/replay/match.json">回放</a></p></details></td></tr><tr><th>008</th><td class="tl">火线冲突</td>
+        <td class="tl">SkyLyn</td><td>1</td><td>2,021</td><td>2,827</td><td>4,846</td><td>8,255</td><td>7,493</td><td>11,451</td>
+        <td class="win">胜</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 008 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 2,021 步　·　首次出击 5 个单位　·　坦克同时在场峰值 8 辆</p>
+        <p>累计支出 21,703　·　低电力 0 步　·　己方单位损失 3　·　建筑损失 0</p>
+        <p>P99 23,423　·　峰值 77,435　·　控制权检查 11,452 次　·　终局 <code>4c926d377f1060c1</code></p>
+        <p><a href="../../runs/round-m1-a-20261230T090229810429Z/008/stdout.txt">日志</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/008/result.json">审计</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/008/frames.txt">帧哈希</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/repeat-008/replay/match.json">回放</a></p></details></td></tr><tr><th>013</th><td class="tl">世仇</td>
+        <td class="tl">VERA AI</td><td>0</td><td>1,517</td><td>3,068</td><td>4,846</td><td>8,084</td><td>7,721</td><td>15,051</td>
+        <td class="loss">负</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 013 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,553 步　·　首次出击 5 个单位　·　坦克同时在场峰值 6 辆</p>
+        <p>累计支出 27,510　·　低电力 1,334 步　·　己方单位损失 35　·　建筑损失 9</p>
+        <p>P99 28,848　·　峰值 46,621　·　控制权检查 15,052 次　·　终局 <code>757998640ed04a8c</code></p>
+        <p><a href="../../runs/round-m1-a-20261230T090229810429Z/013/stdout.txt">日志</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/013/result.json">审计</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/013/frames.txt">帧哈希</a>　<a href="../../runs/proof-m1-a-20261230T090645816674Z/repeat-013/replay/match.json">回放</a></p></details></td></tr><tr><th>014</th><td class="tl">世仇</td>
+        <td class="tl">VERA AI</td><td>1</td><td>1,469</td><td>2,860</td><td>4,846</td><td>6,219</td><td>8,573</td><td>16,910</td>
+        <td class="loss">负</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 014 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 9,977 步　·　首次出击 5 个单位　·　坦克同时在场峰值 6 辆</p>
+        <p>累计支出 28,813　·　低电力 0 步　·　己方单位损失 39　·　建筑损失 9</p>
+        <p>P99 25,597　·　峰值 51,914　·　控制权检查 16,911 次　·　终局 <code>a6a69ee8afd745d0</code></p>
+        <p><a href="../../runs/round-m1-a-20261230T090229810429Z/014/stdout.txt">日志</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/014/result.json">审计</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/014/frames.txt">帧哈希</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/repeat-014/replay/match.json">回放</a></p></details></td></tr><tr><th>019</th><td class="tl">世仇</td>
+        <td class="tl">SkyLyn</td><td>0</td><td>1,601</td><td>3,066</td><td>4,846</td><td>8,146</td><td>7,661</td><td>11,529</td>
+        <td class="win">胜</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 019 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,601 步　·　首次出击 5 个单位　·　坦克同时在场峰值 9 辆</p>
+        <p>累计支出 22,416　·　低电力 0 步　·　己方单位损失 3　·　建筑损失 0</p>
+        <p>P99 20,779　·　峰值 46,916　·　控制权检查 11,530 次　·　终局 <code>d712146519a5fab2</code></p>
+        <p><a href="../../runs/round-m1-a-20261230T090229810429Z/019/stdout.txt">日志</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/019/result.json">审计</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/019/frames.txt">帧哈希</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/repeat-019/replay/match.json">回放</a></p></details></td></tr><tr><th>020</th><td class="tl">世仇</td>
+        <td class="tl">SkyLyn</td><td>1</td><td>1,589</td><td>2,857</td><td>4,846</td><td>8,184</td><td>7,649</td><td>12,911</td>
+        <td class="win">胜</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 020 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,589 步　·　首次出击 5 个单位　·　坦克同时在场峰值 10 辆</p>
+        <p>累计支出 24,139　·　低电力 0 步　·　己方单位损失 5　·　建筑损失 0</p>
+        <p>P99 22,190　·　峰值 51,866　·　控制权检查 12,912 次　·　终局 <code>36993bdcc0b8d082</code></p>
+        <p><a href="../../runs/round-m1-a-20261230T090229810429Z/020/stdout.txt">日志</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/020/result.json">审计</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/020/frames.txt">帧哈希</a>　<a href="../../runs/proof-m1-a-20261230T090645816674Z/repeat-020/replay/match.json">回放</a></p></details></td></tr></tbody></table></div>
+      <div class="section-title"><h2>控制与性能</h2></div>
+      <div class="audit">最高单局 P99　<b>41,941</b>
+      <span>单步峰值　<b>77,451</b></span>
+      <span>完整控制　<b>8 / 8</b></span>
+      <span>低电力累计　<b>1,334 步</b></span></div>
+      <p class="caption">P99 目标 350,000，宿主上限 500,000 次操作。控制检查包括开局和每一帧结束时的席位、控制域、援助状态及模块运行状态。</p>
+      <footer>SHA-256　<code>9110c530eb8911e780f2de24067da454eae701da47e97f424e24195db19fb807</code><br>
+      <a href="../../runs/round-m1-a-20261230T090229810429Z/paired-test.txt">同观测指令检查</a>　<a href="../../runs/round-m1-a-20261230T090229810429Z/environment.json">环境指纹</a>　<a href="A.csv">逐局 CSV</a></footer>
+    </div>
+<div class="panel B">
+      <div class="cards"><article class="score"><span>对阵 VERA AI</span>
+        <strong>0<em> 胜 </em>4<em> 负</em></strong>
+        <div class="track"><i style="width:0.0%"></i></div>
+        <small>两起点都赢的地图　0 / 2</small></article><article class="score"><span>对阵 SkyLyn</span>
+        <strong>4<em> 胜 </em>0<em> 负</em></strong>
+        <div class="track"><i style="width:100.0%"></i></div>
+        <small>两起点都赢的地图　2 / 2</small></article>
+      <article class="score"><span>功能与审计通过</span><strong>8<em> / 8 局</em></strong>
+      <small>4 局回放重算<br>50,997 个逐帧哈希一致</small></article></div>
+      <div class="section-title"><h2>接敌与出击</h2><small>模拟步 · 从开局起算</small></div>
+      <div class="legend"><span><i style="background:#337a91"></i>侦察目击</span><span><i style="background:#2c8268"></i>回矿入账</span><span><i style="background:#b77a19"></i>首辆坦克</span><span><i style="background:#a74d9f"></i>战车开火</span><span><i style="background:#c13a38"></i>主动进攻</span></div>
+      <div class="timeline"><div class="time-row"><small>场次 / 对手</small>
+      <div class="axis"><span>0</span><span>6,000</span><span>12,000</span><span>18,000</span><span>24,000</span></div><small class="tr">终局 / 胜负</small></div><div class="time-row"><span>001　VERA AI</span>
+        <div class="lane"><b style="width:57.371%"></b><i title="侦察目击 1,649" class="event e0" style="left:6.871%;background:#337a91"></i><i title="回矿入账 2,853" class="event e1" style="left:11.887%;background:#2c8268"></i><i title="首辆坦克 3,970" class="event e2" style="left:16.542%;background:#b77a19"></i><i title="战车开火 4,139" class="event e3" style="left:17.246%;background:#a74d9f"></i><i title="主动进攻 8,417" class="event e4" style="left:35.071%;background:#c13a38"></i></div>
+        <span class="tr loss">13,769　负</span></div><div class="time-row"><span>002　VERA AI</span>
+        <div class="lane"><b style="width:57.329%"></b><i title="侦察目击 2,021" class="event e0" style="left:8.421%;background:#337a91"></i><i title="回矿入账 2,835" class="event e1" style="left:11.812%;background:#2c8268"></i><i title="首辆坦克 3,970" class="event e2" style="left:16.542%;background:#b77a19"></i><i title="战车开火 5,599" class="event e3" style="left:23.329%;background:#a74d9f"></i><i title="主动进攻 8,909" class="event e4" style="left:37.121%;background:#c13a38"></i></div>
+        <span class="tr loss">13,759　负</span></div><div class="time-row"><span>007　SkyLyn</span>
+        <div class="lane"><b style="width:47.429%"></b><i title="侦察目击 1,961" class="event e0" style="left:8.171%;background:#337a91"></i><i title="回矿入账 2,849" class="event e1" style="left:11.871%;background:#2c8268"></i><i title="首辆坦克 3,970" class="event e2" style="left:16.542%;background:#b77a19"></i><i title="战车开火 8,276" class="event e3" style="left:34.483%;background:#a74d9f"></i><i title="主动进攻 7,613" class="event e4" style="left:31.721%;background:#c13a38"></i></div>
+        <span class="tr win">11,383　胜</span></div><div class="time-row"><span>008　SkyLyn</span>
+        <div class="lane"><b style="width:47.438%"></b><i title="侦察目击 2,021" class="event e0" style="left:8.421%;background:#337a91"></i><i title="回矿入账 2,827" class="event e1" style="left:11.779%;background:#2c8268"></i><i title="首辆坦克 3,970" class="event e2" style="left:16.542%;background:#b77a19"></i><i title="战车开火 8,390" class="event e3" style="left:34.958%;background:#a74d9f"></i><i title="主动进攻 7,541" class="event e4" style="left:31.421%;background:#c13a38"></i></div>
+        <span class="tr win">11,385　胜</span></div><div class="time-row"><span>013　VERA AI</span>
+        <div class="lane"><b style="width:96.600%"></b><i title="侦察目击 1,517" class="event e0" style="left:6.321%;background:#337a91"></i><i title="回矿入账 3,068" class="event e1" style="left:12.783%;background:#2c8268"></i><i title="首辆坦克 3,970" class="event e2" style="left:16.542%;background:#b77a19"></i><i title="战车开火 7,515" class="event e3" style="left:31.312%;background:#a74d9f"></i><i title="主动进攻 7,889" class="event e4" style="left:32.871%;background:#c13a38"></i></div>
+        <span class="tr loss">23,184　负</span></div><div class="time-row"><span>014　VERA AI</span>
+        <div class="lane"><b style="width:62.021%"></b><i title="侦察目击 1,469" class="event e0" style="left:6.121%;background:#337a91"></i><i title="回矿入账 2,860" class="event e1" style="left:11.917%;background:#2c8268"></i><i title="首辆坦克 3,970" class="event e2" style="left:16.542%;background:#b77a19"></i><i title="战车开火 5,942" class="event e3" style="left:24.758%;background:#a74d9f"></i><i title="主动进攻 8,777" class="event e4" style="left:36.571%;background:#c13a38"></i></div>
+        <span class="tr loss">14,885　负</span></div><div class="time-row"><span>019　SkyLyn</span>
+        <div class="lane"><b style="width:45.658%"></b><i title="侦察目击 1,601" class="event e0" style="left:6.671%;background:#337a91"></i><i title="回矿入账 3,066" class="event e1" style="left:12.775%;background:#2c8268"></i><i title="首辆坦克 3,970" class="event e2" style="left:16.542%;background:#b77a19"></i><i title="战车开火 8,291" class="event e3" style="left:34.546%;background:#a74d9f"></i><i title="主动进攻 7,841" class="event e4" style="left:32.671%;background:#c13a38"></i></div>
+        <span class="tr win">10,958　胜</span></div><div class="time-row"><span>020　SkyLyn</span>
+        <div class="lane"><b style="width:49.554%"></b><i title="侦察目击 1,589" class="event e0" style="left:6.621%;background:#337a91"></i><i title="回矿入账 2,857" class="event e1" style="left:11.904%;background:#2c8268"></i><i title="首辆坦克 3,970" class="event e2" style="left:16.542%;background:#b77a19"></i><i title="战车开火 8,351" class="event e3" style="left:34.796%;background:#a74d9f"></i><i title="主动进攻 7,841" class="event e4" style="left:32.671%;background:#c13a38"></i></div>
+        <span class="tr win">11,893　胜</span></div></div>
+      <p class="caption">每一行是一局，灰线止于终局。战车开火早于主动进攻，表示部队出击前已有交火。</p>
+      <div class="section-title"><h2>逐局记录</h2><small>单击每局下方的摘要查看细节</small></div>
+      <div class="scroll"><table><thead><tr><th>编号</th><th>地图</th><th>对手</th><th>起点</th><th>目击</th><th>回矿</th>
+      <th>首车</th><th>开火</th><th>进攻</th><th>终局</th><th>结果</th></tr></thead>
+      <tbody><tr><th>001</th><td class="tl">火线冲突</td>
+        <td class="tl">VERA AI</td><td>0</td><td>1,649</td><td>2,853</td><td>3,970</td><td>4,139</td><td>8,417</td><td>13,769</td>
+        <td class="loss">负</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 001 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,913 步　·　首次出击 6 个单位　·　坦克同时在场峰值 6 辆</p>
+        <p>累计支出 22,163　·　低电力 0 步　·　己方单位损失 28　·　建筑损失 9</p>
+        <p>P99 39,762　·　峰值 48,281　·　控制权检查 13,770 次　·　终局 <code>7ecfe5ce48fd37ba</code></p>
+        <p><a href="../../runs/round-m1-b-20261230T090454168988Z/001/stdout.txt">日志</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/001/result.json">审计</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/001/frames.txt">帧哈希</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/repeat-001/replay/match.json">回放</a></p></details></td></tr><tr><th>002</th><td class="tl">火线冲突</td>
+        <td class="tl">VERA AI</td><td>1</td><td>2,021</td><td>2,835</td><td>3,970</td><td>5,599</td><td>8,909</td><td>13,759</td>
+        <td class="loss">负</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 002 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 2,021 步　·　首次出击 5 个单位　·　坦克同时在场峰值 5 辆</p>
+        <p>累计支出 22,182　·　低电力 0 步　·　己方单位损失 29　·　建筑损失 9</p>
+        <p>P99 37,927　·　峰值 77,451　·　控制权检查 13,760 次　·　终局 <code>2ae1cdf5c8becaa6</code></p>
+        <p><a href="../../runs/round-m1-b-20261230T090454168988Z/002/stdout.txt">日志</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/002/result.json">审计</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/002/frames.txt">帧哈希</a></p></details></td></tr><tr><th>007</th><td class="tl">火线冲突</td>
+        <td class="tl">SkyLyn</td><td>0</td><td>1,961</td><td>2,849</td><td>3,970</td><td>8,276</td><td>7,613</td><td>11,383</td>
+        <td class="win">胜</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 007 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,961 步　·　首次出击 5 个单位　·　坦克同时在场峰值 9 辆</p>
+        <p>累计支出 22,260　·　低电力 0 步　·　己方单位损失 3　·　建筑损失 0</p>
+        <p>P99 24,063　·　峰值 44,947　·　控制权检查 11,384 次　·　终局 <code>8782d3c65857e0fd</code></p>
+        <p><a href="../../runs/round-m1-b-20261230T090454168988Z/007/stdout.txt">日志</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/007/result.json">审计</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/007/frames.txt">帧哈希</a></p></details></td></tr><tr><th>008</th><td class="tl">火线冲突</td>
+        <td class="tl">SkyLyn</td><td>1</td><td>2,021</td><td>2,827</td><td>3,970</td><td>8,390</td><td>7,541</td><td>11,385</td>
+        <td class="win">胜</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 008 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 2,021 步　·　首次出击 5 个单位　·　坦克同时在场峰值 8 辆</p>
+        <p>累计支出 21,755　·　低电力 0 步　·　己方单位损失 3　·　建筑损失 0</p>
+        <p>P99 24,094　·　峰值 77,435　·　控制权检查 11,386 次　·　终局 <code>663ca208c13ac079</code></p>
+        <p><a href="../../runs/round-m1-b-20261230T090454168988Z/008/stdout.txt">日志</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/008/result.json">审计</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/008/frames.txt">帧哈希</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/repeat-008/replay/match.json">回放</a></p></details></td></tr><tr><th>013</th><td class="tl">世仇</td>
+        <td class="tl">VERA AI</td><td>0</td><td>1,517</td><td>3,068</td><td>3,970</td><td>7,515</td><td>7,889</td><td>23,184</td>
+        <td class="loss">负</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 013 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,553 步　·　首次出击 5 个单位　·　坦克同时在场峰值 8 辆</p>
+        <p>累计支出 42,185　·　低电力 1,399 步　·　己方单位损失 52　·　建筑损失 10</p>
+        <p>P99 37,243　·　峰值 46,903　·　控制权检查 23,185 次　·　终局 <code>032a41c2535a6347</code></p>
+        <p><a href="../../runs/round-m1-b-20261230T090454168988Z/013/stdout.txt">日志</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/013/result.json">审计</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/013/frames.txt">帧哈希</a></p></details></td></tr><tr><th>014</th><td class="tl">世仇</td>
+        <td class="tl">VERA AI</td><td>1</td><td>1,469</td><td>2,860</td><td>3,970</td><td>5,942</td><td>8,777</td><td>14,885</td>
+        <td class="loss">负</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 014 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 — 步　·　首次出击 5 个单位　·　坦克同时在场峰值 6 辆</p>
+        <p>累计支出 18,862　·　低电力 0 步　·　己方单位损失 26　·　建筑损失 7</p>
+        <p>P99 23,059　·　峰值 51,914　·　控制权检查 14,886 次　·　终局 <code>a61201afc5a64716</code></p>
+        <p><a href="../../runs/round-m1-b-20261230T090454168988Z/014/stdout.txt">日志</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/014/result.json">审计</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/014/frames.txt">帧哈希</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/repeat-014/replay/match.json">回放</a></p></details></td></tr><tr><th>019</th><td class="tl">世仇</td>
+        <td class="tl">SkyLyn</td><td>0</td><td>1,601</td><td>3,066</td><td>3,970</td><td>8,291</td><td>7,841</td><td>10,958</td>
+        <td class="win">胜</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 019 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,601 步　·　首次出击 5 个单位　·　坦克同时在场峰值 10 辆</p>
+        <p>累计支出 21,339　·　低电力 0 步　·　己方单位损失 1　·　建筑损失 0</p>
+        <p>P99 21,161　·　峰值 47,870　·　控制权检查 10,959 次　·　终局 <code>a819b1a1ad0e2325</code></p>
+        <p><a href="../../runs/round-m1-b-20261230T090454168988Z/019/stdout.txt">日志</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/019/result.json">审计</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/019/frames.txt">帧哈希</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/repeat-019/replay/match.json">回放</a></p></details></td></tr><tr><th>020</th><td class="tl">世仇</td>
+        <td class="tl">SkyLyn</td><td>1</td><td>1,589</td><td>2,857</td><td>3,970</td><td>8,351</td><td>7,841</td><td>11,893</td>
+        <td class="win">胜</td></tr>
+        <tr class="more"><td colspan="11"><details><summary>第 020 局的经济、战损与原始记录</summary>
+        <p>首次发现建筑 1,589 步　·　首次出击 5 个单位　·　坦克同时在场峰值 9 辆</p>
+        <p>累计支出 22,312　·　低电力 0 步　·　己方单位损失 3　·　建筑损失 0</p>
+        <p>P99 23,084　·　峰值 51,866　·　控制权检查 11,894 次　·　终局 <code>4410a7dff2d23757</code></p>
+        <p><a href="../../runs/round-m1-b-20261230T090454168988Z/020/stdout.txt">日志</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/020/result.json">审计</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/020/frames.txt">帧哈希</a></p></details></td></tr></tbody></table></div>
+      <div class="section-title"><h2>控制与性能</h2></div>
+      <div class="audit">最高单局 P99　<b>39,762</b>
+      <span>单步峰值　<b>77,451</b></span>
+      <span>完整控制　<b>8 / 8</b></span>
+      <span>低电力累计　<b>1,399 步</b></span></div>
+      <p class="caption">P99 目标 350,000，宿主上限 500,000 次操作。控制检查包括开局和每一帧结束时的席位、控制域、援助状态及模块运行状态。</p>
+      <footer>SHA-256　<code>c1db34bd7a17819ff3e7a3dc4f7ddcff54a03f8af293fd95883de13cd335a0ed</code><br>
+      <a href="../../runs/round-m1-b-20261230T090454168988Z/paired-test.txt">同观测指令检查</a>　<a href="../../runs/round-m1-b-20261230T090454168988Z/environment.json">环境指纹</a>　<a href="B.csv">逐局 CSV</a></footer>
+    </div>
+<div class="panel AB">
+<h2>先造坦克，能否提前出击？</h2>
+<p>两套开局只改变战车工厂的第一笔订单。A 在周边没有明显威胁时先补矿车，B 在已有矿车时先出灰熊。时间差以 B 减 A 计算，负值表示 B 更早。</p>
+<div class="scroll"><table><thead><tr><th>编号</th><th>A 首车</th><th>B 首车</th><th>首车差</th><th>进攻差</th><th>终局差</th><th>胜负变化</th></tr></thead>
+<tbody><tr><th>001</th><td>3,970</td><td>3,970</td>
+         <td>+0</td><td>+0</td>
+         <td>+0</td><td>负 → 负</td></tr><tr><th>002</th><td>4,846</td><td>3,970</td>
+         <td>-876</td><td>+0</td>
+         <td>-1,598</td><td>负 → 负</td></tr><tr><th>007</th><td>4,846</td><td>3,970</td>
+         <td>-876</td><td>+120</td>
+         <td>+823</td><td>胜 → 胜</td></tr><tr><th>008</th><td>4,846</td><td>3,970</td>
+         <td>-876</td><td>+48</td>
+         <td>-66</td><td>胜 → 胜</td></tr><tr><th>013</th><td>4,846</td><td>3,970</td>
+         <td>-876</td><td>+168</td>
+         <td>+8,133</td><td>负 → 负</td></tr><tr><th>014</th><td>4,846</td><td>3,970</td>
+         <td>-876</td><td>+204</td>
+         <td>-2,025</td><td>负 → 负</td></tr><tr><th>019</th><td>4,846</td><td>3,970</td>
+         <td>-876</td><td>+180</td>
+         <td>-571</td><td>胜 → 胜</td></tr><tr><th>020</th><td>4,846</td><td>3,970</td>
+         <td>-876</td><td>+192</td>
+         <td>-1,018</td><td>胜 → 胜</td></tr></tbody></table></div>
+<p>时间均以模拟步计。首车指首次观察到灰熊坦克出厂。进攻指首次向敌方方向下达集群攻击移动命令。失败局持续更久仍按负局记录。</p>
+</div>
+<div class="note"><b>开发样本</b>　每个对手仅两个互换起点的对局组。两次开局分开统计，复跑与重放不计入胜率。留出、复验、预留地图均未使用。</div>
+</main>
+</body>
+</html>
