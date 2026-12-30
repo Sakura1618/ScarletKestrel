@@ -23,7 +23,6 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
-    last_changes: [(Techno, i32); 64],
     infantry_orders: i32,
     infantry_pressure: bool,
     travelled: bool,
@@ -60,7 +59,6 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
-            last_changes: [(Techno(0), -300); 64],
             infantry_orders: 0,
             infantry_pressure: false,
             travelled: false,
@@ -420,42 +418,8 @@ impl Player {
             army[n] = o.actor;
             n += 1;
         }
-        if ntoggle > 0 {
-            let mut ready = 0;
-            for i in 0..ntoggle {
-                let actor = toggle[i];
-                if !self
-                    .last_changes
-                    .iter()
-                    .any(|(a, t)| *a == actor && now - *t < DEPLOY_PERIOD)
-                {
-                    toggle[ready] = actor;
-                    ready += 1;
-                }
-            }
-            if ready > 0 && self.submit(Order::toggle_infantry_deploy(&toggle[..ready])) {
-                for actor in &toggle[..ready] {
-                    if let Some(slot) = self
-                        .last_changes
-                        .iter_mut()
-                        .find(|(_, t)| now - *t >= DEPLOY_PERIOD)
-                    {
-                        *slot = (*actor, now);
-                    }
-                }
-            }
-        }
-        if now % 120 == 4 && self.infantry_pressure && (2100..7200).contains(&now) {
-            let mut stats = [0i32; 6];
-            stats[0] = n as i32;
-            stats[1] = crew;
-            for gi in roster.iter().filter(|u| u.kind == Kind::Gi).take(36) {
-                stats[2] += i32::from(goal.distance2(gi.at) < 400);
-                stats[3] += i32::from(goal.distance2(gi.at) < 144);
-            }
-            stats[4] = riflemen as i32;
-            stats[5] = contacts.iter().filter(|c| c.structure).count() as i32;
-            event("SK line_stats", &stats);
+        if now % DEPLOY_PERIOD == 4 && ntoggle > 0 {
+            self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
         }
         if now % 300 == 4 && self.infantry_orders > 0 {
             event("SK platoon", &[n as i32, crew, ntoggle as i32]);
