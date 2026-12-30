@@ -178,6 +178,11 @@ pub const COUNTER_PUSH: i32 = 10500;
 pub const MILITIA: i32 = 10;
 
 pub const LIQUIDATE: i32 = 0;
-pub const ROCKETS: i32 = 6;
+pub const ROCKETS: i32 = 0;
 pub const PATROL: usize = 2;
 pub const FLIGHT_ROLE: i32 = 1;
+
+pub const PRIORITY: i32 = 1;
+pub const FIRE_MARGIN: i32 = 75;
+pub const RUN_UP: i32 = 6;
+pub const REST: i32 = 0;

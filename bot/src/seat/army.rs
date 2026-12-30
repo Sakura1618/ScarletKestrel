@@ -196,6 +196,69 @@ impl Player {
         }
     }
 
+    fn concentrate(&self) -> bool {
+        PRIORITY > 0
+            && self.infantry_pressure
+            && self.view.side == Faction::Yuri
+            && self.response.line == Some(Faction::Soviet)
+    }
+
+    fn direct_volley(&mut self, now: i32, r: &Roster, visible: &view::Sight) {
+        use crate::concentration::{Policy, Volley};
+        use crate::volley::{SHOOTERS, TARGETS};
+        let mut units = [Techno(0); SHOOTERS];
+        let mut points = [Point::default(); SHOOTERS];
+        let mut n = 0;
+        for o in r.iter().filter(|o| o.kind == Kind::Rifle).take(SHOOTERS) {
+            if REST > 0 && self.view.rearming(o) {
+                continue;
+            }
+            units[n] = o.actor;
+            points[n] = o.at;
+            n += 1;
+        }
+        if n == 0 {
+            return;
+        }
+        let mut volley = Volley::default();
+        let policy = Policy {
+            style: PRIORITY,
+            reach: RUN_UP,
+            margin: FIRE_MARGIN,
+        };
+        for (i, v) in visible.live[..visible.n].iter().take(TARGETS).enumerate() {
+            volley.add(
+                &points[..n],
+                (i, v.contact, v.family, self.view.health_in_sight(v.target)),
+                policy,
+            );
+        }
+        let (mut used, mut targets) = (0, 0);
+        for (i, mut mask) in volley.assign().into_iter().enumerate() {
+            if mask == 0 {
+                continue;
+            }
+            let target = visible.live[i].target;
+            if !self.view.visible_enemy(target) {
+                continue;
+            }
+            let mut group = [Techno(0); SHOOTERS];
+            let mut size = 0;
+            while mask != 0 {
+                group[size] = units[mask.trailing_zeros() as usize];
+                mask &= mask - 1;
+                size += 1;
+            }
+            if self.submit(Order::attack(&group[..size], target)) {
+                used += size as i32;
+                targets += 1;
+            }
+        }
+        if now % 120 == 4 && used > 0 {
+            event("SK volley", &[used, targets]);
+        }
+    }
+
     fn skirmishing(&self) -> bool {
         KITE_RADIUS > 0
             && self.view.side == Faction::Yuri
@@ -217,6 +280,10 @@ impl Player {
             || !self.infantry_pressure
             || (!self.skirmishing() && now % VOLLEY_FRAMES != 4)
         {
+            return;
+        }
+        if self.concentrate() {
+            self.direct_volley(now, roster, visible);
             return;
         }
         let mut plan = Assignments::default();
@@ -645,7 +712,10 @@ impl Player {
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
-            } else if !hold && !in_bay {
+            } else if !hold
+                && !in_bay
+                && !(REST == 2 && self.concentrate() && self.view.rearming(o))
+            {
                 positions[nmobile] = o.at;
                 mobile[nmobile] = o.actor;
                 nmobile += 1;
