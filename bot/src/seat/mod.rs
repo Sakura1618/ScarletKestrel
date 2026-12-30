@@ -448,6 +448,9 @@ impl Player {
             self.last_order = Objective::Wait;
             return;
         }
+        if roster.base.labs > 0 && !self.engaged && !self.intel.imminent && n < 9 {
+            return;
+        }
         let order = self.intel.objective(home, goal, n, self.engaged, contacts);
         let destination = match order {
             Objective::Wait => return,
