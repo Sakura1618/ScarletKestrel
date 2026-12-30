@@ -1,5 +1,6 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod air;
+mod drones;
 mod engineers;
 mod log;
 mod navy;
@@ -30,6 +31,7 @@ struct Player {
     navy: navy::Fleet,
     wing: air::Wing,
     engineers: engineers::Team,
+    drone: drones::Patrol,
     specialists: i32,
     infantry_orders: i32,
     infantry_pressure: bool,
@@ -73,6 +75,7 @@ impl Player {
             navy: navy::Fleet::default(),
             wing: air::Wing::default(),
             engineers: engineers::Team::default(),
+            drone: drones::Patrol::default(),
             specialists: 0,
             infantry_orders: 0,
             infantry_pressure: false,
@@ -391,7 +394,14 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let k = if self.air_opening() {
+            let k = if self.view.side != Faction::Allied
+                && self.infantry_pressure
+                && self.drone.ordered < DRONES
+                && base.miners > 0
+                && self.view.permitted(Kind::Drone)
+            {
+                Kind::Drone
+            } else if self.air_opening() {
                 let Some(choice) = self.air_production(roster) else {
                     return;
                 };
@@ -405,8 +415,12 @@ impl Player {
                     self.intel.imminent,
                 )
             };
-            if self.view.permitted(k) {
-                self.submit(Order::queue_production(self.view.ty(k)));
+            if self.view.permitted(k)
+                && self.submit(Order::queue_production(self.view.ty(k)))
+                && k == Kind::Drone
+            {
+                self.drone.ordered += 1;
+                event("SK drone", &[self.drone.ordered]);
             }
         }
     }
@@ -701,6 +715,7 @@ impl Player {
             self.dispatched = false
         }
 
+        self.patrol(now, roster, goal, &visible);
         self.fly(now, roster, goal, &visible);
         self.navigate(now, roster, goal, &visible);
         self.infiltrate(now, roster, goal, &visible);

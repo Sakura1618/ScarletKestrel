@@ -17,14 +17,14 @@ const cell = (x,y) => 2n<<48n | BigInt(x)<<16n | BigInt(y);
 const names = ["AMCV","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","CMIN","ADOG","MTNK","FV","E1","POST",
   "SMCV","NACNST","NAPOWR","NAHAND","NAREFN","NAWEAP","HARV","DOG","HTNK","HTK","E2",
   "PCV","YACNST","YAPOWR","YABRCK","YAREFN","YAWEAP","SMIN","BRUTE","LTNK","YTNK","INIT","ENGINEER","SENGINEER","YENGINEER","GAYARD","DEST","AMRADR","NAYARD","HYD","NARADR","YAYARD","BSUB","NAPSIS",
-  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI"];
+  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI","ROBO","DRON","CAOS"];
 const ty = name => 1n<<48n | BigInt(names.indexOf(name)+1);
 const slots = (count, base, kind, x, y) =>
   Array.from({length:count},(_,k)=>({handle:BigInt(base+k),kind,pos:cell(x+k%3,y+Math.floor(k/3))}));
 
-export { cell, slots };
+export { cell, slots, ty };
 export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, swap=false,
-                         frames=172, scenario=null }) {
+                         frames=172, scenario=null, economy={}, terrain=null }) {
   const trace=[], events=[], reads=[];
   const invisible=slots(covert,700,"E1",far,45);
   let t=0, army=[], contacts=[], inst;
@@ -47,7 +47,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       if(id===globalRef) {assert.equal(key,240);return val(house);}
       if(id===house){
         if(key===188) return standard?val(0,3):val(15);
-        const own={82:7000,83:200,84:80,87:0,189:0,191:0,192:1,199:0,200:0,203:0,204:1};
+        const own={82:7000,83:200,84:80,87:0,189:0,191:0,192:1,199:0,200:0,203:0,204:1,207:0,208:0,...economy};
         assert(Object.hasOwn(own,key),"unexpected private field "+key);
         return val(own[key]);
       }
@@ -57,6 +57,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
         assert([0,1].includes(idx));
         return val(Boolean(idx)===swap?cell(8,8):cell(50,38));
       }
+      if((id>>48n)===2n && terrain) return val(terrain.get(id,key));
       if((id>>48n)===1n) {assert.equal(key,100);return val(1);}
       assert(!invisible.some(x=>x.handle===id),"queried a hidden unit");
       assert.notEqual(id,house+1n,"queried other house with "+balance+" credits");
@@ -91,7 +92,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       } else {
         assert.equal(scope,2);
         assert.deepEqual(clauses[0],[96,0,1n],"unexplored cell query");
-        found=clauses.some(c=>c[0]===174)?[cell(12,10)]:[];
+        found=terrain?terrain.find(clauses):clauses.some(c=>c[0]===174)?[cell(12,10)]:[];
       }
       found=found.slice(0,cap);
       found.forEach((id,k)=>w.setBigInt64(out+8*k,id,true));
@@ -106,7 +107,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       const target=w.getBigInt64(p+8,true), kind=w.getBigInt64(p+16,true);
       const ids=Array.from({length:n},(_,i)=>w.getBigInt64(p+24+8*i,true));
       assert(ids.every(id=>army.some(x=>id===x.handle)));
-      assert([0,3,4,9,14,17,20,27].includes(command));
+      assert([0,3,4,6,9,11,12,14,17,20,26,27].includes(command));
       if(command===3 || command===17) assert(contacts.some(x=>x.handle===target));
       trace.push([t,command,target,kind,ids]);
       return 0;
