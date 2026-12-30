@@ -75,7 +75,7 @@ pub const WELL_SQUAD: usize = 20;
 pub const WELL_RADIUS2: i32 = 25;
 pub const SCREEN_RADIUS2: i32 = 29;
 pub const SCREEN_SQUAD: usize = 20;
-pub const GI_RESERVE: i32 = 19;
+pub const GI_RESERVE: i32 = 12;
 pub const ALLIED_RESUME: i32 = 5200;
 
 pub const GI_FIRE: i32 = 0;
@@ -104,7 +104,7 @@ pub const REPLAN_UNTIL: i32 = 3000;
 pub const REPLACE_BY: i32 = 9400;
 
 pub const YURI_REPLACE: i32 = 9000;
-pub const RUSH_SQUAD: usize = 28;
+pub const RUSH_SQUAD: usize = 22;
 pub const RUSH_MINES: i32 = 1;
 pub const RUSH_END: i32 = 18000;
 pub const RUSH_LIMIT: i32 = 200;
@@ -154,20 +154,15 @@ pub const URBAN_ROUTE: i32 = 3;
 pub const OPEN_STYLE: i32 = 1;
 pub const TOWN_STYLE: i32 = 0;
 pub const SHELTER_WEIGHT: i32 = 0;
-pub const STALL_DELAY: i32 = 0;
-pub const STALL_MIN: i32 = 600;
 
-pub const ENGINEERS: i32 = 0;
-pub const INFILTRATE: i32 = 38;
+pub const ENGINEERS: i32 = 2;
+pub const INFILTRATE: i32 = 48;
+pub const WELL_ENGINEERS: i32 = 3;
+pub const WELL_INFANTRY: i32 = 38;
 pub const ENGINEER_GAP: i32 = 2;
 pub const ENGINEER_RESERVE: i32 = 350;
 pub const CAPTURE_D2: i32 = 400;
 pub const FIRST_RAID: i32 = 0;
-pub const FIELD_CREW: i32 = 0;
-pub const RETREAT_COUNT: usize = 7;
-pub const REJOIN_COUNT: usize = 12;
-pub const REBUILD_WAIT: i32 = 3000;
-pub const CREW_AFTER: i32 = 0;
 
 pub const BRAWL: i32 = 1;
 pub const BRAWL_REPLAN: i32 = 1;
@@ -179,9 +174,3 @@ pub const INITIATE_GROUP: usize = 21;
 pub const INITIATE_ROUTE: i32 = 0;
 pub const INITIATE_FIRE: i32 = 0;
 pub const INITIATE_GAP: i32 = 0;
-
-pub const GUARDIANS: i32 = 0;
-pub const GUARD_AFTER: i32 = 24;
-pub const GUARD_GAP: i32 = 2;
-pub const GUARD_CASH: i32 = 300;
-pub const GUARD_TARGET: i32 = 1;

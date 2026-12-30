@@ -1,5 +1,4 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
-mod antitank;
 mod army;
 mod dispatch;
 mod engineers;
@@ -39,7 +38,6 @@ struct Player {
     dispatched: bool,
     screen: escort::Screen,
     engineers: engineers::Detachment,
-    defenders: antitank::Cover,
     scouts_trained: i32,
     navy: navy::Fleet,
     infantry_orders: i32,
@@ -58,7 +56,6 @@ struct Player {
     fallbacks: i32,
     raid_seen: bool,
     phase: Phase,
-    replacements: crate::regroup::Replacements,
     line: Line,
     approach: Approach,
     route: crate::route::Route,
@@ -101,7 +98,6 @@ impl Player {
             dispatched: false,
             screen: escort::Screen::default(),
             engineers: engineers::Detachment::default(),
-            defenders: antitank::Cover::default(),
             scouts_trained: 0,
             navy: navy::Fleet::default(),
             infantry_orders: 0,
@@ -120,7 +116,6 @@ impl Player {
             fallbacks: 0,
             raid_seen: false,
             phase: Phase::Normal,
-            replacements: crate::regroup::Replacements::default(),
             line: Line::default(),
             approach: Approach::default(),
             route: crate::route::Route::default(),

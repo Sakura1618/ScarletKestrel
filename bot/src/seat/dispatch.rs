@@ -96,14 +96,6 @@ impl Player {
                 }
             }
         }
-        if self.response.conscripts(self.view.side)
-            && let Some((left, elapsed)) =
-                self.approach
-                    .abort_stall(now, force.riflemen, STALL_DELAY, STALL_MIN)
-        {
-            event("SK blocked_flank", &[left, elapsed]);
-            self.last_move = now - REORDER;
-        }
         let action = self.approach.plan(now, nominal, seen, &force);
         if let Some((p, hazard, side)) = action.flank {
             event("SK flank", &[p.x, p.y, hazard.x, hazard.y, side]);

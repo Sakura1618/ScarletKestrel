@@ -37,7 +37,7 @@ impl Player {
         {
             self.screen.trained += 1;
             event("SK runner", &[self.screen.trained]);
-        } else if self.detach(now, roster) || self.team_order(now, roster) {
+        } else if self.detach(now, roster) {
             // A specialist already took the infantry queue.
         } else if self.infantry_orders < self.rifles()
             && (!self.harbor_first(now) || self.infantry_orders < 12)

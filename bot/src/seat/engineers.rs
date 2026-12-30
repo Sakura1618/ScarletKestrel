@@ -8,7 +8,6 @@ pub(super) struct Detachment {
     ordered: i32,
     next: i32,
     taken: bool,
-    volunteer: bool,
 }
 
 impl Detachment {
@@ -33,15 +32,23 @@ fn capture_value(c: Contact, family: Option<Faction>) -> Option<i32> {
 
 impl Player {
     pub(super) fn detach(&mut self, now: i32, r: &Roster) -> bool {
-        if ENGINEERS == 0
+        // Use the larger team only when we have extra supply and did
+        // not abandon a partially built factory in the opening.
+        let strong = r.wells > 0 && self.oil.committed() && !self.replanned;
+        let (limit, after) = if strong {
+            (WELL_ENGINEERS, WELL_INFANTRY)
+        } else {
+            (ENGINEERS, INFILTRATE)
+        };
+        if limit == 0
             || self.view.side != Faction::Soviet
             || !self.extra_wave()
-            || !matches!(self.response.line, Some(Faction::Soviet | Faction::Yuri))
+            || self.response.line != Some(Faction::Yuri)
             || (self.oil.committed() && r.wells == 0 && now < 7200)
             || self.intel.imminent
-            || self.engineers.ordered >= ENGINEERS
+            || self.engineers.ordered >= limit
             || r.base.barracks == 0
-            || self.infantry_orders < INFILTRATE + self.engineers.ordered * ENGINEER_GAP
+            || self.infantry_orders < after + self.engineers.ordered * ENGINEER_GAP
             || r.base.cash < ENGINEER_RESERVE
             || (FIRST_RAID > 0 && !self.breached)
             || now > 11600
@@ -64,27 +71,8 @@ impl Player {
         if now < self.engineers.next {
             return;
         }
-        if self.engineers.ordered == 0 && !self.engineers.volunteer {
-            // React only to an actual current own engineer. Never predict
-            // whether a sale will yield crew or inspect the random stream.
-            if FIELD_CREW == 0
-                || !self.retired_yard
-                || !self.extra_wave()
-                || !self.engaged
-                || self.response.line == Some(Faction::Allied)
-                || (self.view.side == Faction::Allied
-                    && self.response.line != Some(Faction::Soviet))
-                || (self.oil.committed() && r.wells == 0)
-                || self.oil.wants(now)
-                || self.infantry_orders < CREW_AFTER
-                || !r
-                    .iter()
-                    .any(|u| u.kind == Kind::Engineer && u.mission != Mission::Capture as i64)
-            {
-                return;
-            }
-            self.engineers.volunteer = true;
-            event("SK field_engineer", &[self.infantry_orders, r.wells]);
+        if self.engineers.ordered == 0 {
+            return;
         }
         self.engineers.next = now + 72;
         if let Some(point) = r.forward_asset
