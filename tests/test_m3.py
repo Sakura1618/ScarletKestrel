@@ -207,3 +207,16 @@ class FrontStudyTests(unittest.TestCase):
         self.assertEqual(paired([b],[a]),{"regression":["YS001"]})
         with self.assertRaises(ValueError):
             paired([a],[c])
+
+class CrossHostTests(unittest.TestCase):
+    def test_host_receipt_needs_each_family_pair_and_perturbation(self):
+        from tools import m3_cross
+        labels=[f"M3 contact {a}/{b} variant {case}: 15 samples" for a in range(3)
+                for b in range(3) for case in range(6)]
+        header=f"test {m3_cross.TEST} ok\n1 passed; 0 failed\n"
+        complete=header+"\n".join(labels)
+        m3_cross.check_log(complete)
+        for invalid in [complete.replace(labels[-1],""),complete+labels[0],
+                        complete.replace("1 passed; 0 failed","0 passed; 1 failed")]:
+            with self.assertRaises(ValueError):
+                m3_cross.check_log(invalid)

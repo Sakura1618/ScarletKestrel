@@ -59,8 +59,12 @@ fn scarlet_m3_cross_observations() {
                 sim.spawn_object(scout, "Russians", 6, 4, 0, &rules)
                     .unwrap();
                 for x in 14..20 {
-                    sim.spawn_object(tank, "Russians", x, 16, 0, &rules)
-                        .unwrap();
+                    // Two tanks remain below the independent armor launch
+                    // threshold until the infantry contact actually arrives.
+                    if x >= 18 {
+                        sim.spawn_object(tank, "Russians", x, 16, 0, &rules)
+                            .unwrap();
+                    }
                     sim.spawn_object(rifle, "Russians", x, 17, 0, &rules)
                         .unwrap();
                     sim.spawn_object(rifle, "Russians", x, 18, 0, &rules)
@@ -175,7 +179,8 @@ fn scarlet_m3_cross_observations() {
                     }
                     trace.push((view, orders, log));
                 }
-                assert!(hit && line, "no real contact decisions for {a}/{b}");
+                assert!(hit, "no visible target attack for {a}/{b}");
+                assert!(line, "no response to formation for {a}/{b}");
                 assert!(
                     trace
                         .iter()
