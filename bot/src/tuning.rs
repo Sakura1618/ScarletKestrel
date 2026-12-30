@@ -87,9 +87,9 @@ pub const ALLIED_MIX: i32 = 2;
 pub const YURI_MIX: i32 = 2;
 pub const YURI_MIX_HEAVY: i32 = 2;
 
-pub const OIL_LIMIT: i32 = 0;
+pub const OIL_LIMIT: i32 = 1;
 pub const OIL_RANGE: i32 = 576;
-pub const OIL_HOLD: i32 = 0;
+pub const OIL_HOLD: i32 = 1;
 
 pub const TOWERS: i32 = 0;
 pub const STAND_UNTIL: i32 = 0;
@@ -171,7 +171,7 @@ pub const GUN_END: i32 = 8500;
 pub const GUN_LEAD: i32 = 4;
 pub const GUN_FOCUS: i32 = 36;
 
-pub const DEVELOP: i32 = 1;
+pub const DEVELOP: i32 = 0;
 pub const ECON_MINES: i32 = 3;
 pub const INTERCEPTORS: i32 = 1;
 pub const COUNTER_PUSH: i32 = 10500;

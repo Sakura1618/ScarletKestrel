@@ -15,6 +15,10 @@ pub(super) struct Expansion {
 }
 
 impl Expansion {
+    pub(super) fn committed(&self) -> bool {
+        self.count > 0
+    }
+
     pub(super) fn wants(&self, now: i32) -> bool {
         self.count < OIL_LIMIT && now < self.until && now >= self.next
     }
@@ -47,6 +51,11 @@ impl Player {
         let Some(site) = target else {
             return;
         };
+        if !(self.view.side == Faction::Allied
+            || (self.view.side == Faction::Soviet && self.response.line == Some(Faction::Yuri)))
+        {
+            return;
+        }
         if summary[5] > OIL_RANGE
             || (self.view.side == Faction::Allied && !self.extra_wave())
             || (OIL_HOLD > 0 && !self.extra_wave())

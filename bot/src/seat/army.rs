@@ -55,9 +55,22 @@ impl Player {
                 Turn::Direct => {}
             }
         }
-        let method = *self
-            .entry
-            .get_or_insert_with(|| crate::route::entry(self.view.side.wheel(), BLIND, seen));
+        let method = *self.entry.get_or_insert_with(|| {
+            // Paying for an engineer delays the attack. Keep the short reactive
+            // approach instead of committing to a second long detour.
+            let cautious = self.view.side == Faction::Allied && self.oil.committed();
+            let blind =
+                if self.view.side == Faction::Yuri && self.response.line == Some(Faction::Allied) {
+                    3
+                } else {
+                    BLIND
+                };
+            if cautious {
+                0
+            } else {
+                crate::route::entry(self.view.side.wheel(), blind, seen)
+            }
+        });
         if method > 0 && self.extra_wave() {
             use crate::route::Turn;
             self.approach.direct();
