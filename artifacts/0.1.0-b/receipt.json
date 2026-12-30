@@ -1,0 +1,63 @@
+{
+  "build": "python -X utf8 -m tools.build tank-first",
+  "checks": {
+    "candidate": "c1db34bd7a17819ff3e7a3dc4f7ddcff54a03f8af293fd95883de13cd335a0ed",
+    "repeated": [
+      {
+        "frames": "bdf5e0eb315a9433e46ad7686c4f20243afb84df6653952504f6f85e939fbfcf",
+        "hash": "7ecfe5ce48fd37ba",
+        "id": 1,
+        "ticks": 13769
+      },
+      {
+        "frames": "deba2396e85560bf7141c97b854d38ce17f42757558fa36cc83eace5474501c9",
+        "hash": "663ca208c13ac079",
+        "id": 8,
+        "ticks": 11385
+      },
+      {
+        "frames": "7281f2ea7178a35298592fc2d95fe8615691fb8dcfb3f414b80767b561261876",
+        "hash": "a61201afc5a64716",
+        "id": 14,
+        "ticks": 14885
+      },
+      {
+        "frames": "b4e41ebcf294b23ed067cc80f749900b5b458fc169eb401452539d82c1c570f0",
+        "hash": "a819b1a1ad0e2325",
+        "id": 19,
+        "ticks": 10958
+      }
+    ],
+    "scheduled": [
+      1,
+      2,
+      7,
+      8,
+      13,
+      14,
+      19,
+      20
+    ]
+  },
+  "commit": "0a85d4cc90acd304ff8ad96fd44fb1d2600fef94",
+  "module": {
+    "bytes": 22366,
+    "exports": [
+      "on_frame",
+      "on_scenario_start"
+    ],
+    "host_max_pages": 512,
+    "imports": [
+      "find",
+      "frame",
+      "get",
+      "log",
+      "lookup",
+      "order"
+    ],
+    "initial_pages": 17,
+    "sha256": "c1db34bd7a17819ff3e7a3dc4f7ddcff54a03f8af293fd95883de13cd335a0ed"
+  },
+  "run": "round-m1-b-20261230T090454168988Z",
+  "version": "0.1.0-b"
+}

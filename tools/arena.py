@@ -22,6 +22,10 @@ def new_run(kind):
     files = [SIM, SKY, CONFIG / "battle.json", *sorted((ROOT / "tools").glob("*.py")),
              *sorted((ROOT / "patches").glob("*.patch"))]
     save(root / "environment.json", dict(
+        dirty=output(["git", "status", "--porcelain", "--", "bot", "tools", "patches", "evaluation"]),
+        source_files={str(p.relative_to(ROOT)):digest(p) for p in [
+            ROOT / "bot/Cargo.toml", ROOT / "bot/Cargo.lock", ROOT / "bot/.cargo/config.toml",
+            *sorted((ROOT/"bot/src").rglob("*.rs"))] if p.exists()},
         inputs=INPUT, sources=SOURCES, git=output(["git", "rev-parse", "HEAD"]),
         engine=output(["git", "rev-parse", "HEAD"], ENGINE),
         sdk=output(["git", "rev-parse", "HEAD"], SDK), rust=output(["rustc", "-vV"]),
@@ -190,8 +194,14 @@ def main():
         require(all(ref[k] == again[k] for k in ("frames","candidate","final","result","ticks","opening","bots","end")),
                 "determinism failure")
         return dict(id=i, frames=ref["frames"], hash=ref["final"], ticks=ref["ticks"])
-    verified = parallel(verify, (1, 8, 14, 19), args.jobs)
+    verified = parallel(verify, M1, args.jobs)
     save(root/"verified.json", dict(repeated=verified, candidate=approved, scheduled=M1))
+    from .verify import verify as audit_round, summary
+    verified_round = audit_round(root, all_replays=True)
+    save(root/"metrics.json", verified_round)
+    print(summary(verified_round), root)
+    failed = [r["id"] for r in verified_round if not all(r["status"].values())]
+    require(not failed, f"evidence retained but M1 checks failed in {failed}")
     print("All evidence collected", root)
 
 

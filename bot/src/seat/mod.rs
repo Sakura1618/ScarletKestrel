@@ -10,8 +10,6 @@ use vera20k_sdk::prelude::*;
 
 struct Player {
     view: View,
-    #[cfg(feature = "tank-first")]
-    first_vehicle: bool,
     home: Option<Point>,
     frontier: Option<Point>,
     ore: Option<Point>,
@@ -44,8 +42,6 @@ impl Player {
     fn new(view: View) -> Self {
         Self {
             view,
-            #[cfg(feature = "tank-first")]
-            first_vehicle: true,
             home: None,
             frontier: None,
             ore: None,
@@ -255,20 +251,8 @@ impl Player {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
             let k = base.vehicle(self.intel.imminent);
-            #[cfg(feature = "tank-first")]
-            let k = if self.first_vehicle && base.miners > 0 {
-                Kind::Tank
-            } else {
-                k
-            };
             if self.view.permitted(k) {
-                let accepted = self.submit(Order::queue_production(self.view.ty(k)));
-                #[cfg(feature = "tank-first")]
-                if accepted {
-                    self.first_vehicle = false;
-                }
-                #[cfg(not(feature = "tank-first"))]
-                let _ = accepted;
+                self.submit(Order::queue_production(self.view.ty(k)));
             }
         }
     }
