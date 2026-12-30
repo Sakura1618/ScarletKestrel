@@ -3,7 +3,8 @@ use super::*;
 impl Player {
     pub(super) fn mining(&mut self, now: i32, roster: &Roster, home: Point) {
         self.oil_plan(now, roster, home);
-        if self.view.side == Faction::Yuri && RICH_MINES > 0 {
+        let route = GROUND_MINES > 0 && self.extra_wave() && self.view.side != Faction::Yuri;
+        if (self.view.side == Faction::Yuri && RICH_MINES > 0) || (route && GROUND_MINES != 2) {
             if now >= self.ore_survey || self.mines_seen != roster.base.refineries {
                 self.ore_survey = now + 900;
                 self.mines_seen = roster.base.refineries;
@@ -17,12 +18,34 @@ impl Player {
         } else if self.ore.is_none_or(|p| !self.view.known_ore(p)) {
             self.ore = self.view.ore(home);
         }
+        if route && GROUND_MINES >= 2 && now - self.last_mining >= 270 {
+            let empty = roster
+                .iter()
+                .filter(|u| {
+                    u.kind == Kind::Miner
+                        && u.mission == Mission::Harvest as i64
+                        && roster.iter().any(|b| {
+                            b.kind == Kind::Refinery && b.at.shift(1, 2).distance2(u.at) <= 16
+                        })
+                        && self.view.empty_hold(u)
+                })
+                .min_by_key(|o| o.at.distance2(home));
+            if let Some(m) = empty
+                && let Some((near, value)) = self.view.load_site(m.at)
+                && value >= HARVEST_MIN
+                && self.submit(Order::harvest(&[m.actor], cell(near)))
+            {
+                self.last_mining = now;
+                event("SK field", &[value, near.distance2(m.at)]);
+            }
+        }
         if self.view.side != Faction::Yuri
             && let Some(p) = self.ore
             && now - self.last_mining >= 90
         {
             for m in roster.iter().filter(|e| e.kind == Kind::Miner) {
                 if (m.mission == Mission::Guard as i64 || m.mission == Mission::Sleep as i64)
+                    && self.view.known_ore(p)
                     && self.submit(Order::harvest(&[m.actor], cell(p)))
                 {
                     self.last_mining = now;

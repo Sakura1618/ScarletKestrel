@@ -1,0 +1,71 @@
+{
+  "label": "c64-clear",
+  "groups": "YA",
+  "question": "C58 already rescued the quiet breach. Protect wins when an infantry screen is encountered ahead of the core. Select first on the three paired city challenges then retest across the rest of development and all 48.",
+  "base": {
+    "MUSTER_GAP": 0,
+    "BLIND": 0
+  },
+  "variants": [
+    {},
+    {
+      "AIM_STYLE": 4
+    },
+    {
+      "AIM_STYLE": 3
+    },
+    {
+      "VOLLEY_FRAMES": 36
+    },
+    {
+      "VOLLEY_FRAMES": 12
+    },
+    {
+      "LEAD": 3
+    },
+    {
+      "LEAD": 9
+    },
+    {
+      "LEAD": 0
+    },
+    {
+      "YURI_SQUAD": 16
+    },
+    {
+      "YURI_SQUAD": 19
+    },
+    {
+      "YURI_SQUAD": 20
+    },
+    {
+      "YURI_SQUAD": 22
+    },
+    {
+      "MUSTER_GAP": 10
+    },
+    {
+      "MUSTER_GAP": 15
+    },
+    {
+      "BLIND": 2
+    },
+    {
+      "BLIND": 3
+    }
+  ],
+  "stages": [
+    {
+      "selection": "85,86,87,88,89,90",
+      "advance": 5
+    },
+    {
+      "selection": "1,2,13,14,25,26,37,38,49,50,53,54,61,62,73,74",
+      "advance": 3
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}

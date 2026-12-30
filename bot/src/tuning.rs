@@ -138,7 +138,10 @@ pub const CLEAR_DELAY: i32 = 300;
 pub const RELIEF: usize = 12;
 pub const AFTER_BREACH: i32 = 1;
 
-pub const BLIND: i32 = 1;
+pub const BLIND: i32 = 0;
 
-pub const MUSTER_GAP: i32 = 11;
+pub const MUSTER_GAP: i32 = 0;
 pub const MUSTER_SHARE: usize = 42;
+
+pub const GROUND_MINES: i32 = 0;
+pub const HARVEST_MIN: i32 = 300;

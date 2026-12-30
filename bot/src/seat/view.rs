@@ -415,6 +415,33 @@ impl View {
             .min_by_key(|p| (p.distance2(home), *p))
     }
 
+    /// Only for a verified own miner at a known unloading site.
+    pub fn empty_hold(&self, unit: &Own) -> bool {
+        unit.kind == Kind::Miner
+            && get(unit.actor, Prop::Mission).is_ok()
+            && get(unit.actor, Prop::Storage) == Ok(0)
+    }
+
+    pub fn load_site(&self, origin: Point) -> Option<(Point, i32)> {
+        let mut raw = [0; 72];
+        let mut q = Find::cells()
+            .near(cell(origin), 12 * 256)
+            .seen_by(self.me)
+            .where_prop(Prop::Revealed, Op::Eq, 1)
+            .where_prop(Prop::Ore, Op::Gt, 0);
+        let (n, _) = q.page(&mut raw, 0).ok()?;
+        raw[..n]
+            .iter()
+            .filter_map(|&id| {
+                let ore = get(Cell(id), Prop::Ore).ok()?.clamp(0, 2048) as i32;
+                (ore > 0).then_some((point(Cell(id)), ore))
+            })
+            .max_by_key(|&(p, value)| {
+                let travel = origin.distance2(p).isqrt();
+                (value * 100 / (8 + travel), -travel, p)
+            })
+    }
+
     pub fn known_ore(&self, p: Point) -> bool {
         get(cell(p), Prop::Revealed) == Ok(1) && get(cell(p), Prop::Ore).is_ok_and(|v| v > 0)
     }
