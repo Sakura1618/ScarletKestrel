@@ -39,6 +39,8 @@ struct Player {
     breached: bool,
     marshalled: bool,
     dry: i32,
+    routs: i32,
+    core_seen: i32,
     creep_until: i32,
     recall: i32,
     contacted: bool,
@@ -81,6 +83,8 @@ impl Player {
             breached: false,
             marshalled: false,
             dry: 0,
+            routs: 0,
+            core_seen: -1,
             creep_until: 0,
             recall: -300,
             contacted: false,
@@ -247,10 +251,6 @@ impl Player {
 
     fn train(&mut self, now: i32, roster: &Roster) {
         let base = roster.base;
-        let guardian = self.infantry_pressure && ANTI>0 && self.infantry_orders>=RESERVE
-            && (self.infantry_orders-RESERVE)%SPACING==0
-            && self.infantry_orders < RESERVE+ANTI*SPACING && self.view.permitted(Kind::Guardian);
-        let infantry=if guardian {Kind::Guardian} else {Kind::Gi};
         if self.view.own(Prop::Factory_Infantry_Ready) != 0 {
             self.submit(Order::take_product(2));
         } else if base.barracks > 0
@@ -273,11 +273,10 @@ impl Player {
             }
             && base.barracks > 0
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
-            && self.view.permitted(infantry)
-            && self.submit(Order::queue_production(self.view.ty(infantry)))
+            && self.view.permitted(Kind::Gi)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Gi)))
         {
             self.infantry_orders += 1;
-            if guardian {event("SK anti",&[self.infantry_orders]);}
         }
         if base.factories > 0 {
             self.queue_checks += 1;
@@ -308,6 +307,9 @@ impl Player {
         }
         let contacts = &observations[..visible.n];
         self.intel.observe(now, home, contacts);
+        if contacts.iter().any(|c|c.structure && c.priority>=5 && c.at.distance2(goal)<=225) {
+            self.core_seen=now;
+        }
         // Diagnostic build only. No recorded handles or spectator state.
         if now >= 1800 && now % (if now < 6000 { 60 } else { 600 }) == 16 {
             let aim = self.intel.clue().unwrap_or(goal);
@@ -316,7 +318,7 @@ impl Player {
             let mut size = 0;
             for u in roster
                 .iter()
-                .filter(|u| matches!(u.kind, Kind::Gi | Kind::Guardian | Kind::Tank | Kind::Ifv | Kind::Dog))
+                .filter(|u| matches!(u.kind, Kind::Gi | Kind::Tank | Kind::Ifv | Kind::Dog))
                 .take(64)
             {
                 let mode = if u.kind == Kind::Gi && self.view.deployed(u) {
@@ -436,9 +438,9 @@ impl Player {
                 held+=1;
                 if self.view.rearming(u) {firing+=1;}
             }
-            if held>=4 && firing*5<=held {
+            if held>=4 && firing*5<=held && (SILENCE!=1 || firing==0) {
                 self.dry+=12;
-                if self.dry>=DRILL {
+                if self.dry>=DRILL && (SILENCE!=2 || firing==0) {
                     self.dry=0;
                     self.creep_until=now+STEP;
                     self.last_move=now-REORDER;
@@ -448,6 +450,7 @@ impl Player {
                 self.dry=0;
             }
         }
+        let mut volunteers=if self.routs>=2 && !self.infantry_pressure {RELIEF} else {0};
         let mut mobile = [Techno(0); 64];
         let mut nmobile = 0;
         let mut toggle = [Techno(0); 64];
@@ -457,7 +460,7 @@ impl Player {
         let mut n = 0;
         for o in roster
             .iter()
-            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi | Kind::Guardian))
+            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi))
             .take(64)
         {
             let in_bay = EXIT > 0
@@ -471,23 +474,23 @@ impl Player {
             if in_bay && EXIT >= 2 {
                 continue;
             }
-            if o.kind == Kind::Gi && !self.infantry_pressure {
+            if o.kind == Kind::Gi && !self.infantry_pressure && volunteers>0 {
+                volunteers-=1;
+            } else if o.kind == Kind::Gi && !self.infantry_pressure {
                 if now > 3300 && !self.view.deployed(o) && ntoggle < 64 {
                     toggle[ntoggle] = o.actor;
                     ntoggle += 1;
                 }
                 continue;
             }
-            let deployed = matches!(o.kind,Kind::Gi|Kind::Guardian) && self.view.deployed(o);
+            let deployed = o.kind == Kind::Gi && self.view.deployed(o);
             if deployed {
                 crew += 1;
             }
-            let hold = o.kind == Kind::Guardian && visible.live[..visible.n].iter().any(|v|
-                (matches!(v.kind,Kind::Tank|Kind::Ifv|Kind::Miner) || v.contact.structure) && o.at.distance2(v.contact.at)<=49)
-                || o.kind == Kind::Gi
+            let hold = o.kind == Kind::Gi
                 && contacts
                     .iter()
-                    .any(|c| (!c.structure || now>=self.creep_until) && c.at.distance2(o.at) <= if c.structure && c.priority==4 { OUTPOST2 } else { DEPLOY_RADIUS2 });
+                    .any(|c| (!c.structure || now>=self.creep_until) && c.at.distance2(o.at) <= if c.structure && c.priority==4 { OUTPOST2 } else if !c.structure && c.priority>=6 { ARMOR_RADIUS2 } else { DEPLOY_RADIUS2 });
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
@@ -512,12 +515,12 @@ impl Player {
                         || !roster
                             .iter()
                             .any(|f| f.kind == Kind::Factory && f.at.shift(2, 1) == u.at))
-                    || (self.infantry_pressure && matches!(u.kind,Kind::Gi|Kind::Guardian)))
+                    || (self.infantry_pressure && u.kind == Kind::Gi))
                     && u.at.distance2(home) <= 144
             })
             .count();
         let prior = self.phase;
-        let wave = if !self.infantry_pressure && self.attacks > 0 {
+        let wave = if !self.infantry_pressure && self.routs >= 2 {
             REFIT
         } else {
             5
@@ -526,6 +529,7 @@ impl Player {
         if self.phase == Phase::Returning {
             self.engaged = false;
             if prior != self.phase {
+                self.routs += 1;
                 event("SK regroup", &[n as i32, nearby as i32]);
                 self.last_order = Objective::Wait;
                 self.recall = now - 180;
@@ -651,7 +655,10 @@ impl Player {
             if self.breached {
                 let buildings=contacts.iter().any(|v|v.structure);
                 if buildings {
-                    order=Objective::Push(self.intel.clue().unwrap_or(goal));
+                    if RETURN==4 && self.core_seen>=0 && now-self.core_seen>=SECURE || RETURN==0 || RETURN==2 && roster.iter().filter(|u|u.kind==Kind::Gi && u.at.distance2(goal)<=25).count()>=3
+                       || RETURN==3 && !contacts.iter().any(|c|c.structure && c.at.distance2(goal)<144) {
+                        order=Objective::Push(self.intel.clue().unwrap_or(goal));
+                    }
                 } else {
                     let see=visible.live[..visible.n].iter();
                     let threat=see.clone().filter(|v|v.contact.at.distance2(home)<900)
@@ -668,6 +675,17 @@ impl Player {
                     }
                     if now%300==4 {event("SK search",&[i32::from(threat.is_some()),i32::from(economic.is_some())]);}
                 }
+            }
+        }
+        if RAID>0 && !self.infantry_pressure && self.routs>=2 && matches!(order,Objective::Push(_)) {
+            let target=match RAID {
+                1=>Kind::Yard,2=>Kind::Power,3=>Kind::Refinery,4=>Kind::Miner,
+                _=>Kind::Barracks,
+            };
+            if let Some(v)=visible.live[..visible.n].iter().filter(|v|v.kind==target)
+                .min_by_key(|v|(v.contact.at.distance2(home),v.contact.at)) {
+                order=Objective::Push(v.contact.at);
+                if now%240==4 {event("SK raid",&[target as i32,self.routs]);}
             }
         }
         let destination = match order {

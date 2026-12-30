@@ -10,7 +10,7 @@ from . import develop
 from .workspace import LAB, ROOT, SDK, stamp, require, save
 from .build import RUST
 
-RANGES = {"ANTI": (0,6), "SPACING": (1,8), "ARC": (0,32), "LEG": (20,80), "JOIN": (2,22), "RESUME": (12,144), "DRILL": (0,360), "STEP": (24,300), "ARMOR": (5,14), "FOCUS": (0,2), "OUTPOST2": (0,36), "CLEAN": (0,2), "EXIT": (0,2), "REFIT": (5,18), "BAND": (1,30), "QUORUM": (1,20), "WIDTH": (6,36), "BACK": (0,30), "SIDE": (0,2), "FIRST_GROUP": (6,38), "WAVE_LIMIT": (15,62), "RESERVE": (0,22),
+RANGES = {"RELIEF": (0,10), "RAID": (0,5), "ARMOR_RADIUS2": (0,81), "SILENCE": (0,2), "RETURN": (0,4), "SECURE": (0,1500), "ARC": (0,32), "LEG": (20,80), "JOIN": (2,22), "RESUME": (12,144), "DRILL": (0,360), "STEP": (24,300), "ARMOR": (5,14), "FOCUS": (0,2), "OUTPOST2": (0,36), "CLEAN": (0,2), "EXIT": (0,2), "REFIT": (5,18), "BAND": (1,30), "QUORUM": (1,20), "WIDTH": (6,36), "BACK": (0,30), "SIDE": (0,2), "FIRST_GROUP": (6,38), "WAVE_LIMIT": (15,62), "RESERVE": (0,22),
           "CONTACTS": (1,6), "DEPLOY_PERIOD": (12,96), "DEPLOY_RADIUS2": (8,64),
           "REORDER": (12,420), "REDIRECT": (12,240)}
 

@@ -14,16 +14,15 @@ pub enum Kind {
     Tank,
     Ifv,
     Gi,
-    Guardian,
     Other,
 }
 
-pub const TYPES: [&str; 12] = [
-    "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV", "E1", "GGI",
+pub const TYPES: [&str; 11] = [
+    "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV", "E1",
 ];
 
 impl Kind {
-    pub const ALL: [Self; 12] = [
+    pub const ALL: [Self; 11] = [
         Self::Mcv,
         Self::Yard,
         Self::Power,
@@ -35,7 +34,6 @@ impl Kind {
         Self::Tank,
         Self::Ifv,
         Self::Gi,
-        Self::Guardian,
     ];
 }
 
