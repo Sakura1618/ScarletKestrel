@@ -291,6 +291,23 @@ impl Player {
         }
         let contacts = &observations[..visible.n];
         self.intel.observe(now, home, contacts);
+        // Diagnostic build only. No recorded handles or spectator state.
+        if now >= 1800 && now % (if now < 6000 {60} else {600}) == 16 {
+            let aim = self.intel.clue().unwrap_or(goal);
+            event("SK trace", &[home.x, home.y, goal.x, goal.y, aim.x, aim.y]);
+            let mut packed = [0; 64];
+            let mut size = 0;
+            for u in roster.iter().filter(|u| matches!(u.kind, Kind::Gi|Kind::Tank|Kind::Ifv|Kind::Dog)).take(64) {
+                let mode = if u.kind==Kind::Gi && self.view.deployed(u) { 50 } else {u.mission as i32};
+                packed[size] = (u.kind as i32 * 100 + mode)*1000000 + u.at.x * 1000 + u.at.y;
+                size += 1;
+            }
+            for chunk in packed[..size].chunks(6) {event("SK own", chunk);}
+            for (i,v) in visible.live[..visible.n].iter().enumerate() {
+                packed[i] = (v.kind as i32 * 100 + i32::from(v.contact.structure))*1000000 + v.contact.at.x * 1000 + v.contact.at.y;
+            }
+            for chunk in packed[..visible.n].chunks(6) {event("SK seen", chunk);}
+        }
         let riflemen = visible.live[..visible.n]
             .iter()
             .filter(|v| v.kind == Kind::Gi)
