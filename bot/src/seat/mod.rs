@@ -342,6 +342,11 @@ impl Player {
             self.dispatched = false
         }
 
+        let mut mobile = [Techno(0); 64];
+        let mut nmobile = 0;
+        let mut toggle = [Techno(0); 64];
+        let mut ntoggle = 0;
+        let mut crew = 0;
         let mut army = [Techno(0); 64];
         let mut n = 0;
         for o in roster
@@ -349,8 +354,26 @@ impl Player {
             .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi))
             .take(64)
         {
+            let deployed = o.kind == Kind::Gi && self.view.deployed(o);
+            if deployed {
+                crew += 1;
+            }
+            let hold = o.kind == Kind::Gi && contacts.iter().any(|c| c.at.distance2(o.at) <= 25);
+            if hold != deployed {
+                toggle[ntoggle] = o.actor;
+                ntoggle += 1;
+            } else if !hold {
+                mobile[nmobile] = o.actor;
+                nmobile += 1;
+            }
             army[n] = o.actor;
             n += 1;
+        }
+        if now % 36 == 4 && ntoggle > 0 {
+            self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
+        }
+        if now % 300 == 4 && self.infantry_orders > 0 {
+            event("SK platoon", &[n as i32, crew, ntoggle as i32]);
         }
         let nearby = roster
             .iter()
@@ -393,7 +416,8 @@ impl Player {
         };
         let elapsed = now - self.last_move;
         if (elapsed >= 135 || order != self.last_order && elapsed >= 60)
-            && self.submit(Order::attack_move(&army[..n], cell(destination)))
+            && nmobile > 0
+            && self.submit(Order::attack_move(&mobile[..nmobile], cell(destination)))
         {
             self.last_move = now;
             self.last_order = order;
