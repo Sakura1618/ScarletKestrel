@@ -21,6 +21,7 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
+    infantry_orders: i32,
     travelled: bool,
     scout_contact: bool,
     intercepts: i32,
@@ -55,6 +56,7 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
+            infantry_orders: 0,
             travelled: false,
             scout_contact: false,
             intercepts: 0,
@@ -243,6 +245,13 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
+        } else if self.infantry_orders < 12
+            && base.barracks > 0
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Gi)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Gi)))
+        {
+            self.infantry_orders += 1;
         }
         if base.factories > 0 {
             self.queue_checks += 1;
