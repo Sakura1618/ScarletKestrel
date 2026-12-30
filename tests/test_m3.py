@@ -118,6 +118,30 @@ class PromotionTests(unittest.TestCase):
             m3_race.prepare(dict(label="c99-check",base={"FIRST_SQUAD":17},groups="SS",variants=[{},{}],
                                  stages=[dict(selection="1,2",advance=1)]),text)
 
+    def test_relocate_rewrites_only_one_known_sdk_dependency(self):
+        import tempfile
+        from pathlib import Path
+        from tools.m3_rebuild import relocate
+        from tools.workspace import LAB, SDK
+        source=(ROOT/"bot/Cargo.toml").read_text("utf8")
+        with tempfile.TemporaryDirectory(dir=LAB) as tmp:
+            dest=Path(tmp)/"candidate"
+            dest.mkdir()
+            file=dest/"Cargo.toml"
+            for prefix in ["../", "../../../", "../../../../"]:
+                file.write_text(source.replace("../external/",prefix+"external/"),encoding="utf8")
+                relocate(dest)
+                text=file.read_text("utf8")
+                dep=text.split('path = "')[1].split('"')[0]
+                self.assertEqual((dest/dep).resolve(),SDK/"rust/vera20k-sdk")
+                relocate(dest)
+                self.assertEqual(text,file.read_text("utf8"))
+            for invalid in [source.replace("external/","remote/"),source+source]:
+                file.write_text(invalid,encoding="utf8")
+                with self.assertRaises(ValueError):
+                    relocate(dest)
+                self.assertEqual(file.read_text("utf8"),invalid)
+
     def test_reports_require_both_real_starts(self):
         from tools import m3_report
         vals=[dict(start=i,opponent="vera",pair="SS",map_id=2,seed=1021,result="win",

@@ -8,15 +8,15 @@ from pathlib import Path
 import argparse
 from collections import Counter
 import json
-import os
 import re
 import shutil
 import subprocess
 
 from . import m3, m3_sweep
 from .verify import read
-from .workspace import ROOT, LAB, SDK, stamp, digest, require, save, CANDIDATE
+from .workspace import ROOT, LAB, stamp, digest, require, save, CANDIDATE
 from .build import RUST
+from .m3_rebuild import relocate
 
 
 def rank(outcomes):
@@ -62,9 +62,7 @@ def race(recipe,jobs,code_root=ROOT/"bot"):
     root=LAB/"sweeps"/("m3-"+spec["label"]+"-"+stamp())
     work=root/"bot"
     shutil.copytree(code_root,work,ignore=shutil.ignore_patterns("target"))
-    manifest=work/"Cargo.toml"
-    loc=Path(os.path.relpath(SDK,work)).as_posix()
-    manifest.write_text(manifest.read_text().replace("../external/wasm-sdk",loc),newline="\n")
+    relocate(work)
     save(root/"design.json",spec)
     print("Study", root,flush=True)
     entrants=list(range(len(choices)))

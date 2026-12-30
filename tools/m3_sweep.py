@@ -1,7 +1,6 @@
 """Bounded experiments. Copy source once per search and retain every parameter trial."""
 import argparse
 import json
-import os
 from pathlib import Path
 import re
 import shutil
@@ -9,7 +8,8 @@ import subprocess
 
 from . import m3, sweep
 from .build import RUST
-from .workspace import LAB, ROOT, SDK, stamp, save, require
+from .m3_rebuild import relocate
+from .workspace import LAB, ROOT, stamp, save, require
 
 BOUNDS = dict(sweep.RANGES, BARRACKS=(1,7), HOME_RIFLES=(0,50), FIELD_RIFLES=(0,250),
               COLUMN=(3,18), MINERS=(1,4), SCREEN=(0,8), FIRST_SQUAD=(5,55), SCOUTS=(0,6),
@@ -59,9 +59,7 @@ def series(label,groups,ids,variants,change,jobs,code=ROOT/"bot"):
     root = LAB/"sweeps"/("m3-"+label+"-"+stamp())
     bot = root/"bot"
     shutil.copytree(code,bot,ignore=shutil.ignore_patterns("target"))
-    manifest = bot/"Cargo.toml"
-    relative = Path(os.path.relpath(SDK,bot)).as_posix()
-    manifest.write_text(manifest.read_text().replace("../external/wasm-sdk",relative),newline="\n")
+    relocate(bot)
     path = bot/"src/tuning.rs"
     original = path.read_text("utf8")
     values = [tune(original,v) for v in variants]

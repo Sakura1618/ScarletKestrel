@@ -11,6 +11,17 @@ from .verify import read
 from .workspace import ROOT, LAB, SDK, CANDIDATE, SOURCES, require, check, digest, output, save, stamp
 
 
+def relocate(code):
+    manifest=code/"Cargo.toml"
+    # Workspace-relative SDK path is the only change allowed during relocation.
+    actual=manifest.read_text("utf8")
+    path=Path(os.path.relpath(SDK/"rust/vera20k-sdk",code)).as_posix()
+    text,n=re.subn(r'(?m)^vera20k-sdk = \{ path = "(?:\.\./)+external/wasm-sdk/rust/vera20k-sdk" \}$',
+                   'vera20k-sdk = { path = "'+path+'" }',actual)
+    require(n==1,"unexpected SDK dependency")
+    manifest.write_text(text,encoding="utf8",newline="\n")
+
+
 def rebuild(root):
     root=root.resolve()
     require(root.parent==ROOT/"runs" and root.name.startswith("m3-c"),"not an archived M3 round")
@@ -32,14 +43,7 @@ def rebuild(root):
         check(source/name,hash_)
         (code/name).parent.mkdir(exist_ok=True,parents=True)
         shutil.copyfile(source/name,code/name)
-    manifest=code/"Cargo.toml"
-    # Workspace-relative SDK path is the only change allowed during relocation.
-    actual=manifest.read_text("utf8")
-    path=Path(os.path.relpath(SDK/"rust/vera20k-sdk",code)).as_posix()
-    text,n=re.subn(r'(?m)^vera20k-sdk = \{ path = "(?:\.\./)+external/wasm-sdk/rust/vera20k-sdk" \}$',
-                   'vera20k-sdk = { path = "'+path+'" }',actual)
-    require(n==1,"unexpected SDK dependency")
-    manifest.write_text(text,encoding="utf8",newline="\n")
+    relocate(code)
     cargo=["cargo","+"+build.RUST,"build","--locked","--offline","--release","--target-dir",str(dest/"target")]
     log=dest/"build.txt"
     with log.open("xb") as stream:
