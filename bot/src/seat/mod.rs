@@ -228,8 +228,16 @@ impl Player {
         }
         self.placement = None;
         self.place_failures = 0;
+        let mut next=roster.base.building();
+        if AIR_AT>0 && self.infantry_pressure && next==Some(Kind::Factory) && frame()<8500 {
+            if roster.base.air==0 && self.view.permitted(Kind::Air) && roster.base.reserve>=50 {
+                next=Some(Kind::Air);
+            } else if roster.base.air>0 && roster.base.miners>=1 && roster.base.jets<4 {
+                next=None;
+            }
+        }
         if self.view.own(Prop::Factory_Building_Queued) == 0
-            && let Some(k) = roster.base.building()
+            && let Some(k) = next
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
@@ -253,8 +261,13 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
+        } else if AIR_AT>0 && self.infantry_pressure && self.infantry_orders>=AIR_AT
+            && base.air>0 && base.jets<6 && base.barracks>0 && now<12000
+            && self.view.own(Prop::Factory_Infantry_Queued)==0 && self.view.permitted(Kind::Jet)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Jet))) {
+            event("SK jet",&[base.jets,base.cash]);
         } else if self.infantry_orders
-            < if self.infantry_pressure {
+            < if AIR_AT>0 && self.infantry_pressure && now<8500 {AIR_AT} else if self.infantry_pressure {
                 WAVE_LIMIT
             } else {
                 RESERVE
@@ -416,6 +429,30 @@ impl Player {
             self.dispatched = false
         }
 
+        if AIR_AT>0 && roster.base.jets>0 && now%96==4 {
+            let mut wing=[Techno(0);16];
+            let mut count=0;
+            for u in roster.iter().filter(|u|u.kind==Kind::Jet).take(wing.len()) {
+                wing[count]=u.actor;
+                count+=1;
+            }
+            let target=visible.live[..visible.n].iter().filter(|v|v.contact.structure)
+                .min_by_key(|v|(match v.kind {
+                    Kind::Power=>0, Kind::Factory=>1, Kind::Yard=>2, Kind::Barracks=>3, Kind::Refinery=>4,
+                    _=>5},v.contact.at.distance2(goal),v.contact.at));
+            if let Some(v)=target && self.view.visible_enemy(v.target) {
+                self.submit(Order::attack(&wing[..count],v.target));
+            } else {
+                self.submit(Order::move_to(&wing[..count],cell(goal)));
+            }
+            if now%480==4 {event("SK air",&[count as i32,target.map_or(-1,|v|v.kind as i32)]);}
+        }
+        let mut aim=[Point::default();MAX_SEEN];
+        if PRECISION>0 && self.infantry_pressure {
+            for (i,v) in visible.live[..visible.n].iter().enumerate() {
+                aim[i]=self.view.sixteenths(v.target,v.contact.at);
+            }
+        }
         let mut mobile = [Techno(0); 64];
         let mut nmobile = 0;
         let mut toggle = [Techno(0); 64];
@@ -450,10 +487,18 @@ impl Player {
             if deployed {
                 crew += 1;
             }
-            let hold = o.kind == Kind::Gi
-                && contacts
-                    .iter()
-                    .any(|c| c.at.distance2(o.at) <= DEPLOY_RADIUS2);
+            let hold = o.kind == Kind::Gi && if PRECISION>0 {
+                let p=self.view.sixteenths(o.actor,o.at);
+                contacts.iter().enumerate().any(|(i,c)| {
+                    if (c.structure && PRECISION==2) || (!c.structure && PRECISION==3) {
+                        c.at.distance2(o.at)<=DEPLOY_RADIUS2
+                    } else {
+                        p.distance2(aim[i])<=REACH*REACH
+                    }
+                })
+            } else {
+                contacts.iter().any(|c| c.at.distance2(o.at)<=DEPLOY_RADIUS2)
+            };
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;

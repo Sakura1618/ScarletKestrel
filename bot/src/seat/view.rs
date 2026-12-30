@@ -209,6 +209,13 @@ impl View {
         out
     }
 
+    pub fn sixteenths(&self, t: Techno, at: Point) -> Point {
+        match (get(t, Prop::X),get(t, Prop::Y)) {
+            (Ok(x),Ok(y))=>Point::new((x/16) as i32,(y/16) as i32),
+            _=>Point::new(at.x*16+8,at.y*16+8),
+        }
+    }
+
     pub fn deployed(&self, o: &Own) -> bool {
         get(o.actor, Prop::Deployed) == Ok(1)
     }
@@ -270,7 +277,7 @@ impl View {
         let (w, h) = match k {
             Kind::Power | Kind::Barracks => (2, 2),
             Kind::Factory => (3, 5),
-            Kind::Refinery => (4, 3),
+            Kind::Refinery | Kind::Air => (4, 3),
             _ => return false,
         };
         // Conservative footprint including approaches.
