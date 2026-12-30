@@ -103,7 +103,7 @@ impl Intel {
         if !committed && let Some(v) = near {
             return Objective::Intercept(v.at);
         }
-        if tanks >= 5 || committed {
+        if tanks >= 4 || committed {
             Objective::Push(self.clue().unwrap_or(frontier))
         } else {
             Objective::Wait
