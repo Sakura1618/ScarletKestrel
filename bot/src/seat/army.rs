@@ -167,6 +167,53 @@ impl Player {
         }
     }
 
+    fn march(
+        &mut self,
+        units: &[Techno],
+        positions: &[Point],
+        home: Point,
+        order: Objective,
+        at: Point,
+        walk: bool,
+    ) -> bool {
+        fn send(units: &[Techno], p: Point, walk: bool) -> Order<'_> {
+            if walk {
+                Order::move_to(units, cell(p))
+            } else {
+                Order::attack_move(units, cell(p))
+            }
+        }
+        if SPREAD == 0
+            || !self.extra_wave()
+            || !matches!(order, Objective::Push(_))
+            || units.len() < 9
+            || self.attacks >= FAN_ORDERS
+        {
+            return self.submit(send(units, at, walk));
+        }
+        let f = crate::formation::Formation::plan(home, at, positions, SPREAD, REJOIN, SHARE);
+        let mut sizes = [0; 3];
+        let mut ok = false;
+        for (lane, &p) in f.points.iter().enumerate() {
+            let mut group = [Techno(0); 64];
+            let mut n = 0;
+            for (i, &u) in units.iter().enumerate() {
+                if f.lanes[i] as usize == lane {
+                    group[n] = u;
+                    n += 1;
+                }
+            }
+            if n > 0 {
+                sizes[lane] = n as i32;
+                ok |= self.submit(send(&group[..n], p, walk));
+            }
+        }
+        if self.attacks < 2 {
+            event("SK split", &sizes);
+        }
+        ok
+    }
+
     pub(super) fn maneuver(&mut self, now: i32, roster: &Roster, home: Point) {
         let Some(goal) = self.frontier else {
             return;
@@ -370,6 +417,7 @@ impl Player {
         self.check_line(now, roster);
         let deployable = self.view.side == Faction::Allied;
         let mut mobile = [Techno(0); 64];
+        let mut positions = [Point::default(); 64];
         let mut nmobile = 0;
         let mut toggle = [Techno(0); 64];
         let mut ntoggle = 0;
@@ -418,6 +466,7 @@ impl Player {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
             } else if !hold && !in_bay {
+                positions[nmobile] = o.at;
                 mobile[nmobile] = o.actor;
                 nmobile += 1;
             }
@@ -509,15 +558,15 @@ impl Player {
             || order != self.last_order && elapsed >= REDIRECT
             || self.line.advancing(now) && elapsed >= RESUME)
             && nmobile > 0
-            && self.submit(
-                if (deployable || WALK > 0 || self.route.active())
+            && self.march(
+                &mobile[..nmobile],
+                &positions[..nmobile],
+                home,
+                order,
+                destination,
+                (deployable || WALK > 0 || self.route.active())
                     && self.infantry_pressure
-                    && matches!(order, Objective::Push(_))
-                {
-                    Order::move_to(&mobile[..nmobile], cell(destination))
-                } else {
-                    Order::attack_move(&mobile[..nmobile], cell(destination))
-                },
+                    && matches!(order, Objective::Push(_)),
             )
         {
             self.last_move = now;

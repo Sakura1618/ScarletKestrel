@@ -99,3 +99,8 @@ pub const COUNTER: i32 = 0;
 pub const AIM_STYLE: i32 = 1;
 pub const VOLLEYS: i32 = 1;
 pub const LEAD: i32 = 6;
+
+pub const SPREAD: i32 = 9;
+pub const REJOIN: i32 = 15;
+pub const SHARE: usize = 3;
+pub const FAN_ORDERS: i32 = 24;

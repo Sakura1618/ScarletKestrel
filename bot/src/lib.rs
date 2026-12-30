@@ -5,6 +5,7 @@ pub mod assault;
 pub mod economy;
 pub mod faction;
 pub mod fire_control;
+pub mod formation;
 pub mod ore;
 pub mod regroup;
 pub mod route;

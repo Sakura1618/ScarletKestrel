@@ -30,7 +30,7 @@ BOUNDS = dict(sweep.RANGES, BARRACKS=(1,7), HOME_RIFLES=(0,50), FIELD_RIFLES=(0,
               ALLIED_MIX=(0,5),YURI_MIX=(0,5),YURI_MIX_HEAVY=(0,5),
               OIL_LIMIT=(0,4), OIL_RANGE=(64,2400), OIL_HOLD=(0,1),
               TOWERS=(0,5), STAND_UNTIL=(0,15000), FRONT=(2,14), COUNTER=(0,1),
-              AIM_STYLE=(0,4), LEAD=(0,24), VOLLEYS=(1,8))
+              AIM_STYLE=(0,4), LEAD=(0,24), VOLLEYS=(1,8), SPREAD=(0,25), REJOIN=(5,36), SHARE=(2,8), FAN_ORDERS=(1,200))
 
 
 def tune(text, params):
