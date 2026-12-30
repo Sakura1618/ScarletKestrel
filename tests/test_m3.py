@@ -220,3 +220,32 @@ class CrossHostTests(unittest.TestCase):
                         complete.replace("1 passed; 0 failed","0 passed; 1 failed")]:
             with self.assertRaises(ValueError):
                 m3_cross.check_log(invalid)
+
+class MetadataTests(unittest.TestCase):
+    def test_release_rejects_opponent_failure_and_assistance_even_if_verdict_is_win(self):
+        from tools.m3_provenance import ensure_control
+        source=m3.P56_RUN/"007/result.json"
+        if not source.exists():
+            self.skipTest("requires local P56 files")
+        row=read(source)
+        ensure_control(row)
+        for seat in ("1","2"):
+            for k,bad in (("frames",0),("domains",3),("stopped",True),("aided",True),("audit",{}),("dropout",True)):
+                fake=deepcopy(row)
+                fake["bots"][seat][k]=bad
+                with self.assertRaises(ValueError):
+                    ensure_control(fake)
+            for k in ("first_loss","first_policy_change","first_missing","first_assistance","mask_intersection","samples"):
+                fake=deepcopy(row)
+                fake["bots"][seat]["guard"][k]=0
+                with self.assertRaises(ValueError):
+                    ensure_control(fake)
+        row["bots"].pop("2")
+        with self.assertRaises(ValueError):
+            ensure_control(row)
+
+    def test_git_inputs_are_verified_as_exact_trees(self):
+        from tools.m3_provenance import tree
+        for invalid in ["--all","bad revision","@{0}",""]:
+            with self.assertRaises(ValueError):
+                tree(invalid,["bot"])
