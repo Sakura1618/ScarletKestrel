@@ -207,6 +207,27 @@ impl View {
         get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Enemy as i64)
     }
 
+    pub fn rally(&self, home: Point, goal: Point) -> Point {
+        let mut cells = [0; 196];
+        let mut q = Find::cells()
+            .seen_by(self.me)
+            .near(cell(home), 8 * 256)
+            .where_prop(Prop::Revealed, Op::Eq, 1)
+            .where_prop(Prop::Passable_Track, Op::Eq, 1)
+            .where_prop(Prop::Obstructed, Op::Eq, 0);
+        let n = q.page(&mut cells, 0).map_or(0, |v| v.0);
+        cells[..n]
+            .iter()
+            .map(|&c| point(Cell(c)))
+            .min_by_key(|p| {
+                (
+                    p.distance2(goal) / 6 + (p.distance2(home) - 36).abs() * 4,
+                    *p,
+                )
+            })
+            .unwrap_or(home)
+    }
+
     pub fn ore(&self, home: Point) -> Option<Point> {
         let mut cells = [0; 160];
         let mut q = Find::cells()

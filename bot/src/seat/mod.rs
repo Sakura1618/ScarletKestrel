@@ -5,6 +5,7 @@ mod view;
 use self::log::event;
 use self::view::{MAX_SEEN, Roster, View, cell, point};
 use crate::economy::{self, Kind};
+use crate::regroup::Phase;
 use crate::strategy::{Contact, Intel, Objective, Point};
 use vera20k_sdk::prelude::*;
 
@@ -28,6 +29,8 @@ struct Player {
     last_move: i32,
     last_order: Objective,
     engaged: bool,
+    phase: Phase,
+    recall: i32,
     contacted: bool,
     found_base: bool,
     last_status: i32,
@@ -60,6 +63,8 @@ impl Player {
             last_move: -500,
             last_order: Objective::Wait,
             engaged: false,
+            phase: Phase::Normal,
+            recall: -300,
             contacted: false,
             found_base: false,
             last_status: -600,
@@ -337,6 +342,34 @@ impl Player {
         {
             army[n] = o.actor;
             n += 1;
+        }
+        let nearby = roster
+            .iter()
+            .filter(|u| {
+                matches!(u.kind, Kind::Tank | Kind::Ifv | Kind::Gi) && u.at.distance2(home) <= 144
+            })
+            .count();
+        let prior = self.phase;
+        self.phase = self.phase.step(self.engaged, n, nearby);
+        if self.phase == Phase::Returning {
+            self.engaged = false;
+            if prior != self.phase {
+                event("SK regroup", &[n as i32, nearby as i32]);
+                self.last_order = Objective::Wait;
+                self.recall = now - 180;
+            }
+            if !self.intel.imminent {
+                if now - self.recall >= 120 && nearby < n {
+                    let rally = self.view.rally(home, goal);
+                    if self.submit(Order::move_to(&army[..n], cell(rally))) {
+                        self.recall = now;
+                        event("SK withdraw", &[n as i32, nearby as i32]);
+                    }
+                }
+                return;
+            }
+        } else if prior == Phase::Returning && n > 0 {
+            event("SK assembled", &[n as i32, nearby as i32]);
         }
         if n == 0 {
             self.engaged = false;

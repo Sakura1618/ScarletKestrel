@@ -2,6 +2,7 @@
 #![deny(unsafe_op_in_unsafe_fn)]
 
 pub mod economy;
+pub mod regroup;
 pub mod strategy;
 
 #[cfg(target_arch = "wasm32")]
