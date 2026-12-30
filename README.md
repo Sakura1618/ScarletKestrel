@@ -1,5 +1,7 @@
 # 绯隼 AI · Scarlet Kestrel
 
+**M3 三阵营开发进行中。** [C35 九组合战报](experiments/m3/c35/index.html) 已有整轮 864 局。出于 22 次对手失效，C35 仅作对照。继续开发的范围限于相同八图。详见 [跨阵营实验](docs/M3.md) 和 [进度交接](STATUS.md)。
+
 **0.2.1 · P56 已在开发集取得 96/96 胜。** 在原版《尤里的复仇》1.001 的美军镜像赛程上，VERA AI 与 SkyLyn Experimental 0.1.3 均为 48 胜、0 负、0 超时。8 张图全部双起点全胜。所有 969,383 步均通过独立复跑和重放核验。独立地图和其他阵营尚未验收。
 
 [当前模块](artifacts/0.2.1/ScarletKestrel.wasm)　·　[交互战报](experiments/m2plus/report/index.html)　·　[强化分析](docs/M2强化.md)　·　[进度交接](STATUS.md)　·　[设计与公平边界](docs/设计.md)
@@ -10,10 +12,10 @@
 
 ```powershell
 Set-Location -LiteralPath 'I:\Red Alert 2\ScarletKestrel'
-python -X utf8 -m tools.verify_p56
+python -X utf8 -m tools.m3_baseline
 ```
 
-要连同归档和重编一起验证，可加 `--archives --rebuild`。如需在修改后的开发树里只读复核历史计分与回放，使用下列命令。
+M3 工作树下，以上命令从 Git 的原交付标签核验 P56 文件。若需连同 P56 归档和重编一起验证，在其原工作树中执行 `python -X utf8 -m tools.verify_p56 --archives --rebuild`。如需在修改后的开发树里只读复核历史计分与回放，使用下列命令。
 
 ```powershell
 python -X utf8 -m tools.m2_verify runs/m2-p56-final-20261230T155750798174Z --proof runs/m2-proof-20261230T160150080884Z

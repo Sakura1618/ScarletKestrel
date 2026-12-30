@@ -1,0 +1,76 @@
+{
+  "label": "c44-mix",
+  "groups": "YS",
+  "question": "Bring Yuri reserve infantry to the first armored contact. Compare one to four early tanks, a smaller initial reserve and earlier vehicles.",
+  "base": {
+    "OIL_LIMIT": 0,
+    "YURI_MIX_HEAVY": 2,
+    "YURI_MIX": 2,
+    "TOWERS": 0
+  },
+  "variants": [
+    {},
+    {
+      "YURI_MIX_HEAVY": 1
+    },
+    {
+      "YURI_MIX_HEAVY": 3
+    },
+    {
+      "YURI_MIX_HEAVY": 4
+    },
+    {
+      "YURI_MIX_HEAVY": 2,
+      "YURI_HOME": 9
+    },
+    {
+      "YURI_MIX_HEAVY": 2,
+      "YURI_HOME": 16
+    },
+    {
+      "YURI_MIX_HEAVY": 2,
+      "ORE_FIRST": 1
+    },
+    {
+      "YURI_MIX_HEAVY": 1,
+      "ORE_FIRST": 1
+    },
+    {
+      "YURI_MIX_HEAVY": 2,
+      "ORE_FIRST": 0,
+      "YURI_HOME": 8
+    },
+    {
+      "YURI_MIX_HEAVY": 1,
+      "ORE_FIRST": 0,
+      "YURI_HOME": 10,
+      "BARRACKS": 1
+    },
+    {
+      "YURI_MIX_HEAVY": 2,
+      "ORE_FIRST": 0,
+      "YURI_HOME": 10,
+      "BARRACKS": 1
+    },
+    {
+      "YURI_MIX_HEAVY": 1,
+      "ORE_FIRST": 0,
+      "YURI_HOME": 6,
+      "BARRACKS": 1
+    }
+  ],
+  "stages": [
+    {
+      "selection": "7,8,9,10,11,12,67,68",
+      "advance": 5
+    },
+    {
+      "selection": "19,20,21,22,23,24,35,36,47,48,55,56,57,58,59,60,71,72,83,84,93,94,95,96",
+      "advance": 2
+    },
+    {
+      "selection": "skylyn",
+      "advance": 1
+    }
+  ]
+}
