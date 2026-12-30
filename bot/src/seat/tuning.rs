@@ -5,5 +5,5 @@ pub const RESERVE: i32 = 10;
 pub const CONTACTS: usize = 2;
 pub const DEPLOY_PERIOD: i32 = 24;
 pub const DEPLOY_RADIUS2: i32 = 25;
-pub const REORDER: i32 = 60;
+pub const REORDER: i32 = 135;
 pub const REDIRECT: i32 = 60;
