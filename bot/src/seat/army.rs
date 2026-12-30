@@ -519,7 +519,16 @@ impl Player {
         {
             return;
         }
-        if self.infantry_pressure
+        if self.joint_push()
+            && self.attacks == 0
+            && !self.intel.imminent
+            && now < 8800
+            && roster.base.tanks < ARMOR_LEAD
+        {
+            return;
+        }
+        if !self.joint_push()
+            && self.infantry_pressure
             && self.infantry_orders > 0
             && self.infantry_orders < self.view.side.squad() as i32 + 4
             && n < self.view.side.squad()

@@ -44,6 +44,10 @@ impl Player {
         }
     }
 
+    pub(super) fn joint_push(&self) -> bool {
+        ARMOR_LEAD > 0 && self.extra_wave()
+    }
+
     fn fund_pressure(&self, roster: &Roster, now: i32) -> Option<Kind> {
         let b = roster.base;
         if self.view.side == Faction::Yuri
@@ -99,7 +103,7 @@ impl Player {
     }
 
     fn supply_front(&self, now: i32, b: economy::Base) -> bool {
-        self.combined
+        (self.combined || self.joint_push())
             && now < REPLACE_BY
             && b.miners > 0
             && b.factories > 0
@@ -194,6 +198,7 @@ impl Player {
                 && self.industry.is_none_or(|t| now - t < 240)
                 && now < SCOUT_DEADLINE)
             && !(k == Kind::Factory
+                && !self.joint_push()
                 && self.extra_wave()
                 && now < self.view.side.push_until()
                 && self.infantry_orders < self.rifles())
@@ -232,6 +237,11 @@ impl Player {
         } else if self.need_support(now, roster) {
             self.recruit(roster);
         } else if self.infantry_orders < self.rifles()
+            && (!self.joint_push()
+                || self.infantry_orders < FOOT_SCREEN
+                || base.tanks >= SUPPORT_RESUME
+                || self.attacks > 0
+                || now > 8800)
             && base.barracks > 0
             && (self.view.side != Faction::Allied
                 || ALLIED_MINES <= 1

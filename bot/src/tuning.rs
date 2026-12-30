@@ -111,3 +111,7 @@ pub const YURI_MINES: i32 = 2;
 pub const REPLAN_UNTIL: i32 = 3000;
 
 pub const REPLACE_BY: i32 = 9400;
+
+pub const ARMOR_LEAD: i32 = 0;
+pub const FOOT_SCREEN: i32 = 12;
+pub const SUPPORT_RESUME: i32 = 1;
