@@ -25,7 +25,9 @@ impl Response {
     }
 
     pub fn squad(self, own: Faction) -> usize {
-        if self.conscripts(own) {
+        if own == Faction::Yuri && self.line == Some(Faction::Soviet) {
+            REINFORCED_SQUAD
+        } else if self.conscripts(own) {
             RUSH_SQUAD
         } else {
             own.squad()
@@ -63,7 +65,7 @@ mod tests {
         assert!(c.conscripts(Faction::Soviet));
         assert!(!c.conscripts(Faction::Allied));
         assert_eq!(c.squad(Faction::Allied), FIRST_GROUP);
-        assert_eq!(c.squad(Faction::Yuri), YURI_SQUAD);
+        assert_eq!(c.squad(Faction::Yuri), REINFORCED_SQUAD);
         c.identify([4, 0, 0]);
         assert_eq!(c.line, Some(Faction::Soviet));
     }

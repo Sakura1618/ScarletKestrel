@@ -61,7 +61,11 @@ impl Player {
     }
 
     pub(super) fn rifles(&self) -> i32 {
-        if self.response.conscripts(self.view.side) {
+        if self.retired_yard {
+            // No new buildings can be ordered. Existing barracks are the only
+            // reliable route to reinforcements as long as a miner returns.
+            REPLACEMENT_CAP
+        } else if self.response.conscripts(self.view.side) {
             RUSH_LIMIT
         } else if self.view.side == Faction::Allied && self.extra_wave() {
             FOREIGN_LIMIT
@@ -223,7 +227,9 @@ impl Player {
         if LIQUIDATE > 0
             && match self.view.side {
                 Faction::Allied => self.response.line == Some(Faction::Soviet),
-                Faction::Soviet => self.response.line.is_some(),
+                Faction::Soviet => {
+                    matches!(self.response.line, Some(Faction::Allied | Faction::Yuri))
+                }
                 Faction::Yuri => {
                     matches!(self.response.line, Some(Faction::Yuri | Faction::Soviet))
                 }
@@ -343,6 +349,12 @@ impl Player {
             && self.submit(Order::queue_production(self.view.ty(Kind::Rifle)))
         {
             self.infantry_orders += 1;
+            if self.retired_yard && self.infantry_orders % 30 == 0 {
+                event(
+                    "SK replacements",
+                    &[self.infantry_orders, base.cash, base.miners],
+                );
+            }
         }
         if base.factories > 0 {
             self.queue_checks += 1;
