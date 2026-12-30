@@ -15,17 +15,18 @@ pub enum Kind {
     Ifv,
     Gi,
     Guardian,
+    Air,
+    Harrier,
     #[default]
     Other,
 }
 
-pub const TYPES: [&str; 12] = [
-    "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV", "E1",
-    "GGI",
+pub const TYPES: [&str; 14] = [
+    "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV", "E1", "GGI","AMRADR","ORCA",
 ];
 
 impl Kind {
-    pub const ALL: [Self; 12] = [
+    pub const ALL: [Self; 14] = [
         Self::Mcv,
         Self::Yard,
         Self::Power,
@@ -38,6 +39,8 @@ impl Kind {
         Self::Ifv,
         Self::Gi,
         Self::Guardian,
+        Self::Air,
+        Self::Harrier,
     ];
 }
 
@@ -50,6 +53,8 @@ pub struct Base {
     pub miners: i32,
     pub tanks: i32,
     pub dogs: i32,
+    pub air: i32,
+    pub bombers: i32,
     pub ifvs: i32,
     pub reserve: i32,
     pub cash: i32,
@@ -65,6 +70,8 @@ impl Base {
             Kind::Miner => self.miners += 1,
             Kind::Tank => self.tanks += 1,
             Kind::Dog => self.dogs += 1,
+            Kind::Air => self.air += 1,
+            Kind::Harrier=>self.bombers+=1,
             Kind::Ifv => self.ifvs += 1,
             _ => {}
         }

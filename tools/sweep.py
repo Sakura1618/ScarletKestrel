@@ -10,9 +10,9 @@ from . import develop
 from .workspace import LAB, ROOT, SDK, stamp, require, save
 from .build import RUST
 
-RANGES = {"PRESS": (0,3), "OFFSET": (0,36), "OPPOSITE": (0,1), "COUNTER": (0,20), "LOSS_LIMIT": (0,5), "WIDTH": (6,36), "BACK": (0,30), "BAND": (1,30), "QUORUM": (1,20),
+RANGES = {"STRIKE": (0,4), "LOSS_LIMIT": (1,5), "FLIGHT": (1,4), "WIDTH": (6,36), "BACK": (0,30), "BAND": (1,30), "QUORUM": (1,20),
           "TURN": (1,36), "DEPTH": (0,30), "SECURE": (0,1500), "DRILL": (12,360),
-          "STEP": (24,300), "RESUME": (12,144), "ARMOR": (1,14),
+          "STEP": (24,300), "RESUME": (12,144), "ARMOR": (5,14),
           "FIRST_GROUP": (6,38), "WAVE_LIMIT": (15,62), "RESERVE": (0,22),
           "CONTACTS": (1,6), "DEPLOY_PERIOD": (12,96), "DEPLOY_RADIUS2": (8,64),
           "REORDER": (12,420), "REDIRECT": (12,240)}
