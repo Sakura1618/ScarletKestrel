@@ -1,0 +1,4491 @@
+[
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15060,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 75220,
+        "peak": 142762,
+        "ticks": 15059
+      },
+      {
+        "events": {},
+        "guards": 8164,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 72026,
+        "peak": 137184,
+        "ticks": 8163
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18902,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 44973,
+        "peak": 136044,
+        "ticks": 18901
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18492,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 50153,
+        "peak": 138556,
+        "ticks": 18491
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18477,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 63353,
+        "peak": 136680,
+        "ticks": 18476
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17032,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 58121,
+        "peak": 142872,
+        "ticks": 17031
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18033,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 57481,
+        "peak": 126789,
+        "ticks": 18032
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 24893,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 64351,
+        "peak": 135150,
+        "ticks": 24892
+      }
+    ],
+    "label": "c59-density-s1-01",
+    "results": "a25e1e3609fe419c4f57163a8a5b23e9ea999c310345bc5abb8e652935e73ae0",
+    "run": "m3-c59-density-s1-01-20261230T193258819835Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "d5b225800b6d3321fdc2e6f79fff29a28f1d97d4b95d2c9b78e3afcab52020fe",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 75220,
+      "mirror_wins": 0,
+      "peak": 142872,
+      "ticks": 139045,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14738,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 77743,
+        "peak": 141125,
+        "ticks": 14737
+      },
+      {
+        "events": {},
+        "guards": 8396,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 73725,
+        "peak": 139513,
+        "ticks": 8395
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 26817,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 53682,
+        "peak": 138436,
+        "ticks": 26816
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17267,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 54419,
+        "peak": 137987,
+        "ticks": 17266
+      },
+      {
+        "events": {},
+        "guards": 7132,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 100593,
+        "peak": 139599,
+        "ticks": 7131
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17040,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 59489,
+        "peak": 139600,
+        "ticks": 17039
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27906,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 56782,
+        "peak": 132536,
+        "ticks": 27905
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18245,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 69592,
+        "peak": 132762,
+        "ticks": 18244
+      }
+    ],
+    "label": "c59-density-s1-02",
+    "results": "31655bb28d8014a6ee84c41b46b0486129eb8ececb60c96864b14f7c0767db9a",
+    "run": "m3-c59-density-s1-02-20261230T193415805479Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 22
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "c2b1299d7a0c3d43df0ade343809cbd6ff19673556df201324db45f4d1c799d4",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100593,
+      "mirror_wins": 0,
+      "peak": 141125,
+      "ticks": 137533,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14346,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 75905,
+        "peak": 155538,
+        "ticks": 14345
+      },
+      {
+        "events": {},
+        "guards": 8497,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 75018,
+        "peak": 137673,
+        "ticks": 8496
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21205,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 51824,
+        "peak": 156932,
+        "ticks": 21204
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29372,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 54067,
+        "peak": 146011,
+        "ticks": 29371
+      },
+      {
+        "events": {},
+        "guards": 9876,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 80590,
+        "peak": 146880,
+        "ticks": 9875
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15625,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 65582,
+        "peak": 146415,
+        "ticks": 15624
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22381,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 61654,
+        "peak": 131290,
+        "ticks": 22380
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22565,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 66121,
+        "peak": 113233,
+        "ticks": 22564
+      }
+    ],
+    "label": "c59-density-s1-03",
+    "results": "cc14dbce0826d16fb5d8733ae95a239f0bd8862f078831615506c83d210f56f9",
+    "run": "m3-c59-density-s1-03-20261230T193545890119Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 26
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "3bf421a20a65643f23af1dbc8394bdb6b8e5d5dfd00a6ac9cfddd06bca323a49",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 80590,
+      "mirror_wins": 0,
+      "peak": 156932,
+      "ticks": 143859,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14349,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 77911,
+        "peak": 154072,
+        "ticks": 14348
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13370,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 67212,
+        "peak": 137062,
+        "ticks": 13369
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24168,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 48533,
+        "peak": 131465,
+        "ticks": 24167
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 30850,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 52875,
+        "peak": 146417,
+        "ticks": 30849
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18292,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 72164,
+        "peak": 145425,
+        "ticks": 18291
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24626,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 61476,
+        "peak": 144017,
+        "ticks": 24625
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24688,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 63559,
+        "peak": 145212,
+        "ticks": 24687
+      },
+      {
+        "events": {},
+        "guards": 8304,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 70793,
+        "peak": 119733,
+        "ticks": 8303
+      }
+    ],
+    "label": "c59-density-s1-04",
+    "results": "bd1b9753caf1d45c79b50f5d448b50a55e7bf8b5d318aa958fd46cffc1a3dd99",
+    "run": "m3-c59-density-s1-04-20261230T193702831016Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 29
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "1969e4d9ce347b752c7c83481008df8f819eacc0a8573c13b87ff6f27a59dd94",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 77911,
+      "mirror_wins": 0,
+      "peak": 154072,
+      "ticks": 158639,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17908,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 77058,
+        "peak": 154004,
+        "ticks": 17907
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18626,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 71211,
+        "peak": 131559,
+        "ticks": 18625
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24762,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 55705,
+        "peak": 140822,
+        "ticks": 24761
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22054,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 68929,
+        "peak": 154485,
+        "ticks": 22053
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22777,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75208,
+        "peak": 154319,
+        "ticks": 22776
+      },
+      {
+        "events": {},
+        "guards": 7158,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 100007,
+        "peak": 155174,
+        "ticks": 7157
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 27055,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 62696,
+        "peak": 149878,
+        "ticks": 27054
+      },
+      {
+        "events": {},
+        "guards": 7641,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 72379,
+        "peak": 138809,
+        "ticks": 7640
+      }
+    ],
+    "label": "c59-density-s1-05",
+    "results": "63c6a0dd301107606b16022796d03379993c5208e763f66a35f5b031c0f57e86",
+    "run": "m3-c59-density-s1-05-20261230T193831878615Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 32
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "f753c4cd1a83a43c05b1b2280c6887e79099c14904c960f136a03ec26ba1d6a6",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100007,
+      "mirror_wins": 0,
+      "peak": 155174,
+      "ticks": 147973,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14682,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78679,
+        "peak": 154932,
+        "ticks": 14681
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14037,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 70451,
+        "peak": 159269,
+        "ticks": 14036
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23685,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 55466,
+        "peak": 145711,
+        "ticks": 23684
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23716,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 59452,
+        "peak": 162466,
+        "ticks": 23715
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17388,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 77929,
+        "peak": 153664,
+        "ticks": 17387
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17694,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 86559,
+        "peak": 149329,
+        "ticks": 17693
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16449,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 68315,
+        "peak": 143821,
+        "ticks": 16448
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 26968,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 65580,
+        "peak": 150791,
+        "ticks": 26967
+      }
+    ],
+    "label": "c59-density-s1-06",
+    "results": "b3fba939c3974f10e69fbd84cbb9cb233d12d08bffc13739749e039bf020ec7d",
+    "run": "m3-c59-density-s1-06-20261230T193947524100Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 34
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "e7819cd507daca5931aa0a90dd3f86c41eaf58e4914fb267f43538a679aef6cd",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 86559,
+      "mirror_wins": 0,
+      "peak": 162466,
+      "ticks": 154611,
+      "total": 8,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15496,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 83431,
+        "peak": 181324,
+        "ticks": 15495
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14554,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 70382,
+        "peak": 149768,
+        "ticks": 14553
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18673,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 59046,
+        "peak": 133501,
+        "ticks": 18672
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27044,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 62806,
+        "peak": 154795,
+        "ticks": 27043
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16086,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 82048,
+        "peak": 165428,
+        "ticks": 16085
+      },
+      {
+        "events": {},
+        "guards": 8092,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 87151,
+        "peak": 157732,
+        "ticks": 8091
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16517,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 68447,
+        "peak": 146360,
+        "ticks": 16516
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25009,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 62792,
+        "peak": 149312,
+        "ticks": 25008
+      }
+    ],
+    "label": "c59-density-s1-07",
+    "results": "d7395c9ba4fbce3984e714f84e30241a7aa810a4d7428bf0b4ffd3f5cf306cfc",
+    "run": "m3-c59-density-s1-07-20261230T194115734220Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 37
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "2bb62a6fff8876532b364c842a83dff44e04ab994c4cd1a37bb7b85dc8f7bee5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87151,
+      "mirror_wins": 0,
+      "peak": 181324,
+      "ticks": 141463,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15164,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78862,
+        "peak": 151719,
+        "ticks": 15163
+      },
+      {
+        "events": {},
+        "guards": 9391,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 73877,
+        "peak": 140811,
+        "ticks": 9390
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 30687,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 55542,
+        "peak": 143288,
+        "ticks": 30686
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20839,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 62535,
+        "peak": 143068,
+        "ticks": 20838
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15274,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75364,
+        "peak": 146187,
+        "ticks": 15273
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24268,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 68823,
+        "peak": 146656,
+        "ticks": 24267
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 28562,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 70206,
+        "peak": 149986,
+        "ticks": 28561
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23378,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 68394,
+        "peak": 126058,
+        "ticks": 23377
+      }
+    ],
+    "label": "c59-density-s1-08",
+    "results": "952ce4c89f5a51bfb38a334d85812c7b0f23231f27018be452b828e0c3b4fa06",
+    "run": "m3-c59-density-s1-08-20261230T194250609603Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 2,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 30
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "00da70e0012344f7b93f7fda72d8a00b11b2ad6baef0ef9c96e5b818ac56a462",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 78862,
+      "mirror_wins": 0,
+      "peak": 151719,
+      "ticks": 167555,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14662,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 68792,
+        "peak": 158189,
+        "ticks": 14661
+      },
+      {
+        "events": {},
+        "guards": 9282,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 73864,
+        "peak": 141292,
+        "ticks": 9281
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 25897,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 51381,
+        "peak": 132416,
+        "ticks": 25896
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26680,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 49787,
+        "peak": 155061,
+        "ticks": 26679
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21852,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 72449,
+        "peak": 149940,
+        "ticks": 21851
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19253,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 62540,
+        "peak": 147398,
+        "ticks": 19252
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19664,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 53769,
+        "peak": 143524,
+        "ticks": 19663
+      },
+      {
+        "events": {},
+        "guards": 14431,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 61559,
+        "peak": 123123,
+        "ticks": 14430
+      }
+    ],
+    "label": "c59-density-s1-09",
+    "results": "6d0e994b625e1a7ae22831990ec3d415a4c4d3eb21a4f0825ff181ba7d199b34",
+    "run": "m3-c59-density-s1-09-20261230T194414873608Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 0,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 29
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "3789cfead64291800cee8fd5f8698236bdab5af2b1bf5c32996022f3aa8bceea",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 73864,
+      "mirror_wins": 0,
+      "peak": 158189,
+      "ticks": 151713,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8452,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 87959,
+        "peak": 154685,
+        "ticks": 8451
+      },
+      {
+        "events": {},
+        "guards": 8904,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 73401,
+        "peak": 136619,
+        "ticks": 8903
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22472,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 51757,
+        "peak": 134449,
+        "ticks": 22471
+      },
+      {
+        "events": {},
+        "guards": 7680,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 78869,
+        "peak": 142313,
+        "ticks": 7679
+      },
+      {
+        "events": {},
+        "guards": 8086,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 89698,
+        "peak": 145432,
+        "ticks": 8085
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17790,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 63553,
+        "peak": 151057,
+        "ticks": 17789
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19532,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 58597,
+        "peak": 137738,
+        "ticks": 19531
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22504,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 62760,
+        "peak": 113962,
+        "ticks": 22503
+      }
+    ],
+    "label": "c59-density-s1-10",
+    "results": "5f2a030dfa967f76812deb4836b5e68193d93c60d0dfddffd9def580b98817fa",
+    "run": "m3-c59-density-s1-10-20261230T194529392879Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "LEAD": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "598d8ac0566325be9da123fe758e6f03a64e3267d81ad000fa9e2a544f363de2",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 89698,
+      "mirror_wins": 0,
+      "peak": 154685,
+      "ticks": 115412,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16820,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 77535,
+        "peak": 164129,
+        "ticks": 16819
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14120,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 68399,
+        "peak": 149591,
+        "ticks": 14119
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20475,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 46964,
+        "peak": 143894,
+        "ticks": 20474
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23015,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 68616,
+        "peak": 155436,
+        "ticks": 23014
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14809,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 76689,
+        "peak": 145432,
+        "ticks": 14808
+      },
+      {
+        "events": {},
+        "guards": 9969,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 79122,
+        "peak": 153447,
+        "ticks": 9968
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 19198,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 60646,
+        "peak": 141526,
+        "ticks": 19197
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 25561,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 69458,
+        "peak": 140458,
+        "ticks": 25560
+      }
+    ],
+    "label": "c59-density-s1-11",
+    "results": "06cc78650ecf06b7e98439679535c67c1fd05432c7658ba6817b0433e207968a",
+    "run": "m3-c59-density-s1-11-20261230T194645568811Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "LEAD": 12,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "6d4599588d98d277b7fcc1827bb577285a69f1f6ac5be86e5a9e51daff9cb961",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 79122,
+      "mirror_wins": 0,
+      "peak": 164129,
+      "ticks": 143959,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17625,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 69214,
+        "peak": 153157,
+        "ticks": 17624
+      },
+      {
+        "events": {},
+        "guards": 8720,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 71471,
+        "peak": 129795,
+        "ticks": 8719
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 26674,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 47500,
+        "peak": 143086,
+        "ticks": 26673
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18470,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 57454,
+        "peak": 139979,
+        "ticks": 18469
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18595,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 67407,
+        "peak": 134980,
+        "ticks": 18594
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 34160,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 43066,
+        "peak": 141317,
+        "ticks": 34159
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20947,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 54925,
+        "peak": 131062,
+        "ticks": 20946
+      },
+      {
+        "events": {},
+        "guards": 9564,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 63415,
+        "peak": 113234,
+        "ticks": 9563
+      }
+    ],
+    "label": "c59-density-s1-12",
+    "results": "fd4daf253f37567e55a5c17bf991cef8bde707f3074d9c6a0ffd99767df32c0e",
+    "run": "m3-c59-density-s1-12-20261230T194825791765Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "VOLLEY_FRAMES": 48,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 26
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "df8248918e2405f4e157d34a97777c1ddb5850c3ad5ace57b48c4dcf3049932d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 71471,
+      "mirror_wins": 0,
+      "peak": 153157,
+      "ticks": 154747,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17441,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78594,
+        "peak": 154073,
+        "ticks": 17440
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14989,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 80914,
+        "peak": 134802,
+        "ticks": 14988
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 21338,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 50546,
+        "peak": 143298,
+        "ticks": 21337
+      },
+      {
+        "events": {},
+        "guards": 6588,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 126666,
+        "peak": 156042,
+        "ticks": 6587
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14555,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 106499,
+        "peak": 145426,
+        "ticks": 14554
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14954,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 88490,
+        "peak": 144477,
+        "ticks": 14953
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16248,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 68314,
+        "peak": 146447,
+        "ticks": 16247
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27799,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 72224,
+        "peak": 120941,
+        "ticks": 27798
+      }
+    ],
+    "label": "c59-density-s1-13",
+    "results": "b4182490661da0eb5c7dfb6a32096c225dd006edae497904801b2e34b5eaf5e3",
+    "run": "m3-c59-density-s1-13-20261230T195010622568Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "VOLLEY_FRAMES": 12,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 29
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "6947fb63857bdcbcce2d1fa43d485baab6ea8868d62daaca52fd766a8e6d19ca",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 126666,
+      "mirror_wins": 0,
+      "peak": 156042,
+      "ticks": 133904,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19238,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 75061,
+        "peak": 158760,
+        "ticks": 19237
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13951,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 74255,
+        "peak": 141103,
+        "ticks": 13950
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22505,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49099,
+        "peak": 139978,
+        "ticks": 22504
+      },
+      {
+        "events": {},
+        "guards": 6887,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 86471,
+        "peak": 145475,
+        "ticks": 6886
+      },
+      {
+        "events": {},
+        "guards": 8147,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 92471,
+        "peak": 145358,
+        "ticks": 8146
+      },
+      {
+        "events": {},
+        "guards": 6472,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 115919,
+        "peak": 152213,
+        "ticks": 6471
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23262,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 85919,
+        "peak": 141242,
+        "ticks": 23261
+      },
+      {
+        "events": {},
+        "guards": 6886,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 83520,
+        "peak": 126610,
+        "ticks": 6885
+      }
+    ],
+    "label": "c59-density-s1-14",
+    "results": "f98c6d7505c034d83dde5d095e7e4e36769cf1d9524c28e71f4dbbc968ab1742",
+    "run": "m3-c59-density-s1-14-20261230T195153953784Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28,
+        "YURI_WHEEL": 0
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "a84143c2ddf14007682daeb2e9937e7083d6f5499f66cb8aa468a619e536b0f0",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115919,
+      "mirror_wins": 0,
+      "peak": 158760,
+      "ticks": 107340,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20422,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 76599,
+        "peak": 134881,
+        "ticks": 20421
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14802,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 85178,
+        "peak": 137605,
+        "ticks": 14801
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22719,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49136,
+        "peak": 142552,
+        "ticks": 22718
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29965,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 52975,
+        "peak": 140292,
+        "ticks": 29964
+      },
+      {
+        "events": {},
+        "guards": 7525,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 103289,
+        "peak": 142917,
+        "ticks": 7524
+      },
+      {
+        "events": {},
+        "guards": 6722,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 110754,
+        "peak": 146909,
+        "ticks": 6721
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20050,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 68471,
+        "peak": 131635,
+        "ticks": 20049
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 26579,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 68820,
+        "peak": 112130,
+        "ticks": 26578
+      }
+    ],
+    "label": "c59-density-s1-15",
+    "results": "2d582fcfb72bbde60550a5d7f81c5a6709054f316732cc1e075e8c947e1062da",
+    "run": "m3-c59-density-s1-15-20261230T195303569825Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 3,
+        "YURI_SQUAD": 26
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "6ff2eba44a41cc86b8e4eb9ebcd5ae75bf8b21abfb3450ec5c874acc73532f42",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110754,
+      "mirror_wins": 0,
+      "peak": 146909,
+      "ticks": 148776,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19187,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78892,
+        "peak": 146920,
+        "ticks": 19186
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15865,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 75877,
+        "peak": 134921,
+        "ticks": 15864
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25724,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 58338,
+        "peak": 132107,
+        "ticks": 25723
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23615,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 62739,
+        "peak": 134919,
+        "ticks": 23614
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16773,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 81063,
+        "peak": 135397,
+        "ticks": 16772
+      },
+      {
+        "events": {},
+        "guards": 7599,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 86084,
+        "peak": 129695,
+        "ticks": 7598
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17749,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 62046,
+        "peak": 127372,
+        "ticks": 17748
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 28532,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 77685,
+        "peak": 133989,
+        "ticks": 28531
+      }
+    ],
+    "label": "c59-density-s1-16",
+    "results": "658237fdea4c36d124daf5e7309c8f62160ae513e050f678eb28f670d299b5b7",
+    "run": "m3-c59-density-s1-16-20261230T195428888017Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 2,
+        "YURI_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "0dd1d842dbb30ea92d75b553828c8ad729c53a25ee7151aba13187536e7243a5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 86084,
+      "mirror_wins": 0,
+      "peak": 146920,
+      "ticks": 155036,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17503,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 87017,
+        "peak": 176969,
+        "ticks": 17502
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14811,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 77471,
+        "peak": 182227,
+        "ticks": 14810
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 33844,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 58094,
+        "peak": 155762,
+        "ticks": 33843
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24202,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 69688,
+        "peak": 155404,
+        "ticks": 24201
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17181,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 83510,
+        "peak": 157129,
+        "ticks": 17180
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23168,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 98483,
+        "peak": 152479,
+        "ticks": 23167
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20250,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 64532,
+        "peak": 172409,
+        "ticks": 20249
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 28278,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 63792,
+        "peak": 142271,
+        "ticks": 28277
+      }
+    ],
+    "label": "c59-density-s1-17",
+    "results": "c2bcd0c2fdae425bf6e7297aee09271301349d7fdecd159af74849a771797117",
+    "run": "m3-c59-density-s1-17-20261230T195546482709Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 2,
+        "YURI_SQUAD": 36
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "5c9c470a5409ed124b3f885416e541723b9756cd13e1ce19db450d17c6b0b074",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98483,
+      "mirror_wins": 0,
+      "peak": 182227,
+      "ticks": 179229,
+      "total": 8,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18918,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78527,
+        "peak": 158834,
+        "ticks": 18917
+      },
+      {
+        "events": {},
+        "guards": 8679,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 73983,
+        "peak": 141233,
+        "ticks": 8678
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 21505,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 48989,
+        "peak": 140052,
+        "ticks": 21504
+      },
+      {
+        "events": {},
+        "guards": 6887,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 86545,
+        "peak": 145548,
+        "ticks": 6886
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15565,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75616,
+        "peak": 145432,
+        "ticks": 15564
+      },
+      {
+        "events": {},
+        "guards": 6532,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 115554,
+        "peak": 152287,
+        "ticks": 6531
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19670,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 60169,
+        "peak": 139839,
+        "ticks": 19669
+      },
+      {
+        "events": {},
+        "guards": 7780,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 71456,
+        "peak": 125092,
+        "ticks": 7779
+      }
+    ],
+    "label": "c59-density-s1-18",
+    "results": "ba7fedf3b1f117aaaff23b51aada2a5172ed3b7d419a1bb95d2f9f0e8190504a",
+    "run": "m3-c59-density-s1-18-20261230T195724368118Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "WALK": 1,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "2970cb85685be4dca77859fcebc00ef7edc629506f005a7df8d91e7b022f9574",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115554,
+      "mirror_wins": 0,
+      "peak": 158834,
+      "ticks": 105528,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 9552,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 79220,
+        "peak": 148122,
+        "ticks": 9551
+      },
+      {
+        "events": {},
+        "guards": 9318,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 74827,
+        "peak": 130868,
+        "ticks": 9317
+      },
+      {
+        "events": {},
+        "guards": 6801,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 70217,
+        "peak": 125600,
+        "ticks": 6800
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15542,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 84971,
+        "peak": 126166,
+        "ticks": 15541
+      },
+      {
+        "events": {},
+        "guards": 8368,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 83165,
+        "peak": 148708,
+        "ticks": 8367
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17533,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 70359,
+        "peak": 145550,
+        "ticks": 17532
+      },
+      {
+        "events": {},
+        "guards": 8848,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 87497,
+        "peak": 134815,
+        "ticks": 8847
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21388,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 81128,
+        "peak": 129814,
+        "ticks": 21387
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16863,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 75057,
+        "peak": 140375,
+        "ticks": 16862
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15970,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 72525,
+        "peak": 133766,
+        "ticks": 15969
+      },
+      {
+        "events": {},
+        "guards": 7379,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 109671,
+        "peak": 158702,
+        "ticks": 7378
+      },
+      {
+        "events": {},
+        "guards": 7651,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 67553,
+        "peak": 137198,
+        "ticks": 7650
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26992,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 55133,
+        "peak": 148467,
+        "ticks": 26991
+      },
+      {
+        "events": {},
+        "guards": 7608,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 100707,
+        "peak": 143305,
+        "ticks": 7607
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20667,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 61948,
+        "peak": 124849,
+        "ticks": 20666
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22378,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 63957,
+        "peak": 144851,
+        "ticks": 22377
+      }
+    ],
+    "label": "c59-density-s2-14",
+    "results": "70673e55c45644b06ec3ff830986c4dd9bb747561f6d5d36e63f21a27764a4bb",
+    "run": "m3-c59-density-s2-14-20261230T195818104917Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28,
+        "YURI_WHEEL": 0
+      },
+      "stage": 2,
+      "variant": 14
+    },
+    "sha256": "a84143c2ddf14007682daeb2e9937e7083d6f5499f66cb8aa468a619e536b0f0",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 109671,
+      "mirror_wins": 0,
+      "peak": 158702,
+      "ticks": 222842,
+      "total": 16,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16536,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 77645,
+        "peak": 144903,
+        "ticks": 16535
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14729,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 65875,
+        "peak": 117945,
+        "ticks": 14728
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 15600,
+        "key": "YS013",
+        "outcome": "loss",
+        "p99": 50382,
+        "peak": 121658,
+        "ticks": 15599
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18954,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 51915,
+        "peak": 125777,
+        "ticks": 18953
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19202,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 68869,
+        "peak": 146752,
+        "ticks": 19201
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21511,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 62638,
+        "peak": 154952,
+        "ticks": 21510
+      },
+      {
+        "events": {},
+        "guards": 8273,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 80453,
+        "peak": 140579,
+        "ticks": 8272
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20992,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 81888,
+        "peak": 129240,
+        "ticks": 20991
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18339,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 76273,
+        "peak": 137174,
+        "ticks": 18338
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15250,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 80549,
+        "peak": 133840,
+        "ticks": 15249
+      },
+      {
+        "events": {},
+        "guards": 8022,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 106487,
+        "peak": 158776,
+        "ticks": 8021
+      },
+      {
+        "events": {},
+        "guards": 7402,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 67630,
+        "peak": 134853,
+        "ticks": 7401
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16685,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 71064,
+        "peak": 147725,
+        "ticks": 16684
+      },
+      {
+        "events": {},
+        "guards": 8124,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 84457,
+        "peak": 148105,
+        "ticks": 8123
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16987,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 62228,
+        "peak": 126597,
+        "ticks": 16986
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24987,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 62932,
+        "peak": 131010,
+        "ticks": 24986
+      }
+    ],
+    "label": "c59-density-s2-10",
+    "results": "26a8744ac0ddc8a78a7740c42003217e9e5f6899a54d0989fbb69440cef7c3e6",
+    "run": "m3-c59-density-s2-10-20261230T200003799472Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "LEAD": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 10
+    },
+    "sha256": "598d8ac0566325be9da123fe758e6f03a64e3267d81ad000fa9e2a544f363de2",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 12,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106487,
+      "mirror_wins": 0,
+      "peak": 158776,
+      "ticks": 251577,
+      "total": 16,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17961,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 75582,
+        "peak": 145947,
+        "ticks": 17960
+      },
+      {
+        "events": {},
+        "guards": 8917,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 74998,
+        "peak": 128967,
+        "ticks": 8916
+      },
+      {
+        "events": {},
+        "guards": 7240,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 68267,
+        "peak": 125674,
+        "ticks": 7239
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26795,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 42728,
+        "peak": 125777,
+        "ticks": 26794
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15758,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 78632,
+        "peak": 147202,
+        "ticks": 15757
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21998,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 64095,
+        "peak": 155830,
+        "ticks": 21997
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18982,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 80543,
+        "peak": 142708,
+        "ticks": 18981
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18769,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 88639,
+        "peak": 129814,
+        "ticks": 18768
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18312,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 72704,
+        "peak": 137174,
+        "ticks": 18311
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15474,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 72735,
+        "peak": 133840,
+        "ticks": 15473
+      },
+      {
+        "events": {},
+        "guards": 7374,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 109282,
+        "peak": 158775,
+        "ticks": 7373
+      },
+      {
+        "events": {},
+        "guards": 8169,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 67001,
+        "peak": 137272,
+        "ticks": 8168
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15418,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 74279,
+        "peak": 148541,
+        "ticks": 15417
+      },
+      {
+        "events": {},
+        "guards": 7541,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 102791,
+        "peak": 143379,
+        "ticks": 7540
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20537,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 53467,
+        "peak": 126973,
+        "ticks": 20536
+      },
+      {
+        "events": {},
+        "guards": 17942,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 59969,
+        "peak": 131010,
+        "ticks": 17941
+      }
+    ],
+    "label": "c59-density-s2-18",
+    "results": "4384494d0348607cbb8d28ca83994b33da6c6d66ea916542ac97aa24b03d67ad",
+    "run": "m3-c59-density-s2-18-20261230T200200782604Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "WALK": 1,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "2970cb85685be4dca77859fcebc00ef7edc629506f005a7df8d91e7b022f9574",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 10,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 109282,
+      "mirror_wins": 0,
+      "peak": 158775,
+      "ticks": 247171,
+      "total": 16,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14513,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 72350,
+        "peak": 149037,
+        "ticks": 14512
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13521,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 62868,
+        "peak": 124088,
+        "ticks": 13520
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 19895,
+        "key": "YS013",
+        "outcome": "loss",
+        "p99": 43045,
+        "peak": 116819,
+        "ticks": 19894
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17670,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 50855,
+        "peak": 126763,
+        "ticks": 17669
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15685,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 70225,
+        "peak": 145211,
+        "ticks": 15684
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17934,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 61165,
+        "peak": 141972,
+        "ticks": 17933
+      },
+      {
+        "events": {},
+        "guards": 8282,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 76116,
+        "peak": 139213,
+        "ticks": 8281
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18142,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 76234,
+        "peak": 129240,
+        "ticks": 18141
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19184,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 67290,
+        "peak": 152207,
+        "ticks": 19183
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16119,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 66463,
+        "peak": 136662,
+        "ticks": 16118
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19328,
+        "key": "YS061",
+        "outcome": "loss",
+        "p99": 66085,
+        "peak": 157931,
+        "ticks": 19327
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23742,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 59398,
+        "peak": 141631,
+        "ticks": 23741
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21893,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 64209,
+        "peak": 139430,
+        "ticks": 21892
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18003,
+        "key": "YS076",
+        "outcome": "loss",
+        "p99": 60311,
+        "peak": 142106,
+        "ticks": 18002
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18265,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 56334,
+        "peak": 116213,
+        "ticks": 18264
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18463,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 66887,
+        "peak": 134528,
+        "ticks": 18462
+      }
+    ],
+    "label": "c59-density-s2-12",
+    "results": "344740645fb1d15374ebf5888165f47f78519c56cbf9f893e600fe10bfbca808",
+    "run": "m3-c59-density-s2-12-20261230T200409499962Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "VOLLEY_FRAMES": 48,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 26
+      },
+      "stage": 2,
+      "variant": 12
+    },
+    "sha256": "df8248918e2405f4e157d34a97777c1ddb5850c3ad5ace57b48c4dcf3049932d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 15,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 76234,
+      "mirror_wins": 0,
+      "peak": 157931,
+      "ticks": 280623,
+      "total": 16,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20219,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 75466,
+        "peak": 135394,
+        "ticks": 20218
+      },
+      {
+        "events": {},
+        "guards": 8765,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 75940,
+        "peak": 130278,
+        "ticks": 8764
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19585,
+        "key": "YS013",
+        "outcome": "loss",
+        "p99": 46736,
+        "peak": 116777,
+        "ticks": 19584
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17220,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 53302,
+        "peak": 119942,
+        "ticks": 17219
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17267,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 78020,
+        "peak": 136169,
+        "ticks": 17266
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20085,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 59061,
+        "peak": 144707,
+        "ticks": 20084
+      },
+      {
+        "events": {},
+        "guards": 8621,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 81736,
+        "peak": 135290,
+        "ticks": 8620
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16730,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 77005,
+        "peak": 130077,
+        "ticks": 16729
+      },
+      {
+        "events": {},
+        "guards": 8549,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 80238,
+        "peak": 143123,
+        "ticks": 8548
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16042,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 69814,
+        "peak": 130117,
+        "ticks": 16041
+      },
+      {
+        "events": {},
+        "guards": 8408,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 104382,
+        "peak": 161597,
+        "ticks": 8407
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21252,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 56016,
+        "peak": 140041,
+        "ticks": 21251
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14722,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 73034,
+        "peak": 137181,
+        "ticks": 14721
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17278,
+        "key": "YS076",
+        "outcome": "loss",
+        "p99": 62413,
+        "peak": 140257,
+        "ticks": 17277
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 27072,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 58077,
+        "peak": 126996,
+        "ticks": 27071
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27378,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 69459,
+        "peak": 127053,
+        "ticks": 27377
+      }
+    ],
+    "label": "c59-density-s2-15",
+    "results": "393f3188b2bfcf64f44aeea7c0fbdf298d343975007018a536b54e99d0eedae7",
+    "run": "m3-c59-density-s2-15-20261230T200603846000Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 3,
+        "YURI_SQUAD": 26
+      },
+      "stage": 2,
+      "variant": 15
+    },
+    "sha256": "6ff2eba44a41cc86b8e4eb9ebcd5ae75bf8b21abfb3450ec5c874acc73532f42",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 12,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104382,
+      "mirror_wins": 0,
+      "peak": 161597,
+      "ticks": 269177,
+      "total": 16,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21957,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 80824,
+        "peak": 144866,
+        "ticks": 21956
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14067,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 68458,
+        "peak": 134567,
+        "ticks": 14066
+      },
+      {
+        "events": {},
+        "guards": 8762,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 70157,
+        "peak": 128898,
+        "ticks": 8761
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17538,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 59464,
+        "peak": 136661,
+        "ticks": 17537
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17131,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 68841,
+        "peak": 144787,
+        "ticks": 17130
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19763,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 65813,
+        "peak": 148050,
+        "ticks": 19762
+      },
+      {
+        "events": {},
+        "guards": 8947,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 87519,
+        "peak": 141862,
+        "ticks": 8946
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21954,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 79137,
+        "peak": 129350,
+        "ticks": 21953
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18125,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 77991,
+        "peak": 148943,
+        "ticks": 18124
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17007,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 84342,
+        "peak": 144397,
+        "ticks": 17006
+      },
+      {
+        "events": {},
+        "guards": 7379,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 115794,
+        "peak": 159962,
+        "ticks": 7378
+      },
+      {
+        "events": {},
+        "guards": 11170,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 60518,
+        "peak": 130191,
+        "ticks": 11169
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15472,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 73710,
+        "peak": 145455,
+        "ticks": 15471
+      },
+      {
+        "events": {},
+        "guards": 7903,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 81210,
+        "peak": 148739,
+        "ticks": 7902
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22336,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 60080,
+        "peak": 127364,
+        "ticks": 22335
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22763,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 57281,
+        "peak": 144194,
+        "ticks": 22762
+      }
+    ],
+    "label": "c59-density-s2-05",
+    "results": "90ca3107c8f99169b1a2a8c773e2561c36607ed955eba690b401c7bbb9b8e434",
+    "run": "m3-c59-density-s2-05-20261230T200818479807Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 32
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "f753c4cd1a83a43c05b1b2280c6887e79099c14904c960f136a03ec26ba1d6a6",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 11,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115794,
+      "mirror_wins": 0,
+      "peak": 159962,
+      "ticks": 252258,
+      "total": 16,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 3",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19238,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 75061,
+        "peak": 158760,
+        "ticks": 19237
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13951,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 74255,
+        "peak": 141103,
+        "ticks": 13950
+      },
+      {
+        "events": {},
+        "guards": 9552,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 79220,
+        "peak": 148122,
+        "ticks": 9551
+      },
+      {
+        "events": {},
+        "guards": 9318,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 74827,
+        "peak": 130868,
+        "ticks": 9317
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18586,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 74708,
+        "peak": 141369,
+        "ticks": 18585
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16119,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 68938,
+        "peak": 165008,
+        "ticks": 16118
+      },
+      {
+        "events": {},
+        "guards": 6801,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 70217,
+        "peak": 125600,
+        "ticks": 6800
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15542,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 84971,
+        "peak": 126166,
+        "ticks": 15541
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22523,
+        "key": "YS015",
+        "outcome": "loss",
+        "p99": 50006,
+        "peak": 132705,
+        "ticks": 22522
+      },
+      {
+        "events": {},
+        "guards": 6840,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 72893,
+        "peak": 123068,
+        "ticks": 6839
+      },
+      {
+        "events": {},
+        "guards": 7327,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 67563,
+        "peak": 128927,
+        "ticks": 7326
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15750,
+        "key": "YS018",
+        "outcome": "loss",
+        "p99": 54140,
+        "peak": 123068,
+        "ticks": 15749
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22505,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49099,
+        "peak": 139978,
+        "ticks": 22504
+      },
+      {
+        "events": {},
+        "guards": 6887,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 86471,
+        "peak": 145475,
+        "ticks": 6886
+      },
+      {
+        "events": {},
+        "guards": 6454,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 105154,
+        "peak": 144178,
+        "ticks": 6453
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19120,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 56433,
+        "peak": 150894,
+        "ticks": 19119
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 31935,
+        "key": "YS029",
+        "outcome": "loss",
+        "p99": 57558,
+        "peak": 142964,
+        "ticks": 31934
+      },
+      {
+        "events": {},
+        "guards": 7908,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 79003,
+        "peak": 146535,
+        "ticks": 7907
+      },
+      {
+        "events": {},
+        "guards": 8368,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 83165,
+        "peak": 148708,
+        "ticks": 8367
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17533,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 70359,
+        "peak": 145550,
+        "ticks": 17532
+      },
+      {
+        "events": {},
+        "guards": 8541,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 81987,
+        "peak": 143806,
+        "ticks": 8540
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16563,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 72223,
+        "peak": 143447,
+        "ticks": 16562
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19182,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 76245,
+        "peak": 139400,
+        "ticks": 19181
+      },
+      {
+        "events": {},
+        "guards": 13792,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 78419,
+        "peak": 151398,
+        "ticks": 13791
+      },
+      {
+        "events": {},
+        "guards": 8848,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 87497,
+        "peak": 134815,
+        "ticks": 8847
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21388,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 81128,
+        "peak": 129814,
+        "ticks": 21387
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16863,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 75057,
+        "peak": 140375,
+        "ticks": 16862
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15970,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 72525,
+        "peak": 133766,
+        "ticks": 15969
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15231,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 70511,
+        "peak": 142123,
+        "ticks": 15230
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27091,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 71134,
+        "peak": 130877,
+        "ticks": 27090
+      },
+      {
+        "events": {},
+        "guards": 7379,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 109671,
+        "peak": 158702,
+        "ticks": 7378
+      },
+      {
+        "events": {},
+        "guards": 7651,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 67553,
+        "peak": 137198,
+        "ticks": 7650
+      },
+      {
+        "events": {},
+        "guards": 7392,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 112887,
+        "peak": 153441,
+        "ticks": 7391
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 86140,
+        "peak": 129487,
+        "ticks": 7565
+      },
+      {
+        "events": {},
+        "guards": 6768,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 119701,
+        "peak": 158891,
+        "ticks": 6767
+      },
+      {
+        "events": {},
+        "guards": 6898,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 81506,
+        "peak": 118252,
+        "ticks": 6897
+      },
+      {
+        "events": {},
+        "guards": 8147,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 92471,
+        "peak": 145358,
+        "ticks": 8146
+      },
+      {
+        "events": {},
+        "guards": 6472,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 115919,
+        "peak": 152213,
+        "ticks": 6471
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26992,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 55133,
+        "peak": 148467,
+        "ticks": 26991
+      },
+      {
+        "events": {},
+        "guards": 7608,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 100707,
+        "peak": 143305,
+        "ticks": 7607
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16917,
+        "key": "YS077",
+        "outcome": "loss",
+        "p99": 63795,
+        "peak": 140296,
+        "ticks": 16916
+      },
+      {
+        "events": {},
+        "guards": 6972,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 112004,
+        "peak": 146073,
+        "ticks": 6971
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23262,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 85919,
+        "peak": 141242,
+        "ticks": 23261
+      },
+      {
+        "events": {},
+        "guards": 6886,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 83520,
+        "peak": 126610,
+        "ticks": 6885
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20667,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 61948,
+        "peak": 124849,
+        "ticks": 20666
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22378,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 63957,
+        "peak": 144851,
+        "ticks": 22377
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24114,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 64607,
+        "peak": 146101,
+        "ticks": 24113
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 27754,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 67089,
+        "peak": 149941,
+        "ticks": 27753
+      }
+    ],
+    "label": "c59-density-s3-14",
+    "results": "3ed6e79158adde4a1deb90a2f0aa5762d9a30cf95a111c964d61c7cdf259ceed",
+    "run": "m3-c59-density-s3-14-20261230T201027193044Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28,
+        "YURI_WHEEL": 0
+      },
+      "stage": 3,
+      "variant": 14
+    },
+    "sha256": "a84143c2ddf14007682daeb2e9937e7083d6f5499f66cb8aa468a619e536b0f0",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 24,
+            "win": 24
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 119701,
+      "mirror_wins": 0,
+      "peak": 165008,
+      "ticks": 687501,
+      "total": 48,
+      "wins": 24
+    }
+  },
+  {
+    "change": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact. Stage 3",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18918,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78527,
+        "peak": 158834,
+        "ticks": 18917
+      },
+      {
+        "events": {},
+        "guards": 8679,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 73983,
+        "peak": 141233,
+        "ticks": 8678
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17961,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 75582,
+        "peak": 145947,
+        "ticks": 17960
+      },
+      {
+        "events": {},
+        "guards": 8917,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 74998,
+        "peak": 128967,
+        "ticks": 8916
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YS005",
+        "outcome": "timeout",
+        "p99": 51981,
+        "peak": 137201,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17169,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 68310,
+        "peak": 162150,
+        "ticks": 17168
+      },
+      {
+        "events": {},
+        "guards": 7240,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 68267,
+        "peak": 125674,
+        "ticks": 7239
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26795,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 42728,
+        "peak": 125777,
+        "ticks": 26794
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 26195,
+        "key": "YS015",
+        "outcome": "loss",
+        "p99": 49357,
+        "peak": 132779,
+        "ticks": 26194
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18411,
+        "key": "YS016",
+        "outcome": "loss",
+        "p99": 51732,
+        "peak": 122697,
+        "ticks": 18410
+      },
+      {
+        "events": {},
+        "guards": 7309,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 68164,
+        "peak": 129001,
+        "ticks": 7308
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18345,
+        "key": "YS018",
+        "outcome": "loss",
+        "p99": 51695,
+        "peak": 122697,
+        "ticks": 18344
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 21505,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 48989,
+        "peak": 140052,
+        "ticks": 21504
+      },
+      {
+        "events": {},
+        "guards": 6887,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 86545,
+        "peak": 145548,
+        "ticks": 6886
+      },
+      {
+        "events": {},
+        "guards": 6560,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 104610,
+        "peak": 144251,
+        "ticks": 6559
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18258,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 58864,
+        "peak": 146101,
+        "ticks": 18257
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13057,
+        "key": "YS029",
+        "outcome": "loss",
+        "p99": 63316,
+        "peak": 143038,
+        "ticks": 13056
+      },
+      {
+        "events": {},
+        "guards": 7691,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 79077,
+        "peak": 146609,
+        "ticks": 7690
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15758,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 78632,
+        "peak": 147202,
+        "ticks": 15757
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21998,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 64095,
+        "peak": 155830,
+        "ticks": 21997
+      },
+      {
+        "events": {},
+        "guards": 10540,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 78470,
+        "peak": 146974,
+        "ticks": 10539
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21325,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 62046,
+        "peak": 166222,
+        "ticks": 21324
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15203,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 69056,
+        "peak": 137906,
+        "ticks": 15202
+      },
+      {
+        "events": {},
+        "guards": 8987,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 80876,
+        "peak": 136112,
+        "ticks": 8986
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18982,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 80543,
+        "peak": 142708,
+        "ticks": 18981
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18769,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 88639,
+        "peak": 129814,
+        "ticks": 18768
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18312,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 72704,
+        "peak": 137174,
+        "ticks": 18311
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15474,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 72735,
+        "peak": 133840,
+        "ticks": 15473
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15455,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 71983,
+        "peak": 135430,
+        "ticks": 15454
+      },
+      {
+        "events": {},
+        "guards": 9480,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 91392,
+        "peak": 130877,
+        "ticks": 9479
+      },
+      {
+        "events": {},
+        "guards": 7374,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 109282,
+        "peak": 158775,
+        "ticks": 7373
+      },
+      {
+        "events": {},
+        "guards": 8169,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 67001,
+        "peak": 137272,
+        "ticks": 8168
+      },
+      {
+        "events": {},
+        "guards": 7431,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 113042,
+        "peak": 153515,
+        "ticks": 7430
+      },
+      {
+        "events": {},
+        "guards": 9590,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 81019,
+        "peak": 129560,
+        "ticks": 9589
+      },
+      {
+        "events": {},
+        "guards": 6768,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 119276,
+        "peak": 158965,
+        "ticks": 6767
+      },
+      {
+        "events": {},
+        "guards": 6898,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 81564,
+        "peak": 118326,
+        "ticks": 6897
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15565,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75616,
+        "peak": 145432,
+        "ticks": 15564
+      },
+      {
+        "events": {},
+        "guards": 6532,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 115554,
+        "peak": 152287,
+        "ticks": 6531
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15418,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 74279,
+        "peak": 148541,
+        "ticks": 15417
+      },
+      {
+        "events": {},
+        "guards": 7541,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 102791,
+        "peak": 143379,
+        "ticks": 7540
+      },
+      {
+        "events": {},
+        "guards": 7159,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 67955,
+        "peak": 145890,
+        "ticks": 7158
+      },
+      {
+        "events": {},
+        "guards": 6412,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 115288,
+        "peak": 146147,
+        "ticks": 6411
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19670,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 60169,
+        "peak": 139839,
+        "ticks": 19669
+      },
+      {
+        "events": {},
+        "guards": 7780,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 71456,
+        "peak": 125092,
+        "ticks": 7779
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20537,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 53467,
+        "peak": 126973,
+        "ticks": 20536
+      },
+      {
+        "events": {},
+        "guards": 17942,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 59969,
+        "peak": 131010,
+        "ticks": 17941
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21672,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 50645,
+        "peak": 130462,
+        "ticks": 21671
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 25803,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 66717,
+        "peak": 146011,
+        "ticks": 25802
+      }
+    ],
+    "label": "c59-density-s3-18",
+    "results": "f5b738a558cbaec912a7b488db3836d00df7d7604671dcf2768c92207e2b2f31",
+    "run": "m3-c59-density-s3-18-20261230T201501490417Z",
+    "settings": {
+      "design": "dc4b6e8b71f24ea5a7d4a66de71b5e41bb858ea19907c4cccc8414c5f079b68d",
+      "settings": {
+        "AIM_STYLE": 1,
+        "REPLAN_UNTIL": 3000,
+        "WALK": 1,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28
+      },
+      "stage": 3,
+      "variant": 18
+    },
+    "sha256": "2970cb85685be4dca77859fcebc00ef7edc629506f005a7df8d91e7b022f9574",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 25,
+            "timeout": 1,
+            "win": 22
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 119276,
+      "mirror_wins": 0,
+      "peak": 166222,
+      "ticks": 698394,
+      "total": 48,
+      "wins": 22
+    }
+  }
+]

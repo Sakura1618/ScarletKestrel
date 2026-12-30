@@ -1,0 +1,581 @@
+{
+  "design": {
+    "base": {
+      "AIM_STYLE": 1,
+      "REPLAN_UNTIL": 3000,
+      "YURI_MINES": 1,
+      "YURI_SQUAD": 18
+    },
+    "groups": "YS",
+    "label": "c59-density",
+    "question": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "1,2,25,26,73,74,85,86"
+      },
+      {
+        "advance": 2,
+        "selection": "3,4,13,14,37,38,49,50,51,52,61,62,75,76,87,88"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "YURI_SQUAD": 22
+      },
+      {
+        "YURI_SQUAD": 26
+      },
+      {
+        "YURI_SQUAD": 29
+      },
+      {
+        "YURI_SQUAD": 32
+      },
+      {
+        "YURI_SQUAD": 34
+      },
+      {
+        "YURI_SQUAD": 37
+      },
+      {
+        "AIM_STYLE": 2,
+        "YURI_SQUAD": 30
+      },
+      {
+        "AIM_STYLE": 0,
+        "YURI_SQUAD": 29
+      },
+      {
+        "LEAD": 1,
+        "YURI_SQUAD": 28
+      },
+      {
+        "LEAD": 12,
+        "YURI_SQUAD": 28
+      },
+      {
+        "VOLLEY_FRAMES": 48,
+        "YURI_SQUAD": 26
+      },
+      {
+        "VOLLEY_FRAMES": 12,
+        "YURI_SQUAD": 29
+      },
+      {
+        "YURI_SQUAD": 28,
+        "YURI_WHEEL": 0
+      },
+      {
+        "YURI_REINFORCE": 3,
+        "YURI_SQUAD": 26
+      },
+      {
+        "YURI_MINES": 2,
+        "YURI_SQUAD": 28
+      },
+      {
+        "YURI_MINES": 2,
+        "YURI_SQUAD": 36
+      },
+      {
+        "WALK": 1,
+        "YURI_SQUAD": 28
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        13,
+        9,
+        17,
+        11,
+        14,
+        4
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 13,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28,
+            "YURI_WHEEL": 0
+          },
+          "run": "m3-c59-density-s1-14-20261230T195153953784Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            28388
+          ],
+          "sha": "a84143c2ddf14007682daeb2e9937e7083d6f5499f66cb8aa468a619e536b0f0"
+        },
+        {
+          "index": 9,
+          "params": {
+            "AIM_STYLE": 1,
+            "LEAD": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28
+          },
+          "run": "m3-c59-density-s1-10-20261230T194529392879Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            33118
+          ],
+          "sha": "598d8ac0566325be9da123fe758e6f03a64e3267d81ad000fa9e2a544f363de2"
+        },
+        {
+          "index": 17,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "WALK": 1,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28
+          },
+          "run": "m3-c59-density-s1-18-20261230T195724368118Z",
+          "score": [
+            0,
+            -4,
+            0,
+            29874
+          ],
+          "sha": "2970cb85685be4dca77859fcebc00ef7edc629506f005a7df8d91e7b022f9574"
+        },
+        {
+          "index": 11,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "VOLLEY_FRAMES": 48,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 26
+          },
+          "run": "m3-c59-density-s1-12-20261230T194825791765Z",
+          "score": [
+            0,
+            -3,
+            0,
+            52441
+          ],
+          "sha": "df8248918e2405f4e157d34a97777c1ddb5850c3ad5ace57b48c4dcf3049932d"
+        },
+        {
+          "index": 14,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 3,
+            "YURI_SQUAD": 26
+          },
+          "run": "m3-c59-density-s1-15-20261230T195303569825Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            14245
+          ],
+          "sha": "6ff2eba44a41cc86b8e4eb9ebcd5ae75bf8b21abfb3450ec5c874acc73532f42"
+        },
+        {
+          "index": 4,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 32
+          },
+          "run": "m3-c59-density-s1-05-20261230T193831878615Z",
+          "score": [
+            0,
+            -2,
+            0,
+            14797
+          ],
+          "sha": "f753c4cd1a83a43c05b1b2280c6887e79099c14904c960f136a03ec26ba1d6a6"
+        },
+        {
+          "index": 1,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 22
+          },
+          "run": "m3-c59-density-s1-02-20261230T193415805479Z",
+          "score": [
+            0,
+            -2,
+            0,
+            15526
+          ],
+          "sha": "c2b1299d7a0c3d43df0ade343809cbd6ff19673556df201324db45f4d1c799d4"
+        },
+        {
+          "index": 2,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 26
+          },
+          "run": "m3-c59-density-s1-03-20261230T193545890119Z",
+          "score": [
+            0,
+            -2,
+            0,
+            18371
+          ],
+          "sha": "3bf421a20a65643f23af1dbc8394bdb6b8e5d5dfd00a6ac9cfddd06bca323a49"
+        },
+        {
+          "index": 8,
+          "params": {
+            "AIM_STYLE": 0,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 29
+          },
+          "run": "m3-c59-density-s1-09-20261230T194414873608Z",
+          "score": [
+            0,
+            -2,
+            0,
+            23711
+          ],
+          "sha": "3789cfead64291800cee8fd5f8698236bdab5af2b1bf5c32996022f3aa8bceea"
+        },
+        {
+          "index": 12,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "VOLLEY_FRAMES": 12,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 29
+          },
+          "run": "m3-c59-density-s1-13-20261230T195010622568Z",
+          "score": [
+            0,
+            -1,
+            0,
+            6587
+          ],
+          "sha": "6947fb63857bdcbcce2d1fa43d485baab6ea8868d62daaca52fd766a8e6d19ca"
+        },
+        {
+          "index": 15,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 2,
+            "YURI_SQUAD": 28
+          },
+          "run": "m3-c59-density-s1-16-20261230T195428888017Z",
+          "score": [
+            0,
+            -1,
+            0,
+            7598
+          ],
+          "sha": "0dd1d842dbb30ea92d75b553828c8ad729c53a25ee7151aba13187536e7243a5"
+        },
+        {
+          "index": 6,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 37
+          },
+          "run": "m3-c59-density-s1-07-20261230T194115734220Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8091
+          ],
+          "sha": "2bb62a6fff8876532b364c842a83dff44e04ab994c4cd1a37bb7b85dc8f7bee5"
+        },
+        {
+          "index": 0,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "run": "m3-c59-density-s1-01-20261230T193258819835Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8163
+          ],
+          "sha": "d5b225800b6d3321fdc2e6f79fff29a28f1d97d4b95d2c9b78e3afcab52020fe"
+        },
+        {
+          "index": 3,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 29
+          },
+          "run": "m3-c59-density-s1-04-20261230T193702831016Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8303
+          ],
+          "sha": "1969e4d9ce347b752c7c83481008df8f819eacc0a8573c13b87ff6f27a59dd94"
+        },
+        {
+          "index": 7,
+          "params": {
+            "AIM_STYLE": 2,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 30
+          },
+          "run": "m3-c59-density-s1-08-20261230T194250609603Z",
+          "score": [
+            0,
+            -1,
+            0,
+            9390
+          ],
+          "sha": "00da70e0012344f7b93f7fda72d8a00b11b2ad6baef0ef9c96e5b818ac56a462"
+        },
+        {
+          "index": 10,
+          "params": {
+            "AIM_STYLE": 1,
+            "LEAD": 12,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28
+          },
+          "run": "m3-c59-density-s1-11-20261230T194645568811Z",
+          "score": [
+            0,
+            -1,
+            0,
+            9968
+          ],
+          "sha": "6d4599588d98d277b7fcc1827bb577285a69f1f6ac5be86e5a9e51daff9cb961"
+        },
+        {
+          "index": 5,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 34
+          },
+          "run": "m3-c59-density-s1-06-20261230T193947524100Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "e7819cd507daca5931aa0a90dd3f86c41eaf58e4914fb267f43538a679aef6cd"
+        },
+        {
+          "index": 16,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 2,
+            "YURI_SQUAD": 36
+          },
+          "run": "m3-c59-density-s1-17-20261230T195546482709Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "5c9c470a5409ed124b3f885416e541723b9756cd13e1ce19db450d17c6b0b074"
+        }
+      ]
+    },
+    {
+      "advance": [
+        13,
+        17
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 13,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28,
+            "YURI_WHEEL": 0
+          },
+          "run": "m3-c59-density-s2-14-20261230T195818104917Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            92508
+          ],
+          "sha": "a84143c2ddf14007682daeb2e9937e7083d6f5499f66cb8aa468a619e536b0f0"
+        },
+        {
+          "index": 17,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "WALK": 1,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28
+          },
+          "run": "m3-c59-density-s2-18-20261230T200200782604Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            57177
+          ],
+          "sha": "2970cb85685be4dca77859fcebc00ef7edc629506f005a7df8d91e7b022f9574"
+        },
+        {
+          "index": 4,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 32
+          },
+          "run": "m3-c59-density-s2-05-20261230T200818479807Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            44156
+          ],
+          "sha": "f753c4cd1a83a43c05b1b2280c6887e79099c14904c960f136a03ec26ba1d6a6"
+        },
+        {
+          "index": 9,
+          "params": {
+            "AIM_STYLE": 1,
+            "LEAD": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28
+          },
+          "run": "m3-c59-density-s2-10-20261230T200003799472Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            31817
+          ],
+          "sha": "598d8ac0566325be9da123fe758e6f03a64e3267d81ad000fa9e2a544f363de2"
+        },
+        {
+          "index": 14,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 3,
+            "YURI_SQUAD": 26
+          },
+          "run": "m3-c59-density-s2-15-20261230T200603846000Z",
+          "score": [
+            0,
+            -4,
+            0,
+            34339
+          ],
+          "sha": "6ff2eba44a41cc86b8e4eb9ebcd5ae75bf8b21abfb3450ec5c874acc73532f42"
+        },
+        {
+          "index": 11,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "VOLLEY_FRAMES": 48,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 26
+          },
+          "run": "m3-c59-density-s2-12-20261230T200409499962Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8281
+          ],
+          "sha": "df8248918e2405f4e157d34a97777c1ddb5850c3ad5ace57b48c4dcf3049932d"
+        }
+      ]
+    },
+    {
+      "advance": [
+        13
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 13,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28,
+            "YURI_WHEEL": 0
+          },
+          "run": "m3-c59-density-s3-14-20261230T201027193044Z",
+          "score": [
+            0,
+            -24,
+            -6,
+            207343
+          ],
+          "sha": "a84143c2ddf14007682daeb2e9937e7083d6f5499f66cb8aa468a619e536b0f0"
+        },
+        {
+          "index": 17,
+          "params": {
+            "AIM_STYLE": 1,
+            "REPLAN_UNTIL": 3000,
+            "WALK": 1,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28
+          },
+          "run": "m3-c59-density-s3-18-20261230T201501490417Z",
+          "score": [
+            0,
+            -22,
+            -4,
+            181864
+          ],
+          "sha": "2970cb85685be4dca77859fcebc00ef7edc629506f005a7df8d91e7b022f9574"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c59-density-20261230T193252226335Z"
+}

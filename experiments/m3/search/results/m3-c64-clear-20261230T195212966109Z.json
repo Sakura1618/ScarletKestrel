@@ -1,0 +1,481 @@
+{
+  "design": {
+    "base": {
+      "BLIND": 0,
+      "MUSTER_GAP": 0
+    },
+    "groups": "YA",
+    "label": "c64-clear",
+    "question": "C58 already rescued the quiet breach. Protect wins when an infantry screen is encountered ahead of the core. Select first on the three paired city challenges then retest across the rest of development and all 48.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "85,86,87,88,89,90"
+      },
+      {
+        "advance": 3,
+        "selection": "1,2,13,14,25,26,37,38,49,50,53,54,61,62,73,74"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "AIM_STYLE": 4
+      },
+      {
+        "AIM_STYLE": 3
+      },
+      {
+        "VOLLEY_FRAMES": 36
+      },
+      {
+        "VOLLEY_FRAMES": 12
+      },
+      {
+        "LEAD": 3
+      },
+      {
+        "LEAD": 9
+      },
+      {
+        "LEAD": 0
+      },
+      {
+        "YURI_SQUAD": 16
+      },
+      {
+        "YURI_SQUAD": 19
+      },
+      {
+        "YURI_SQUAD": 20
+      },
+      {
+        "YURI_SQUAD": 22
+      },
+      {
+        "MUSTER_GAP": 10
+      },
+      {
+        "MUSTER_GAP": 15
+      },
+      {
+        "BLIND": 2
+      },
+      {
+        "BLIND": 3
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        12,
+        15,
+        13,
+        4,
+        6
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 12,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 10
+          },
+          "run": "m3-c64-clear-s1-13-20261230T195945550688Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            36682
+          ],
+          "sha": "d5c526d36b0d299158dc3299250461da0ab61944d11b296727edcd68cd4518ab"
+        },
+        {
+          "index": 15,
+          "params": {
+            "BLIND": 3,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s1-16-20261230T200126433271Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            37996
+          ],
+          "sha": "c5e867585c7ce101602cbc74db513c0a0be1b43a1d2e1e4dafefe651dac7ced5"
+        },
+        {
+          "index": 13,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 15
+          },
+          "run": "m3-c64-clear-s1-14-20261230T200011330626Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            30318
+          ],
+          "sha": "a73341948dc08c65338ce46586a2409ab3d2c266b4d44acd1c868b14a38f8894"
+        },
+        {
+          "index": 4,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 0,
+            "VOLLEY_FRAMES": 12
+          },
+          "run": "m3-c64-clear-s1-05-20261230T195445752495Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            30383
+          ],
+          "sha": "9af823ad0fded4ab075fb73a5492038ca963a7f1232a0d133714f803805d002b"
+        },
+        {
+          "index": 6,
+          "params": {
+            "BLIND": 0,
+            "LEAD": 9,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s1-07-20261230T195551782870Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            30548
+          ],
+          "sha": "4663c2382e65dbb23ddd869b1f8b8226754c86ee5ab43faa1afa2032e2bb25c9"
+        },
+        {
+          "index": 3,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 0,
+            "VOLLEY_FRAMES": 36
+          },
+          "run": "m3-c64-clear-s1-04-20261230T195413086482Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            30972
+          ],
+          "sha": "da8e187ba17e0e680caf60c152e13eacbb7839fc40c9bc10f2c0395a529aa156"
+        },
+        {
+          "index": 2,
+          "params": {
+            "AIM_STYLE": 3,
+            "BLIND": 0,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s1-03-20261230T195329946261Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            31165
+          ],
+          "sha": "f34dcbaeb89065c78b070029762a088692fc8bdc331f797cc1503099cad19614"
+        },
+        {
+          "index": 14,
+          "params": {
+            "BLIND": 2,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s1-15-20261230T200049349513Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            31421
+          ],
+          "sha": "b546441c3fe3ac9cf570b1281449b1ef98c73735a79c39ffabca6cc8e5c01ad9"
+        },
+        {
+          "index": 0,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s1-01-20261230T195220915163Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            31613
+          ],
+          "sha": "6497acaf9828d382e8145b40c9a9b971c5db0400baa6cde21dd16e09db99dbe4"
+        },
+        {
+          "index": 1,
+          "params": {
+            "AIM_STYLE": 4,
+            "BLIND": 0,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s1-02-20261230T195259855318Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            32078
+          ],
+          "sha": "c728c6a86b6ffc33a989d98eb38b9ba673e620ba73b9cc9a67c14cf0ee122a4e"
+        },
+        {
+          "index": 10,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 0,
+            "YURI_SQUAD": 20
+          },
+          "run": "m3-c64-clear-s1-11-20261230T195822922859Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            32390
+          ],
+          "sha": "b3e358b3df2292f8aaef0e498a3084ddcdcd8e9982a9dff200a4add08dcfff81"
+        },
+        {
+          "index": 8,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 0,
+            "YURI_SQUAD": 16
+          },
+          "run": "m3-c64-clear-s1-09-20261230T195713625929Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            23338
+          ],
+          "sha": "f4c3f3ac871a1194bfc3fe0fddce2f1ba396dac7ee4bfca3304f6ea3d62dfa0c"
+        },
+        {
+          "index": 9,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 0,
+            "YURI_SQUAD": 19
+          },
+          "run": "m3-c64-clear-s1-10-20261230T195749149842Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            24305
+          ],
+          "sha": "8312000858ae9070d088ed468911d59c26dcfb9c23a2aa50ccd31f27f8a5ad11"
+        },
+        {
+          "index": 11,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 0,
+            "YURI_SQUAD": 22
+          },
+          "run": "m3-c64-clear-s1-12-20261230T195904710857Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            25535
+          ],
+          "sha": "39eb734b3b035ad967599d3b77dab4a48c0301628905a909ea1ae303699377af"
+        },
+        {
+          "index": 5,
+          "params": {
+            "BLIND": 0,
+            "LEAD": 3,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s1-06-20261230T195521695021Z",
+          "score": [
+            0,
+            -3,
+            0,
+            16524
+          ],
+          "sha": "2f76e97f306439e4b7f36e61561125c54e955bcb98d08ad0d49c5165211eaccf"
+        },
+        {
+          "index": 7,
+          "params": {
+            "BLIND": 0,
+            "LEAD": 0,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s1-08-20261230T195629552035Z",
+          "score": [
+            0,
+            -3,
+            0,
+            18967
+          ],
+          "sha": "3c6e25d15406d8acff6c195ef909dae01880124c0c1cdc0b0c80c5399c322675"
+        }
+      ]
+    },
+    {
+      "advance": [
+        6,
+        13,
+        4
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 6,
+          "params": {
+            "BLIND": 0,
+            "LEAD": 9,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s2-07-20261230T200531598623Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            100802
+          ],
+          "sha": "4663c2382e65dbb23ddd869b1f8b8226754c86ee5ab43faa1afa2032e2bb25c9"
+        },
+        {
+          "index": 13,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 15
+          },
+          "run": "m3-c64-clear-s2-14-20261230T200357366751Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            103458
+          ],
+          "sha": "a73341948dc08c65338ce46586a2409ab3d2c266b4d44acd1c868b14a38f8894"
+        },
+        {
+          "index": 4,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 0,
+            "VOLLEY_FRAMES": 12
+          },
+          "run": "m3-c64-clear-s2-05-20261230T200444953263Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            103735
+          ],
+          "sha": "9af823ad0fded4ab075fb73a5492038ca963a7f1232a0d133714f803805d002b"
+        },
+        {
+          "index": 12,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 10
+          },
+          "run": "m3-c64-clear-s2-13-20261230T200154560470Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            103740
+          ],
+          "sha": "d5c526d36b0d299158dc3299250461da0ab61944d11b296727edcd68cd4518ab"
+        },
+        {
+          "index": 15,
+          "params": {
+            "BLIND": 3,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s2-16-20261230T200258307307Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            104531
+          ],
+          "sha": "c5e867585c7ce101602cbc74db513c0a0be1b43a1d2e1e4dafefe651dac7ced5"
+        }
+      ]
+    },
+    {
+      "advance": [
+        13
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 13,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 15
+          },
+          "run": "m3-c64-clear-s3-14-20261230T200848380408Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            298116
+          ],
+          "sha": "a73341948dc08c65338ce46586a2409ab3d2c266b4d44acd1c868b14a38f8894"
+        },
+        {
+          "index": 6,
+          "params": {
+            "BLIND": 0,
+            "LEAD": 9,
+            "MUSTER_GAP": 0
+          },
+          "run": "m3-c64-clear-s3-07-20261230T200626399231Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            298402
+          ],
+          "sha": "4663c2382e65dbb23ddd869b1f8b8226754c86ee5ab43faa1afa2032e2bb25c9"
+        },
+        {
+          "index": 4,
+          "params": {
+            "BLIND": 0,
+            "MUSTER_GAP": 0,
+            "VOLLEY_FRAMES": 12
+          },
+          "run": "m3-c64-clear-s3-05-20261230T201114827795Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            304169
+          ],
+          "sha": "9af823ad0fded4ab075fb73a5492038ca963a7f1232a0d133714f803805d002b"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c64-clear-20261230T195212966109Z"
+}
