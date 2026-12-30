@@ -235,6 +235,15 @@ impl Player {
             && self.submit(Order::queue_production(self.view.ty(Kind::Engineer)))
         {
             self.oil.trained(now);
+        } else if self.extra_wave()
+            && self.screen.trained < FAST_SCREEN
+            && self.infantry_orders >= FAST_AFTER
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Scout)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Scout)))
+        {
+            self.screen.trained += 1;
+            event("SK runner", &[self.screen.trained]);
         } else if self.need_support(now, roster) {
             self.recruit(roster);
         } else if self.infantry_orders < self.rifles()

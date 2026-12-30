@@ -420,6 +420,7 @@ impl Player {
         }
 
         self.observe_raid(now, home, contacts);
+        self.cover_column(now, roster, &visible, goal);
         self.direct_team(now, roster, goal, &visible);
         self.watch_sea(now, &visible);
         self.navigate(now, roster, goal, &visible);

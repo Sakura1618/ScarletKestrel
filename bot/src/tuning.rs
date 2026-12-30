@@ -123,3 +123,7 @@ pub const RUSH_END: i32 = 18000;
 pub const RUSH_LIMIT: i32 = 200;
 
 pub const SOVIET_REPLACE: i32 = 0;
+
+pub const FAST_SCREEN: i32 = 0;
+pub const FAST_AFTER: i32 = 18;
+pub const SCREEN_DELAY: i32 = 200;

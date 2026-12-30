@@ -1,0 +1,65 @@
+[
+  {
+    "bytes": 50540,
+    "cold": true,
+    "command": [
+      "cargo",
+      "+1.99.1",
+      "build",
+      "--locked",
+      "--offline",
+      "--release",
+      "--target-dir",
+      "I:\\Red Alert 2\\ScarletKestrel\\lab\\scratch\\m3-rebuild-20261230T191235143003Z\\target"
+    ],
+    "files": 22,
+    "log": "0c21a7cf8fe2738b20585b0b661e1dfc900db72d204b75629a02104e01b8571a",
+    "offline": true,
+    "round": "m3-c44-mix-s3-09-20261230T185808288770Z",
+    "rust": "rustc 1.99.1 (58cf8f9c3 2026-10-13)\nbinary: rustc\ncommit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67\ncommit-date: 2026-10-13\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.1\nLLVM version: 23.1.1",
+    "sdk": "faa7dfea0f65b671e7c84937b679f0c3d0accdfb",
+    "sha256": "e088ef801a83132bcdbe60a47c832bec65558bed4f517b83f14430e9365b9983"
+  },
+  {
+    "bytes": 48239,
+    "cold": true,
+    "command": [
+      "cargo",
+      "+1.99.1",
+      "build",
+      "--locked",
+      "--offline",
+      "--release",
+      "--target-dir",
+      "I:\\Red Alert 2\\ScarletKestrel\\lab\\scratch\\m3-rebuild-20261230T191242564710Z\\target"
+    ],
+    "files": 19,
+    "log": "2e7e94e9a0a3408d5705a61072ba9b8ba249e58b384e4313d1b1c3da9edb6064",
+    "offline": true,
+    "round": "m3-c35-matrix-20261230T174210158964Z",
+    "rust": "rustc 1.99.1 (58cf8f9c3 2026-10-13)\nbinary: rustc\ncommit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67\ncommit-date: 2026-10-13\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.1\nLLVM version: 23.1.1",
+    "sdk": "faa7dfea0f65b671e7c84937b679f0c3d0accdfb",
+    "sha256": "4b580c07fa2c5fb0d8e0c445c5f1b3c9f16d33b7b46dfd6a9fe82091401d4691"
+  },
+  {
+    "bytes": 51723,
+    "cold": true,
+    "command": [
+      "cargo",
+      "+1.99.1",
+      "build",
+      "--locked",
+      "--offline",
+      "--release",
+      "--target-dir",
+      "I:\\Red Alert 2\\ScarletKestrel\\lab\\scratch\\m3-rebuild-20261230T191249498452Z\\target"
+    ],
+    "files": 25,
+    "log": "60ce2073d293e999ccf94f98e606c785dbd99804e3ac421b62b614e163a1800b",
+    "offline": true,
+    "round": "m3-c52-matrix-20261230T190528736873Z",
+    "rust": "rustc 1.99.1 (58cf8f9c3 2026-10-13)\nbinary: rustc\ncommit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67\ncommit-date: 2026-10-13\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.1\nLLVM version: 23.1.1",
+    "sdk": "faa7dfea0f65b671e7c84937b679f0c3d0accdfb",
+    "sha256": "725f8b6caba99e61d861bf9f126e895aab9f96aad913bcc7eb489caca602bbca"
+  }
+]

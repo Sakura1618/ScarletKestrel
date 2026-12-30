@@ -1,5 +1,6 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod army;
+mod escort;
 mod expansion;
 mod fort;
 mod log;
@@ -31,6 +32,7 @@ struct Player {
     place_failures: u32,
     next_scout: i32,
     dispatched: bool,
+    screen: escort::Screen,
     scouts_trained: i32,
     navy: navy::Fleet,
     infantry_orders: i32,
@@ -83,6 +85,7 @@ impl Player {
             place_failures: 0,
             next_scout: 0,
             dispatched: false,
+            screen: escort::Screen::default(),
             scouts_trained: 0,
             navy: navy::Fleet::default(),
             infantry_orders: 0,
