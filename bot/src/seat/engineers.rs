@@ -8,6 +8,7 @@ pub(super) struct Detachment {
     ordered: i32,
     next: i32,
     taken: bool,
+    volunteer: bool,
 }
 
 impl Detachment {
@@ -60,8 +61,30 @@ impl Player {
         false
     }
     pub(super) fn infiltrate(&mut self, now: i32, r: &Roster, goal: Point, sight: &view::Sight) {
-        if self.engineers.ordered == 0 || now < self.engineers.next {
+        if now < self.engineers.next {
             return;
+        }
+        if self.engineers.ordered == 0 && !self.engineers.volunteer {
+            // React only to an actual current own engineer. Never predict
+            // whether a sale will yield crew or inspect the random stream.
+            if FIELD_CREW == 0
+                || !self.retired_yard
+                || !self.extra_wave()
+                || !self.engaged
+                || self.response.line == Some(Faction::Allied)
+                || (self.view.side == Faction::Allied
+                    && self.response.line != Some(Faction::Soviet))
+                || (self.oil.committed() && r.wells == 0)
+                || self.oil.wants(now)
+                || self.infantry_orders < CREW_AFTER
+                || !r
+                    .iter()
+                    .any(|u| u.kind == Kind::Engineer && u.mission != Mission::Capture as i64)
+            {
+                return;
+            }
+            self.engineers.volunteer = true;
+            event("SK field_engineer", &[self.infantry_orders, r.wells]);
         }
         self.engineers.next = now + 72;
         if let Some(point) = r.forward_asset

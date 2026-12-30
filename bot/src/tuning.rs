@@ -163,16 +163,18 @@ pub const ENGINEER_GAP: i32 = 2;
 pub const ENGINEER_RESERVE: i32 = 350;
 pub const CAPTURE_D2: i32 = 400;
 pub const FIRST_RAID: i32 = 0;
+pub const FIELD_CREW: i32 = 1;
+pub const CREW_AFTER: i32 = 0;
 
 pub const BRAWL: i32 = 1;
 pub const BRAWL_REPLAN: i32 = 1;
 pub const BRAWL_OIL: i32 = 0;
 pub const CONSCRIPT_OIL: i32 = 0;
 pub const OIL_AFTER: i32 = 0;
-pub const LATE_PRESSURE: i32 = 1;
+pub const LATE_PRESSURE: i32 = 0;
 pub const INITIATE_GROUP: usize = 21;
 pub const INITIATE_ROUTE: i32 = 0;
-pub const INITIATE_FIRE: i32 = 1;
+pub const INITIATE_FIRE: i32 = 0;
 pub const INITIATE_GAP: i32 = 0;
 
 pub const GUARDIANS: i32 = 0;
