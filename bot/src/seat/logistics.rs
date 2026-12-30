@@ -1,3 +1,4 @@
+//! Mineral routing, building priorities and legal placement.
 use super::*;
 
 impl Player {
@@ -76,16 +77,6 @@ impl Player {
         }
     }
 
-    pub(super) fn joint_push(&self) -> bool {
-        (ARMOR_LEAD > 0 && self.extra_wave()) || self.gatling()
-    }
-    pub(super) fn gatling(&self) -> bool {
-        GUNS > 0
-            && self.view.side == Faction::Yuri
-            && self.response.line == Some(Faction::Soviet)
-            && self.infantry_pressure
-    }
-
     fn fund_pressure(&self, roster: &Roster, now: i32) -> Option<Kind> {
         let b = roster.base;
         if self.harbor_first(now) && b.barracks > 0 && b.power > 0 && b.reserve >= 0 {
@@ -129,9 +120,6 @@ impl Player {
         {
             return Some(Kind::Barracks);
         }
-        if self.invest() && b.barracks > 0 && b.power > 0 && b.reserve >= 0 {
-            return self.tech_next(roster);
-        }
         let mines = self.response.mines(self.view.side);
         if self.extra_wave()
             && b.barracks > 0
@@ -154,8 +142,9 @@ impl Player {
         None
     }
 
-    fn supply_front(&self, now: i32, b: economy::Base) -> bool {
-        ((self.combined && self.supply_lock) || self.joint_push())
+    pub(super) fn supply_front(&self, now: i32, b: economy::Base) -> bool {
+        self.combined
+            && self.supply_lock
             && now
                 < match self.view.side {
                     Faction::Yuri => YURI_REPLACE,
@@ -180,8 +169,6 @@ impl Player {
             && !self.harbor_first(now)
             && self.infantry_pressure
             && now < REPLAN_UNTIL
-            && !self.gatling()
-            && (!self.invest() || ECON_MINES > 1)
             && !self.replanned
             && self.view.own(Prop::Factory_Building_Ready) == 0
             && self.view.own(Prop::Factory_Building_Queued) > 0
@@ -281,7 +268,6 @@ impl Player {
             && self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(k) = self
                 .fund_pressure(roster, now)
-                .or_else(|| self.special_tech(roster))
                 .or_else(|| self.naval_plan(now, roster))
                 .or_else(|| {
                     self.view.side.building(
@@ -298,9 +284,7 @@ impl Player {
                 && self.industry.is_none_or(|t| now - t < 240)
                 && now < SCOUT_DEADLINE)
             && !(k == Kind::Factory
-                && !self.joint_push()
                 && !self.harbor_first(now)
-                && !self.invest()
                 && self.extra_wave()
                 && now < self.response.deadline(self.view.side)
                 && self.infantry_orders < self.rifles())
@@ -308,133 +292,6 @@ impl Player {
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
             event("SK build", &[k as i32]);
-        }
-    }
-
-    pub(super) fn train(&mut self, now: i32, roster: &Roster) {
-        let base = roster.base;
-        self.produce_ship(now, roster);
-        if self.view.own(Prop::Factory_Infantry_Ready) != 0 {
-            self.submit(Order::take_product(2));
-        } else if base.barracks > 0
-            && base.scouts == 0
-            && self.scouts_trained < self.view.side.scout_limit()
-            && !self.found_base
-            && now >= self.next_scout
-            && now - self.last_train > 180
-            && self.view.own(Prop::Factory_Infantry_Queued) == 0
-            && self.view.permitted(Kind::Scout)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Scout)))
-        {
-            self.last_train = now;
-            self.scouts_trained += 1;
-        } else if self.oil.wants(now)
-            && base.barracks > 0
-            && roster.get(Kind::Engineer).is_none()
-            && self.view.own(Prop::Factory_Infantry_Queued) == 0
-            && self.view.permitted(Kind::Engineer)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Engineer)))
-        {
-            self.oil.trained(now);
-        } else if self.extra_wave()
-            && self.response.conscripts(self.view.side)
-            && self.screen.trained < FAST_SCREEN
-            && self.infantry_orders >= FAST_AFTER
-            && self.view.own(Prop::Factory_Infantry_Queued) == 0
-            && self.view.permitted(Kind::Scout)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Scout)))
-        {
-            self.screen.trained += 1;
-            event("SK runner", &[self.screen.trained]);
-        } else if self.detach(now, roster) {
-            // The infantry factory is now occupied by the engineer.
-        } else if self.need_support(now, roster) {
-            self.recruit(roster);
-        } else if self.infantry_orders < self.rifles()
-            && self.fund_infantry(now, roster)
-            && (!self.harbor_first(now) || self.infantry_orders < 12)
-            && (!self.joint_push()
-                || self.infantry_orders < FOOT_SCREEN
-                || base.tanks >= SUPPORT_RESUME
-                || self.attacks > 0
-                || now > 8800)
-            && base.barracks > 0
-            && (self.view.side != Faction::Allied
-                || ALLIED_MINES <= 1
-                || !self.extra_wave()
-                || base.refineries >= ALLIED_MINES
-                || self.infantry_orders < GI_RESERVE
-                || now >= ALLIED_RESUME
-                || self.intel.imminent)
-            && (self.view.side != Faction::Yuri
-                || base.refineries >= WAIT_MINES
-                || now >= 5300
-                || self.intel.imminent
-                || self.infantry_orders < 7)
-            && (self.infantry_orders < 60
-                || roster.iter().filter(|u| u.kind == Kind::Rifle).count() < 60)
-            && self.view.own(Prop::Factory_Infantry_Queued) == 0
-            && self.view.permitted(Kind::Rifle)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Rifle)))
-        {
-            self.infantry_orders += 1;
-            if self.retired_yard && self.infantry_orders % 30 == 0 {
-                event(
-                    "SK replacements",
-                    &[self.infantry_orders, base.cash, base.miners],
-                );
-            }
-        }
-        if base.factories > 0 {
-            self.queue_checks += 1;
-            if self.view.own(Prop::Factory_Vehicle_Queued) == 0
-                && self.view.own(Prop::Factory_Vehicle_Ready) == 0
-            {
-                self.production_idle += 1;
-            }
-        }
-        if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
-            self.submit(Order::take_product(3));
-        } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            if self.harbor_first(now)
-                && base.miners >= 2
-                && base.cash < 3500
-                && roster.get(Kind::Heavy).is_none()
-            {
-                return;
-            }
-            if LATE_PRESSURE == 2
-                && self.view.side == Faction::Yuri
-                && self.infantry_pressure
-                && self.supply_front(now, base)
-                && base.miners > 0
-                && base.cash < 1300
-            {
-                return;
-            }
-            let choice = if self.invest() {
-                let Some(ty) = self.reserve_vehicle(now, roster) else {
-                    return;
-                };
-                ty
-            } else if self.gatling() && base.miners > 0 && base.supports < GUNS && now < GUN_END {
-                Kind::Support
-            } else if self.supply_front(now, base) {
-                Kind::Tank
-            } else {
-                self.view.side.vehicle(
-                    base,
-                    now,
-                    self.infantry_pressure,
-                    self.attacks > 0,
-                    self.intel.imminent,
-                )
-            };
-            let queued = self.view.permitted(choice)
-                && self.submit(Order::queue_production(self.view.ty(choice)));
-            if queued && self.gatling() && choice == Kind::Support {
-                event("SK rapid", &[base.supports, base.tanks, base.cash]);
-            }
         }
     }
 }

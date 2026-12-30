@@ -1,16 +1,16 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
 mod army;
+mod dispatch;
 mod engineers;
 mod escort;
 mod expansion;
-mod fort;
+mod firing;
 mod log;
 mod logistics;
 mod navy;
-mod occupy;
+mod recon;
 mod shelters;
-mod support;
-mod technology;
+mod training;
 use crate::assault::{Approach, Force, Line, armor_priority, at_exit};
 use crate::tuning::*;
 mod view;
@@ -38,7 +38,6 @@ struct Player {
     dispatched: bool,
     screen: escort::Screen,
     engineers: engineers::Detachment,
-    late: technology::Industry,
     scouts_trained: i32,
     navy: navy::Fleet,
     infantry_orders: i32,
@@ -46,7 +45,6 @@ struct Player {
     foreign_line: bool,
     urban: bool,
     response: crate::response::Response,
-    anti_foot: support::Team,
     travelled: bool,
     scout_contact: bool,
     intercepts: i32,
@@ -56,8 +54,7 @@ struct Player {
     last_order: Objective,
     engaged: bool,
     fallbacks: i32,
-    guard: fort::Defense,
-    quarters: occupy::Quarters,
+    raid_seen: bool,
     phase: Phase,
     line: Line,
     approach: Approach,
@@ -101,7 +98,6 @@ impl Player {
             dispatched: false,
             screen: escort::Screen::default(),
             engineers: engineers::Detachment::default(),
-            late: technology::Industry::default(),
             scouts_trained: 0,
             navy: navy::Fleet::default(),
             infantry_orders: 0,
@@ -109,7 +105,6 @@ impl Player {
             foreign_line: false,
             urban: false,
             response: crate::response::Response::default(),
-            anti_foot: support::Team::default(),
             travelled: false,
             scout_contact: false,
             intercepts: 0,
@@ -119,8 +114,7 @@ impl Player {
             last_order: Objective::Wait,
             engaged: false,
             fallbacks: 0,
-            guard: fort::Defense::default(),
-            quarters: occupy::Quarters::default(),
+            raid_seen: false,
             phase: Phase::Normal,
             line: Line::default(),
             approach: Approach::default(),
@@ -193,8 +187,6 @@ impl Player {
         match phase {
             0 | 6 => {
                 self.survey(now, &roster, home);
-                self.fortify(now, &roster, home);
-                self.vats(now, &roster, home);
                 if let Some(yard) = roster.get(Kind::Yard) {
                     self.construct(now, &roster, yard.at);
                 }

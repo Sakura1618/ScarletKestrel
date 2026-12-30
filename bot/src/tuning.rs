@@ -69,12 +69,6 @@ pub const YURI_SQUAD: usize = 18;
 pub const SOVIET_WHEEL: i32 = 0;
 pub const YURI_WHEEL: i32 = 3;
 
-pub const MARKSMEN: i32 = 0;
-pub const TRAIN_AFTER: i32 = 14;
-pub const PARAS: i32 = 0;
-pub const BREACHERS: i32 = 1;
-pub const READY_TEAM: i32 = 36;
-
 pub const ALLIED_MINES: i32 = 1;
 pub const GI_RESERVE: i32 = 14;
 pub const ALLIED_RESUME: i32 = 5200;
@@ -93,19 +87,9 @@ pub const OIL_LIMIT: i32 = 1;
 pub const OIL_RANGE: i32 = 576;
 pub const OIL_HOLD: i32 = 1;
 
-pub const TOWERS: i32 = 0;
-pub const STAND_UNTIL: i32 = 0;
-pub const FRONT: i32 = 8;
-pub const COUNTER: i32 = 0;
-
 pub const AIM_STYLE: i32 = 1;
 pub const VOLLEYS: i32 = 1;
 pub const LEAD: i32 = 6;
-
-pub const SPREAD: i32 = 0;
-pub const REJOIN: i32 = 15;
-pub const SHARE: usize = 3;
-pub const FAN_ORDERS: i32 = 24;
 
 pub const YURI_BARRACKS: i32 = 2;
 pub const YURI_REINFORCE: i32 = 2;
@@ -113,10 +97,6 @@ pub const YURI_MINES: i32 = 1;
 pub const REPLAN_UNTIL: i32 = 3000;
 
 pub const REPLACE_BY: i32 = 9400;
-
-pub const ARMOR_LEAD: i32 = 0;
-pub const FOOT_SCREEN: i32 = 8;
-pub const SUPPORT_RESUME: i32 = 1;
 
 pub const YURI_REPLACE: i32 = 9000;
 pub const RUSH_SQUAD: usize = 28;
@@ -129,9 +109,6 @@ pub const SOVIET_REPLACE: i32 = 9000;
 pub const FAST_SCREEN: i32 = 3;
 pub const FAST_AFTER: i32 = 10;
 pub const SCREEN_DELAY: i32 = 540;
-
-pub const AIRDROP_AFTER: i32 = 0;
-pub const LANDING: i32 = 0;
 
 pub const ARMOR_RESERVE: i32 = 1050;
 pub const THICK_LINE: usize = 1;
@@ -148,19 +125,7 @@ pub const MUSTER_SHARE: usize = 42;
 pub const GROUND_MINES: i32 = 3;
 pub const HARVEST_MIN: i32 = 300;
 
-pub const CLONES: i32 = 0;
-pub const PSI_NEAR: usize = 3;
-pub const CONTROL_RADIUS: i32 = 81;
-
 pub const RHINO_RESERVE: i32 = 900;
-
-pub const OCCUPY: usize = 0;
-pub const QUARTER_RANGE: i32 = 26;
-
-pub const KITE_RADIUS: i32 = 0;
-pub const KITE_LENGTH: i32 = 2;
-pub const MAX_STEPS: i32 = 15;
-pub const WOUNDED: i32 = 0;
 
 pub const EARLY_WARNING: i32 = 0;
 pub const PIN_FIRE: i32 = 0;
@@ -168,23 +133,9 @@ pub const IGNORE_POST: i32 = 0;
 
 pub const EMERGENCY: i32 = 0;
 
-pub const GUNS: i32 = 0;
-pub const GUN_END: i32 = 8500;
-pub const GUN_LEAD: i32 = 4;
-pub const GUN_FOCUS: i32 = 36;
-
-pub const DEVELOP: i32 = 0;
-pub const ECON_MINES: i32 = 3;
-pub const INTERCEPTORS: i32 = 1;
-pub const COUNTER_PUSH: i32 = 10500;
-pub const MILITIA: i32 = 10;
-
 pub const LIQUIDATE: i32 = 8;
 pub const REPLACEMENT_CAP: i32 = 360;
 pub const REINFORCED_SQUAD: usize = 35;
-pub const ROCKETS: i32 = 0;
-pub const PATROL: usize = 2;
-pub const FLIGHT_ROLE: i32 = 1;
 
 pub const PRIORITY: i32 = 1;
 pub const FOCUS_FRAMES: i32 = 24;

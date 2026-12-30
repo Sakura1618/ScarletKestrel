@@ -124,7 +124,7 @@ impl Volley {
                     if choices == 0 {
                         break;
                     }
-                    let bit = choices & choices.wrapping_neg();
+                    let bit = choices.isolate_lowest_one();
                     result[o.index] |= bit;
                     free &= !bit;
                     choices &= !bit;
