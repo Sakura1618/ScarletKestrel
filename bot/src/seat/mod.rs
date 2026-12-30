@@ -409,8 +409,8 @@ impl Player {
             return;
         }
         if self.infantry_orders > 0
-            && self.infantry_orders < 24
-            && n < 20
+            && self.infantry_orders < 29
+            && n < 25
             && !self.engaged
             && !self.intel.imminent
         {
