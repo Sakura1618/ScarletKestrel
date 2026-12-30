@@ -1,0 +1,154 @@
+[
+  {
+    "change": "Observe visible defenses by role. No foreign garrison occupant or private state, no tactical choices made from the instrumentation.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11127,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 99190,
+        "peak": 157352,
+        "ticks": 11126
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16097,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 76283,
+        "peak": 193513,
+        "ticks": 16096
+      },
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 84479,
+        "peak": 169175,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 107110,
+        "peak": 170645,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17265,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 88731,
+        "peak": 164710,
+        "ticks": 17264
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16363,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 83492,
+        "peak": 163816,
+        "ticks": 16362
+      },
+      {
+        "events": {},
+        "guards": 9055,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98679,
+        "peak": 169715,
+        "ticks": 9054
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 82398,
+        "peak": 153795,
+        "ticks": 18438
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75047,
+        "peak": 179816,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 115911,
+        "peak": 169306,
+        "ticks": 7071
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25067,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 56934,
+        "peak": 160549,
+        "ticks": 25066
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25323,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 80148,
+        "peak": 159137,
+        "ticks": 25322
+      }
+    ],
+    "label": "c87-defenses",
+    "results": "c7308c79217ea161226ac48b28c52e96fc8f904585bb83da2699ca7a1463db69",
+    "run": "m3-c87-defenses-20261230T211215311120Z",
+    "settings": null,
+    "sha256": "d4f0c5ad5a0491df9f6a812454c75a0c5517f7a88bc58e4ec813dc965fbd3506",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115911,
+      "mirror_wins": 0,
+      "peak": 193513,
+      "ticks": 177819,
+      "total": 12,
+      "wins": 4
+    }
+  }
+]
