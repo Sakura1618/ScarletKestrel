@@ -1,0 +1,8818 @@
+[
+  {
+    "change": "Soviet sustained production and ranged focus. Explore single deviations and joint escort variants across six starting conditions.",
+    "details": [
+      {
+        "events": {},
+        "guards": 11796,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 84845,
+        "peak": 123037,
+        "ticks": 11795
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10314,
+        "key": "SA002",
+        "outcome": "loss",
+        "p99": 101766,
+        "peak": 143915,
+        "ticks": 10313
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 79781,
+        "peak": 119441,
+        "ticks": 8020
+      },
+      {
+        "events": {},
+        "guards": 6414,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 78568,
+        "peak": 111245,
+        "ticks": 6413
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16575,
+        "key": "SA037",
+        "outcome": "loss",
+        "p99": 74745,
+        "peak": 137278,
+        "ticks": 16574
+      },
+      {
+        "events": {},
+        "guards": 9259,
+        "key": "SA038",
+        "outcome": "win",
+        "p99": 90734,
+        "peak": 123746,
+        "ticks": 9258
+      },
+      {
+        "events": {},
+        "guards": 11846,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 108210,
+        "peak": 150654,
+        "ticks": 11845
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15445,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 85116,
+        "peak": 184392,
+        "ticks": 15444
+      },
+      {
+        "events": {},
+        "guards": 7858,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 90124,
+        "peak": 168232,
+        "ticks": 7857
+      },
+      {
+        "events": {},
+        "guards": 8476,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 80991,
+        "peak": 150223,
+        "ticks": 8475
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20951,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 74181,
+        "peak": 156638,
+        "ticks": 20950
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14206,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 73036,
+        "peak": 187872,
+        "ticks": 14205
+      },
+      {
+        "events": {},
+        "guards": 11835,
+        "key": "SY001",
+        "outcome": "loss",
+        "p99": 105582,
+        "peak": 141135,
+        "ticks": 11834
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10830,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 95098,
+        "peak": 149718,
+        "ticks": 10829
+      },
+      {
+        "events": {},
+        "guards": 6053,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 85524,
+        "peak": 109290,
+        "ticks": 6052
+      },
+      {
+        "events": {},
+        "guards": 5769,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 82967,
+        "peak": 108399,
+        "ticks": 5768
+      },
+      {
+        "events": {},
+        "guards": 18826,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 77700,
+        "peak": 124729,
+        "ticks": 18825
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 105073,
+        "peak": 152217,
+        "ticks": 10041
+      }
+    ],
+    "label": "c16-war-01",
+    "results": "6eaaa25883f27b8c6d3e8dcb7009da4cb753746a714be8c054efe1bc9356e673",
+    "run": "m3-c16-war-01-20261230T165842637439Z",
+    "settings": {
+      "BARRACKS": 3,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 70,
+      "FIRST_SQUAD": 25,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 14,
+      "MINERS": 1,
+      "PUSH_UNTIL": 7300,
+      "SCOUTS": 1
+    },
+    "sha256": "b150173666dabf86837061940e822e5df53a9b04c95a2be6ff10a51bba2d222c",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108210,
+      "mirror_wins": 0,
+      "peak": 187872,
+      "ticks": 204498,
+      "total": 18,
+      "wins": 10
+    }
+  },
+  {
+    "change": "Soviet sustained production and ranged focus. Explore single deviations and joint escort variants across six starting conditions.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17268,
+        "key": "SA001",
+        "outcome": "loss",
+        "p99": 76053,
+        "peak": 125538,
+        "ticks": 17267
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16335,
+        "key": "SA002",
+        "outcome": "loss",
+        "p99": 72450,
+        "peak": 150713,
+        "ticks": 16334
+      },
+      {
+        "events": {},
+        "guards": 8594,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 90784,
+        "peak": 115664,
+        "ticks": 8593
+      },
+      {
+        "events": {},
+        "guards": 6384,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 79515,
+        "peak": 114917,
+        "ticks": 6383
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23339,
+        "key": "SA037",
+        "outcome": "loss",
+        "p99": 68094,
+        "peak": 141368,
+        "ticks": 23338
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14711,
+        "key": "SA038",
+        "outcome": "loss",
+        "p99": 73536,
+        "peak": 120388,
+        "ticks": 14710
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19452,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 81753,
+        "peak": 151642,
+        "ticks": 19451
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13647,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 94006,
+        "peak": 191771,
+        "ticks": 13646
+      },
+      {
+        "events": {},
+        "guards": 7960,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 92020,
+        "peak": 173609,
+        "ticks": 7959
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 84300,
+        "peak": 153981,
+        "ticks": 7334
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16148,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 81142,
+        "peak": 155020,
+        "ticks": 16147
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14634,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 76757,
+        "peak": 185403,
+        "ticks": 14633
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16286,
+        "key": "SY001",
+        "outcome": "loss",
+        "p99": 87624,
+        "peak": 141141,
+        "ticks": 16285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15917,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 75869,
+        "peak": 144182,
+        "ticks": 15916
+      },
+      {
+        "events": {},
+        "guards": 6612,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 84643,
+        "peak": 114208,
+        "ticks": 6611
+      },
+      {
+        "events": {},
+        "guards": 6448,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 86473,
+        "peak": 119760,
+        "ticks": 6447
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17567,
+        "key": "SY037",
+        "outcome": "loss",
+        "p99": 78532,
+        "peak": 136089,
+        "ticks": 17566
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16619,
+        "key": "SY038",
+        "outcome": "loss",
+        "p99": 84322,
+        "peak": 162802,
+        "ticks": 16618
+      }
+    ],
+    "label": "c16-war-02",
+    "results": "b9634a00fd985af65dc29642d7b85f71039abbd23c60484fbb52d12023ba2d9d",
+    "run": "m3-c16-war-02-20261230T165915227686Z",
+    "settings": {
+      "BARRACKS": 3,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 70,
+      "FIRST_SQUAD": 25,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 14,
+      "MINERS": 1,
+      "PUSH_UNTIL": 7300,
+      "SCOUTS": 1,
+      "SUPPRESSION": 64
+    },
+    "sha256": "8934857c83385c2d9546d624c1cbe8d9e9c8a92cc4224ac8780e1b5cbd70a40f",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94006,
+      "mirror_wins": 0,
+      "peak": 191771,
+      "ticks": 245238,
+      "total": 18,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Soviet sustained production and ranged focus. Explore single deviations and joint escort variants across six starting conditions.",
+    "details": [
+      {
+        "events": {},
+        "guards": 11296,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 102294,
+        "peak": 130897,
+        "ticks": 11295
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10638,
+        "key": "SA002",
+        "outcome": "loss",
+        "p99": 97569,
+        "peak": 149614,
+        "ticks": 10637
+      },
+      {
+        "events": {},
+        "guards": 7764,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 91371,
+        "peak": 117253,
+        "ticks": 7763
+      },
+      {
+        "events": {},
+        "guards": 6264,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 79346,
+        "peak": 117473,
+        "ticks": 6263
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15345,
+        "key": "SA037",
+        "outcome": "loss",
+        "p99": 77188,
+        "peak": 142662,
+        "ticks": 15344
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14277,
+        "key": "SA038",
+        "outcome": "loss",
+        "p99": 80666,
+        "peak": 120411,
+        "ticks": 14276
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16667,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 86124,
+        "peak": 154608,
+        "ticks": 16666
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11566,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 93790,
+        "peak": 188648,
+        "ticks": 11565
+      },
+      {
+        "events": {},
+        "guards": 8884,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 81023,
+        "peak": 168751,
+        "ticks": 8883
+      },
+      {
+        "events": {},
+        "guards": 8116,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 82998,
+        "peak": 151072,
+        "ticks": 8115
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16921,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 88252,
+        "peak": 158378,
+        "ticks": 16920
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13720,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 69825,
+        "peak": 186882,
+        "ticks": 13719
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15595,
+        "key": "SY001",
+        "outcome": "loss",
+        "p99": 93512,
+        "peak": 147487,
+        "ticks": 15594
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11773,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 86772,
+        "peak": 145240,
+        "ticks": 11772
+      },
+      {
+        "events": {},
+        "guards": 6217,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 90012,
+        "peak": 117415,
+        "ticks": 6216
+      },
+      {
+        "events": {},
+        "guards": 7230,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 87352,
+        "peak": 110695,
+        "ticks": 7229
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 31436,
+        "key": "SY037",
+        "outcome": "loss",
+        "p99": 75785,
+        "peak": 142889,
+        "ticks": 31435
+      },
+      {
+        "events": {},
+        "guards": 8353,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 106376,
+        "peak": 159073,
+        "ticks": 8352
+      }
+    ],
+    "label": "c16-war-03",
+    "results": "84f83538dfd8391f44515d10450a85fcbc05bce58853f43ef49cb36c948d9468",
+    "run": "m3-c16-war-03-20261230T165951600018Z",
+    "settings": {
+      "BARRACKS": 3,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 70,
+      "FIRE_TEAM": 12,
+      "FIRST_SQUAD": 25,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 14,
+      "MINERS": 1,
+      "PUSH_UNTIL": 7300,
+      "SCOUTS": 1,
+      "SUPPRESSION": 81
+    },
+    "sha256": "6dc5ff9b3e6ba890cb9f845ba4b3c63119f9b16f1b3f247a98532d12a0764b45",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106376,
+      "mirror_wins": 0,
+      "peak": 188648,
+      "ticks": 222044,
+      "total": 18,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Soviet sustained production and ranged focus. Explore single deviations and joint escort variants across six starting conditions.",
+    "details": [
+      {
+        "events": {},
+        "guards": 10452,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 89863,
+        "peak": 127683,
+        "ticks": 10451
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 9282,
+        "key": "SA002",
+        "outcome": "loss",
+        "p99": 99006,
+        "peak": 139729,
+        "ticks": 9281
+      },
+      {
+        "events": {},
+        "guards": 7344,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 92576,
+        "peak": 111313,
+        "ticks": 7343
+      },
+      {
+        "events": {},
+        "guards": 6210,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 82266,
+        "peak": 116998,
+        "ticks": 6209
+      },
+      {
+        "events": {},
+        "guards": 11116,
+        "key": "SA037",
+        "outcome": "win",
+        "p99": 97199,
+        "peak": 142130,
+        "ticks": 11115
+      },
+      {
+        "events": {},
+        "guards": 10975,
+        "key": "SA038",
+        "outcome": "win",
+        "p99": 91495,
+        "peak": 132317,
+        "ticks": 10974
+      },
+      {
+        "events": {},
+        "guards": 10617,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 95025,
+        "peak": 162250,
+        "ticks": 10616
+      },
+      {
+        "events": {},
+        "guards": 10640,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 116684,
+        "peak": 169781,
+        "ticks": 10639
+      },
+      {
+        "events": {},
+        "guards": 7631,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 93849,
+        "peak": 156932,
+        "ticks": 7630
+      },
+      {
+        "events": {},
+        "guards": 6855,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 85747,
+        "peak": 147859,
+        "ticks": 6854
+      },
+      {
+        "events": {},
+        "guards": 19291,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 88238,
+        "peak": 158000,
+        "ticks": 19290
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23482,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 61989,
+        "peak": 174873,
+        "ticks": 23481
+      },
+      {
+        "events": {},
+        "guards": 8470,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 125901,
+        "peak": 177592,
+        "ticks": 8469
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16924,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 79143,
+        "peak": 151767,
+        "ticks": 16923
+      },
+      {
+        "events": {},
+        "guards": 6007,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 87305,
+        "peak": 112032,
+        "ticks": 6006
+      },
+      {
+        "events": {},
+        "guards": 7422,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 85054,
+        "peak": 114194,
+        "ticks": 7421
+      },
+      {
+        "events": {},
+        "guards": 10246,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 104392,
+        "peak": 147445,
+        "ticks": 10245
+      },
+      {
+        "events": {},
+        "guards": 8428,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 106504,
+        "peak": 158990,
+        "ticks": 8427
+      }
+    ],
+    "label": "c16-war-04",
+    "results": "ca08beabe371daf720480af210b8be588fd733c5bdc3b6c8526b63e9ea659e97",
+    "run": "m3-c16-war-04-20261230T170032922867Z",
+    "settings": {
+      "BARRACKS": 2,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 70,
+      "FIRST_SQUAD": 25,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 14,
+      "MINERS": 1,
+      "PUSH_UNTIL": 7300,
+      "SCOUTS": 1
+    },
+    "sha256": "f22a58023a3b2fc311fcc4500e08cb2dd514f5e46d4183f6761905d5e19064fe",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 125901,
+      "mirror_wins": 0,
+      "peak": 177592,
+      "ticks": 191374,
+      "total": 18,
+      "wins": 13
+    }
+  },
+  {
+    "change": "Soviet sustained production and ranged focus. Explore single deviations and joint escort variants across six starting conditions.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19465,
+        "key": "SA001",
+        "outcome": "loss",
+        "p99": 67412,
+        "peak": 125685,
+        "ticks": 19464
+      },
+      {
+        "events": {},
+        "guards": 9105,
+        "key": "SA002",
+        "outcome": "win",
+        "p99": 101598,
+        "peak": 143504,
+        "ticks": 9104
+      },
+      {
+        "events": {},
+        "guards": 7290,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 82951,
+        "peak": 111154,
+        "ticks": 7289
+      },
+      {
+        "events": {},
+        "guards": 6084,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 78040,
+        "peak": 114320,
+        "ticks": 6083
+      },
+      {
+        "events": {},
+        "guards": 10949,
+        "key": "SA037",
+        "outcome": "win",
+        "p99": 91640,
+        "peak": 132467,
+        "ticks": 10948
+      },
+      {
+        "events": {},
+        "guards": 9900,
+        "key": "SA038",
+        "outcome": "win",
+        "p99": 86432,
+        "peak": 128403,
+        "ticks": 9899
+      },
+      {
+        "events": {},
+        "guards": 15016,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 87358,
+        "peak": 164792,
+        "ticks": 15015
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12684,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 83337,
+        "peak": 182804,
+        "ticks": 12683
+      },
+      {
+        "events": {},
+        "guards": 7838,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 89410,
+        "peak": 160452,
+        "ticks": 7837
+      },
+      {
+        "events": {},
+        "guards": 7419,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 81998,
+        "peak": 145918,
+        "ticks": 7418
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15407,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 71779,
+        "peak": 162904,
+        "ticks": 15406
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14532,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 66978,
+        "peak": 175391,
+        "ticks": 14531
+      },
+      {
+        "events": {},
+        "guards": 9489,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 120116,
+        "peak": 153726,
+        "ticks": 9488
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16051,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 93396,
+        "peak": 186199,
+        "ticks": 16050
+      },
+      {
+        "events": {},
+        "guards": 6097,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 78483,
+        "peak": 136279,
+        "ticks": 6096
+      },
+      {
+        "events": {},
+        "guards": 5918,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 82568,
+        "peak": 106619,
+        "ticks": 5917
+      },
+      {
+        "events": {},
+        "guards": 8768,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 105905,
+        "peak": 159048,
+        "ticks": 8767
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 32365,
+        "key": "SY038",
+        "outcome": "loss",
+        "p99": 67595,
+        "peak": 157639,
+        "ticks": 32364
+      }
+    ],
+    "label": "c16-war-05",
+    "results": "3bae02373d48d7a04bd7993c7a7201cf7ecf8c2df3932149dde6ab808d1e485a",
+    "run": "m3-c16-war-05-20261230T170104898526Z",
+    "settings": {
+      "BARRACKS": 4,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 70,
+      "FIRST_SQUAD": 25,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 14,
+      "MINERS": 1,
+      "PUSH_UNTIL": 7300,
+      "SCOUTS": 1
+    },
+    "sha256": "4a53da5e35028c8b4074c324f3ffaa60e5f00e30708714c9e2ed4afdaf1fe40c",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 120116,
+      "mirror_wins": 0,
+      "peak": 186199,
+      "ticks": 214359,
+      "total": 18,
+      "wins": 11
+    }
+  },
+  {
+    "change": "Support rifle units with three Tesla troopers or Yuri clones, built through normal barracks and radar prerequisites",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12795,
+        "key": "SA001",
+        "outcome": "loss",
+        "p99": 53898,
+        "peak": 99213,
+        "ticks": 12794
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10007,
+        "key": "SA002",
+        "outcome": "loss",
+        "p99": 61077,
+        "peak": 116839,
+        "ticks": 10006
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 38692,
+        "key": "SA013",
+        "outcome": "loss",
+        "p99": 63436,
+        "peak": 98999,
+        "ticks": 38691
+      },
+      {
+        "events": {},
+        "guards": 6264,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 60226,
+        "peak": 99345,
+        "ticks": 6263
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15493,
+        "key": "SA037",
+        "outcome": "loss",
+        "p99": 55931,
+        "peak": 112697,
+        "ticks": 15492
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23050,
+        "key": "SA038",
+        "outcome": "loss",
+        "p99": 63435,
+        "peak": 112635,
+        "ticks": 23049
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15374,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 59626,
+        "peak": 129061,
+        "ticks": 15373
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12231,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 75174,
+        "peak": 145248,
+        "ticks": 12230
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22751,
+        "key": "SS013",
+        "outcome": "loss",
+        "p99": 49388,
+        "peak": 125964,
+        "ticks": 22750
+      },
+      {
+        "events": {},
+        "guards": 8972,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 57288,
+        "peak": 122928,
+        "ticks": 8971
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21460,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 53599,
+        "peak": 136286,
+        "ticks": 21459
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18380,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 53098,
+        "peak": 147276,
+        "ticks": 18379
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15564,
+        "key": "SY001",
+        "outcome": "loss",
+        "p99": 64280,
+        "peak": 111527,
+        "ticks": 15563
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17263,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 77747,
+        "peak": 123480,
+        "ticks": 17262
+      },
+      {
+        "events": {},
+        "guards": 7486,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 55909,
+        "peak": 80938,
+        "ticks": 7485
+      },
+      {
+        "events": {},
+        "guards": 7503,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 56399,
+        "peak": 100049,
+        "ticks": 7502
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27144,
+        "key": "SY037",
+        "outcome": "loss",
+        "p99": 72912,
+        "peak": 94892,
+        "ticks": 27143
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20613,
+        "key": "SY038",
+        "outcome": "loss",
+        "p99": 60547,
+        "peak": 109935,
+        "ticks": 20612
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14786,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 53145,
+        "peak": 87495,
+        "ticks": 14785
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13760,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 54365,
+        "peak": 86135,
+        "ticks": 13759
+      },
+      {
+        "events": {},
+        "guards": 6056,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 55825,
+        "peak": 80202,
+        "ticks": 6055
+      },
+      {
+        "events": {},
+        "guards": 5438,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 53742,
+        "peak": 80339,
+        "ticks": 5437
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17647,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 55766,
+        "peak": 86429,
+        "ticks": 17646
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22250,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 52972,
+        "peak": 81981,
+        "ticks": 22249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14818,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 53139,
+        "peak": 93838,
+        "ticks": 14817
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19336,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 48190,
+        "peak": 120217,
+        "ticks": 19335
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18982,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 38750,
+        "peak": 108261,
+        "ticks": 18981
+      },
+      {
+        "events": {},
+        "guards": 5780,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 63675,
+        "peak": 104275,
+        "ticks": 5779
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15468,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 48671,
+        "peak": 109438,
+        "ticks": 15467
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19613,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 44383,
+        "peak": 103290,
+        "ticks": 19612
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25284,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 69244,
+        "peak": 97262,
+        "ticks": 25283
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16100,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 76982,
+        "peak": 112309,
+        "ticks": 16099
+      },
+      {
+        "events": {},
+        "guards": 5533,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 60634,
+        "peak": 83861,
+        "ticks": 5532
+      },
+      {
+        "events": {},
+        "guards": 5829,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 53018,
+        "peak": 75718,
+        "ticks": 5828
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16067,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 71699,
+        "peak": 102225,
+        "ticks": 16066
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22902,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 59979,
+        "peak": 90686,
+        "ticks": 22901
+      }
+    ],
+    "label": "c17-special",
+    "results": "d977aa05204540f9588f29e94234eb1717c17528546e6b91dde7d4ab804e7b55",
+    "run": "m3-c17-special-20261230T170131905165Z",
+    "settings": null,
+    "sha256": "eaf80de37f7cb4b402b61778885815c698aa70fcd7712a9956a0a92361bba4ab",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 77747,
+      "mirror_wins": 0,
+      "peak": 147276,
+      "ticks": 566655,
+      "total": 36,
+      "wins": 11
+    }
+  },
+  {
+    "change": "Soviet sustained production and ranged focus. Explore single deviations and joint escort variants across six starting conditions.",
+    "details": [
+      {
+        "events": {},
+        "guards": 12898,
+        "key": "SA001",
+        "outcome": "loss",
+        "p99": 82213,
+        "peak": 136512,
+        "ticks": 12897
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13215,
+        "key": "SA002",
+        "outcome": "loss",
+        "p99": 87923,
+        "peak": 134817,
+        "ticks": 13214
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7912,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 82235,
+        "peak": 103992,
+        "ticks": 7911
+      },
+      {
+        "events": {},
+        "guards": 6504,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 72586,
+        "peak": 104477,
+        "ticks": 6503
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21612,
+        "key": "SA037",
+        "outcome": "loss",
+        "p99": 69179,
+        "peak": 137491,
+        "ticks": 21611
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15070,
+        "key": "SA038",
+        "outcome": "loss",
+        "p99": 73588,
+        "peak": 139822,
+        "ticks": 15069
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14352,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 93078,
+        "peak": 157345,
+        "ticks": 14351
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13338,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 80832,
+        "peak": 170878,
+        "ticks": 13337
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7612,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 69913,
+        "peak": 146939,
+        "ticks": 7611
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 17584,
+        "key": "SS014",
+        "outcome": "loss",
+        "p99": 52725,
+        "peak": 160653,
+        "ticks": 17583
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14663,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 64227,
+        "peak": 161165,
+        "ticks": 14662
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20741,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 69189,
+        "peak": 185960,
+        "ticks": 20740
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9243,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 115487,
+        "peak": 145057,
+        "ticks": 9242
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15619,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 79033,
+        "peak": 138723,
+        "ticks": 15618
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6308,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 78216,
+        "peak": 137166,
+        "ticks": 6307
+      },
+      {
+        "events": {},
+        "guards": 7867,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 83340,
+        "peak": 115039,
+        "ticks": 7866
+      },
+      {
+        "events": {},
+        "guards": 11650,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 95006,
+        "peak": 140512,
+        "ticks": 11649
+      },
+      {
+        "events": {},
+        "guards": 9138,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 107544,
+        "peak": 175920,
+        "ticks": 9137
+      }
+    ],
+    "label": "c16-war-06",
+    "results": "f95b3cb9be69affbf7e576675fca69dbefe2ab6d6bca9fccc2311a83c4b6b369",
+    "run": "m3-c16-war-06-20261230T170149529304Z",
+    "settings": {
+      "BARRACKS": 3,
+      "ENGINEERS": 2,
+      "FIELD_RIFLES": 70,
+      "FIRST_SQUAD": 25,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 14,
+      "INFILTRATE": 12,
+      "MINERS": 1,
+      "PUSH_UNTIL": 7300,
+      "SCOUTS": 1
+    },
+    "sha256": "8fe2942dd30737ee263d469d2ee033c1295400d3ca678678518aeb6dfd901051",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115487,
+      "mirror_wins": 0,
+      "peak": 185960,
+      "ticks": 225308,
+      "total": 18,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Soviet sustained production and ranged focus. Explore single deviations and joint escort variants across six starting conditions.",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10832,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 85865,
+        "peak": 114502,
+        "ticks": 10831
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15477,
+        "key": "SA002",
+        "outcome": "loss",
+        "p99": 74368,
+        "peak": 129078,
+        "ticks": 15476
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5640,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 73058,
+        "peak": 100707,
+        "ticks": 5639
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5724,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 72335,
+        "peak": 99942,
+        "ticks": 5723
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 16737,
+        "key": "SA037",
+        "outcome": "loss",
+        "p99": 66224,
+        "peak": 133715,
+        "ticks": 16736
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 18300,
+        "key": "SA038",
+        "outcome": "loss",
+        "p99": 63800,
+        "peak": 120463,
+        "ticks": 18299
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 15146,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 87213,
+        "peak": 143240,
+        "ticks": 15145
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14210,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 77119,
+        "peak": 164477,
+        "ticks": 14209
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6396,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 89544,
+        "peak": 148389,
+        "ticks": 6395
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6694,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 91835,
+        "peak": 134341,
+        "ticks": 6693
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15472,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 66766,
+        "peak": 146569,
+        "ticks": 15471
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16025,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 66746,
+        "peak": 186341,
+        "ticks": 16024
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 16672,
+        "key": "SY001",
+        "outcome": "loss",
+        "p99": 102389,
+        "peak": 135602,
+        "ticks": 16671
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 9084,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 102467,
+        "peak": 145622,
+        "ticks": 9083
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5263,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 72681,
+        "peak": 96883,
+        "ticks": 5262
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5929,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 75146,
+        "peak": 93924,
+        "ticks": 5928
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8629,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 96858,
+        "peak": 125556,
+        "ticks": 8628
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8271,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 95574,
+        "peak": 151013,
+        "ticks": 8270
+      }
+    ],
+    "label": "c16-war-07",
+    "results": "c5adcfa5581940939b822148ff690148d8db8c5a2b0da804677b93b1a8efcdbe",
+    "run": "m3-c16-war-07-20261230T170234506638Z",
+    "settings": {
+      "BARRACKS": 3,
+      "ENGINEERS": 3,
+      "FIELD_RIFLES": 70,
+      "FIRST_SQUAD": 25,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 14,
+      "INFILTRATE": 32,
+      "MINERS": 1,
+      "PUSH_UNTIL": 7300,
+      "SCOUTS": 1
+    },
+    "sha256": "5af5d64fe862631e1366bed411d64a27cf48627bf04d18be7d93fb06c514f4cd",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102467,
+      "mirror_wins": 0,
+      "peak": 186341,
+      "ticks": 200483,
+      "total": 18,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Can two refineries sustain more waves? Same 110 order ceiling, vary initial refinery count then throughput and departure.",
+    "details": [
+      {
+        "events": {},
+        "guards": 9650,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 97756,
+        "peak": 136122,
+        "ticks": 9649
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13825,
+        "key": "SA002",
+        "outcome": "loss",
+        "p99": 89276,
+        "peak": 140804,
+        "ticks": 13824
+      },
+      {
+        "events": {},
+        "guards": 7385,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 94990,
+        "peak": 122021,
+        "ticks": 7384
+      },
+      {
+        "events": {},
+        "guards": 6150,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 81988,
+        "peak": 117951,
+        "ticks": 6149
+      },
+      {
+        "events": {},
+        "guards": 11587,
+        "key": "SA037",
+        "outcome": "win",
+        "p99": 106148,
+        "peak": 143226,
+        "ticks": 11586
+      },
+      {
+        "events": {},
+        "guards": 10620,
+        "key": "SA038",
+        "outcome": "win",
+        "p99": 101598,
+        "peak": 133369,
+        "ticks": 10619
+      },
+      {
+        "events": {},
+        "guards": 11888,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 118955,
+        "peak": 163519,
+        "ticks": 11887
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26211,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 89299,
+        "peak": 171133,
+        "ticks": 26210
+      },
+      {
+        "events": {},
+        "guards": 8006,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 97918,
+        "peak": 158095,
+        "ticks": 8005
+      },
+      {
+        "events": {},
+        "guards": 8243,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 90907,
+        "peak": 148995,
+        "ticks": 8242
+      },
+      {
+        "events": {},
+        "guards": 15062,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 102617,
+        "peak": 159280,
+        "ticks": 15061
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28756,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 63197,
+        "peak": 176241,
+        "ticks": 28755
+      },
+      {
+        "events": {},
+        "guards": 9012,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 138837,
+        "peak": 194369,
+        "ticks": 9011
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16120,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 70921,
+        "peak": 158665,
+        "ticks": 16119
+      },
+      {
+        "events": {},
+        "guards": 6060,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 83842,
+        "peak": 117674,
+        "ticks": 6059
+      },
+      {
+        "events": {},
+        "guards": 5602,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 82614,
+        "peak": 111397,
+        "ticks": 5601
+      },
+      {
+        "events": {},
+        "guards": 10915,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 141436,
+        "peak": 172497,
+        "ticks": 10914
+      },
+      {
+        "events": {},
+        "guards": 9522,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 106102,
+        "peak": 160568,
+        "ticks": 9521
+      }
+    ],
+    "label": "c18-supply-01",
+    "results": "f7bac64f5b868766f00f6abf97db8db3a88faa7eee2a0bfc9cec97239608d7fc",
+    "run": "m3-c18-supply-01-20261230T170318170391Z",
+    "settings": {
+      "EARLY_REFINERIES": 1
+    },
+    "sha256": "042ed68ee0c22716581e2c01ef1da93d69cad391832f606ec002c583a9567593",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 141436,
+      "mirror_wins": 0,
+      "peak": 194369,
+      "ticks": 214596,
+      "total": 18,
+      "wins": 14
+    }
+  },
+  {
+    "change": "Can two refineries sustain more waves? Same 110 order ceiling, vary initial refinery count then throughput and departure.",
+    "details": [
+      {
+        "events": {},
+        "guards": 11648,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 96281,
+        "peak": 135521,
+        "ticks": 11647
+      },
+      {
+        "events": {},
+        "guards": 10895,
+        "key": "SA002",
+        "outcome": "win",
+        "p99": 101823,
+        "peak": 143235,
+        "ticks": 10894
+      },
+      {
+        "events": {},
+        "guards": 7990,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 91716,
+        "peak": 114785,
+        "ticks": 7989
+      },
+      {
+        "events": {},
+        "guards": 6174,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 78959,
+        "peak": 116092,
+        "ticks": 6173
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19423,
+        "key": "SA037",
+        "outcome": "loss",
+        "p99": 108106,
+        "peak": 138788,
+        "ticks": 19422
+      },
+      {
+        "events": {},
+        "guards": 10863,
+        "key": "SA038",
+        "outcome": "win",
+        "p99": 95741,
+        "peak": 136476,
+        "ticks": 10862
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20895,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 98904,
+        "peak": 165723,
+        "ticks": 20894
+      },
+      {
+        "events": {},
+        "guards": 10638,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 128050,
+        "peak": 177082,
+        "ticks": 10637
+      },
+      {
+        "events": {},
+        "guards": 8643,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 90788,
+        "peak": 158463,
+        "ticks": 8642
+      },
+      {
+        "events": {},
+        "guards": 7039,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 87175,
+        "peak": 149281,
+        "ticks": 7038
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21464,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 79135,
+        "peak": 163690,
+        "ticks": 21463
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22381,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 63875,
+        "peak": 177209,
+        "ticks": 22380
+      },
+      {
+        "events": {},
+        "guards": 11036,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 135345,
+        "peak": 186299,
+        "ticks": 11035
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16120,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 70921,
+        "peak": 158665,
+        "ticks": 16119
+      },
+      {
+        "events": {},
+        "guards": 6017,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 79497,
+        "peak": 108975,
+        "ticks": 6016
+      },
+      {
+        "events": {},
+        "guards": 6064,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 76969,
+        "peak": 120181,
+        "ticks": 6063
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24674,
+        "key": "SY037",
+        "outcome": "loss",
+        "p99": 98706,
+        "peak": 142401,
+        "ticks": 24673
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 28741,
+        "key": "SY038",
+        "outcome": "loss",
+        "p99": 81218,
+        "peak": 149425,
+        "ticks": 28740
+      }
+    ],
+    "label": "c18-supply-02",
+    "results": "7043a079b7c0156babaa587d05fd9afc44fc0eb5e6ec6d3c4368204a60f71519",
+    "run": "m3-c18-supply-02-20261230T170400200602Z",
+    "settings": {
+      "EARLY_REFINERIES": 2
+    },
+    "sha256": "2d02637b7c873c55d86c7513701bb67f5b246e135b29775adeabd67e945da47e",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135345,
+      "mirror_wins": 0,
+      "peak": 186299,
+      "ticks": 250687,
+      "total": 18,
+      "wins": 11
+    }
+  },
+  {
+    "change": "Yuri sustained initiates. Compare early economy, training speed and attack quorum against a fixed local baseline.",
+    "details": [
+      {
+        "events": {},
+        "guards": 7721,
+        "key": "YA001",
+        "outcome": "win",
+        "p99": 66749,
+        "peak": 88048,
+        "ticks": 7720
+      },
+      {
+        "events": {},
+        "guards": 14281,
+        "key": "YA002",
+        "outcome": "win",
+        "p99": 47731,
+        "peak": 82393,
+        "ticks": 14280
+      },
+      {
+        "events": {},
+        "guards": 5220,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 66155,
+        "peak": 93906,
+        "ticks": 5219
+      },
+      {
+        "events": {},
+        "guards": 5220,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 62096,
+        "peak": 88141,
+        "ticks": 5219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25896,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 74193,
+        "peak": 100189,
+        "ticks": 25895
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27719,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 78178,
+        "peak": 108272,
+        "ticks": 27718
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17725,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 62765,
+        "peak": 124600,
+        "ticks": 17724
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16673,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 47842,
+        "peak": 128442,
+        "ticks": 16672
+      },
+      {
+        "events": {},
+        "guards": 7921,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 60347,
+        "peak": 118216,
+        "ticks": 7920
+      },
+      {
+        "events": {},
+        "guards": 5977,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 68992,
+        "peak": 115505,
+        "ticks": 5976
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15153,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 60508,
+        "peak": 126827,
+        "ticks": 15152
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16647,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 47342,
+        "peak": 110852,
+        "ticks": 16646
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16122,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 76163,
+        "peak": 99919,
+        "ticks": 16121
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21864,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 84572,
+        "peak": 121433,
+        "ticks": 21863
+      },
+      {
+        "events": {},
+        "guards": 5511,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 66979,
+        "peak": 102138,
+        "ticks": 5510
+      },
+      {
+        "events": {},
+        "guards": 5692,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 64217,
+        "peak": 83897,
+        "ticks": 5691
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18250,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 70148,
+        "peak": 89039,
+        "ticks": 18249
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13902,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 59403,
+        "peak": 101277,
+        "ticks": 13901
+      }
+    ],
+    "label": "c19-flame-01",
+    "results": "a00f381416f395c9c96df922c669a25c859080efedc12db9807f60b2aa38b2ac",
+    "run": "m3-c19-flame-01-20261230T170401715281Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 1,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 19,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1
+    },
+    "sha256": "7524beda269ea98f25bb0fb6b0c723ec7aac94d8eb307eed95ef20aa5e356080",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 84572,
+      "mirror_wins": 0,
+      "peak": 128442,
+      "ticks": 247476,
+      "total": 18,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Can two refineries sustain more waves? Same 110 order ceiling, vary initial refinery count then throughput and departure.",
+    "details": [
+      {
+        "events": {},
+        "guards": 9798,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 77208,
+        "peak": 117338,
+        "ticks": 9797
+      },
+      {
+        "events": {},
+        "guards": 12883,
+        "key": "SA002",
+        "outcome": "loss",
+        "p99": 86439,
+        "peak": 133819,
+        "ticks": 12882
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 91683,
+        "peak": 116179,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 6414,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 80877,
+        "peak": 120011,
+        "ticks": 6413
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17955,
+        "key": "SA037",
+        "outcome": "loss",
+        "p99": 78717,
+        "peak": 128143,
+        "ticks": 17954
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24022,
+        "key": "SA038",
+        "outcome": "loss",
+        "p99": 76244,
+        "peak": 114056,
+        "ticks": 24021
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21415,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 89425,
+        "peak": 163724,
+        "ticks": 21414
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19727,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 91252,
+        "peak": 163531,
+        "ticks": 19726
+      },
+      {
+        "events": {},
+        "guards": 8154,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 96779,
+        "peak": 156670,
+        "ticks": 8153
+      },
+      {
+        "events": {},
+        "guards": 7048,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 91560,
+        "peak": 141685,
+        "ticks": 7047
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19685,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 80810,
+        "peak": 167278,
+        "ticks": 19684
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20338,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77738,
+        "peak": 166442,
+        "ticks": 20337
+      },
+      {
+        "events": {},
+        "guards": 13394,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 112237,
+        "peak": 138807,
+        "ticks": 13393
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15411,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 89620,
+        "peak": 157732,
+        "ticks": 15410
+      },
+      {
+        "events": {},
+        "guards": 6363,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 84678,
+        "peak": 113074,
+        "ticks": 6362
+      },
+      {
+        "events": {},
+        "guards": 6055,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 80071,
+        "peak": 108870,
+        "ticks": 6054
+      },
+      {
+        "events": {},
+        "guards": 10046,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 151244,
+        "peak": 191803,
+        "ticks": 10045
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31035,
+        "key": "SY038",
+        "outcome": "loss",
+        "p99": 91161,
+        "peak": 124953,
+        "ticks": 31034
+      }
+    ],
+    "label": "c18-supply-03",
+    "results": "c364f29e9c31f38e6bf8c7cef99db365aaecef5dcd33c88a60165e6d1ebee7c1",
+    "run": "m3-c18-supply-03-20261230T170506935500Z",
+    "settings": {
+      "BARRACKS": 1,
+      "EARLY_REFINERIES": 2
+    },
+    "sha256": "89a07643b5642a32a64e37240f874f2b0c634b8e6f002d926b27d516d2bb63d2",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 151244,
+      "mirror_wins": 0,
+      "peak": 191803,
+      "ticks": 257129,
+      "total": 18,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Yuri sustained initiates. Compare early economy, training speed and attack quorum against a fixed local baseline.",
+    "details": [
+      {
+        "events": {},
+        "guards": 7721,
+        "key": "YA001",
+        "outcome": "win",
+        "p99": 66749,
+        "peak": 88048,
+        "ticks": 7720
+      },
+      {
+        "events": {},
+        "guards": 14281,
+        "key": "YA002",
+        "outcome": "win",
+        "p99": 47731,
+        "peak": 82393,
+        "ticks": 14280
+      },
+      {
+        "events": {},
+        "guards": 5640,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 61217,
+        "peak": 87049,
+        "ticks": 5639
+      },
+      {
+        "events": {},
+        "guards": 5370,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 54876,
+        "peak": 80505,
+        "ticks": 5369
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25896,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 74193,
+        "peak": 100189,
+        "ticks": 25895
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27719,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 78178,
+        "peak": 108272,
+        "ticks": 27718
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18153,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 66012,
+        "peak": 106977,
+        "ticks": 18152
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16673,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 47842,
+        "peak": 128442,
+        "ticks": 16672
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23340,
+        "key": "YS013",
+        "outcome": "loss",
+        "p99": 85405,
+        "peak": 123063,
+        "ticks": 23339
+      },
+      {
+        "events": {},
+        "guards": 6349,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 61094,
+        "peak": 108128,
+        "ticks": 6348
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19895,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 52489,
+        "peak": 118631,
+        "ticks": 19894
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16647,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 47342,
+        "peak": 110852,
+        "ticks": 16646
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16122,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 76163,
+        "peak": 99919,
+        "ticks": 16121
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21864,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 84572,
+        "peak": 121433,
+        "ticks": 21863
+      },
+      {
+        "events": {},
+        "guards": 5292,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 60394,
+        "peak": 72760,
+        "ticks": 5291
+      },
+      {
+        "events": {},
+        "guards": 5059,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 58429,
+        "peak": 76837,
+        "ticks": 5058
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18250,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 70148,
+        "peak": 89039,
+        "ticks": 18249
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13902,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 59403,
+        "peak": 101277,
+        "ticks": 13901
+      }
+    ],
+    "label": "c19-flame-02",
+    "results": "4b3bbccfd1a26af639eb8fae0ee1f88d6dffcaaf7c35367ff1454b9a1f3fa292",
+    "run": "m3-c19-flame-02-20261230T170515600065Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 2,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 19,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1
+    },
+    "sha256": "07b1d6b653f366ba6c6023f225a19689ebf12b34248288e7d6128f596b3cd49e",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 85405,
+      "mirror_wins": 0,
+      "peak": 128442,
+      "ticks": 268155,
+      "total": 18,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Can two refineries sustain more waves? Same 110 order ceiling, vary initial refinery count then throughput and departure.",
+    "details": [
+      {
+        "events": {},
+        "guards": 11065,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 110056,
+        "peak": 138422,
+        "ticks": 11064
+      },
+      {
+        "events": {},
+        "guards": 12076,
+        "key": "SA002",
+        "outcome": "win",
+        "p99": 117653,
+        "peak": 156194,
+        "ticks": 12075
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 95103,
+        "peak": 119719,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 6864,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 90213,
+        "peak": 120591,
+        "ticks": 6863
+      },
+      {
+        "events": {},
+        "guards": 14941,
+        "key": "SA037",
+        "outcome": "win",
+        "p99": 108795,
+        "peak": 145723,
+        "ticks": 14940
+      },
+      {
+        "events": {},
+        "guards": 12961,
+        "key": "SA038",
+        "outcome": "win",
+        "p99": 103021,
+        "peak": 165791,
+        "ticks": 12960
+      },
+      {
+        "events": {},
+        "guards": 11450,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 124565,
+        "peak": 188138,
+        "ticks": 11449
+      },
+      {
+        "events": {},
+        "guards": 13841,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 133348,
+        "peak": 189326,
+        "ticks": 13840
+      },
+      {
+        "events": {},
+        "guards": 8823,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 110256,
+        "peak": 171953,
+        "ticks": 8822
+      },
+      {
+        "events": {},
+        "guards": 8266,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 88384,
+        "peak": 177413,
+        "ticks": 8265
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24126,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 79292,
+        "peak": 174324,
+        "ticks": 24125
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23658,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72437,
+        "peak": 191645,
+        "ticks": 23657
+      },
+      {
+        "events": {},
+        "guards": 8357,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 136956,
+        "peak": 195004,
+        "ticks": 8356
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16961,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 88631,
+        "peak": 179584,
+        "ticks": 16960
+      },
+      {
+        "events": {},
+        "guards": 7240,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 91167,
+        "peak": 120504,
+        "ticks": 7239
+      },
+      {
+        "events": {},
+        "guards": 6610,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 93657,
+        "peak": 128457,
+        "ticks": 6609
+      },
+      {
+        "events": {},
+        "guards": 15282,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 142159,
+        "peak": 184088,
+        "ticks": 15281
+      },
+      {
+        "events": {},
+        "guards": 10052,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 114665,
+        "peak": 181022,
+        "ticks": 10051
+      }
+    ],
+    "label": "c18-supply-04",
+    "results": "16c6f621e8dd804b739e56fdf965dfb2696d9951a3f2423dd0950aa15275c316",
+    "run": "m3-c18-supply-04-20261230T170608087666Z",
+    "settings": {
+      "EARLY_REFINERIES": 2,
+      "FIRST_SQUAD": 38
+    },
+    "sha256": "64b728c52a35cd4d65697f31257892cf97360692556113e2f17ffeeefed2b372",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "win": 6
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 142159,
+      "mirror_wins": 0,
+      "peak": 195004,
+      "ticks": 220336,
+      "total": 18,
+      "wins": 15
+    }
+  },
+  {
+    "change": "Yuri sustained initiates. Compare early economy, training speed and attack quorum against a fixed local baseline.",
+    "details": [
+      {
+        "events": {},
+        "guards": 7643,
+        "key": "YA001",
+        "outcome": "win",
+        "p99": 72843,
+        "peak": 97594,
+        "ticks": 7642
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13461,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 57270,
+        "peak": 102390,
+        "ticks": 13460
+      },
+      {
+        "events": {},
+        "guards": 4863,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 64611,
+        "peak": 87630,
+        "ticks": 4862
+      },
+      {
+        "events": {},
+        "guards": 5460,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 55594,
+        "peak": 85118,
+        "ticks": 5459
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19491,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 55560,
+        "peak": 75387,
+        "ticks": 19490
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17395,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 56683,
+        "peak": 93473,
+        "ticks": 17394
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14221,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 52272,
+        "peak": 122349,
+        "ticks": 14220
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14532,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 55722,
+        "peak": 121775,
+        "ticks": 14531
+      },
+      {
+        "events": {},
+        "guards": 5984,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 64970,
+        "peak": 118688,
+        "ticks": 5983
+      },
+      {
+        "events": {},
+        "guards": 6386,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 61963,
+        "peak": 112526,
+        "ticks": 6385
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15287,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 61437,
+        "peak": 119033,
+        "ticks": 15286
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18120,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 49893,
+        "peak": 112884,
+        "ticks": 18119
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 29819,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 72003,
+        "peak": 114839,
+        "ticks": 29818
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20214,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 87685,
+        "peak": 139232,
+        "ticks": 20213
+      },
+      {
+        "events": {},
+        "guards": 5797,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 61645,
+        "peak": 83924,
+        "ticks": 5796
+      },
+      {
+        "events": {},
+        "guards": 4933,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 59930,
+        "peak": 78316,
+        "ticks": 4932
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17764,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 73152,
+        "peak": 95613,
+        "ticks": 17763
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20045,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 72172,
+        "peak": 99008,
+        "ticks": 20044
+      }
+    ],
+    "label": "c19-flame-03",
+    "results": "535182440038079bf22c596739d3ffdc036e555cbcff65590fad4e3c607c85ef",
+    "run": "m3-c19-flame-03-20261230T170620002961Z",
+    "settings": {
+      "BARRACKS": 3,
+      "EARLY_REFINERIES": 1,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 19,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1
+    },
+    "sha256": "fa450e417b712fd09ef8e34b80f921b433feb68797f21b87deca0847a3b82fcb",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87685,
+      "mirror_wins": 0,
+      "peak": 139232,
+      "ticks": 241397,
+      "total": 18,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Short infantry production head start, then use terror/chaos drones against currently visible attackers and armed miners",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19681,
+        "key": "SA001",
+        "outcome": "loss",
+        "p99": 62709,
+        "peak": 129214,
+        "ticks": 19680
+      },
+      {
+        "events": {},
+        "guards": 9996,
+        "key": "SA002",
+        "outcome": "win",
+        "p99": 93063,
+        "peak": 144741,
+        "ticks": 9995
+      },
+      {
+        "events": {},
+        "guards": 6954,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 73823,
+        "peak": 111529,
+        "ticks": 6953
+      },
+      {
+        "events": {},
+        "guards": 5970,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 74924,
+        "peak": 118431,
+        "ticks": 5969
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18904,
+        "key": "SA037",
+        "outcome": "loss",
+        "p99": 72199,
+        "peak": 143531,
+        "ticks": 18903
+      },
+      {
+        "events": {},
+        "guards": 12953,
+        "key": "SA038",
+        "outcome": "win",
+        "p99": 72100,
+        "peak": 127634,
+        "ticks": 12952
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17461,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 74159,
+        "peak": 159064,
+        "ticks": 17460
+      },
+      {
+        "events": {},
+        "guards": 13241,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 108416,
+        "peak": 173374,
+        "ticks": 13240
+      },
+      {
+        "events": {},
+        "guards": 8313,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 87030,
+        "peak": 155125,
+        "ticks": 8312
+      },
+      {
+        "events": {},
+        "guards": 7106,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 84852,
+        "peak": 145652,
+        "ticks": 7105
+      },
+      {
+        "events": {},
+        "guards": 25711,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 83175,
+        "peak": 162534,
+        "ticks": 25710
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18073,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 56899,
+        "peak": 173651,
+        "ticks": 18072
+      },
+      {
+        "events": {},
+        "guards": 7913,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 115432,
+        "peak": 157322,
+        "ticks": 7912
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16098,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 76667,
+        "peak": 168612,
+        "ticks": 16097
+      },
+      {
+        "events": {},
+        "guards": 5847,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 80391,
+        "peak": 110803,
+        "ticks": 5846
+      },
+      {
+        "events": {},
+        "guards": 5899,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 77472,
+        "peak": 110594,
+        "ticks": 5898
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22278,
+        "key": "SY037",
+        "outcome": "loss",
+        "p99": 79966,
+        "peak": 147677,
+        "ticks": 22277
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19661,
+        "key": "SY038",
+        "outcome": "loss",
+        "p99": 80531,
+        "peak": 149383,
+        "ticks": 19660
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15301,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 58687,
+        "peak": 87962,
+        "ticks": 15300
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13089,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 50971,
+        "peak": 88727,
+        "ticks": 13088
+      },
+      {
+        "events": {},
+        "guards": 5852,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 71676,
+        "peak": 99540,
+        "ticks": 5851
+      },
+      {
+        "events": {},
+        "guards": 5604,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 65626,
+        "peak": 92822,
+        "ticks": 5603
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19080,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 61551,
+        "peak": 98564,
+        "ticks": 19079
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16885,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 61426,
+        "peak": 95042,
+        "ticks": 16884
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15838,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 67092,
+        "peak": 137975,
+        "ticks": 15837
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14165,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 57010,
+        "peak": 114751,
+        "ticks": 14164
+      },
+      {
+        "events": {},
+        "guards": 7138,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 63260,
+        "peak": 127790,
+        "ticks": 7137
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 35513,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 34479,
+        "peak": 121249,
+        "ticks": 35512
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 13367,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 66914,
+        "peak": 135689,
+        "ticks": 13366
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17587,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 58421,
+        "peak": 125228,
+        "ticks": 17586
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18188,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 80302,
+        "peak": 114148,
+        "ticks": 18187
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19006,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 81538,
+        "peak": 120536,
+        "ticks": 19005
+      },
+      {
+        "events": {},
+        "guards": 5508,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 68044,
+        "peak": 91887,
+        "ticks": 5507
+      },
+      {
+        "events": {},
+        "guards": 5346,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 67255,
+        "peak": 86070,
+        "ticks": 5345
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15933,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 73813,
+        "peak": 111194,
+        "ticks": 15932
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18217,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 74259,
+        "peak": 131287,
+        "ticks": 18216
+      }
+    ],
+    "label": "c20-drones",
+    "results": "8b34083e533f2a39f10aff2dcde7fd14f1dc70fcaba148ab3dcb63b4eff49dc3",
+    "run": "m3-c20-drones-20261230T170648134574Z",
+    "settings": null,
+    "sha256": "12214e7b2ac352f241dd1a23bfcc6ee61403d9ad7c4fc59d36c4512501ebe1e8",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115432,
+      "mirror_wins": 0,
+      "peak": 173651,
+      "ticks": 503640,
+      "total": 36,
+      "wins": 15
+    }
+  },
+  {
+    "change": "Yuri sustained initiates. Compare early economy, training speed and attack quorum against a fixed local baseline.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13702,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 46957,
+        "peak": 74880,
+        "ticks": 13701
+      },
+      {
+        "events": {},
+        "guards": 9325,
+        "key": "YA002",
+        "outcome": "win",
+        "p99": 52445,
+        "peak": 80560,
+        "ticks": 9324
+      },
+      {
+        "events": {},
+        "guards": 7128,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 74261,
+        "peak": 93317,
+        "ticks": 7127
+      },
+      {
+        "events": {},
+        "guards": 6474,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 63590,
+        "peak": 81729,
+        "ticks": 6473
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15002,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 61266,
+        "peak": 79375,
+        "ticks": 15001
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15583,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 56851,
+        "peak": 96322,
+        "ticks": 15582
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17876,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 55274,
+        "peak": 95244,
+        "ticks": 17875
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18543,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 52530,
+        "peak": 99650,
+        "ticks": 18542
+      },
+      {
+        "events": {},
+        "guards": 8402,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 57046,
+        "peak": 112819,
+        "ticks": 8401
+      },
+      {
+        "events": {},
+        "guards": 7057,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 62310,
+        "peak": 116320,
+        "ticks": 7056
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22134,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 66767,
+        "peak": 109703,
+        "ticks": 22133
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15276,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 51224,
+        "peak": 96767,
+        "ticks": 15275
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14601,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 70369,
+        "peak": 84161,
+        "ticks": 14600
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 31820,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 78740,
+        "peak": 117369,
+        "ticks": 31819
+      },
+      {
+        "events": {},
+        "guards": 6743,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 62098,
+        "peak": 99847,
+        "ticks": 6742
+      },
+      {
+        "events": {},
+        "guards": 6268,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 60500,
+        "peak": 78293,
+        "ticks": 6267
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23254,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 77013,
+        "peak": 103023,
+        "ticks": 23253
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20415,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 73408,
+        "peak": 95822,
+        "ticks": 20414
+      }
+    ],
+    "label": "c19-flame-04",
+    "results": "e7054d0badc7b5aabc53577147bd7695f6bbf78d5b7befb3502bbc24ad6b91d9",
+    "run": "m3-c19-flame-04-20261230T170733375762Z",
+    "settings": {
+      "BARRACKS": 1,
+      "EARLY_REFINERIES": 1,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 19,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1
+    },
+    "sha256": "55751dc1eea3981d4d3abfaeba47d4dd0316151dc102aab4daec202e2b58a7dc",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 78740,
+      "mirror_wins": 0,
+      "peak": 117369,
+      "ticks": 259585,
+      "total": 18,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Expand best current Soviet paired trial, two early refineries and a first group of 38, to every development map",
+    "details": [
+      {
+        "events": {},
+        "guards": 11065,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 110056,
+        "peak": 138422,
+        "ticks": 11064
+      },
+      {
+        "events": {},
+        "guards": 12076,
+        "key": "SA002",
+        "outcome": "win",
+        "p99": 117653,
+        "peak": 156194,
+        "ticks": 12075
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SA013",
+        "outcome": "win",
+        "p99": 95103,
+        "peak": 119719,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 6864,
+        "key": "SA014",
+        "outcome": "win",
+        "p99": 90213,
+        "peak": 120591,
+        "ticks": 6863
+      },
+      {
+        "events": {},
+        "guards": 8094,
+        "key": "SA025",
+        "outcome": "win",
+        "p99": 96332,
+        "peak": 130818,
+        "ticks": 8093
+      },
+      {
+        "events": {},
+        "guards": 8220,
+        "key": "SA026",
+        "outcome": "win",
+        "p99": 91373,
+        "peak": 123575,
+        "ticks": 8219
+      },
+      {
+        "events": {},
+        "guards": 14941,
+        "key": "SA037",
+        "outcome": "win",
+        "p99": 108795,
+        "peak": 145723,
+        "ticks": 14940
+      },
+      {
+        "events": {},
+        "guards": 12961,
+        "key": "SA038",
+        "outcome": "win",
+        "p99": 103021,
+        "peak": 165791,
+        "ticks": 12960
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18824,
+        "key": "SA049",
+        "outcome": "loss",
+        "p99": 96403,
+        "peak": 157670,
+        "ticks": 18823
+      },
+      {
+        "events": {},
+        "guards": 14394,
+        "key": "SA050",
+        "outcome": "win",
+        "p99": 106040,
+        "peak": 131410,
+        "ticks": 14393
+      },
+      {
+        "events": {},
+        "guards": 9189,
+        "key": "SA061",
+        "outcome": "win",
+        "p99": 108038,
+        "peak": 149303,
+        "ticks": 9188
+      },
+      {
+        "events": {},
+        "guards": 8610,
+        "key": "SA062",
+        "outcome": "win",
+        "p99": 105487,
+        "peak": 148612,
+        "ticks": 8609
+      },
+      {
+        "events": {},
+        "guards": 9764,
+        "key": "SA073",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 127406,
+        "ticks": 9763
+      },
+      {
+        "events": {},
+        "guards": 9660,
+        "key": "SA074",
+        "outcome": "win",
+        "p99": 96375,
+        "peak": 119942,
+        "ticks": 9659
+      },
+      {
+        "events": {},
+        "guards": 8161,
+        "key": "SA085",
+        "outcome": "win",
+        "p99": 80334,
+        "peak": 110562,
+        "ticks": 8160
+      },
+      {
+        "events": {},
+        "guards": 8645,
+        "key": "SA086",
+        "outcome": "win",
+        "p99": 79459,
+        "peak": 126282,
+        "ticks": 8644
+      },
+      {
+        "events": {},
+        "guards": 11450,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 124565,
+        "peak": 188138,
+        "ticks": 11449
+      },
+      {
+        "events": {},
+        "guards": 13841,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 133348,
+        "peak": 189326,
+        "ticks": 13840
+      },
+      {
+        "events": {},
+        "guards": 8823,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 110256,
+        "peak": 171953,
+        "ticks": 8822
+      },
+      {
+        "events": {},
+        "guards": 8266,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 88384,
+        "peak": 177413,
+        "ticks": 8265
+      },
+      {
+        "events": {},
+        "guards": 7342,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 104666,
+        "peak": 170242,
+        "ticks": 7341
+      },
+      {
+        "events": {},
+        "guards": 8542,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 83169,
+        "peak": 170384,
+        "ticks": 8541
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24126,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 79292,
+        "peak": 174324,
+        "ticks": 24125
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23658,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72437,
+        "peak": 191645,
+        "ticks": 23657
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23495,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 123103,
+        "peak": 180117,
+        "ticks": 23494
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19394,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 104796,
+        "peak": 177301,
+        "ticks": 19393
+      },
+      {
+        "events": {},
+        "guards": 11432,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97945,
+        "peak": 188348,
+        "ticks": 11431
+      },
+      {
+        "events": {},
+        "guards": 12623,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 97299,
+        "peak": 183475,
+        "ticks": 12622
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 40001,
+        "key": "SS073",
+        "outcome": "timeout",
+        "p99": 64696,
+        "peak": 184949,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 9432,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 100745,
+        "peak": 163921,
+        "ticks": 9431
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21306,
+        "key": "SS085",
+        "outcome": "loss",
+        "p99": 72836,
+        "peak": 144133,
+        "ticks": 21305
+      },
+      {
+        "events": {},
+        "guards": 10726,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 85510,
+        "peak": 184708,
+        "ticks": 10725
+      },
+      {
+        "events": {},
+        "guards": 8357,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 136956,
+        "peak": 195004,
+        "ticks": 8356
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16961,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 88631,
+        "peak": 179584,
+        "ticks": 16960
+      },
+      {
+        "events": {},
+        "guards": 7240,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 91167,
+        "peak": 120504,
+        "ticks": 7239
+      },
+      {
+        "events": {},
+        "guards": 6610,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 93657,
+        "peak": 128457,
+        "ticks": 6609
+      },
+      {
+        "events": {},
+        "guards": 7766,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 90949,
+        "peak": 130150,
+        "ticks": 7765
+      },
+      {
+        "events": {},
+        "guards": 7289,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 96177,
+        "peak": 118890,
+        "ticks": 7288
+      },
+      {
+        "events": {},
+        "guards": 15282,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 142159,
+        "peak": 184088,
+        "ticks": 15281
+      },
+      {
+        "events": {},
+        "guards": 10052,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 114665,
+        "peak": 181022,
+        "ticks": 10051
+      },
+      {
+        "events": {},
+        "guards": 22632,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 142112,
+        "peak": 187558,
+        "ticks": 22631
+      },
+      {
+        "events": {},
+        "guards": 10039,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 117363,
+        "peak": 153124,
+        "ticks": 10038
+      },
+      {
+        "events": {},
+        "guards": 7719,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 101048,
+        "peak": 128819,
+        "ticks": 7718
+      },
+      {
+        "events": {},
+        "guards": 7665,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 109884,
+        "peak": 154324,
+        "ticks": 7664
+      },
+      {
+        "events": {},
+        "guards": 7182,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 127691,
+        "peak": 166010,
+        "ticks": 7181
+      },
+      {
+        "events": {},
+        "guards": 6846,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 131785,
+        "peak": 156783,
+        "ticks": 6845
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 34192,
+        "key": "SY085",
+        "outcome": "loss",
+        "p99": 77759,
+        "peak": 136527,
+        "ticks": 34191
+      },
+      {
+        "events": {},
+        "guards": 8750,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 83825,
+        "peak": 124185,
+        "ticks": 8749
+      }
+    ],
+    "label": "c21-wide",
+    "results": "2d27c204742bdc545a02bc6b1e402124af7902eeddbb6b90fbc5e87961ee12fb",
+    "run": "m3-c21-wide-20261230T170810170799Z",
+    "settings": {
+      "origin": "m3-c18-supply-04-20261230T170608087666Z"
+    },
+    "sha256": "64b728c52a35cd4d65697f31257892cf97360692556113e2f17ffeeefed2b372",
+    "summary": {
+      "counts": {
+        "SA": {
+          "vera": {
+            "loss": 1,
+            "win": 15
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "timeout": 1,
+            "win": 10
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 142159,
+      "mirror_wins": 0,
+      "peak": 195004,
+      "ticks": 608240,
+      "total": 48,
+      "wins": 38
+    }
+  },
+  {
+    "change": "Yuri sustained initiates. Compare early economy, training speed and attack quorum against a fixed local baseline.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17317,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 58167,
+        "peak": 94647,
+        "ticks": 17316
+      },
+      {
+        "events": {},
+        "guards": 12763,
+        "key": "YA002",
+        "outcome": "win",
+        "p99": 54822,
+        "peak": 94136,
+        "ticks": 12762
+      },
+      {
+        "events": {},
+        "guards": 6474,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 74619,
+        "peak": 92940,
+        "ticks": 6473
+      },
+      {
+        "events": {},
+        "guards": 5904,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 64944,
+        "peak": 94809,
+        "ticks": 5903
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17388,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 56700,
+        "peak": 106611,
+        "ticks": 17387
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19142,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 58614,
+        "peak": 103664,
+        "ticks": 19141
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27045,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 59804,
+        "peak": 130434,
+        "ticks": 27044
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16996,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 51589,
+        "peak": 123183,
+        "ticks": 16995
+      },
+      {
+        "events": {},
+        "guards": 9620,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 58481,
+        "peak": 120860,
+        "ticks": 9619
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20559,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 53282,
+        "peak": 123852,
+        "ticks": 20558
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14674,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 61807,
+        "peak": 121696,
+        "ticks": 14673
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24384,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 53211,
+        "peak": 129597,
+        "ticks": 24383
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20940,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 83448,
+        "peak": 129715,
+        "ticks": 20939
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23260,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 79886,
+        "peak": 142133,
+        "ticks": 23259
+      },
+      {
+        "events": {},
+        "guards": 5316,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 68712,
+        "peak": 101129,
+        "ticks": 5315
+      },
+      {
+        "events": {},
+        "guards": 5583,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 66297,
+        "peak": 93693,
+        "ticks": 5582
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19136,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 71114,
+        "peak": 112206,
+        "ticks": 19135
+      },
+      {
+        "events": {
+          "regroup": 9
+        },
+        "guards": 38494,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 66591,
+        "peak": 131014,
+        "ticks": 38493
+      }
+    ],
+    "label": "c19-flame-05",
+    "results": "37467986cfc23f6a1838636f38f72a1abbd0b7326821c7595282a04750ebf946",
+    "run": "m3-c19-flame-05-20261230T170847132081Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 1,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 26,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1
+    },
+    "sha256": "45c05e866a1cfbc04228d51e3f8b58b55eb3fc9a196c22435ecbea76a93bc73a",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 83448,
+      "mirror_wins": 0,
+      "peak": 142133,
+      "ticks": 304977,
+      "total": 18,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Yuri sustained initiates. Compare early economy, training speed and attack quorum against a fixed local baseline.",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14844,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 55283,
+        "peak": 87347,
+        "ticks": 14843
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13270,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 52741,
+        "peak": 78074,
+        "ticks": 13269
+      },
+      {
+        "events": {},
+        "guards": 5490,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 63024,
+        "peak": 86089,
+        "ticks": 5489
+      },
+      {
+        "events": {},
+        "guards": 5552,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 62008,
+        "peak": 77078,
+        "ticks": 5551
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 36836,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 66584,
+        "peak": 100047,
+        "ticks": 36835
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16882,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 55784,
+        "peak": 86256,
+        "ticks": 16881
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15357,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 52107,
+        "peak": 125769,
+        "ticks": 15356
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15592,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 65453,
+        "peak": 106901,
+        "ticks": 15591
+      },
+      {
+        "events": {},
+        "guards": 6532,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 55843,
+        "peak": 111877,
+        "ticks": 6531
+      },
+      {
+        "events": {},
+        "guards": 6188,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 59644,
+        "peak": 106310,
+        "ticks": 6187
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 13621,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 59409,
+        "peak": 125185,
+        "ticks": 13620
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21845,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 60129,
+        "peak": 98522,
+        "ticks": 21844
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18802,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 81965,
+        "peak": 106325,
+        "ticks": 18801
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24080,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 81558,
+        "peak": 109450,
+        "ticks": 24079
+      },
+      {
+        "events": {},
+        "guards": 4520,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 59980,
+        "peak": 82511,
+        "ticks": 4519
+      },
+      {
+        "events": {},
+        "guards": 5317,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 55049,
+        "peak": 75504,
+        "ticks": 5316
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21319,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 71628,
+        "peak": 92487,
+        "ticks": 21318
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17405,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 53092,
+        "peak": 92461,
+        "ticks": 17404
+      }
+    ],
+    "label": "c19-flame-06",
+    "results": "d04a440f95b23f5757aba3fe4ed89075ed4d2a7eb2a0273a7dbb2afe24e8ce7b",
+    "run": "m3-c19-flame-06-20261230T171012929521Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 1,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 12,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1
+    },
+    "sha256": "19be6eccf91c88da0e1c6fa5bd4e1e6d4d7fc8b7976ad9ab9bc2cb5ae67c7cd4",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 81965,
+      "mirror_wins": 0,
+      "peak": 125769,
+      "ticks": 263434,
+      "total": 18,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Yuri economy timing. Consider placing slave miners before barracks, or preserving cash after seven initiates until mining is established.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13307,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 49961,
+        "peak": 92614,
+        "ticks": 13306
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13622,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 52870,
+        "peak": 78763,
+        "ticks": 13621
+      },
+      {
+        "events": {},
+        "guards": 8118,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 72379,
+        "peak": 98723,
+        "ticks": 8117
+      },
+      {
+        "events": {},
+        "guards": 6954,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 56586,
+        "peak": 96799,
+        "ticks": 6953
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12696,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 60115,
+        "peak": 78364,
+        "ticks": 12695
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15734,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 56905,
+        "peak": 95272,
+        "ticks": 15733
+      },
+      {
+        "events": {},
+        "guards": 10150,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 77455,
+        "peak": 114633,
+        "ticks": 10149
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16934,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 56430,
+        "peak": 109085,
+        "ticks": 16933
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16645,
+        "key": "YS013",
+        "outcome": "loss",
+        "p99": 55859,
+        "peak": 134546,
+        "ticks": 16644
+      },
+      {
+        "events": {},
+        "guards": 9311,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 65048,
+        "peak": 124405,
+        "ticks": 9310
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18051,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 54335,
+        "peak": 100487,
+        "ticks": 18050
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18995,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 55636,
+        "peak": 112673,
+        "ticks": 18994
+      },
+      {
+        "events": {},
+        "guards": 8659,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 71058,
+        "peak": 137183,
+        "ticks": 8658
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14212,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 58336,
+        "peak": 88631,
+        "ticks": 14211
+      },
+      {
+        "events": {},
+        "guards": 6799,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 70733,
+        "peak": 95600,
+        "ticks": 6798
+      },
+      {
+        "events": {},
+        "guards": 7626,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 61999,
+        "peak": 84868,
+        "ticks": 7625
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19140,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 74205,
+        "peak": 104210,
+        "ticks": 19139
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19522,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 50901,
+        "peak": 83185,
+        "ticks": 19521
+      }
+    ],
+    "label": "c22-ore-01",
+    "results": "c28fd631d42192c48278bf0e72a0f951af24e0feadba915e93c3e48ef6af9fb8",
+    "run": "m3-c22-ore-01-20261230T171100107743Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 2,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 24,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "ORE_FIRST": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 6000
+    },
+    "sha256": "abcc354caa9fbfb4354cf212ac3f4f78e3430860cfdc5b489a163ec4e4f4ad7e",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 77455,
+      "mirror_wins": 0,
+      "peak": 137183,
+      "ticks": 236457,
+      "total": 18,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Yuri economy timing. Consider placing slave miners before barracks, or preserving cash after seven initiates until mining is established.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14683,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 60279,
+        "peak": 93201,
+        "ticks": 14682
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15365,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 58690,
+        "peak": 102322,
+        "ticks": 15364
+      },
+      {
+        "events": {},
+        "guards": 9868,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 65111,
+        "peak": 101355,
+        "ticks": 9867
+      },
+      {
+        "events": {},
+        "guards": 9103,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 75140,
+        "peak": 117801,
+        "ticks": 9102
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17455,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 70653,
+        "peak": 93894,
+        "ticks": 17454
+      },
+      {
+        "events": {},
+        "guards": 14632,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 66727,
+        "peak": 98271,
+        "ticks": 14631
+      },
+      {
+        "events": {},
+        "guards": 12078,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 88491,
+        "peak": 158528,
+        "ticks": 12077
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17332,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 70501,
+        "peak": 147347,
+        "ticks": 17331
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 35124,
+        "key": "YS013",
+        "outcome": "loss",
+        "p99": 58143,
+        "peak": 120242,
+        "ticks": 35123
+      },
+      {
+        "events": {},
+        "guards": 8551,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 64341,
+        "peak": 105802,
+        "ticks": 8550
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23818,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 69335,
+        "peak": 137646,
+        "ticks": 23817
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19157,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 63012,
+        "peak": 142548,
+        "ticks": 19156
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19472,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 82045,
+        "peak": 144958,
+        "ticks": 19471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23603,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 70765,
+        "peak": 87316,
+        "ticks": 23602
+      },
+      {
+        "events": {},
+        "guards": 8331,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 71897,
+        "peak": 122829,
+        "ticks": 8330
+      },
+      {
+        "events": {},
+        "guards": 8715,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 60788,
+        "peak": 85815,
+        "ticks": 8714
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24991,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 79046,
+        "peak": 120755,
+        "ticks": 24990
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21358,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 72803,
+        "peak": 134584,
+        "ticks": 21357
+      }
+    ],
+    "label": "c22-ore-02",
+    "results": "d8263a79405f574316768e10d96fbdda24867ad694f986f247d485913a2f4ee5",
+    "run": "m3-c22-ore-02-20261230T171135965520Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 2,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 24,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "ORE_FIRST": 2,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 6000
+    },
+    "sha256": "b57c437072316b678895f9936ae46e350b26d85db786ef5580de93b3650f6388",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 88491,
+      "mirror_wins": 0,
+      "peak": 158528,
+      "ticks": 303618,
+      "total": 18,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Allied foreign pressure only. Compare first group, deployment radius and budget plan in paired development fixtures.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12252,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 65371,
+        "peak": 94843,
+        "ticks": 12251
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14111,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 58639,
+        "peak": 84133,
+        "ticks": 14110
+      },
+      {
+        "events": {},
+        "guards": 13209,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 64624,
+        "peak": 90676,
+        "ticks": 13208
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26178,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 48728,
+        "peak": 84551,
+        "ticks": 26177
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19709,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 65799,
+        "peak": 95780,
+        "ticks": 19708
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24196,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 48207,
+        "peak": 93532,
+        "ticks": 24195
+      },
+      {
+        "events": {},
+        "guards": 6610,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 71711,
+        "peak": 83827,
+        "ticks": 6609
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20039,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 53669,
+        "peak": 76874,
+        "ticks": 20038
+      },
+      {
+        "events": {},
+        "guards": 5766,
+        "key": "AY001",
+        "outcome": "win",
+        "p99": 71607,
+        "peak": 87340,
+        "ticks": 5765
+      },
+      {
+        "events": {},
+        "guards": 6624,
+        "key": "AY002",
+        "outcome": "win",
+        "p99": 69871,
+        "peak": 83632,
+        "ticks": 6623
+      },
+      {
+        "events": {},
+        "guards": 7105,
+        "key": "AY037",
+        "outcome": "win",
+        "p99": 58374,
+        "peak": 72990,
+        "ticks": 7104
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22288,
+        "key": "AY038",
+        "outcome": "loss",
+        "p99": 60320,
+        "peak": 87871,
+        "ticks": 22287
+      },
+      {
+        "events": {},
+        "guards": 9475,
+        "key": "AY049",
+        "outcome": "win",
+        "p99": 73401,
+        "peak": 92685,
+        "ticks": 9474
+      },
+      {
+        "events": {},
+        "guards": 6107,
+        "key": "AY050",
+        "outcome": "win",
+        "p99": 60300,
+        "peak": 73451,
+        "ticks": 6106
+      },
+      {
+        "events": {},
+        "guards": 5745,
+        "key": "AY085",
+        "outcome": "win",
+        "p99": 57026,
+        "peak": 73281,
+        "ticks": 5744
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22162,
+        "key": "AY086",
+        "outcome": "loss",
+        "p99": 46334,
+        "peak": 72609,
+        "ticks": 22161
+      }
+    ],
+    "label": "c23-gi-01",
+    "results": "eabf2c214713574aada1ce690d692b7f6b253b9d89ee2591e4c5dac488a0849b",
+    "run": "m3-c23-gi-01-20261230T171202382699Z",
+    "settings": {
+      "ENGINEERS": 0,
+      "FOREIGN_LIMIT": 52,
+      "PUSH_UNTIL": 9000
+    },
+    "sha256": "590a29b5aeeeed19f00ea3d2672701d94410093c0ecea1fdcd775424bc0f8171",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        },
+        "AY": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 73401,
+      "mirror_wins": 0,
+      "peak": 95780,
+      "ticks": 221560,
+      "total": 16,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Yuri economy timing. Consider placing slave miners before barracks, or preserving cash after seven initiates until mining is established.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15930,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 64733,
+        "peak": 106092,
+        "ticks": 15929
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13097,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 67539,
+        "peak": 112239,
+        "ticks": 13096
+      },
+      {
+        "events": {},
+        "guards": 8769,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 81146,
+        "peak": 106570,
+        "ticks": 8768
+      },
+      {
+        "events": {},
+        "guards": 8244,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 62741,
+        "peak": 97296,
+        "ticks": 8243
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14698,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 69670,
+        "peak": 106114,
+        "ticks": 14697
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15882,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 67268,
+        "peak": 110996,
+        "ticks": 15881
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15038,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 74083,
+        "peak": 137119,
+        "ticks": 15037
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16349,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 67680,
+        "peak": 136219,
+        "ticks": 16348
+      },
+      {
+        "events": {},
+        "guards": 9234,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 81524,
+        "peak": 113125,
+        "ticks": 9233
+      },
+      {
+        "events": {},
+        "guards": 8364,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 69479,
+        "peak": 128848,
+        "ticks": 8363
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21191,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 63156,
+        "peak": 125569,
+        "ticks": 21190
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17687,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 55558,
+        "peak": 126827,
+        "ticks": 17686
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18705,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 81951,
+        "peak": 122271,
+        "ticks": 18704
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19512,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 85434,
+        "peak": 110970,
+        "ticks": 19511
+      },
+      {
+        "events": {},
+        "guards": 12578,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 64836,
+        "peak": 95972,
+        "ticks": 12577
+      },
+      {
+        "events": {},
+        "guards": 7851,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 61350,
+        "peak": 92852,
+        "ticks": 7850
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24020,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 72977,
+        "peak": 125570,
+        "ticks": 24019
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22806,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 87368,
+        "peak": 141202,
+        "ticks": 22805
+      }
+    ],
+    "label": "c22-ore-03",
+    "results": "4b170d0fcc5bac31ff23c28db40ea87a94b67876b3e496c57ef6b9e1a00a2de5",
+    "run": "m3-c22-ore-03-20261230T171221047956Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 2,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 24,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 6000,
+      "WAIT_MINES": 2
+    },
+    "sha256": "6e44d2c19914d18fdd88fa44c474951120b69aa5919fe8125962dd10d4feb189",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87368,
+      "mirror_wins": 0,
+      "peak": 141202,
+      "ticks": 269937,
+      "total": 18,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Yuri economy timing. Consider placing slave miners before barracks, or preserving cash after seven initiates until mining is established.",
+    "details": [
+      {
+        "events": {},
+        "guards": 14942,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 58438,
+        "peak": 90939,
+        "ticks": 14941
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14691,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 52358,
+        "peak": 94137,
+        "ticks": 14690
+      },
+      {
+        "events": {},
+        "guards": 9426,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 85415,
+        "peak": 117535,
+        "ticks": 9425
+      },
+      {
+        "events": {},
+        "guards": 8994,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 64308,
+        "peak": 110993,
+        "ticks": 8993
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18363,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 62320,
+        "peak": 116648,
+        "ticks": 18362
+      },
+      {
+        "events": {},
+        "guards": 16938,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 66426,
+        "peak": 102326,
+        "ticks": 16937
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18328,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 69816,
+        "peak": 171265,
+        "ticks": 18327
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15595,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 70086,
+        "peak": 126900,
+        "ticks": 15594
+      },
+      {
+        "events": {},
+        "guards": 9563,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 83523,
+        "peak": 147127,
+        "ticks": 9562
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21190,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 56764,
+        "peak": 106710,
+        "ticks": 21189
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19961,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 52003,
+        "peak": 116372,
+        "ticks": 19960
+      },
+      {
+        "events": {},
+        "guards": 22132,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 72836,
+        "peak": 122000,
+        "ticks": 22131
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20884,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 70744,
+        "peak": 111652,
+        "ticks": 20883
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17608,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 74133,
+        "peak": 104387,
+        "ticks": 17607
+      },
+      {
+        "events": {},
+        "guards": 14815,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 68305,
+        "peak": 118341,
+        "ticks": 14814
+      },
+      {
+        "events": {},
+        "guards": 12376,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 63546,
+        "peak": 91453,
+        "ticks": 12375
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23122,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 80258,
+        "peak": 110185,
+        "ticks": 23121
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16757,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 60025,
+        "peak": 95678,
+        "ticks": 16756
+      }
+    ],
+    "label": "c22-ore-04",
+    "results": "4d7098dac0ff28e756cf73457f6d145b292292ca4b5bb8e0bb2142ceb96972d6",
+    "run": "m3-c22-ore-04-20261230T171307630173Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 2,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 24,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "ORE_FIRST": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 6000,
+      "WAIT_MINES": 2
+    },
+    "sha256": "f68fd931b66369e368e3172c57d6603806914b2e20557c247988ab63b5d32622",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 85415,
+      "mirror_wins": 0,
+      "peak": 171265,
+      "ticks": 295667,
+      "total": 18,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Allied foreign pressure only. Compare first group, deployment radius and budget plan in paired development fixtures.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11364,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 76543,
+        "peak": 97392,
+        "ticks": 11363
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16624,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 63555,
+        "peak": 87349,
+        "ticks": 16623
+      },
+      {
+        "events": {},
+        "guards": 8116,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 75572,
+        "peak": 92953,
+        "ticks": 8115
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16403,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 57852,
+        "peak": 98516,
+        "ticks": 16402
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19509,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 66160,
+        "peak": 92114,
+        "ticks": 19508
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16556,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 60736,
+        "peak": 94291,
+        "ticks": 16555
+      },
+      {
+        "events": {},
+        "guards": 6675,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 71588,
+        "peak": 85059,
+        "ticks": 6674
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27187,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 52492,
+        "peak": 73934,
+        "ticks": 27186
+      },
+      {
+        "events": {},
+        "guards": 6333,
+        "key": "AY001",
+        "outcome": "win",
+        "p99": 74647,
+        "peak": 88875,
+        "ticks": 6332
+      },
+      {
+        "events": {},
+        "guards": 6895,
+        "key": "AY002",
+        "outcome": "win",
+        "p99": 72210,
+        "peak": 86657,
+        "ticks": 6894
+      },
+      {
+        "events": {},
+        "guards": 7021,
+        "key": "AY037",
+        "outcome": "win",
+        "p99": 60160,
+        "peak": 79262,
+        "ticks": 7020
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 29042,
+        "key": "AY038",
+        "outcome": "loss",
+        "p99": 60765,
+        "peak": 94439,
+        "ticks": 29041
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12344,
+        "key": "AY049",
+        "outcome": "loss",
+        "p99": 77824,
+        "peak": 98987,
+        "ticks": 12343
+      },
+      {
+        "events": {},
+        "guards": 6310,
+        "key": "AY050",
+        "outcome": "win",
+        "p99": 63523,
+        "peak": 77976,
+        "ticks": 6309
+      },
+      {
+        "events": {},
+        "guards": 5846,
+        "key": "AY085",
+        "outcome": "win",
+        "p99": 59888,
+        "peak": 73805,
+        "ticks": 5845
+      },
+      {
+        "events": {},
+        "guards": 7851,
+        "key": "AY086",
+        "outcome": "win",
+        "p99": 57457,
+        "peak": 74201,
+        "ticks": 7850
+      }
+    ],
+    "label": "c23-gi-02",
+    "results": "6639be70584ae1dc47f8f5a222669272d497cf582bbf093749b91132cafec524",
+    "run": "m3-c23-gi-02-20261230T171312805926Z",
+    "settings": {
+      "ENGINEERS": 0,
+      "FIRST_GROUP": 26,
+      "FOREIGN_LIMIT": 52,
+      "PUSH_UNTIL": 9000
+    },
+    "sha256": "9a2ddff725a11888a181e3ea6408d6c66264179d59a461ef85114f4f1cf7774e",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        },
+        "AY": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 77824,
+      "mirror_wins": 0,
+      "peak": 98987,
+      "ticks": 204060,
+      "total": 16,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Yuri economy timing. Consider placing slave miners before barracks, or preserving cash after seven initiates until mining is established.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14067,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 51913,
+        "peak": 81073,
+        "ticks": 14066
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20445,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 61501,
+        "peak": 108143,
+        "ticks": 20444
+      },
+      {
+        "events": {},
+        "guards": 7170,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 72256,
+        "peak": 95746,
+        "ticks": 7169
+      },
+      {
+        "events": {},
+        "guards": 6804,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 63279,
+        "peak": 94971,
+        "ticks": 6803
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17480,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 61393,
+        "peak": 82529,
+        "ticks": 17479
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17571,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 58416,
+        "peak": 94453,
+        "ticks": 17570
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21610,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 61009,
+        "peak": 128334,
+        "ticks": 21609
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15136,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 60878,
+        "peak": 105439,
+        "ticks": 15135
+      },
+      {
+        "events": {},
+        "guards": 8341,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 63547,
+        "peak": 124958,
+        "ticks": 8340
+      },
+      {
+        "events": {},
+        "guards": 8206,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 63505,
+        "peak": 120429,
+        "ticks": 8205
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18375,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 49462,
+        "peak": 90205,
+        "ticks": 18374
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19687,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 53383,
+        "peak": 118212,
+        "ticks": 19686
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22877,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 78091,
+        "peak": 136803,
+        "ticks": 22876
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18274,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 79032,
+        "peak": 91726,
+        "ticks": 18273
+      },
+      {
+        "events": {},
+        "guards": 6574,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 67599,
+        "peak": 95598,
+        "ticks": 6573
+      },
+      {
+        "events": {},
+        "guards": 6252,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 53933,
+        "peak": 78196,
+        "ticks": 6251
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22140,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 76373,
+        "peak": 131275,
+        "ticks": 22139
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19522,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 50899,
+        "peak": 83183,
+        "ticks": 19521
+      }
+    ],
+    "label": "c22-ore-05",
+    "results": "92f08965182473efe07ca1172d0f199cbe88972bf2cbe96064a7bb4eded9bb21",
+    "run": "m3-c22-ore-05-20261230T171355012816Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 1,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 19,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "ORE_FIRST": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 6000
+    },
+    "sha256": "9ef15737b9ae65944e131cfe53214703caad461e315accb9801229e2b4172c85",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 79032,
+      "mirror_wins": 0,
+      "peak": 136803,
+      "ticks": 270513,
+      "total": 18,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Allied foreign pressure only. Compare first group, deployment radius and budget plan in paired development fixtures.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11014,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 58424,
+        "peak": 98468,
+        "ticks": 11013
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14135,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 62082,
+        "peak": 76123,
+        "ticks": 14134
+      },
+      {
+        "events": {},
+        "guards": 10623,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 66214,
+        "peak": 88357,
+        "ticks": 10622
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18850,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 50399,
+        "peak": 86351,
+        "ticks": 18849
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19228,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 65551,
+        "peak": 87539,
+        "ticks": 19227
+      },
+      {
+        "events": {},
+        "guards": 10066,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 65733,
+        "peak": 93532,
+        "ticks": 10065
+      },
+      {
+        "events": {},
+        "guards": 6487,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 64464,
+        "peak": 76961,
+        "ticks": 6486
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21258,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 56362,
+        "peak": 80529,
+        "ticks": 21257
+      },
+      {
+        "events": {},
+        "guards": 5423,
+        "key": "AY001",
+        "outcome": "win",
+        "p99": 69510,
+        "peak": 85291,
+        "ticks": 5422
+      },
+      {
+        "events": {},
+        "guards": 6358,
+        "key": "AY002",
+        "outcome": "win",
+        "p99": 68908,
+        "peak": 81671,
+        "ticks": 6357
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21660,
+        "key": "AY037",
+        "outcome": "loss",
+        "p99": 43030,
+        "peak": 67962,
+        "ticks": 21659
+      },
+      {
+        "events": {},
+        "guards": 25980,
+        "key": "AY038",
+        "outcome": "win",
+        "p99": 52488,
+        "peak": 81773,
+        "ticks": 25979
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14304,
+        "key": "AY049",
+        "outcome": "loss",
+        "p99": 65274,
+        "peak": 88967,
+        "ticks": 14303
+      },
+      {
+        "events": {},
+        "guards": 5711,
+        "key": "AY050",
+        "outcome": "win",
+        "p99": 60270,
+        "peak": 73465,
+        "ticks": 5710
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20506,
+        "key": "AY085",
+        "outcome": "loss",
+        "p99": 48299,
+        "peak": 70627,
+        "ticks": 20505
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20266,
+        "key": "AY086",
+        "outcome": "loss",
+        "p99": 42859,
+        "peak": 67303,
+        "ticks": 20265
+      }
+    ],
+    "label": "c23-gi-03",
+    "results": "ec8cb2251b1abd77233f3c224775c75232a74395471fb3281a1285b95055e370",
+    "run": "m3-c23-gi-03-20261230T171420907138Z",
+    "settings": {
+      "ENGINEERS": 0,
+      "FIRST_GROUP": 15,
+      "FOREIGN_LIMIT": 52,
+      "PUSH_UNTIL": 9000
+    },
+    "sha256": "57ffd6eece0efff07b8bd6bbe37b178047040cb2ad6d00d95dfc944edd164eaf",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        },
+        "AY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 69510,
+      "mirror_wins": 0,
+      "peak": 98468,
+      "ticks": 231853,
+      "total": 16,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Yuri economy timing. Consider placing slave miners before barracks, or preserving cash after seven initiates until mining is established.",
+    "details": [
+      {
+        "events": {},
+        "guards": 17102,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 71530,
+        "peak": 132964,
+        "ticks": 17101
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14953,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 70250,
+        "peak": 151030,
+        "ticks": 14952
+      },
+      {
+        "events": {},
+        "guards": 11621,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 101556,
+        "peak": 149066,
+        "ticks": 11620
+      },
+      {
+        "events": {},
+        "guards": 11733,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 102108,
+        "peak": 132207,
+        "ticks": 11732
+      },
+      {
+        "events": {},
+        "guards": 16866,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 75478,
+        "peak": 133089,
+        "ticks": 16865
+      },
+      {
+        "events": {},
+        "guards": 19616,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 74378,
+        "peak": 126967,
+        "ticks": 19615
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23303,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 88879,
+        "peak": 165521,
+        "ticks": 23302
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18918,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 79312,
+        "peak": 183063,
+        "ticks": 18917
+      },
+      {
+        "events": {},
+        "guards": 11757,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 99937,
+        "peak": 175405,
+        "ticks": 11756
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22267,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 68589,
+        "peak": 130927,
+        "ticks": 22266
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22129,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 74282,
+        "peak": 151501,
+        "ticks": 22128
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24298,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 78293,
+        "peak": 146729,
+        "ticks": 24297
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17708,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 64803,
+        "peak": 96669,
+        "ticks": 17707
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24724,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 59047,
+        "peak": 116411,
+        "ticks": 24723
+      },
+      {
+        "events": {},
+        "guards": 16195,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 84816,
+        "peak": 146626,
+        "ticks": 16194
+      },
+      {
+        "events": {},
+        "guards": 17952,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 76433,
+        "peak": 127836,
+        "ticks": 17951
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24230,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 87941,
+        "peak": 132266,
+        "ticks": 24229
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21898,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 61580,
+        "peak": 113266,
+        "ticks": 21897
+      }
+    ],
+    "label": "c22-ore-06",
+    "results": "ee30d6710e9ab3be08de7aef42b5282b7a9c70bebed608ac8d00e26ca57a9a67",
+    "run": "m3-c22-ore-06-20261230T171438057927Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 3,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 33,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "ORE_FIRST": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 6000,
+      "WAIT_MINES": 3
+    },
+    "sha256": "1751fd40f84b70d66989b3e6c1dab17c48c76647fb202fef280834bcd2c518a0",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102108,
+      "mirror_wins": 0,
+      "peak": 183063,
+      "ticks": 337252,
+      "total": 18,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Keep funds for the infantry series until there is an early hostile formation or evidence of a factory. Vary slave miner timing and first release.",
+    "details": [
+      {
+        "events": {},
+        "guards": 16630,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 72398,
+        "peak": 101276,
+        "ticks": 16629
+      },
+      {
+        "events": {},
+        "guards": 12907,
+        "key": "YA002",
+        "outcome": "win",
+        "p99": 64038,
+        "peak": 93437,
+        "ticks": 12906
+      },
+      {
+        "events": {},
+        "guards": 8118,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 72388,
+        "peak": 98828,
+        "ticks": 8117
+      },
+      {
+        "events": {},
+        "guards": 6954,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 56595,
+        "peak": 96920,
+        "ticks": 6953
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15275,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 68485,
+        "peak": 87189,
+        "ticks": 15274
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17807,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 71188,
+        "peak": 94893,
+        "ticks": 17806
+      },
+      {
+        "events": {},
+        "guards": 10150,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 77464,
+        "peak": 115023,
+        "ticks": 10149
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14764,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 62315,
+        "peak": 113231,
+        "ticks": 14763
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16645,
+        "key": "YS013",
+        "outcome": "loss",
+        "p99": 55886,
+        "peak": 134747,
+        "ticks": 16644
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19207,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 60668,
+        "peak": 129516,
+        "ticks": 19206
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21888,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 74590,
+        "peak": 101876,
+        "ticks": 21887
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15387,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 60054,
+        "peak": 121501,
+        "ticks": 15386
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20776,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 70810,
+        "peak": 133764,
+        "ticks": 20775
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14743,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 66138,
+        "peak": 101732,
+        "ticks": 14742
+      },
+      {
+        "events": {},
+        "guards": 7826,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 71665,
+        "peak": 99378,
+        "ticks": 7825
+      },
+      {
+        "events": {},
+        "guards": 8180,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 58739,
+        "peak": 87227,
+        "ticks": 8179
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19140,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 74214,
+        "peak": 104219,
+        "ticks": 19139
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20852,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 45163,
+        "peak": 83010,
+        "ticks": 20851
+      }
+    ],
+    "label": "c24-industry-01",
+    "results": "045282135376a8e24c6603fefa21dd879f28173b3fb006644a32aebbf92950b4",
+    "run": "m3-c24-industry-01-20261230T171523549736Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 2,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 24,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "ORE_FIRST": 1,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 6000
+    },
+    "sha256": "b3bf41bd0b55e220a4cfc22aa7bd0c7cc584bd68a65d1764386b119026127c68",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 77464,
+      "mirror_wins": 0,
+      "peak": 134747,
+      "ticks": 267231,
+      "total": 18,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Allied foreign pressure only. Compare first group, deployment radius and budget plan in paired development fixtures.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10997,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 69978,
+        "peak": 94843,
+        "ticks": 10996
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18507,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 59977,
+        "peak": 84133,
+        "ticks": 18506
+      },
+      {
+        "events": {},
+        "guards": 8885,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 69300,
+        "peak": 90676,
+        "ticks": 8884
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18893,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 49030,
+        "peak": 82864,
+        "ticks": 18892
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18428,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 63759,
+        "peak": 95780,
+        "ticks": 18427
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19638,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 58134,
+        "peak": 93532,
+        "ticks": 19637
+      },
+      {
+        "events": {},
+        "guards": 7006,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 71654,
+        "peak": 83827,
+        "ticks": 7005
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22263,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 55729,
+        "peak": 79767,
+        "ticks": 22262
+      },
+      {
+        "events": {},
+        "guards": 5945,
+        "key": "AY001",
+        "outcome": "win",
+        "p99": 71511,
+        "peak": 87340,
+        "ticks": 5944
+      },
+      {
+        "events": {},
+        "guards": 6382,
+        "key": "AY002",
+        "outcome": "win",
+        "p99": 70092,
+        "peak": 83632,
+        "ticks": 6381
+      },
+      {
+        "events": {},
+        "guards": 7070,
+        "key": "AY037",
+        "outcome": "win",
+        "p99": 56486,
+        "peak": 69985,
+        "ticks": 7069
+      },
+      {
+        "events": {},
+        "guards": 6522,
+        "key": "AY038",
+        "outcome": "win",
+        "p99": 68375,
+        "peak": 83895,
+        "ticks": 6521
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23944,
+        "key": "AY049",
+        "outcome": "loss",
+        "p99": 73011,
+        "peak": 92685,
+        "ticks": 23943
+      },
+      {
+        "events": {},
+        "guards": 5758,
+        "key": "AY050",
+        "outcome": "win",
+        "p99": 60383,
+        "peak": 73451,
+        "ticks": 5757
+      },
+      {
+        "events": {},
+        "guards": 6042,
+        "key": "AY085",
+        "outcome": "win",
+        "p99": 56985,
+        "peak": 73471,
+        "ticks": 6041
+      },
+      {
+        "events": {},
+        "guards": 7953,
+        "key": "AY086",
+        "outcome": "win",
+        "p99": 55299,
+        "peak": 72235,
+        "ticks": 7952
+      }
+    ],
+    "label": "c23-gi-04",
+    "results": "d5f91e174c4146fa5ce41e9448837b60dede80bab76c8b485e4a6cd30cdf58d3",
+    "run": "m3-c23-gi-04-20261230T171535636048Z",
+    "settings": {
+      "DEPLOY_RADIUS2": 18,
+      "ENGINEERS": 0,
+      "FOREIGN_LIMIT": 52,
+      "PUSH_UNTIL": 9000
+    },
+    "sha256": "4c7951185cc1719043e384822d9e8976c0a4ee18f5d56bb8c94b4cdb684442c2",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        },
+        "AY": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 73011,
+      "mirror_wins": 0,
+      "peak": 95780,
+      "ticks": 194217,
+      "total": 16,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Keep funds for the infantry series until there is an early hostile formation or evidence of a factory. Vary slave miner timing and first release.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16017,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 77851,
+        "peak": 120356,
+        "ticks": 16016
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18065,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 70761,
+        "peak": 133049,
+        "ticks": 18064
+      },
+      {
+        "events": {},
+        "guards": 8887,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 80409,
+        "peak": 129528,
+        "ticks": 8886
+      },
+      {
+        "events": {},
+        "guards": 9103,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 75149,
+        "peak": 117922,
+        "ticks": 9102
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30866,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 63334,
+        "peak": 110930,
+        "ticks": 30865
+      },
+      {
+        "events": {},
+        "guards": 14576,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 72618,
+        "peak": 106710,
+        "ticks": 14575
+      },
+      {
+        "events": {},
+        "guards": 12078,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 88500,
+        "peak": 158537,
+        "ticks": 12077
+      },
+      {
+        "events": {},
+        "guards": 10868,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 92253,
+        "peak": 136362,
+        "ticks": 10867
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 28130,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 60430,
+        "peak": 135572,
+        "ticks": 28129
+      },
+      {
+        "events": {},
+        "guards": 8511,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 77360,
+        "peak": 128278,
+        "ticks": 8510
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23818,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 69344,
+        "peak": 137655,
+        "ticks": 23817
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19157,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 63132,
+        "peak": 142557,
+        "ticks": 19156
+      },
+      {
+        "events": {},
+        "guards": 10263,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 89739,
+        "peak": 164860,
+        "ticks": 10262
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21790,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 69092,
+        "peak": 122263,
+        "ticks": 21789
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 83928,
+        "peak": 164830,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 8067,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 69106,
+        "peak": 98878,
+        "ticks": 8066
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23455,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 83716,
+        "peak": 144737,
+        "ticks": 23454
+      },
+      {
+        "events": {},
+        "guards": 10793,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 82432,
+        "peak": 185478,
+        "ticks": 10792
+      }
+    ],
+    "label": "c24-industry-02",
+    "results": "dbabd24412002b39654581f8ccc30d09719357b185da83af4165d28d9aef1223",
+    "run": "m3-c24-industry-02-20261230T171614641084Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 2,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 24,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "ORE_FIRST": 2,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 6000
+    },
+    "sha256": "cff8be174a882c13717b0210d41832e0b4b0785c3fbd920578b91e2248ebf281",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 92253,
+      "mirror_wins": 0,
+      "peak": 185478,
+      "ticks": 282463,
+      "total": 18,
+      "wins": 10
+    }
+  },
+  {
+    "change": "Allied foreign pressure only. Compare first group, deployment radius and budget plan in paired development fixtures.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11506,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 65522,
+        "peak": 94843,
+        "ticks": 11505
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15573,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 63143,
+        "peak": 85155,
+        "ticks": 15572
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16707,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 51799,
+        "peak": 90676,
+        "ticks": 16706
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18295,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 53512,
+        "peak": 87265,
+        "ticks": 18294
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23323,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 75470,
+        "peak": 95780,
+        "ticks": 23322
+      },
+      {
+        "events": {},
+        "guards": 10126,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 69886,
+        "peak": 93532,
+        "ticks": 10125
+      },
+      {
+        "events": {},
+        "guards": 8830,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 68309,
+        "peak": 83827,
+        "ticks": 8829
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19683,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 52969,
+        "peak": 76371,
+        "ticks": 19682
+      },
+      {
+        "events": {},
+        "guards": 6120,
+        "key": "AY001",
+        "outcome": "win",
+        "p99": 72509,
+        "peak": 91751,
+        "ticks": 6119
+      },
+      {
+        "events": {},
+        "guards": 7322,
+        "key": "AY002",
+        "outcome": "win",
+        "p99": 69273,
+        "peak": 83632,
+        "ticks": 7321
+      },
+      {
+        "events": {},
+        "guards": 7274,
+        "key": "AY037",
+        "outcome": "win",
+        "p99": 58374,
+        "peak": 74501,
+        "ticks": 7273
+      },
+      {
+        "events": {},
+        "guards": 28431,
+        "key": "AY038",
+        "outcome": "win",
+        "p99": 52744,
+        "peak": 95113,
+        "ticks": 28430
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23647,
+        "key": "AY049",
+        "outcome": "loss",
+        "p99": 66543,
+        "peak": 92685,
+        "ticks": 23646
+      },
+      {
+        "events": {},
+        "guards": 6153,
+        "key": "AY050",
+        "outcome": "win",
+        "p99": 60233,
+        "peak": 73451,
+        "ticks": 6152
+      },
+      {
+        "events": {},
+        "guards": 6020,
+        "key": "AY085",
+        "outcome": "win",
+        "p99": 57035,
+        "peak": 72775,
+        "ticks": 6019
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23065,
+        "key": "AY086",
+        "outcome": "loss",
+        "p99": 58832,
+        "peak": 79367,
+        "ticks": 23064
+      }
+    ],
+    "label": "c23-gi-05",
+    "results": "54ff152bac3fb779fed9e33d2fc13c460a82e9f5b40ee86adcf7256762e7ce6d",
+    "run": "m3-c23-gi-05-20261230T171635096534Z",
+    "settings": {
+      "DEPLOY_RADIUS2": 32,
+      "ENGINEERS": 0,
+      "FOREIGN_LIMIT": 52,
+      "PUSH_UNTIL": 9000
+    },
+    "sha256": "2324a0da6da08a1e926b550125b992dfe7055b975e1601b3988954e08cb339e8",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        },
+        "AY": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 75470,
+      "mirror_wins": 0,
+      "peak": 95780,
+      "ticks": 232059,
+      "total": 16,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Keep funds for the infantry series until there is an early hostile formation or evidence of a factory. Vary slave miner timing and first release.",
+    "details": [
+      {
+        "events": {},
+        "guards": 14910,
+        "key": "YA001",
+        "outcome": "win",
+        "p99": 77305,
+        "peak": 146493,
+        "ticks": 14909
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16362,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 79492,
+        "peak": 161411,
+        "ticks": 16361
+      },
+      {
+        "events": {},
+        "guards": 9692,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 94660,
+        "peak": 125920,
+        "ticks": 9691
+      },
+      {
+        "events": {},
+        "guards": 10074,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 79311,
+        "peak": 126798,
+        "ticks": 10073
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16465,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 71355,
+        "peak": 135256,
+        "ticks": 16464
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15305,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 72474,
+        "peak": 129132,
+        "ticks": 15304
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17289,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 86582,
+        "peak": 149365,
+        "ticks": 17288
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 30142,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 68647,
+        "peak": 179808,
+        "ticks": 30141
+      },
+      {
+        "events": {},
+        "guards": 10148,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 94694,
+        "peak": 152354,
+        "ticks": 10147
+      },
+      {
+        "events": {},
+        "guards": 10831,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 82021,
+        "peak": 138249,
+        "ticks": 10830
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26437,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 73546,
+        "peak": 150092,
+        "ticks": 26436
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15689,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 62296,
+        "peak": 152564,
+        "ticks": 15688
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21893,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 85447,
+        "peak": 156050,
+        "ticks": 21892
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 28620,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 68200,
+        "peak": 138461,
+        "ticks": 28619
+      },
+      {
+        "events": {},
+        "guards": 9668,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 89021,
+        "peak": 152948,
+        "ticks": 9667
+      },
+      {
+        "events": {},
+        "guards": 10392,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 89007,
+        "peak": 145399,
+        "ticks": 10391
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25376,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 83611,
+        "peak": 130572,
+        "ticks": 25375
+      },
+      {
+        "events": {},
+        "guards": 11164,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 77307,
+        "peak": 182523,
+        "ticks": 11163
+      }
+    ],
+    "label": "c24-industry-03",
+    "results": "f1088d469b9ee9c65f53cb9a84583f4ee1a112d680a1cd7b0fe6ce136f2c5192",
+    "run": "m3-c24-industry-03-20261230T171707815942Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 2,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 38,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "ORE_FIRST": 2,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 6000
+    },
+    "sha256": "f033ef801c3ffbbe838e40499f5ef3f8ad6018157bce0b374152930a76ed690b",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94694,
+      "mirror_wins": 0,
+      "peak": 182523,
+      "ticks": 300439,
+      "total": 18,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Allied foreign pressure only. Compare first group, deployment radius and budget plan in paired development fixtures.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11714,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 64136,
+        "peak": 92939,
+        "ticks": 11713
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17540,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 67134,
+        "peak": 78283,
+        "ticks": 17539
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17463,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 52853,
+        "peak": 83660,
+        "ticks": 17462
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17583,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 50351,
+        "peak": 81172,
+        "ticks": 17582
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21636,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 69734,
+        "peak": 92083,
+        "ticks": 21635
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23009,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 68817,
+        "peak": 86516,
+        "ticks": 23008
+      },
+      {
+        "events": {},
+        "guards": 6283,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 70287,
+        "peak": 82131,
+        "ticks": 6282
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13241,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 68335,
+        "peak": 95795,
+        "ticks": 13240
+      },
+      {
+        "events": {},
+        "guards": 5969,
+        "key": "AY001",
+        "outcome": "win",
+        "p99": 68022,
+        "peak": 82439,
+        "ticks": 5968
+      },
+      {
+        "events": {},
+        "guards": 6934,
+        "key": "AY002",
+        "outcome": "win",
+        "p99": 64010,
+        "peak": 77703,
+        "ticks": 6933
+      },
+      {
+        "events": {},
+        "guards": 7055,
+        "key": "AY037",
+        "outcome": "win",
+        "p99": 52770,
+        "peak": 63862,
+        "ticks": 7054
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20696,
+        "key": "AY038",
+        "outcome": "loss",
+        "p99": 64407,
+        "peak": 83904,
+        "ticks": 20695
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22232,
+        "key": "AY049",
+        "outcome": "loss",
+        "p99": 74842,
+        "peak": 98035,
+        "ticks": 22231
+      },
+      {
+        "events": {},
+        "guards": 5952,
+        "key": "AY050",
+        "outcome": "win",
+        "p99": 55819,
+        "peak": 67659,
+        "ticks": 5951
+      },
+      {
+        "events": {},
+        "guards": 5564,
+        "key": "AY085",
+        "outcome": "win",
+        "p99": 54395,
+        "peak": 68688,
+        "ticks": 5563
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26504,
+        "key": "AY086",
+        "outcome": "loss",
+        "p99": 47580,
+        "peak": 70775,
+        "ticks": 26503
+      }
+    ],
+    "label": "c23-gi-06",
+    "results": "fff428cf03990ff01513fdad0423f4c67136aa1ba9e416365040455d2c61922d",
+    "run": "m3-c23-gi-06-20261230T171739629269Z",
+    "settings": {
+      "EARLY_REFINERIES": 1,
+      "ENGINEERS": 0,
+      "FOREIGN_LIMIT": 36,
+      "PUSH_UNTIL": 0
+    },
+    "sha256": "86ac5a1edc828b5edcb9fbbbf78083fd05572ba3b7d79b623430d246dfd55755",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        },
+        "AY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 74842,
+      "mirror_wins": 0,
+      "peak": 98035,
+      "ticks": 229359,
+      "total": 16,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Keep funds for the infantry series until there is an early hostile formation or evidence of a factory. Vary slave miner timing and first release.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14825,
+        "key": "YA001",
+        "outcome": "loss",
+        "p99": 85947,
+        "peak": 144776,
+        "ticks": 14824
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16800,
+        "key": "YA002",
+        "outcome": "loss",
+        "p99": 82162,
+        "peak": 168313,
+        "ticks": 16799
+      },
+      {
+        "events": {},
+        "guards": 10625,
+        "key": "YA013",
+        "outcome": "win",
+        "p99": 92312,
+        "peak": 143554,
+        "ticks": 10624
+      },
+      {
+        "events": {},
+        "guards": 11823,
+        "key": "YA014",
+        "outcome": "win",
+        "p99": 98061,
+        "peak": 138276,
+        "ticks": 11822
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17975,
+        "key": "YA037",
+        "outcome": "loss",
+        "p99": 79868,
+        "peak": 132775,
+        "ticks": 17974
+      },
+      {
+        "events": {},
+        "guards": 16658,
+        "key": "YA038",
+        "outcome": "loss",
+        "p99": 83608,
+        "peak": 144236,
+        "ticks": 16657
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20369,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 88369,
+        "peak": 155984,
+        "ticks": 20368
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18123,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 78486,
+        "peak": 183963,
+        "ticks": 18122
+      },
+      {
+        "events": {},
+        "guards": 12817,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 86288,
+        "peak": 155144,
+        "ticks": 12816
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17474,
+        "key": "YS014",
+        "outcome": "loss",
+        "p99": 63109,
+        "peak": 143091,
+        "ticks": 17473
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 35063,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 76705,
+        "peak": 137575,
+        "ticks": 35062
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21504,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 75827,
+        "peak": 145649,
+        "ticks": 21503
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 37958,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 97746,
+        "peak": 204580,
+        "ticks": 37957
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21836,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 57198,
+        "peak": 84823,
+        "ticks": 21835
+      },
+      {
+        "events": {},
+        "guards": 11206,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 102806,
+        "peak": 186324,
+        "ticks": 11205
+      },
+      {
+        "events": {},
+        "guards": 12402,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84127,
+        "peak": 128750,
+        "ticks": 12401
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25587,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 85895,
+        "peak": 133124,
+        "ticks": 25586
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19334,
+        "key": "YY038",
+        "outcome": "loss",
+        "p99": 78967,
+        "peak": 157059,
+        "ticks": 19333
+      }
+    ],
+    "label": "c24-industry-04",
+    "results": "ce0d55be532119ed0d69739ca624ff76f7e05c86c1209531e91cfc6829232222",
+    "run": "m3-c24-industry-04-20261230T171807963488Z",
+    "settings": {
+      "BARRACKS": 2,
+      "EARLY_REFINERIES": 3,
+      "ENGINEERS": 0,
+      "FIELD_RIFLES": 86,
+      "FIRST_SQUAD": 38,
+      "FLIGHT": 0,
+      "HOME_RIFLES": 12,
+      "MINERS": 1,
+      "ORE_FIRST": 3,
+      "PUSH_UNTIL": 10500,
+      "SCOUTS": 1,
+      "SCOUT_DEADLINE": 7400
+    },
+    "sha256": "149ed0368eacc8ef35c58ea1dd0ff76b6083f1ffa4ca4709fc27634598f5fd97",
+    "summary": {
+      "counts": {
+        "YA": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102806,
+      "mirror_wins": 0,
+      "peak": 204580,
+      "ticks": 342361,
+      "total": 18,
+      "wins": 5
+    }
+  }
+]
