@@ -1,0 +1,91 @@
+{
+  "label": "c111-gi",
+  "groups": "AS",
+  "question": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage.",
+  "base": {
+    "SCREEN_SQUAD": 20,
+    "SCREEN_RADIUS2": 29
+  },
+  "variants": [
+    {},
+    {
+      "SCREEN_SQUAD": 11
+    },
+    {
+      "SCREEN_SQUAD": 12
+    },
+    {
+      "SCREEN_SQUAD": 13
+    },
+    {
+      "SCREEN_SQUAD": 14
+    },
+    {
+      "SCREEN_SQUAD": 15
+    },
+    {
+      "SCREEN_SQUAD": 16
+    },
+    {
+      "SCREEN_SQUAD": 17
+    },
+    {
+      "SCREEN_SQUAD": 18
+    },
+    {
+      "SCREEN_SQUAD": 19
+    },
+    {
+      "SCREEN_SQUAD": 21
+    },
+    {
+      "SCREEN_SQUAD": 22
+    },
+    {
+      "SCREEN_SQUAD": 23
+    },
+    {
+      "SCREEN_SQUAD": 24
+    },
+    {
+      "SCREEN_SQUAD": 26
+    },
+    {
+      "SCREEN_RADIUS2": 26
+    },
+    {
+      "SCREEN_RADIUS2": 32
+    },
+    {
+      "SCREEN_SQUAD": 12,
+      "SCREEN_RADIUS2": 26
+    },
+    {
+      "SCREEN_SQUAD": 12,
+      "SCREEN_RADIUS2": 32
+    },
+    {
+      "SCREEN_SQUAD": 15,
+      "SCREEN_RADIUS2": 26
+    },
+    {
+      "SCREEN_SQUAD": 18,
+      "SCREEN_RADIUS2": 32
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "37,38,41,42,49,50,51,52,53,54",
+      "advance": 5
+    },
+    {
+      "selection": "13,14,25,26,39,40,49,50,51,52,61,62,73,74,85,86,87,88",
+      "advance": 3
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
