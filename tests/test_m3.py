@@ -259,3 +259,31 @@ class EvidenceCoverageTests(unittest.TestCase):
                     [dict(r,errors=["overflow"]) for r in rows]]:
             with self.assertRaises(ValueError):
                 interface(bad,True,True)
+
+class FrozenDeliveryTests(unittest.TestCase):
+    def test_only_named_matrix_and_dedicated_local_inputs(self):
+        from tools.verify_m3 import resolve
+        config=dict(score="m3-c211-matrix-20261230T200459627699Z",
+                    proof="m3-proof-20261230T211808395569Z",tag="m3-c211",
+                    hidden="m3-hidden-20261230T195753790228Z",
+                    cross="m3-cross-20261230T211808395569Z",
+                    admission="m3-admission-20261230T162600674182Z",
+                    report="report",ui="checks-c211.json")
+        self.assertEqual(resolve(config)["score"].parent,ROOT/"runs")
+        for name,val in [("ui","../ui.json"),("report","../report"),("proof",config["score"]),
+                         ("score",config["score"].replace("matrix","partial")),
+                         ("tag","main"),("extra","field")]:
+            with self.assertRaises(ValueError):
+                resolve(dict(config,**{name:val}))
+
+    def test_existing_harness_detects_tampering_without_starting_an_engine(self):
+        from tools import m3_checks
+        source=ROOT/"runs/m3-cross-20261230T211808395569Z"
+        if not source.is_dir():
+            self.skipTest("requires local host fixture")
+        data=read(source/"verified.json")
+        if data["driver"]!=digest(m3_checks.m3_cross.__file__) or data["test"]!=digest(m3_checks.m3_cross.CASE):
+            self.skipTest("historical fixture has a different harness")
+        self.assertEqual(m3_checks.cross_result(source,source/CANDIDATE.name)["samples"],810)
+        with self.assertRaises(ValueError):
+            m3_checks.cross_result(source,ROOT/"artifacts/0.2.1"/CANDIDATE.name)
