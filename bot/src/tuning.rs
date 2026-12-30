@@ -166,7 +166,13 @@ pub const IGNORE_POST: i32 = 0;
 
 pub const EMERGENCY: i32 = 0;
 
-pub const GUNS: i32 = 4;
+pub const GUNS: i32 = 0;
 pub const GUN_END: i32 = 8500;
 pub const GUN_LEAD: i32 = 4;
 pub const GUN_FOCUS: i32 = 36;
+
+pub const DEVELOP: i32 = 1;
+pub const ECON_MINES: i32 = 3;
+pub const INTERCEPTORS: i32 = 1;
+pub const COUNTER_PUSH: i32 = 10500;
+pub const MILITIA: i32 = 10;

@@ -196,7 +196,7 @@ impl View {
                 if side != self.side {
                     // A converted combatant is usable only during current actual
                     // ownership. Mission, ownership and affiliation all have to agree.
-                    let transferred = crate::tuning::CLONES > 0
+                    let transferred = (crate::tuning::CLONES > 0 || crate::tuning::DEVELOP > 0)
                         && self.side == Faction::Yuri
                         && matches!(kind, Kind::Rifle | Kind::Tank | Kind::Support)
                         && get(actor, Prop::Relation) == Ok(Relation::SameHouse as i64);

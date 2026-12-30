@@ -16,7 +16,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
     [
         "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV",
         "E1", "ENGINEER", "GAYARD", "DEST", "AMRADR", "GATECH", "CARRIER", "SHAD", "GGI", "ROBO",
-        "SREF", "GHOST", "GAPILL",
+        "SREF", "GHOST", "GAPILL", "BFRT", "GAOREP",
     ],
     [
         "SMCV",
@@ -42,6 +42,8 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "V3",
         "BORIS",
         "NALASR",
+        "APOC",
+        "NANRCT",
     ],
     [
         "PCV",
@@ -67,6 +69,8 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "TELE",
         "VIRUS",
         "YAGGUN",
+        "MIND",
+        "NACLON",
     ],
 ];
 
@@ -76,6 +80,7 @@ impl Faction {
         Some(match k {
             Kind::Dock | Kind::Yard => (4, 4),
             Kind::Turret => (1, 1),
+            Kind::Industry if self == Self::Yuri => (2, 2),
             Kind::Lab if self == Self::Soviet => (3, 3),
             Kind::Lab => (3, 2),
             Kind::Power if self == Self::Soviet => (3, 2),

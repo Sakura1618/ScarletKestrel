@@ -568,6 +568,7 @@ impl Player {
         }
 
         self.observe_raid(now, home, contacts);
+        self.command_advanced(now, roster, goal, &visible);
         self.cover_column(now, roster, &visible, goal);
         self.direct_team(now, roster, goal, &visible);
         self.watch_sea(now, &visible);
@@ -681,6 +682,9 @@ impl Player {
             self.last_order = Objective::Wait;
             return;
         }
+        if self.invest() && self.attacks == 0 && !self.intel.imminent && now < COUNTER_PUSH {
+            return;
+        }
         if self.extra_wave() && self.attacks == 0 && !self.intel.imminent && self.guard.wait(now, n)
         {
             return;
@@ -698,6 +702,7 @@ impl Player {
             return;
         }
         if !self.joint_push()
+            && !self.invest()
             && self.infantry_pressure
             && self.infantry_orders > 0
             && self.infantry_orders < self.response.squad(self.view.side) as i32 + 4

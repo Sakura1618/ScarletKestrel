@@ -9,6 +9,7 @@ mod navy;
 mod occupy;
 mod shelters;
 mod support;
+mod technology;
 use crate::assault::{Approach, Force, Line, armor_priority, at_exit};
 use crate::tuning::*;
 mod view;
@@ -35,6 +36,7 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     screen: escort::Screen,
+    late: technology::Industry,
     scouts_trained: i32,
     navy: navy::Fleet,
     infantry_orders: i32,
@@ -94,6 +96,7 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             screen: escort::Screen::default(),
+            late: technology::Industry::default(),
             scouts_trained: 0,
             navy: navy::Fleet::default(),
             infantry_orders: 0,
@@ -184,6 +187,7 @@ impl Player {
             0 | 6 => {
                 self.survey(now, &roster, home);
                 self.fortify(now, &roster, home);
+                self.vats(now, &roster, home);
                 if let Some(yard) = roster.get(Kind::Yard) {
                     self.construct(now, &roster, yard.at);
                 }

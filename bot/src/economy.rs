@@ -27,12 +27,14 @@ pub enum Kind {
     Siege,
     Marksman,
     Turret,
+    Advanced,
+    Industry,
     #[default]
     Other,
 }
 
 impl Kind {
-    pub const ALL: [Self; 23] = [
+    pub const ALL: [Self; 25] = [
         Self::Mcv,
         Self::Yard,
         Self::Power,
@@ -56,6 +58,8 @@ impl Kind {
         Self::Siege,
         Self::Marksman,
         Self::Turret,
+        Self::Advanced,
+        Self::Industry,
     ];
 }
 

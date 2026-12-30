@@ -17,7 +17,7 @@ const cell = (x,y) => 2n<<48n | BigInt(x)<<16n | BigInt(y);
 const names = ["AMCV","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","CMIN","ADOG","MTNK","FV","E1","POST",
   "SMCV","NACNST","NAPOWR","NAHAND","NAREFN","NAWEAP","HARV","DOG","HTNK","HTK","E2",
   "PCV","YACNST","YAPOWR","YABRCK","YAREFN","YAWEAP","SMIN","BRUTE","LTNK","YTNK","INIT","ENGINEER","SENGINEER","YENGINEER","GAYARD","DEST","AMRADR","NAYARD","HYD","NARADR","YAYARD","BSUB","NAPSIS",
-  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI","ROBO","DRON","CAOS","SREF","V3","TELE","GHOST","BORIS","VIRUS","CAOILD","CATHOSP","CAMACH","CAAIRP","CAPOWR","GAPILL","NALASR","YAGGUN"];
+  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI","ROBO","DRON","CAOS","SREF","V3","TELE","GHOST","BORIS","VIRUS","CAOILD","CATHOSP","CAMACH","CAAIRP","CAPOWR","GAPILL","NALASR","YAGGUN","BFRT","GAOREP","APOC","NANRCT","MIND","NACLON"];
 const ty = name => 1n<<48n | BigInt(names.indexOf(name)+1);
 const slots = (count, base, kind, x, y) =>
   Array.from({length:count},(_,k)=>({handle:BigInt(base+k),kind,pos:cell(x+k%3,y+Math.floor(k/3))}));

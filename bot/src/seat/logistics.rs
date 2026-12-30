@@ -105,6 +105,9 @@ impl Player {
         {
             return Some(Kind::Barracks);
         }
+        if self.invest() && b.barracks > 0 && b.power > 0 && b.reserve >= 0 {
+            return self.tech_next(roster);
+        }
         let mines = self.response.mines(self.view.side);
         if self.extra_wave()
             && b.barracks > 0
@@ -147,6 +150,7 @@ impl Player {
             && self.infantry_pressure
             && now < REPLAN_UNTIL
             && !self.gatling()
+            && (!self.invest() || ECON_MINES > 1)
             && !self.replanned
             && self.view.own(Prop::Factory_Building_Ready) == 0
             && self.view.own(Prop::Factory_Building_Queued) > 0
@@ -230,6 +234,7 @@ impl Player {
                 && now < SCOUT_DEADLINE)
             && !(k == Kind::Factory
                 && !self.joint_push()
+                && !self.invest()
                 && self.extra_wave()
                 && now < self.response.deadline(self.view.side)
                 && self.infantry_orders < self.rifles())
@@ -278,6 +283,7 @@ impl Player {
         } else if self.need_support(now, roster) {
             self.recruit(roster);
         } else if self.infantry_orders < self.rifles()
+            && self.fund_infantry(now, roster)
             && (!self.joint_push()
                 || self.infantry_orders < FOOT_SCREEN
                 || base.tanks >= SUPPORT_RESUME
@@ -315,20 +321,24 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let choice =
-                if self.gatling() && base.miners > 0 && base.supports < GUNS && now < GUN_END {
-                    Kind::Support
-                } else if self.supply_front(now, base) {
-                    Kind::Tank
-                } else {
-                    self.view.side.vehicle(
-                        base,
-                        now,
-                        self.infantry_pressure,
-                        self.attacks > 0,
-                        self.intel.imminent,
-                    )
+            let choice = if self.invest() {
+                let Some(ty) = self.reserve_vehicle(now, roster) else {
+                    return;
                 };
+                ty
+            } else if self.gatling() && base.miners > 0 && base.supports < GUNS && now < GUN_END {
+                Kind::Support
+            } else if self.supply_front(now, base) {
+                Kind::Tank
+            } else {
+                self.view.side.vehicle(
+                    base,
+                    now,
+                    self.infantry_pressure,
+                    self.attacks > 0,
+                    self.intel.imminent,
+                )
+            };
             let queued = self.view.permitted(choice)
                 && self.submit(Order::queue_production(self.view.ty(choice)));
             if queued && self.gatling() && choice == Kind::Support {
