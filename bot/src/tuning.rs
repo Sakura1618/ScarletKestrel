@@ -24,14 +24,14 @@ pub const ARMOR: usize = 5;
 pub const EXPANSION_DEADLINE: i32 = 9600;
 
 // Soviet and Yuri openers. Standard training and construction queues only.
-pub const BARRACKS: i32 = 3;
-pub const HOME_RIFLES: i32 = 10;
-pub const FIELD_RIFLES: i32 = 60;
+pub const BARRACKS: i32 = 1;
+pub const HOME_RIFLES: i32 = 0;
+pub const FIELD_RIFLES: i32 = 0;
 pub const COLUMN: usize = 5;
-pub const MINERS: i32 = 1;
+pub const MINERS: i32 = 3;
 pub const SCREEN: i32 = 0;
 pub const FIRST_SQUAD: usize = 20;
-pub const SCOUTS: i32 = 3;
+pub const SCOUTS: i32 = 1;
 pub const PUSH_UNTIL: i32 = 5800;
 pub const FOREIGN_LIMIT: i32 = 48;
 pub const SUPPRESSION: i32 = 36;
@@ -45,5 +45,10 @@ pub const FIRST_RAID: i32 = 0;
 pub const YARD_WEIGHT: i32 = 48;
 
 pub const NAVY_AFTER: i32 = 1800;
-pub const SHIPS: usize = 1;
+pub const SHIPS: usize = 0;
 pub const HEAVY_FLEET: i32 = 1;
+
+pub const FLIGHT: i32 = 1;
+pub const AIR_SCREEN: i32 = 1;
+pub const BOMBERS: usize = 5;
+pub const AIR_PERIOD: i32 = 120;

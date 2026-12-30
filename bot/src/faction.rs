@@ -15,7 +15,7 @@ pub const ALL: [Faction; 3] = [Faction::Allied, Faction::Soviet, Faction::Yuri];
 pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
     [
         "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV",
-        "E1", "ENGINEER", "GAYARD", "DEST", "AMRADR", "GATECH", "CARRIER",
+        "E1", "ENGINEER", "GAYARD", "DEST", "AMRADR", "GATECH", "CARRIER", "SHAD",
     ],
     [
         "SMCV",
@@ -35,6 +35,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "NARADR",
         "NATECH",
         "DRED",
+        "ZEP",
     ],
     [
         "PCV",
@@ -54,6 +55,7 @@ pub const TYPES: [[&str; Kind::ALL.len()]; 3] = [
         "NAPSIS",
         "YATECH",
         "BSUB",
+        "DISK",
     ],
 ];
 

@@ -21,12 +21,13 @@ pub enum Kind {
     Radar,
     Lab,
     Heavy,
+    Aircraft,
     #[default]
     Other,
 }
 
 impl Kind {
-    pub const ALL: [Self; 17] = [
+    pub const ALL: [Self; 18] = [
         Self::Mcv,
         Self::Yard,
         Self::Power,
@@ -44,6 +45,7 @@ impl Kind {
         Self::Radar,
         Self::Lab,
         Self::Heavy,
+        Self::Aircraft,
     ];
 }
 

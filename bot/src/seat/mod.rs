@@ -1,4 +1,5 @@
 //! Serialized Wasm callbacks. State is private to one module instance.
+mod air;
 mod engineers;
 mod log;
 mod navy;
@@ -27,6 +28,7 @@ struct Player {
     dispatched: bool,
     scouts_trained: i32,
     navy: navy::Fleet,
+    wing: air::Wing,
     engineers: engineers::Team,
     infantry_orders: i32,
     infantry_pressure: bool,
@@ -68,6 +70,7 @@ impl Player {
             dispatched: false,
             scouts_trained: 0,
             navy: navy::Fleet::default(),
+            wing: air::Wing::default(),
             engineers: engineers::Team::default(),
             infantry_orders: 0,
             infantry_pressure: false,
@@ -260,11 +263,17 @@ impl Player {
         self.placement = None;
         self.place_failures = 0;
         if self.view.own(Prop::Factory_Building_Queued) == 0
-            && let Some(k) = self.naval_plan(now, roster).or_else(|| {
-                self.view
-                    .side
-                    .building(roster.base, now, self.infantry_pressure, self.attacks > 0)
-            })
+            && let Some(k) = self
+                .tech_plan(roster)
+                .or_else(|| self.naval_plan(now, roster))
+                .or_else(|| {
+                    self.view.side.building(
+                        roster.base,
+                        now,
+                        self.infantry_pressure,
+                        self.attacks > 0,
+                    )
+                })
             && !(k == Kind::Factory
                 && self.extra_wave()
                 && now < PUSH_UNTIL
@@ -325,13 +334,20 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let k = self.view.side.vehicle(
-                base,
-                now,
-                self.infantry_pressure,
-                self.attacks > 0,
-                self.intel.imminent,
-            );
+            let k = if self.air_opening() {
+                let Some(choice) = self.air_production(roster) else {
+                    return;
+                };
+                choice
+            } else {
+                self.view.side.vehicle(
+                    base,
+                    now,
+                    self.infantry_pressure,
+                    self.attacks > 0,
+                    self.intel.imminent,
+                )
+            };
             if self.view.permitted(k) {
                 self.submit(Order::queue_production(self.view.ty(k)));
             }
@@ -617,6 +633,7 @@ impl Player {
             self.dispatched = false
         }
 
+        self.fly(now, roster, goal, &visible);
         self.navigate(now, roster, goal, &visible);
         self.infiltrate(now, roster, goal, &visible);
         self.check_line(now, roster);
