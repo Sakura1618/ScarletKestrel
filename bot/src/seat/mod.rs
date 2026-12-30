@@ -477,7 +477,13 @@ impl Player {
         let elapsed = now - self.last_move;
         if (elapsed >= REORDER || order != self.last_order && elapsed >= REDIRECT)
             && nmobile > 0
-            && self.submit(Order::attack_move(&mobile[..nmobile], cell(destination)))
+            && self.submit(
+                if self.infantry_pressure && matches!(order, Objective::Push(_)) {
+                    Order::move_to(&mobile[..nmobile], cell(destination))
+                } else {
+                    Order::attack_move(&mobile[..nmobile], cell(destination))
+                },
+            )
         {
             self.last_move = now;
             self.last_order = order;
