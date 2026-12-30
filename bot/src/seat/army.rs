@@ -33,10 +33,13 @@ impl Player {
             committed: self.engaged,
             found: self.found_base,
         };
-        if self.view.side.wheel() > 0 && self.extra_wave() {
+        let method = *self
+            .entry
+            .get_or_insert_with(|| crate::route::entry(self.view.side.wheel(), BLIND, seen));
+        if method > 0 && self.extra_wave() {
             use crate::route::Turn;
             self.approach.direct();
-            match self.route.step(now, &force, seen, self.view.side.wheel()) {
+            match self.route.step(now, &force, seen, method) {
                 Turn::Direct => {}
                 Turn::Begin(p) => {
                     event("SK arc", &[p.x, p.y]);

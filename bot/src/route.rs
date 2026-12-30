@@ -75,6 +75,24 @@ fn choose(
         })
 }
 
+/// If the scouts have seen only the forward screen, leave the approach
+/// available for a response to subsequently spotted outposts.
+pub fn entry(normal: i32, exception: i32, contacts: &[Contact]) -> i32 {
+    if exception == 0
+        || contacts.iter().any(|v| {
+            v.structure
+                && matches!(
+                    v.kind,
+                    Kind::Yard | Kind::Factory | Kind::Barracks | Kind::Power | Kind::Refinery
+                )
+        })
+    {
+        normal
+    } else {
+        exception - 1
+    }
+}
+
 impl Route {
     pub fn active(&self) -> bool {
         self.leg.is_some()
@@ -127,6 +145,18 @@ impl Route {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn the_approach_is_selected_from_the_observed_screen() {
+        assert_eq!(entry(3, 1, &[]), 0);
+        let mut c = Contact {
+            structure: true,
+            ..Contact::default()
+        };
+        assert_eq!(entry(3, 1, &[c]), 0);
+        c.kind = Kind::Factory;
+        assert_eq!(entry(3, 1, &[c]), 3);
+        assert_eq!(entry(3, 0, &[]), 3);
+    }
     #[test]
     fn finite_segments_ignore_terrain_outside_the_stream() {
         let a = Point::new(30, 20);
