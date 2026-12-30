@@ -328,13 +328,20 @@ impl Player {
             self.dispatched = false
         }
 
-        if MIX_AT > 0
+        let heavy = self.armored_industry.is_some_and(|seen| now - seen <= 3600);
+        let mix_at = match self.view.side {
+            Faction::Allied if heavy => ALLIED_MIX,
+            Faction::Soviet if heavy => MIX_AT,
+            Faction::Yuri if heavy => YURI_MIX_HEAVY,
+            Faction::Yuri if self.industry.is_some() || self.intel.clue().is_some() => YURI_MIX,
+            _ => 0,
+        };
+        if mix_at > 0
             && !self.combined
             && !self.infantry_pressure
             && self.attacks == 0
-            && self.armored_industry.is_some_and(|seen| now - seen <= 3600)
             && roster.base.factories > 0
-            && roster.base.tanks >= MIX_AT
+            && roster.base.tanks >= mix_at
         {
             self.combined = true;
             event("SK combine", &[roster.base.tanks, self.infantry_orders]);

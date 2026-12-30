@@ -50,6 +50,7 @@ pub struct View {
     types: [[TypeRef; Kind::ALL.len()]; 3],
     pub side: Faction,
     identified: bool,
+    sites_of_interest: [TypeRef; 5],
 }
 
 pub fn point(c: Cell) -> Point {
@@ -81,6 +82,8 @@ impl View {
             types,
             side: Faction::Allied,
             identified: false,
+            sites_of_interest: ["CAOILD", "CATHOSP", "CAMACH", "CAAIRP", "CAPOWR"]
+                .map(|s| TypeRef::techno_type(s).unwrap_or_default()),
         })
     }
 
@@ -252,6 +255,42 @@ impl View {
             }
         }
         out
+    }
+
+    pub fn neutral_sites(&self, home: Point) -> [i32; 6] {
+        let mut result = [0; 6];
+        let mut cells = [0; 64];
+        let mut q = Find::objects()
+            .seen_by(self.me)
+            .where_prop(Prop::OnMap, Op::Eq, 1)
+            .where_prop(Prop::Visible, Op::Eq, 1)
+            .where_prop(Prop::Relation, Op::Eq, Relation::Neutral as i64)
+            .where_prop(Prop::Category, Op::Eq, Category::Building as i64)
+            .where_prop(Prop::HealthPercent, Op::Gt, 0);
+        let n = q.page(&mut cells, 0).map_or(0, |t| t.0);
+        for &id in &cells[..n] {
+            let obj = Techno(id);
+            if get(obj, Prop::Visible) != Ok(1)
+                || get(obj, Prop::Relation) != Ok(Relation::Neutral as i64)
+            {
+                continue;
+            }
+            if let Ok(kind) = get(obj, Prop::Type)
+                && kind != 0
+                && let Some(i) = self.sites_of_interest.iter().position(|t| t.0 == kind)
+            {
+                result[i] += 1;
+                if i == 0
+                    && let Ok(c) = get(obj, Prop::Cell)
+                {
+                    let d = point(Cell(c)).distance2(home);
+                    if result[5] == 0 || d < result[5] {
+                        result[5] = d;
+                    }
+                }
+            }
+        }
+        result
     }
 
     pub fn paradrop(&self) -> Option<TypeRef> {

@@ -82,3 +82,7 @@ pub const SIGHT_RANGE: i32 = 0;
 pub const MARGIN: i32 = 2;
 
 pub const MIX_AT: i32 = 3;
+
+pub const ALLIED_MIX: i32 = 2;
+pub const YURI_MIX: i32 = 2;
+pub const YURI_MIX_HEAVY: i32 = 2;

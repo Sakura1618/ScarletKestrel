@@ -14,7 +14,7 @@ from .workspace import ROOT, check, require, digest, CANDIDATE, output, save, SI
 PIN = "9feddabe41f79326d7ed1857875c96f338f9a574"
 TAG = "v0.2.1-m2plus"
 RELEASE = ROOT/"artifacts/0.2.1"
-EXTRA = frozenset({"industry","side","ranks","spotted","sites","coast","minerals"})
+EXTRA = frozenset({"industry","side","ranks","spotted","sites","coast","minerals","civic"})
 
 
 def champion():

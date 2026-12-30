@@ -17,7 +17,7 @@ const cell = (x,y) => 2n<<48n | BigInt(x)<<16n | BigInt(y);
 const names = ["AMCV","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","CMIN","ADOG","MTNK","FV","E1","POST",
   "SMCV","NACNST","NAPOWR","NAHAND","NAREFN","NAWEAP","HARV","DOG","HTNK","HTK","E2",
   "PCV","YACNST","YAPOWR","YABRCK","YAREFN","YAWEAP","SMIN","BRUTE","LTNK","YTNK","INIT","ENGINEER","SENGINEER","YENGINEER","GAYARD","DEST","AMRADR","NAYARD","HYD","NARADR","YAYARD","BSUB","NAPSIS",
-  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI","ROBO","DRON","CAOS","SREF","V3","TELE","GHOST","BORIS","VIRUS"];
+  "GATECH","CARRIER","NATECH","DRED","YHVR","YATECH","SHAD","ZEP","DISK","SHK","YURI","GGI","ROBO","DRON","CAOS","SREF","V3","TELE","GHOST","BORIS","VIRUS","CAOILD","CATHOSP","CAMACH","CAAIRP","CAPOWR"];
 const ty = name => 1n<<48n | BigInt(names.indexOf(name)+1);
 const slots = (count, base, kind, x, y) =>
   Array.from({length:count},(_,k)=>({handle:BigInt(base+k),kind,pos:cell(x+k%3,y+Math.floor(k/3))}));
@@ -85,6 +85,10 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       if(scope===0 && owner===house){
         assert.deepEqual(clauses,[[239,0,1n]]);
         found=army.map(x=>x.handle);
+      } else if(scope===0 && clauses.some(x=>x[0]===32&&x[2]===3n)){
+        assert.equal(owner,0n);
+        assert.deepEqual(clauses,[[239,0,1n],[156,0,1n],[32,0,3n],[2,0,3n],[5,4,0n]]);
+        found=[];
       } else if(scope===0){
         assert.equal(owner,0n);
         assert.deepEqual(clauses,[[239,0,1n],[156,0,1n],[32,0,2n],[5,4,0n]]);

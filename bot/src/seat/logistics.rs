@@ -2,6 +2,10 @@ use super::*;
 
 impl Player {
     pub(super) fn mining(&mut self, now: i32, roster: &Roster, home: Point) {
+        if now % 450 == 11 && now < 7200 {
+            let sites = self.view.neutral_sites(home);
+            event("SK civic", &sites);
+        }
         if self.view.side == Faction::Yuri && RICH_MINES > 0 {
             if now >= self.ore_survey || self.mines_seen != roster.base.refineries {
                 self.ore_survey = now + 900;
