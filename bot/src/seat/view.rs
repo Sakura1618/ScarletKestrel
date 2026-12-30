@@ -35,7 +35,6 @@ impl Roster {
 pub struct Live {
     pub target: Techno,
     pub contact: Contact,
-    pub kind: Kind,
 }
 
 pub struct Sight {
@@ -158,7 +157,6 @@ impl View {
             live: [Live {
                 target: Techno(0),
                 contact: Contact::default(),
-                kind: Kind::Other,
             }; MAX_SEEN],
             n: 0,
         };
@@ -196,8 +194,8 @@ impl View {
                 };
                 out.live[out.n] = Live {
                     target,
-                    kind,
                     contact: Contact {
+                        kind,
                         at: point(Cell(c)),
                         structure,
                         priority,
@@ -209,20 +207,8 @@ impl View {
         out
     }
 
-    pub fn charged_storm(&self)->Option<TypeRef> {
-        let storm=TypeRef::super_weapon("LightningStormSpecial").ok()?;
-        let mut slots=[0;8];
-        let mut q=Find::super_weapons().owned_by(self.me);
-        let (n,_)=q.page(&mut slots,0).ok()?;
-        for &raw in &slots[..n] {
-            if get(Techno(raw),Prop::Type)==Ok(storm.0) && get(Techno(raw),Prop::Ready)==Ok(1) {
-                return Some(storm);
-            }
-        }
-        None
-    }
-    pub fn rearming(&self, o:&Own)->bool {
-        get(o.actor,Prop::WeaponReady) == Ok(0)
+    pub fn rearming(&self, o: &Own) -> bool {
+        get(o.actor, Prop::WeaponReady) == Ok(0)
     }
 
     pub fn deployed(&self, o: &Own) -> bool {
@@ -286,8 +272,7 @@ impl View {
         let (w, h) = match k {
             Kind::Power | Kind::Barracks => (2, 2),
             Kind::Factory => (3, 5),
-            Kind::Refinery | Kind::Air => (4, 3),
-            Kind::Lab | Kind::Weather => (3, 3),
+            Kind::Refinery => (4, 3),
             _ => return false,
         };
         // Conservative footprint including approaches.

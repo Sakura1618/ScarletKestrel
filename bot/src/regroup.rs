@@ -9,14 +9,10 @@ pub enum Phase {
 
 impl Phase {
     pub fn step(self, committed: bool, live: usize, nearby: usize) -> Self {
-        self.step_to(committed, live, nearby, 5)
-    }
-
-    pub fn step_to(self, committed: bool, live: usize, nearby: usize, wave: usize) -> Self {
         match self {
             _ if live == 0 => Self::Normal,
             Self::Normal if committed && live < 3 => Self::Returning,
-            Self::Returning if nearby >= wave => Self::Normal,
+            Self::Returning if nearby >= 5 => Self::Normal,
             other => other,
         }
     }

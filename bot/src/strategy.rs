@@ -32,6 +32,7 @@ pub fn scout_goal(home: Point, choices: &[Point]) -> Option<Point> {
 
 #[derive(Copy, Clone, Debug, Default, PartialEq, Eq)]
 pub struct Contact {
+    pub kind: Kind,
     pub at: Point,
     pub structure: bool,
     pub priority: i32,
@@ -123,6 +124,7 @@ mod tests {
             12,
             h,
             &[Contact {
+                kind: Kind::Yard,
                 at: a,
                 structure: true,
                 priority: 9,
@@ -136,6 +138,7 @@ mod tests {
             1370,
             h,
             &[Contact {
+                kind: Kind::Yard,
                 at: a.shift(1, 1),
                 structure: true,
                 priority: 9,
@@ -168,6 +171,7 @@ mod tests {
                     .iter()
                     .filter(|(_, seen)| *seen && (t == 15 || t == 1660))
                     .map(|(at, _)| Contact {
+                        kind: Kind::Yard,
                         at: *at,
                         priority: 9,
                         structure: true,

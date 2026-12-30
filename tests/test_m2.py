@@ -59,7 +59,7 @@ class DevelopmentTests(unittest.TestCase):
             self.assertFalse(develop.standings(rows)["threshold"])
 
     def test_configuration_does_not_accept_context_keys(self):
-        code=(ROOT/"bot/src/seat/tuning.rs").read_text(encoding="utf8")
+        code=(ROOT/"bot/src/tuning.rs").read_text(encoding="utf8")
         for forbidden in ("MAP","SEED","OPPONENT","SPAWN","COUNTRY"):
             with self.assertRaises(KeyError):
                 sweep.tune(code,{forbidden:1})

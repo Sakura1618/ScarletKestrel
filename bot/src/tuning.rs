@@ -1,0 +1,23 @@
+//! Global settings only. All geometry is relative to the firing line or the home base.
+pub const FIRST_GROUP: usize = 20;
+pub const WAVE_LIMIT: i32 = 36;
+pub const RESERVE: i32 = 10;
+pub const CONTACTS: usize = 2;
+pub const DEPLOY_PERIOD: i32 = 24;
+pub const DEPLOY_RADIUS2: i32 = 25;
+pub const REORDER: i32 = 135;
+pub const REDIRECT: i32 = 60;
+
+// Width, setback, and arrival quorum at the turn.
+pub const WIDTH: i32 = 18;
+pub const BACK: i32 = 6;
+pub const TURN: i32 = 16;
+pub const DEPTH: i32 = 16;
+pub const BAND: i32 = 5;
+pub const QUORUM: usize = 4;
+// Sample deployed weapons once per maneuver. A rearming weapon is evidence of recent fire.
+pub const DRILL: i32 = 180;
+pub const STEP: i32 = 132;
+pub const RESUME: i32 = 36;
+pub const SECURE: i32 = 600;
+pub const ARMOR: usize = 5;
