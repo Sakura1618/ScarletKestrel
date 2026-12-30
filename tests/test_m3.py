@@ -287,3 +287,36 @@ class FrozenDeliveryTests(unittest.TestCase):
         self.assertEqual(m3_checks.cross_result(source,source/CANDIDATE.name)["samples"],810)
         with self.assertRaises(ValueError):
             m3_checks.cross_result(source,ROOT/"artifacts/0.2.1"/CANDIDATE.name)
+
+class FleetIsolationTests(unittest.TestCase):
+    def test_self_play_reuses_pairs_only_once(self):
+        from tools import m3_fleet
+        self.assertEqual(m3_fleet.keys("AS","73,74"),("AS073","AS074"))
+        for selection in ("73","79,80","73,74,79,80","97,98"):
+            with self.assertRaises(ValueError):
+                m3_fleet.keys("YY",selection)
+
+    def test_no_diagnostic_can_be_reclassified_as_a_scored_fixture(self):
+        from tools import m3_fleet
+        import json
+        folder=ROOT/"runs/m3-fleet-20261230T213940689692Z/SY073"
+        if not folder.exists():
+            self.skipTest("requires local self-play control")
+        cfg=read(folder/"config.json")
+        lines=(folder/"stdout.txt").read_text("utf8").splitlines()
+        countries=m3.countries("SY")
+        with develop.profiles():
+            _,actors=audit.admission(lines,cfg,countries=countries)
+            self.assertEqual(actors[1],actors[2])
+            for key,value in [("scored",True),("kind","m3"),("selfplay",False)]:
+                with self.assertRaises(ValueError):
+                    audit.admission(lines,dict(cfg,**{key:value}),countries=countries)
+            entry=json.loads(audit.one(lines,"sk_launch "))
+            entry["bot_seats"][1]["policy"]="Compatibility"
+            changed=["sk_launch "+json.dumps(entry) if s.startswith("sk_launch ") else s for s in lines]
+            with self.assertRaises(ValueError):
+                audit.admission(changed,cfg,countries=countries)
+            trial=read(folder.parent/"m3.json")
+            with self.assertRaises(ValueError):
+                m3_verify.verify_one(folder,"SY073",trial)
+        self.assertEqual(m3_fleet.signals(folder,1)["events"]["keel"],0)
