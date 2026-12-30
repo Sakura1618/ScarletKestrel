@@ -247,6 +247,10 @@ impl Player {
 
     fn train(&mut self, now: i32, roster: &Roster) {
         let base = roster.base;
+        let guardian = self.infantry_pressure && ANTI>0 && self.infantry_orders>=RESERVE
+            && (self.infantry_orders-RESERVE)%SPACING==0
+            && self.infantry_orders < RESERVE+ANTI*SPACING && self.view.permitted(Kind::Guardian);
+        let infantry=if guardian {Kind::Guardian} else {Kind::Gi};
         if self.view.own(Prop::Factory_Infantry_Ready) != 0 {
             self.submit(Order::take_product(2));
         } else if base.barracks > 0
@@ -269,10 +273,11 @@ impl Player {
             }
             && base.barracks > 0
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
-            && self.view.permitted(Kind::Gi)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Gi)))
+            && self.view.permitted(infantry)
+            && self.submit(Order::queue_production(self.view.ty(infantry)))
         {
             self.infantry_orders += 1;
+            if guardian {event("SK anti",&[self.infantry_orders]);}
         }
         if base.factories > 0 {
             self.queue_checks += 1;
@@ -311,7 +316,7 @@ impl Player {
             let mut size = 0;
             for u in roster
                 .iter()
-                .filter(|u| matches!(u.kind, Kind::Gi | Kind::Tank | Kind::Ifv | Kind::Dog))
+                .filter(|u| matches!(u.kind, Kind::Gi | Kind::Guardian | Kind::Tank | Kind::Ifv | Kind::Dog))
                 .take(64)
             {
                 let mode = if u.kind == Kind::Gi && self.view.deployed(u) {
@@ -452,7 +457,7 @@ impl Player {
         let mut n = 0;
         for o in roster
             .iter()
-            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi))
+            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi | Kind::Guardian))
             .take(64)
         {
             let in_bay = EXIT > 0
@@ -473,11 +478,13 @@ impl Player {
                 }
                 continue;
             }
-            let deployed = o.kind == Kind::Gi && self.view.deployed(o);
+            let deployed = matches!(o.kind,Kind::Gi|Kind::Guardian) && self.view.deployed(o);
             if deployed {
                 crew += 1;
             }
-            let hold = o.kind == Kind::Gi
+            let hold = o.kind == Kind::Guardian && visible.live[..visible.n].iter().any(|v|
+                (matches!(v.kind,Kind::Tank|Kind::Ifv|Kind::Miner) || v.contact.structure) && o.at.distance2(v.contact.at)<=49)
+                || o.kind == Kind::Gi
                 && contacts
                     .iter()
                     .any(|c| (!c.structure || now>=self.creep_until) && c.at.distance2(o.at) <= if c.structure && c.priority==4 { OUTPOST2 } else { DEPLOY_RADIUS2 });
@@ -505,7 +512,7 @@ impl Player {
                         || !roster
                             .iter()
                             .any(|f| f.kind == Kind::Factory && f.at.shift(2, 1) == u.at))
-                    || (self.infantry_pressure && u.kind == Kind::Gi))
+                    || (self.infantry_pressure && matches!(u.kind,Kind::Gi|Kind::Guardian)))
                     && u.at.distance2(home) <= 144
             })
             .count();
