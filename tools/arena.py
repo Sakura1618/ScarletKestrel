@@ -61,12 +61,12 @@ def invoke(folder, cmd, stdin=None):
     require(p.returncode == 0, f"engine exit {p.returncode} in {folder}")
 
 
-def record(directory, config, result, candidate):
-    cmd = command(config["id"], candidate, result["ticks"])
+def record(directory, config, result, candidate, *, countries=audit.US_MIRROR, prepare=command):
+    cmd = prepare(config["id"], candidate, result["ticks"])
     folder = directory / "replay"
     invoke(folder, cmd + ["--record-skirmish-replay", "match.json", "--verify-recording"])
     lines = (folder / "stdout.txt").read_text(encoding="utf8").splitlines()
-    opened, _ = audit.admission(lines, config)
+    opened, _ = audit.admission(lines, config, countries=countries)
     require(opened == result["opening"], "replay opening mismatch")
     verification = audit.one(lines, "verified ")
     m = re.fullmatch(r"(\d+) hashes through tick (\d+): ([a-f0-9]{16})", verification)

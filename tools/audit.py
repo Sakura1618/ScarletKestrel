@@ -35,7 +35,10 @@ def roster(rows):
     return by_name
 
 
-def admission(lines, config):
+US_MIRROR = ((0, "Americans", "AMCV"),) * 2
+
+
+def admission(lines, config, *, countries=US_MIRROR):
     slot, board = schedule(config["id"])
     launch, host, state = (json.loads(one(lines, k+" ")) for k in ("sk_launch", "sk_rules", "sk_open"))
     require(launch["mode"]["id"] == 1 and launch["mode"]["class"] == "Battle"
@@ -67,15 +70,17 @@ def admission(lines, config):
     require(set(seats) == set(expected), "unexpected bot seats")
     rows = roster(state["houses"])
     for n, start in enumerate((slot["candidate_start"], slot["opponent_start"]), 1):
+        country, house_type, unit = countries[n-1]
         requested = launch["opponents"][n-1]
+        require(requested["country"] == country, "wrong requested country")
         require(requested["start_position"] == {"Position": start} and requested["raw_slot_index"] == n
                 and requested["difficulty"] == "Vera" and requested["team"] == "None"
                 and not requested["country_random"], "wrong seat assignment")
         h = rows[f"Computer{n}"]
         spot = state["waypoints"][start]
         require(h["start_slot"] == start and spot == state["mp_starts"][str(start)]
-                and h["objects"] == [["AMCV", *spot]], "actual start or force mismatch")
-        require(not h["human"] and not h["defeated"] and not h["observer"] and h["country"] == "Americans"
+                and h["objects"] == [[unit, *spot]], "actual start or force mismatch")
+        require(not h["human"] and not h["defeated"] and not h["observer"] and h["country"] == house_type
                 and h["credits"] == 10000 and h["spent"] == 0
                 and h["profile"] == "Adaptive" and h["handicap"] ==
                 {"income_cut": 0, "no_commander": False, "vera_seat": 0}, "handicap, opening or commander mismatch")
@@ -155,9 +160,9 @@ def check_frames(path, ticks, final):
     return digest(path)
 
 
-def review(directory, config):
+def review(directory, config, *, countries=US_MIRROR):
     lines = (directory / "stdout.txt").read_text(encoding="utf8").splitlines()
-    state, expected = admission(lines, config)
+    state, expected = admission(lines, config, countries=countries)
     end = json.loads(one(lines, "sk_result "))
     ticks, limit = end["ticks"], config["ticks"]
     require(0 < ticks <= limit <= 40000, "invalid tick count")
@@ -173,7 +178,7 @@ def review(directory, config):
         require(all((f"Computer{n}" in left) != defeated[n-1] for n in (1, 2)), "winner discrepancy")
     else:
         require(not any(" match decided, left:" in x for x in lines), "inconsistent timeout")
-    if config["kind"] in ("round", "repeat", "smoke", "m2", "m2_repeat"):
+    if config["kind"] in ("round", "repeat", "smoke", "m2", "m2_repeat", "m3", "m3_repeat"):
         require(any(re.fullmatch(r"module_log tick=1 ScarletKestrel\.wasm \(seat 2\): SK standard", x)
                     for x in lines) or result == "technical_loss", "candidate failed admission")
     return dict(id=config["id"], kind=config["kind"], candidate=config["sha256"], result=result,

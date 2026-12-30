@@ -217,7 +217,7 @@ impl Approach {
 }
 
 pub fn armor_priority(c: Contact) -> i32 {
-    if matches!(c.kind, Kind::Tank | Kind::Ifv) {
+    if matches!(c.kind, Kind::Tank | Kind::Support) {
         16
     } else {
         c.priority
@@ -403,7 +403,7 @@ mod tests {
     fn armor_prefers_active_threats_and_waits_for_the_factory_exit() {
         assert!(at_exit(HOME.shift(2, 1), HOME));
         assert!(!at_exit(HOME.shift(4, 1), HOME));
-        for kind in [Kind::Tank, Kind::Ifv] {
+        for kind in [Kind::Tank, Kind::Support] {
             assert!(
                 armor_priority(unit(kind, GOAL)) > armor_priority(building(Kind::Factory, GOAL))
             );

@@ -11,17 +11,13 @@ pub enum Kind {
     Refinery,
     Factory,
     Miner,
-    Dog,
+    Scout,
     Tank,
-    Ifv,
-    Gi,
+    Support,
+    Rifle,
     #[default]
     Other,
 }
-
-pub const TYPES: [&str; 11] = [
-    "AMCV", "GACNST", "GAPOWR", "GAPILE", "GAREFN", "GAWEAP", "CMIN", "ADOG", "MTNK", "FV", "E1",
-];
 
 impl Kind {
     pub const ALL: [Self; 11] = [
@@ -32,10 +28,10 @@ impl Kind {
         Self::Refinery,
         Self::Factory,
         Self::Miner,
-        Self::Dog,
+        Self::Scout,
         Self::Tank,
-        Self::Ifv,
-        Self::Gi,
+        Self::Support,
+        Self::Rifle,
     ];
 }
 
@@ -47,8 +43,8 @@ pub struct Base {
     pub factories: i32,
     pub miners: i32,
     pub tanks: i32,
-    pub dogs: i32,
-    pub ifvs: i32,
+    pub scouts: i32,
+    pub supports: i32,
     pub reserve: i32,
     pub cash: i32,
 }
@@ -62,8 +58,8 @@ impl Base {
             Kind::Factory => self.factories += 1,
             Kind::Miner => self.miners += 1,
             Kind::Tank => self.tanks += 1,
-            Kind::Dog => self.dogs += 1,
-            Kind::Ifv => self.ifvs += 1,
+            Kind::Scout => self.scouts += 1,
+            Kind::Support => self.supports += 1,
             _ => {}
         }
     }
@@ -110,8 +106,8 @@ impl Base {
                 && self.cash > 1100)
         {
             Kind::Miner
-        } else if self.tanks >= 6 && self.ifvs == 0 && self.cash > 600 {
-            Kind::Ifv
+        } else if self.tanks >= 6 && self.supports == 0 && self.cash > 600 {
+            Kind::Support
         } else {
             Kind::Tank
         }

@@ -3,6 +3,7 @@
 
 pub mod assault;
 pub mod economy;
+pub mod faction;
 pub mod regroup;
 pub mod strategy;
 pub mod tuning;

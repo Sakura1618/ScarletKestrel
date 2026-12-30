@@ -14,7 +14,9 @@ const capabilities = WebAssembly.Module.imports(module).map(d => {
 assert.deepEqual(capabilities.sort(), ["find","frame","get","log","lookup","order"]);
 const house = (1n<<47n)|1n, globalRef = 4n<<48n;
 const cell = (x,y) => 2n<<48n | BigInt(x)<<16n | BigInt(y);
-const names = ["AMCV","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","CMIN","ADOG","MTNK","FV","E1","POST"];
+const names = ["AMCV","GACNST","GAPOWR","GAPILE","GAREFN","GAWEAP","CMIN","ADOG","MTNK","FV","E1","POST",
+  "SMCV","NACNST","NAPOWR","NAHAND","NAREFN","NAWEAP","HARV","DOG","HTNK","HTK","E2",
+  "PCV","YACNST","YAPOWR","YABRCK","YAREFN","YAWEAP","SMIN","BRUTE","LTNK","YTNK","INIT"];
 const ty = name => 1n<<48n | BigInt(names.indexOf(name)+1);
 const slots = (count, base, kind, x, y) =>
   Array.from({length:count},(_,k)=>({handle:BigInt(base+k),kind,pos:cell(x+k%3,y+Math.floor(k/3))}));
@@ -61,7 +63,7 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
       const actor=ally ?? contacts.find(x=>x.handle===id);
       assert(actor,"queried a stale or hidden reference");
       if(!ally) assert([156,32,9,2,0].includes(key),"private enemy field "+key);
-      const type=actor.kind.startsWith("GA") || actor.kind==="POST"?3:actor.kind==="E1"?0:1;
+      const type=/^(GA|NA|YA)/.test(actor.kind) || actor.kind==="POST"?3:["E1","E2","INIT","BRUTE","ADOG","DOG"].includes(actor.kind)?0:1;
       const fields={0:ty(actor.kind),2:type,9:actor.pos,12:actor.mission??5,32:ally?0:2,
                     156:1,182:actor.ready??1,183:actor.deployed??0};
       assert(Object.hasOwn(fields,key));

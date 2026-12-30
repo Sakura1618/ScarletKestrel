@@ -13,7 +13,7 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
-def replay(directory, row):
+def replay(directory, row, *, countries=audit.US_MIRROR):
     evidence = directory / "replay"
     cert = read(evidence / "verified.json")
     require(cert["checks"] == row["ticks"] and cert["final"] == row["final"], "bad replay receipt")
@@ -29,7 +29,7 @@ def replay(directory, row):
     lines = (evidence / "stdout.txt").read_text(encoding="utf8").splitlines()
     expected = f"{row['ticks']} hashes through tick {row['ticks']}: {row['final']}"
     require(audit.one(lines, "verified ") == expected, "missing engine recomputation")
-    r_open, _ = audit.admission(lines, read(directory / "config.json"))
+    r_open, _ = audit.admission(lines, read(directory / "config.json"), countries=countries)
     require(r_open == row["opening"], "replay admission changed")
     frames = (directory / "frames.txt").read_text("ascii").splitlines()
     require(len(record["ticks"]) == len(frames) == row["ticks"], "truncated recording")

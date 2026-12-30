@@ -1,6 +1,7 @@
 //! The only SDK read boundary. Never infer information from handle values,
 //! operation counts, pagination cursors or refused reads.
-use crate::economy::{Base, Kind, TYPES};
+use crate::economy::{Base, Kind};
+use crate::faction::{ALL, Faction, TYPES};
 use crate::strategy::{Contact, Point, building_score, scout_goal};
 use vera20k_sdk::get;
 use vera20k_sdk::prelude::*;
@@ -44,7 +45,9 @@ pub struct Sight {
 
 pub struct View {
     pub me: House,
-    types: [TypeRef; TYPES.len()],
+    types: [[TypeRef; Kind::ALL.len()]; 3],
+    pub side: Faction,
+    identified: bool,
 }
 
 pub fn point(c: Cell) -> Point {
@@ -65,11 +68,18 @@ impl View {
         {
             return None;
         }
-        let mut types = [TypeRef(0); TYPES.len()];
-        for (i, name) in TYPES.iter().enumerate() {
-            types[i] = TypeRef::techno_type(name).unwrap_or_default();
+        let mut types = [[TypeRef(0); Kind::ALL.len()]; 3];
+        for (tree, names) in types.iter_mut().zip(TYPES.iter()) {
+            for (id, name) in tree.iter_mut().zip(names) {
+                *id = TypeRef::techno_type(name).unwrap_or_default();
+            }
         }
-        Some(Self { me, types })
+        Some(Self {
+            me,
+            types,
+            side: Faction::Allied,
+            identified: false,
+        })
     }
 
     pub fn own(&self, p: Prop) -> i64 {
@@ -79,22 +89,30 @@ impl View {
         get(self.me, Prop::IsDefeated) != Ok(0)
     }
     pub fn ty(&self, k: Kind) -> TypeRef {
-        self.types.get(k as usize).copied().unwrap_or_default()
+        self.types[self.side as usize]
+            .get(k as usize)
+            .copied()
+            .unwrap_or_default()
     }
     pub fn kind(&self, ty: i64) -> Kind {
+        self.role(ty).map_or(Kind::Other, |v| v.1)
+    }
+    fn role(&self, ty: i64) -> Option<(Faction, Kind)> {
         if ty == 0 {
-            return Kind::Other;
+            return None;
         }
-        self.types
-            .iter()
-            .position(|t| t.0 == ty)
-            .map_or(Kind::Other, |i| Kind::ALL[i])
+        for side in ALL {
+            if let Some(i) = self.types[side as usize].iter().position(|t| t.0 == ty) {
+                return Some((side, Kind::ALL[i]));
+            }
+        }
+        None
     }
     pub fn permitted(&self, k: Kind) -> bool {
         k != Kind::Other && !self.ty(k).is_none() && get(self.ty(k), Prop::Buildable) == Ok(1)
     }
 
-    pub fn roster(&self) -> Roster {
+    pub fn roster(&mut self) -> Roster {
         let mut out = Roster {
             base: Base {
                 cash: self.own(Prop::Money) as i32,
@@ -125,8 +143,14 @@ impl View {
                 let Ok(raw_cell) = get(actor, Prop::Cell) else {
                     continue;
                 };
-                let kind = self.kind(get(actor, Prop::Type).unwrap_or(0));
-                if kind == Kind::Other {
+                let Some((side, kind)) = self.role(get(actor, Prop::Type).unwrap_or(0)) else {
+                    continue;
+                };
+                if !self.identified && matches!(kind, Kind::Mcv | Kind::Yard) {
+                    self.side = side;
+                    self.identified = true;
+                }
+                if side != self.side {
                     continue;
                 }
                 out.entries[out.n] = Own {
@@ -137,6 +161,14 @@ impl View {
                 };
                 out.n += 1;
                 out.base.add(kind);
+                // A slave miner alternates between a vehicle and a processing building.
+                if side == Faction::Yuri {
+                    match kind {
+                        Kind::Miner => out.base.refineries += 1,
+                        Kind::Refinery => out.base.miners += 1,
+                        _ => {}
+                    }
+                }
             }
         }
         out
@@ -187,7 +219,7 @@ impl View {
                 } else {
                     match kind {
                         Kind::Tank => 8,
-                        Kind::Ifv => 6,
+                        Kind::Support => 6,
                         Kind::Miner => 3,
                         _ => 2,
                     }

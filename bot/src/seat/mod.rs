@@ -7,6 +7,7 @@ mod view;
 use self::log::event;
 use self::view::{MAX_SEEN, Roster, View, cell, point};
 use crate::economy::{self, Kind};
+use crate::faction::Faction;
 use crate::regroup::Phase;
 use crate::strategy::{Contact, Intel, Objective, Point};
 use vera20k_sdk::prelude::*;
@@ -113,6 +114,7 @@ impl Player {
                 return;
             };
             self.home = Some(anchor.at);
+            event("SK side", &[self.view.side as i32]);
             self.frontier = self.view.public_goal(anchor.at);
         }
         let Some(home) = self.home else { return };
@@ -169,7 +171,8 @@ impl Player {
         if self.ore.is_none_or(|p| !self.view.known_ore(p)) {
             self.ore = self.view.ore(home);
         }
-        if let Some(p) = self.ore
+        if self.view.side != Faction::Yuri
+            && let Some(p) = self.ore
             && now - self.last_mining >= 90
         {
             for m in roster.iter().filter(|e| e.kind == Kind::Miner) {
@@ -246,14 +249,14 @@ impl Player {
         if self.view.own(Prop::Factory_Infantry_Ready) != 0 {
             self.submit(Order::take_product(2));
         } else if base.barracks > 0
-            && base.dogs == 0
+            && base.scouts == 0
             && self.scouts_trained < 3
             && !self.found_base
             && now >= self.next_scout
             && now - self.last_train > 180
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
-            && self.view.permitted(Kind::Dog)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Dog)))
+            && self.view.permitted(Kind::Scout)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Scout)))
         {
             self.last_train = now;
             self.scouts_trained += 1;
@@ -265,8 +268,8 @@ impl Player {
             }
             && base.barracks > 0
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
-            && self.view.permitted(Kind::Gi)
-            && self.submit(Order::queue_production(self.view.ty(Kind::Gi)))
+            && self.view.permitted(Kind::Rifle)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Rifle)))
         {
             self.infantry_orders += 1;
         }
@@ -306,7 +309,7 @@ impl Player {
         let mut points = [Point::default(); view::MAX_OWN];
         let mut count = 0;
         let mut idle = 0;
-        for u in roster.iter().filter(|u| u.kind == Kind::Gi) {
+        for u in roster.iter().filter(|u| u.kind == Kind::Rifle) {
             points[count] = u.at;
             count += 1;
             if u.mission == Mission::Guard as i64 && u.at.distance2(home) < 400 {
@@ -346,14 +349,18 @@ impl Player {
     }
 
     fn check_line(&mut self, now: i32, roster: &Roster) {
-        if !self.infantry_pressure || !self.engaged || self.line.advancing(now) {
+        if self.view.side != Faction::Allied
+            || !self.infantry_pressure
+            || !self.engaged
+            || self.line.advancing(now)
+        {
             return;
         }
         let mut held = 0;
         let mut reloading = 0;
         for u in roster
             .iter()
-            .filter(|u| u.kind == Kind::Gi && self.view.deployed(u))
+            .filter(|u| u.kind == Kind::Rifle && self.view.deployed(u))
         {
             held += 1;
             if self.view.rearming(u) {
@@ -380,7 +387,7 @@ impl Player {
         self.approach.observe(now, goal, contacts);
         let riflemen = visible.live[..visible.n]
             .iter()
-            .filter(|v| v.contact.kind == Kind::Gi)
+            .filter(|v| v.contact.kind == Kind::Rifle)
             .count();
         if !self.infantry_pressure
             && riflemen >= CONTACTS
@@ -398,11 +405,11 @@ impl Player {
             let mut counts = [0; 6];
             for v in &visible.live[..visible.n] {
                 counts[match v.contact.kind {
-                    Kind::Gi => 0,
-                    Kind::Dog => 1,
+                    Kind::Rifle => 0,
+                    Kind::Scout => 1,
                     Kind::Barracks => 2,
                     Kind::Factory => 3,
-                    Kind::Tank | Kind::Ifv => 4,
+                    Kind::Tank | Kind::Support => 4,
                     _ => 5,
                 }] += 1;
             }
@@ -414,7 +421,7 @@ impl Player {
                 "SK contact",
                 &[
                     roster.base.tanks,
-                    roster.base.dogs,
+                    roster.base.scouts,
                     visible.n as i32,
                     roster.base.cash,
                 ],
@@ -424,10 +431,10 @@ impl Player {
             self.found_base = true;
             event(
                 "SK found_base",
-                &[roster.base.tanks, roster.base.dogs, visible.n as i32],
+                &[roster.base.tanks, roster.base.scouts, visible.n as i32],
             );
         }
-        if let Some(dog) = roster.get(Kind::Dog) {
+        if let Some(dog) = roster.get(Kind::Scout) {
             let away = dog.at.distance2(home);
             if self.dispatched && away >= 144 {
                 if !self.travelled {
@@ -469,6 +476,7 @@ impl Player {
         }
 
         self.check_line(now, roster);
+        let deployable = self.view.side == Faction::Allied;
         let mut mobile = [Techno(0); 64];
         let mut nmobile = 0;
         let mut toggle = [Techno(0); 64];
@@ -478,28 +486,28 @@ impl Player {
         let mut n = 0;
         for o in roster
             .iter()
-            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Ifv | Kind::Gi))
+            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Support | Kind::Rifle))
             .take(64)
         {
-            let in_bay = matches!(o.kind, Kind::Tank | Kind::Ifv)
+            let in_bay = matches!(o.kind, Kind::Tank | Kind::Support)
                 && roster
                     .iter()
                     .any(|f| f.kind == Kind::Factory && at_exit(o.at, f.at));
             if in_bay && now % 120 == 4 {
                 event("SK in_bay", &[o.at.x, o.at.y, o.mission as i32]);
             }
-            if o.kind == Kind::Gi && !self.infantry_pressure {
-                if now > 3300 && !self.view.deployed(o) && ntoggle < 64 {
+            if o.kind == Kind::Rifle && !self.infantry_pressure {
+                if deployable && now > 3300 && !self.view.deployed(o) && ntoggle < 64 {
                     toggle[ntoggle] = o.actor;
                     ntoggle += 1;
                 }
                 continue;
             }
-            let deployed = o.kind == Kind::Gi && self.view.deployed(o);
+            let deployed = deployable && o.kind == Kind::Rifle && self.view.deployed(o);
             if deployed {
                 crew += 1;
             }
-            let hold = o.kind == Kind::Gi && self.line.deploy(now, o.at, contacts);
+            let hold = deployable && o.kind == Kind::Rifle && self.line.deploy(now, o.at, contacts);
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
@@ -519,8 +527,8 @@ impl Player {
         let nearby = roster
             .iter()
             .filter(|u| {
-                (matches!(u.kind, Kind::Tank | Kind::Ifv)
-                    || (self.infantry_pressure && u.kind == Kind::Gi))
+                (matches!(u.kind, Kind::Tank | Kind::Support)
+                    || (self.infantry_pressure && u.kind == Kind::Rifle))
                     && u.at.distance2(home) <= 144
             })
             .count();
@@ -580,7 +588,7 @@ impl Player {
             || self.line.advancing(now) && elapsed >= RESUME)
             && nmobile > 0
             && self.submit(
-                if self.infantry_pressure && matches!(order, Objective::Push(_)) {
+                if deployable && self.infantry_pressure && matches!(order, Objective::Push(_)) {
                     Order::move_to(&mobile[..nmobile], cell(destination))
                 } else {
                     Order::attack_move(&mobile[..nmobile], cell(destination))
