@@ -1,0 +1,102 @@
+{
+  "label": "c113-duel",
+  "groups": "YY",
+  "question": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board.",
+  "base": {
+    "INITIATE_GROUP": 21,
+    "INITIATE_ROUTE": 0,
+    "INITIATE_FIRE": 1,
+    "INITIATE_GAP": 0,
+    "LATE_PRESSURE": 1
+  },
+  "variants": [
+    {},
+    {
+      "INITIATE_FIRE": 0
+    },
+    {
+      "INITIATE_FIRE": 2
+    },
+    {
+      "INITIATE_FIRE": 4
+    },
+    {
+      "INITIATE_FIRE": 6
+    },
+    {
+      "INITIATE_FIRE": 7
+    },
+    {
+      "INITIATE_ROUTE": 3
+    },
+    {
+      "INITIATE_ROUTE": 3,
+      "INITIATE_GROUP": 18
+    },
+    {
+      "INITIATE_ROUTE": 3,
+      "INITIATE_GROUP": 27
+    },
+    {
+      "INITIATE_GROUP": 15
+    },
+    {
+      "INITIATE_GROUP": 24
+    },
+    {
+      "INITIATE_GROUP": 28
+    },
+    {
+      "INITIATE_GAP": 9
+    },
+    {
+      "INITIATE_GAP": 13
+    },
+    {
+      "INITIATE_GAP": 11,
+      "INITIATE_FIRE": 0
+    },
+    {
+      "INITIATE_GAP": 11,
+      "INITIATE_ROUTE": 3,
+      "INITIATE_GROUP": 27
+    },
+    {
+      "BRAWL": 2
+    },
+    {
+      "BRAWL": 2,
+      "INITIATE_FIRE": 0
+    },
+    {
+      "BRAWL": 2,
+      "INITIATE_ROUTE": 3
+    },
+    {
+      "BRAWL": 2,
+      "INITIATE_GROUP": 24
+    },
+    {
+      "FOCUS_FRAMES": 12,
+      "REST": 2
+    },
+    {
+      "REST": 1
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,85,86,87,88",
+      "advance": 6
+    },
+    {
+      "selection": "5,6,13,14,25,26,37,38,49,50,61,62,65,66,73,74,89,90",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
