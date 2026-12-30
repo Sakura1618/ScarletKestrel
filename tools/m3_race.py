@@ -49,12 +49,12 @@ def prepare(spec, source):
     return choices
 
 
-def race(recipe,jobs):
+def race(recipe,jobs,code_root=ROOT/"bot"):
     spec=read(recipe)
-    choices=prepare(spec,(ROOT/"bot/src/tuning.rs").read_text("utf8"))
+    choices=prepare(spec,(code_root/"src/tuning.rs").read_text("utf8"))
     root=LAB/"sweeps"/("m3-"+spec["label"]+"-"+stamp())
     work=root/"bot"
-    shutil.copytree(ROOT/"bot",work,ignore=shutil.ignore_patterns("target"))
+    shutil.copytree(code_root,work,ignore=shutil.ignore_patterns("target"))
     manifest=work/"Cargo.toml"
     loc=Path(os.path.relpath(SDK,work)).as_posix()
     manifest.write_text(manifest.read_text().replace("../external/wasm-sdk",loc),newline="\n")

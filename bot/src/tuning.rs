@@ -63,7 +63,7 @@ pub const ALLIED_PUSH: i32 = 9000;
 pub const YURI_PUSH: i32 = 10500;
 pub const YURI_HOME: i32 = 8;
 pub const YURI_FIELD: i32 = 86;
-pub const YURI_SQUAD: usize = 24;
+pub const YURI_SQUAD: usize = 18;
 pub const SOVIET_WHEEL: i32 = 0;
 pub const YURI_WHEEL: i32 = 3;
 
@@ -96,7 +96,7 @@ pub const STAND_UNTIL: i32 = 0;
 pub const FRONT: i32 = 8;
 pub const COUNTER: i32 = 0;
 
-pub const AIM_STYLE: i32 = 0;
+pub const AIM_STYLE: i32 = 1;
 pub const VOLLEYS: i32 = 1;
 pub const LEAD: i32 = 6;
 
@@ -107,8 +107,8 @@ pub const FAN_ORDERS: i32 = 24;
 
 pub const YURI_BARRACKS: i32 = 2;
 pub const YURI_REINFORCE: i32 = 2;
-pub const YURI_MINES: i32 = 2;
-pub const REPLAN_UNTIL: i32 = 0;
+pub const YURI_MINES: i32 = 1;
+pub const REPLAN_UNTIL: i32 = 3000;
 
 pub const REPLACE_BY: i32 = 9400;
 
@@ -133,3 +133,7 @@ pub const LANDING: i32 = 0;
 
 pub const ARMOR_RESERVE: i32 = 1050;
 pub const THICK_LINE: usize = 2;
+
+pub const CLEAR_DELAY: i32 = 300;
+pub const RELIEF: usize = 12;
+pub const AFTER_BREACH: i32 = 1;

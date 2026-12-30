@@ -61,6 +61,7 @@ impl Player {
             event("SK turned", &[near as i32, elapsed, idle as i32]);
         }
         if action.breach {
+            self.breached = true;
             event("SK breach", &[]);
         }
         if let Some((threat, economy)) = action.search
@@ -68,7 +69,67 @@ impl Player {
         {
             event("SK search", &[i32::from(threat), i32::from(economy)]);
         }
+        if self.breached && self.extra_wave() && CLEAR_DELAY > 0 {
+            let mut front = 0;
+            let mut rearming = 0;
+            for u in roster
+                .iter()
+                .filter(|u| u.kind == Kind::Rifle && u.at.distance2(goal) <= 225)
+            {
+                front += 1;
+                rearming += usize::from(self.view.rearming(u));
+            }
+            if self.cleanup.release(now, CLEAR_DELAY, front, rearming) {
+                self.last_move = now - REORDER;
+                event("SK unlock", &[front as i32, rearming as i32]);
+            }
+            if let Some(p) = self.cleanup.building(goal, seen) {
+                return p;
+            }
+        }
         action.destination
+    }
+
+    fn home_guard(
+        &mut self,
+        now: i32,
+        roster: &Roster,
+        home: Point,
+        contacts: &[Contact],
+        n: usize,
+    ) {
+        if RELIEF == 0
+            || !self.extra_wave()
+            || !self.engaged
+            || !self.intel.imminent
+            || (self.last_move != now && now % 120 != 4)
+            || (AFTER_BREACH > 0 && !self.breached)
+        {
+            return;
+        }
+        let Some((p, quota)) = crate::finish::intercept(home, n, contacts, RELIEF) else {
+            return;
+        };
+        let mut team = [Techno(0); 16];
+        let mut distance = [i32::MAX; 16];
+        let limit = quota.min(16);
+        let mut have = 0;
+        for u in roster.iter().filter(|o| o.kind == Kind::Rifle) {
+            if self.view.side == Faction::Allied && self.view.deployed(u) {
+                continue;
+            }
+            let d = u.at.distance2(p);
+            if let Some(i) = distance[..limit].iter().position(|v| *v > d) {
+                team[i..limit].rotate_right(1);
+                distance[i..limit].rotate_right(1);
+                team[i] = u.actor;
+                distance[i] = d;
+                have = (have + 1).min(limit);
+            }
+        }
+        if have > 0 && self.submit(Order::attack_move(&team[..have], cell(p))) {
+            event("SK relief", &[have as i32, distance[0]]);
+        }
     }
 
     fn check_line(&mut self, now: i32, roster: &Roster) {
@@ -623,6 +684,7 @@ impl Player {
         if !self.route.active() || FREE_FIRE > 0 || (deployable && GI_FIRE > 0) {
             self.cover_fire(now, roster, contacts, &visible);
         }
+        self.home_guard(now, roster, home, contacts, n);
         // Short range fire control. The target token is never kept across frames.
         if now - self.last_focus >= 36 {
             self.last_focus = now;

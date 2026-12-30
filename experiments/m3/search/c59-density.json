@@ -1,0 +1,90 @@
+{
+  "label": "c59-density",
+  "groups": "YS",
+  "question": "Yuri vs a visible conscript screen. Compare enough rifle density for a close fight, stronger focus against armed miners, shorter fire commands and a single refinery investment. No changes to the double-barracks opening before contact.",
+  "base": {
+    "YURI_MINES": 1,
+    "YURI_SQUAD": 18,
+    "REPLAN_UNTIL": 3000,
+    "AIM_STYLE": 1
+  },
+  "variants": [
+    {},
+    {
+      "YURI_SQUAD": 22
+    },
+    {
+      "YURI_SQUAD": 26
+    },
+    {
+      "YURI_SQUAD": 29
+    },
+    {
+      "YURI_SQUAD": 32
+    },
+    {
+      "YURI_SQUAD": 34
+    },
+    {
+      "YURI_SQUAD": 37
+    },
+    {
+      "YURI_SQUAD": 30,
+      "AIM_STYLE": 2
+    },
+    {
+      "YURI_SQUAD": 29,
+      "AIM_STYLE": 0
+    },
+    {
+      "YURI_SQUAD": 28,
+      "LEAD": 1
+    },
+    {
+      "YURI_SQUAD": 28,
+      "LEAD": 12
+    },
+    {
+      "YURI_SQUAD": 26,
+      "VOLLEY_FRAMES": 48
+    },
+    {
+      "YURI_SQUAD": 29,
+      "VOLLEY_FRAMES": 12
+    },
+    {
+      "YURI_SQUAD": 28,
+      "YURI_WHEEL": 0
+    },
+    {
+      "YURI_SQUAD": 26,
+      "YURI_REINFORCE": 3
+    },
+    {
+      "YURI_SQUAD": 28,
+      "YURI_MINES": 2
+    },
+    {
+      "YURI_SQUAD": 36,
+      "YURI_MINES": 2
+    },
+    {
+      "YURI_SQUAD": 28,
+      "WALK": 1
+    }
+  ],
+  "stages": [
+    {
+      "selection": "1,2,25,26,73,74,85,86",
+      "advance": 6
+    },
+    {
+      "selection": "3,4,13,14,37,38,49,50,51,52,61,62,75,76,87,88",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
