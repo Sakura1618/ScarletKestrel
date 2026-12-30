@@ -10,7 +10,7 @@ from . import develop
 from .workspace import LAB, ROOT, SDK, stamp, require, save
 from .build import RUST
 
-RANGES = {"CASH_GATE": (0,10000), "MINIMUM": (1,4), "EXPAND_AFTER": (0,6), "MINER_AFTER": (0,6), "AIM": (12,120), "TARGET2": (12,225), "GROUP2": (12,400), "PRIORITY": (0,2), "WIDTH": (6,36), "BACK": (0,30), "BAND": (1,30), "QUORUM": (1,20),
+RANGES = {"EXPANSION_DEADLINE": (3600,15000), "WIDTH": (6,36), "BACK": (0,30), "BAND": (1,30), "QUORUM": (1,20),
           "TURN": (1,36), "DEPTH": (0,30), "SECURE": (0,1500), "DRILL": (12,360),
           "STEP": (24,300), "RESUME": (12,144), "ARMOR": (5,14),
           "FIRST_GROUP": (6,38), "WAVE_LIMIT": (15,62), "RESERVE": (0,22),

@@ -1,5 +1,6 @@
 //! Pure build decisions. Occupancy, cost and prerequisites stay with the host.
 use crate::strategy::Point;
+use crate::tuning::{ARMOR, EXPANSION_DEADLINE};
 
 #[derive(Debug, Default, Copy, Clone, PartialEq, Eq)]
 pub enum Kind {
@@ -67,7 +68,13 @@ impl Base {
         }
     }
 
-    pub fn building(self) -> Option<Kind> {
+    /// Keep funding the first armor group without suppressing the opening refinery,
+    /// emergency power or replacement miners. A stalled offensive cannot block expansion forever.
+    pub fn prioritize_armor(self, now: i32, infantry: bool, launched: bool) -> bool {
+        !infantry && !launched && self.tanks < ARMOR as i32 && now < EXPANSION_DEADLINE
+    }
+
+    pub fn building(self, prioritize_armor: bool) -> Option<Kind> {
         use Kind::*;
         if self.power == 0 || self.reserve < 0 {
             return Some(Power);
@@ -82,7 +89,10 @@ impl Base {
             return Some(Factory);
         }
         if self.refineries < 2 || (self.refineries < 3 && self.miners < 4 && self.cash >= 1200) {
-            return Some(if self.reserve < 50 { Power } else { Refinery });
+            if self.reserve < 50 {
+                return Some(Power);
+            }
+            return (!prioritize_armor).then_some(Refinery);
         }
         if self.miners >= 3 && self.factories < 2 && self.cash >= 1600 {
             return Some(if self.reserve < 25 { Power } else { Factory });
@@ -90,10 +100,14 @@ impl Base {
         None
     }
 
-    pub fn vehicle(self, imminent: bool) -> Kind {
+    pub fn vehicle(self, imminent: bool, prioritize_armor: bool) -> Kind {
         if self.miners == 0
             || (!imminent && self.miners < 2)
-            || (!imminent && self.miners < 4 && self.tanks >= 3 && self.cash > 1100)
+            || (!prioritize_armor
+                && !imminent
+                && self.miners < 4
+                && self.tanks >= 3
+                && self.cash > 1100)
         {
             Kind::Miner
         } else if self.tanks >= 6 && self.ifvs == 0 && self.cash > 600 {
@@ -139,16 +153,50 @@ mod tests {
             Kind::Factory,
             Kind::Refinery,
         ] {
-            assert_eq!(b.building(), Some(item));
+            assert_eq!(b.building(false), Some(item));
             b.add(item);
         }
         b.reserve = -1;
-        assert_eq!(b.building(), Some(Kind::Power));
+        assert_eq!(b.building(false), Some(Kind::Power));
         b.reserve = 70;
         b.factories = 0;
-        assert_eq!(b.building(), Some(Kind::Factory));
+        assert_eq!(b.building(false), Some(Kind::Factory));
         b.miners = 0;
-        assert_eq!(b.vehicle(true), Kind::Miner);
+        assert_eq!(b.vehicle(true, false), Kind::Miner);
+    }
+
+    #[test]
+    fn armor_reserve_has_a_clear_end_and_recovery_path() {
+        let mut b = Base {
+            cash: 3200,
+            reserve: 100,
+            power: 1,
+            barracks: 3,
+            refineries: 1,
+            factories: 1,
+            miners: 2,
+            tanks: 3,
+            ..Base::default()
+        };
+        assert!(b.prioritize_armor(5000, false, false));
+        assert!(!b.prioritize_armor(5000, true, false));
+        assert!(!b.prioritize_armor(5000, false, true));
+        assert!(!b.prioritize_armor(EXPANSION_DEADLINE, false, false));
+        assert_eq!(b.building(true), None);
+        assert_eq!(b.vehicle(false, true), Kind::Tank);
+        assert_eq!(b.vehicle(false, false), Kind::Miner);
+        b.tanks = ARMOR as i32;
+        assert!(!b.prioritize_armor(5000, false, false));
+        assert_eq!(b.building(false), Some(Kind::Refinery));
+        b.tanks = 0;
+        b.miners = 1;
+        assert_eq!(b.vehicle(false, true), Kind::Miner);
+        b.miners = 0;
+        assert_eq!(b.vehicle(true, true), Kind::Miner);
+        b.refineries = 0;
+        assert_eq!(b.building(true), Some(Kind::Refinery));
+        b.reserve = -1;
+        assert_eq!(b.building(true), Some(Kind::Power));
     }
 
     #[test]

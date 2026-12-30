@@ -130,7 +130,7 @@ impl Player {
         match phase {
             0 | 6 => {
                 if let Some(yard) = roster.get(Kind::Yard) {
-                    self.construct(&roster, yard.at);
+                    self.construct(now, &roster, yard.at);
                 }
                 if now - self.last_status >= 600 {
                     let b = roster.base;
@@ -183,7 +183,7 @@ impl Player {
         }
     }
 
-    fn construct(&mut self, roster: &Roster, home: Point) {
+    fn construct(&mut self, now: i32, roster: &Roster, home: Point) {
         if self.view.own(Prop::Factory_Building_Ready) != 0 {
             let k = self.view.kind(self.view.own(Prop::Factory_Building_Type));
             if k == Kind::Other {
@@ -229,8 +229,11 @@ impl Player {
         self.placement = None;
         self.place_failures = 0;
         if self.view.own(Prop::Factory_Building_Queued) == 0
-            && let Some(k) = roster.base.building()
-            && !(k==Kind::Refinery && roster.base.refineries>0 && !self.infantry_pressure && self.attacks==0 && roster.base.tanks<EXPAND_AFTER && roster.base.cash<CASH_GATE && frame()<9600)
+            && let Some(k) = roster.base.building(roster.base.prioritize_armor(
+                now,
+                self.infantry_pressure,
+                self.attacks > 0,
+            ))
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
@@ -278,9 +281,10 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            let k = if !self.infantry_pressure && self.attacks==0 && base.miners>=MINIMUM && base.tanks < MINER_AFTER && now<9600 {
-                Kind::Tank
-            } else { base.vehicle(self.intel.imminent) };
+            let k = base.vehicle(
+                self.intel.imminent,
+                base.prioritize_armor(now, self.infantry_pressure, self.attacks > 0),
+            );
             if self.view.permitted(k) {
                 self.submit(Order::queue_production(self.view.ty(k)));
             }
@@ -600,7 +604,7 @@ impl Player {
             }
         }
         // Short range fire control. The target token is never kept across frames.
-        if now - self.last_focus >= AIM {
+        if now - self.last_focus >= 36 {
             self.last_focus = now;
             let mut group = [Techno(0); 16];
             let lead = roster
@@ -610,10 +614,10 @@ impl Player {
             let Some(lead) = lead else { return };
             let enemy = visible.live[..visible.n]
                 .iter()
-                .filter(|v| v.contact.at.distance2(lead.at) <= TARGET2)
+                .filter(|v| v.contact.at.distance2(lead.at) <= 36)
                 .min_by_key(|v| {
                     (
-                        -(armor_priority(v.contact)+if matches!((PRIORITY,v.contact.kind),(1,Kind::Tank)|(2,Kind::Ifv)){1}else{0}),
+                        -armor_priority(v.contact),
                         v.contact.at.distance2(lead.at),
                         v.contact.at,
                     )
@@ -624,7 +628,7 @@ impl Player {
                 let mut count = 0;
                 for o in roster
                     .iter()
-                    .filter(|o| o.kind == Kind::Tank && o.at.distance2(v.contact.at) <= GROUP2)
+                    .filter(|o| o.kind == Kind::Tank && o.at.distance2(v.contact.at) <= 42)
                     .take(16)
                 {
                     group[count] = o.actor;
