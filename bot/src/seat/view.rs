@@ -622,6 +622,14 @@ impl View {
     }
 
     pub fn sail(&self, from: Point, goal: Point, withdraw: bool) -> Option<Point> {
+        self.channel(from, |p| {
+            crate::seaborne::water_score(from, goal, p, withdraw)
+        })
+    }
+    pub fn change_angle(&self, from: Point, site: Point) -> Option<Point> {
+        self.channel(from, |p| crate::seaborne::turn_score(from, site, p))
+    }
+    fn channel(&self, from: Point, cost: impl Fn(Point) -> Option<(i32, Point)>) -> Option<Point> {
         let mut water = [0; 320];
         let mut query = Find::cells()
             .near(cell(from), 10 * 256)
@@ -633,7 +641,7 @@ impl View {
         water[..count]
             .iter()
             .map(|&v| point(Cell(v)))
-            .filter_map(|p| crate::seaborne::water_score(from, goal, p, withdraw))
+            .filter_map(cost)
             .min()
             .map(|v| v.1)
     }

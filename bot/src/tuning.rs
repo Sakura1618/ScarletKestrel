@@ -41,7 +41,8 @@ pub const VOLLEY_FRAMES: i32 = 24;
 pub const NAVY_AFTER: i32 = 14500;
 pub const SHIPS: usize = 1;
 pub const HEAVY_FLEET: i32 = 1;
-pub const FLEET_FIRST: i32 = 0;
+pub const FLEET_FIRST: i32 = 1;
+pub const DOCK_PATIENCE: usize = 8;
 
 pub const EARLY_REFINERIES: i32 = 2;
 

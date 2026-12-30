@@ -21,6 +21,7 @@ pub(super) struct Fleet {
     investing: bool,
     ring: usize,
     survey_order: i32,
+    siege: crate::seaborne::Siege,
 }
 
 impl Player {
@@ -209,6 +210,13 @@ impl Player {
     }
 
     pub(super) fn navigate(&mut self, now: i32, roster: &Roster, goal: Point, visible: &Sight) {
+        if let Some(site) = self.navy.siege.site()
+            && !visible.live[..visible.n]
+                .iter()
+                .any(|v| v.contact.kind == Kind::Dock && v.contact.at == site)
+        {
+            self.navy.siege.clear();
+        }
         if now < self.navy.next {
             return;
         }
@@ -259,6 +267,33 @@ impl Player {
         if let Some(v) = candidate
             && self.view.visible_enemy(v.target)
         {
+            if hull == Kind::Heavy
+                && self.view.side == Faction::Yuri
+                && v.contact.kind == Kind::Dock
+            {
+                use crate::seaborne::Bearing;
+                let hp = self.view.health_in_sight(v.target);
+                match self
+                    .navy
+                    .siege
+                    .sample(v.contact.at, hp, crate::tuning::DOCK_PATIENCE)
+                {
+                    Bearing::Move => {
+                        if let Some(p) = self.view.change_angle(at, v.contact.at)
+                            && self.submit(Order::move_to(&group[..n], cell(p)))
+                        {
+                            self.navy.siege.moving();
+                            event(
+                                "SK angle",
+                                &[hp, at.distance2(p), v.contact.at.distance2(p)],
+                            );
+                            return;
+                        }
+                    }
+                    Bearing::Continue => return,
+                    Bearing::Attack => {}
+                }
+            }
             if self.submit(Order::attack(&group[..n], v.target)) {
                 attack = 1;
                 event(

@@ -104,3 +104,96 @@ mod tests {
         assert!(water_score(at, target, at.shift(3, 0), false).is_some());
     }
 }
+
+/// Progress against a *currently visible* shipyard. A position is not a
+/// target handle. Loss of sight clears the whole sample.
+#[derive(Default)]
+pub struct Siege {
+    site: Option<Point>,
+    least: i32,
+    quiet: usize,
+    shifting: usize,
+}
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Bearing {
+    Attack,
+    Move,
+    Continue,
+}
+impl Siege {
+    pub fn site(&self) -> Option<Point> {
+        self.site
+    }
+    pub fn clear(&mut self) {
+        *self = Self::default();
+    }
+    pub fn sample(&mut self, at: Point, hp: i32, patience: usize) -> Bearing {
+        if hp <= 0 || patience == 0 {
+            self.clear();
+            return Bearing::Attack;
+        }
+        if self.site != Some(at) || hp < self.least {
+            *self = Self {
+                site: Some(at),
+                least: hp,
+                quiet: 0,
+                shifting: 0,
+            };
+        } else if self.shifting > 0 {
+            self.shifting -= 1;
+            return Bearing::Continue;
+        } else {
+            self.quiet += 1;
+            if self.quiet >= patience {
+                self.quiet = 0;
+                return Bearing::Move;
+            }
+        }
+        Bearing::Attack
+    }
+    pub fn moving(&mut self) {
+        self.shifting = 2;
+    }
+}
+
+/// Keep an open torpedo path by trying a different bearing on the dock.
+/// Use its public 4x4 footprint, without querying a hidden tile or occupant.
+pub fn turn_score(at: Point, site: Point, p: Point) -> Option<(i32, Point)> {
+    let d = site.distance2(p);
+    if !(9..=49).contains(&d)
+        || at.distance2(p) < 9
+        || ((site.x..site.x + 4).contains(&p.x) && (site.y..site.y + 4).contains(&p.y))
+    {
+        return None;
+    }
+    let c = site.shift(1, 1);
+    let cross = (at.x - c.x) * (p.y - c.y) - (at.y - c.y) * (p.x - c.x);
+    let dot = (at.x - c.x) * (p.x - c.x) + (at.y - c.y) * (p.y - c.y);
+    Some((
+        (c.distance2(p) - 25).abs() + dot.abs() + i32::from(cross < 0) * 21 - cross.abs(),
+        p,
+    ))
+}
+
+#[cfg(test)]
+mod siege_tests {
+    use super::*;
+    #[test]
+    fn move_only_after_stale_visible_health_and_reset_on_loss() {
+        let mut siege = Siege::default();
+        let a = Point::new(30, 20);
+        assert_eq!(siege.sample(a, 300, 2), Bearing::Attack);
+        assert_eq!(siege.sample(a, 300, 2), Bearing::Attack);
+        assert_eq!(siege.sample(a, 299, 2), Bearing::Attack);
+        assert_eq!(siege.sample(a, 299, 2), Bearing::Attack);
+        assert_eq!(siege.sample(a, 310, 2), Bearing::Move);
+        siege.moving();
+        assert_eq!(siege.sample(a, 310, 2), Bearing::Continue);
+        siege.clear();
+        assert_eq!(siege.site(), None);
+        assert_eq!(siege.sample(a, 310, 2), Bearing::Attack);
+        assert_eq!(siege.sample(a.shift(1, 0), 310, 2), Bearing::Attack);
+        assert!(turn_score(a.shift(5, 0), a, a.shift(1, 3)).is_none());
+        assert!(turn_score(a.shift(5, 0), a, a.shift(-2, 4)).is_some());
+    }
+}

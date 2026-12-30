@@ -1,7 +1,7 @@
 // Exercise the shipped Wasm with legal per-seat inputs. These are capability
 // checks, independent from actual commissioning and flight tallies in matches.
 import assert from "node:assert/strict";
-import {cell,slots,ty,replay} from "./seat.mjs";
+import {cell,slots,ty,replay} from "./callbacks.mjs";
 
 function coast(tree,enemy,range,options={}) {
   const [yard,dock,heavy,basic,miner,sub]=[
@@ -55,3 +55,17 @@ for(const foreign of ["DLPH","SQD","SUB"]) {
 assert(!coast(2,"LCRF",8).trace.some(([,cmd])=>cmd===3));
 assert(coast(2,"LCRF",7).trace.some(([,cmd])=>cmd===3));
 console.log("Three naval trees, escort demand, torpedo and missile envelopes, fresh targets and revealed water verified.");
+
+function siege(hp,disappear=false) {
+  return replay({frames:1250,terrain:{
+    find:q=>q.some(c=>c[0]===178)?[cell(24,25),cell(24,21),cell(28,22)]:[],
+    get:(p,k)=>{assert.equal(k,96);return 1;}
+  },scenario:t=>({
+    army:[...slots(1,1,"YACNST",8,8),...slots(1,2,"BSUB",20,20)],
+    contacts:disappear&&t>=500&&t<620?[]:slots(1,t<620||!disappear?510:520,"NAYARD",24,20).map(o=>({...o,hp:hp(t)}))
+  })}).events.filter(([,m])=>m.startsWith("SK angle "));
+}
+assert.equal(siege(t=>1500-t).length,0);
+assert.equal(siege(()=>1500,true).length,0);
+assert.equal(siege(()=>1500).length,1);
+console.log("The Boomer changes angle after sustained lack of progress. Lost vision clears the sample.");
