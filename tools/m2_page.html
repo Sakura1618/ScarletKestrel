@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>绯隼 AI / M2 · 96 局开发评测</title>
+<style>
+:root{--ink:#202c36;--muted:#55636e;--line:#d9dfdf;--win:#126754;--loss:#9d3031;--wait:#916018;--red:#aa2938}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;background:#f0f2ef;font-variant-numeric:tabular-nums}
+main{width:min(1120px,100%);margin:24px auto 32px;background:white;padding:24px 38px 36px;border-top:5px solid var(--red)}
+header,.line,.links,nav,.legend,.pair,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding:0 0 16px;margin-bottom:18px}
+header strong{color:var(--red);font-size:13px;letter-spacing:1.8px}small,.note,footer,.links{color:var(--muted);font-size:13px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,4vw,38px);letter-spacing:-.8px;line-height:1.25}h2{font-size:21px}h3{font-size:16px}
+.line{margin-top:25px;margin-bottom:12px}.note{margin:7px 0 14px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{background:#f3f6f4;padding:16px 20px;border-radius:6px}
+.tally{font-size:34px;font-weight:700;line-height:1.6}
+.tally span{font-size:16px;color:var(--muted);font-weight:500}
+.tally em{font-size:22px;color:var(--win);font-style:normal;margin-left:14px}
+.bar{height:7px;background:#d8dfdc;margin:5px 0 13px;position:relative;display:flex}
+.bar i{height:7px;background:var(--win)}.bar b{position:absolute;left:70.833333%;background:#182c38;width:2px;height:15px;top:-4px;outline:1px solid white}
+.legend{justify-content:flex-start;font-size:13px}.win{color:#0b604d;background:#dbefe6}.loss{color:#8b222c;background:#f8e1e0}.timeout{color:#734710;background:#faeac8}
+.legend span{padding:2px 10px;border-radius:4px}
+.scroller{overflow-x:auto}table{border-collapse:collapse;min-width:790px;width:100%;font-size:14px}
+th,td{text-align:center;padding:6px 5px;border-bottom:1px solid var(--line)}
+th:first-child{text-align:left}.name{min-width:105px}thead tr:first-child{background:var(--ink);color:white}
+thead tr:nth-child(2){font-size:12px;background:#f7f8f6}td.divider,th.divider{border-left:1px solid var(--line)}
+button,select{font:inherit;color:inherit;cursor:pointer;border-radius:4px}
+button{font-weight:600;border:1px solid transparent;padding:5px 9px}
+.game{width:100%;min-width:40px;padding:5px 4px}button:focus-visible,button.active{outline:2px solid var(--ink);outline-offset:1px}.game:hover{filter:brightness(.93)}
+body[data-filter="loss"] .game:not(.loss),body[data-filter="timeout"] .game:not(.timeout){opacity:.28}
+.detail{border:1px solid var(--line);border-left:4px solid var(--win);padding:16px 20px;margin:18px 0 20px;border-radius:4px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px 8px;margin:12px 0}
+.grid small{display:block}strong{font-weight:650}.links{justify-content:flex-start;gap:9px 16px}.digest{font-family:Consolas,monospace;overflow-wrap:anywhere}
+a{color:#175b76;text-underline-offset:3px}a:hover{color:var(--red)}.tools{justify-content:flex-start}
+select{background:white;border:1px solid #b9c6c8;padding:5px 10px}footer{margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}
+.badge{color:var(--win);font-weight:600}#audit{background:#f3f6f4;padding:14px 20px;border-radius:5px;margin:0;grid-template-columns:repeat(4,1fr)}
+@media(max-width:740px){main{padding:14px;margin:0}.cards{gap:7px}.tally{font-size:24px}.tally em{display:block;font-size:16px;margin:0}.tally span{font-size:14px}article{padding:10px}.grid,#audit{grid-template-columns:repeat(2,1fr)}.note{font-size:13px}.name{position:sticky;left:0;z-index:1;background:white}.detail{padding:12px}.scroller{padding:2px}.line{gap:8px}}
+@media print{body{background:white;print-color-adjust:exact}main{padding:0;margin:0}.tools,nav{display:none}.scroller{overflow:visible}.game{min-width:0!important}table{min-width:0}}
+</style></head><body><main>
+<header><strong>SCARLET KESTREL　/　M2</strong><small>2026 年 12 月 30 日　·　原版 YR 1.001　·　VERA20K 0.5.4</small></header>
+<h1>绯隼 AI · 96 局开发评测</h1>
+<p class="note">美国镜像 1v1　·　8 张开发图　·　每图 3 个种子，每组交换出生点　·　每位对手须达到 34 胜</p>
+<div id="score" class="cards"></div>
+<div class="line"><h2>逐局结果</h2><div class="legend"><span class="win">胜</span><span class="loss">负</span><span class="timeout">超时</span></div></div>
+<div class="tools"><label for="emphasis">突出显示</label><select id="emphasis"><option value="all">全部 96 局</option><option value="loss">负局</option><option value="timeout">超时局</option></select>
+<small>每格为编号。点击查看对应记录。同一种子左侧为起点 0，右侧为起点 1。</small></div>
+<div class="scroller" style="margin-top:12px"><table id="games"></table></div>
+<section id="detail" class="detail" aria-live="polite"></section>
+<div class="line"><h2>公平性与复现</h2><span class="badge">StandardPlayer　·　全程四域自管</span></div>
+<div id="audit" class="grid"></div>
+<p class="note">超时保留在 48 局分母内。另跑的 96 局与录制重算只用于复核。本次仅检查开发集，留出、复验和预留地图保持封存。</p>
+<footer><div class="links"><a href="matches.csv">导出逐局 CSV</a><a href="summary.json">汇总 JSON</a><a id="paired">同观测测试</a><a id="proof">逐帧验证凭据</a></div>
+<div class="digest" id="hash"></div></footer>
+</main>
+<script>
+"use strict";
+const data=@@DATA@@;
+const get=id=>document.getElementById(id), fmt=x=>x==null?"—":x.toLocaleString("zh-CN");
+const opponents={vera:"VERA AI",skylyn:"SkyLyn Experimental 0.1.3"},labels={win:"胜",loss:"负",timeout:"超时"};
+const rows=data.rows, me=id=>rows.find(r=>r.id===id);
+const cell=(title,val)=>"<div><small>"+title+"</small><strong>"+val+"</strong></div>";
+const digits=n=>String(n).padStart(3,"0");
+const seeds=[...new Set(rows.map(r=>r.seed))].sort((a,b)=>a-b);
+get("score").innerHTML=Object.keys(opponents).map(op=>{
+ const r=data.tally.counts[op],d=data.detail[op],w=r.win,rate=(w*100/48).toFixed(1);
+ return '<article><h3>'+opponents[op]+'</h3><div class="tally">'+w+'<span> / 48 胜</span><em>'+rate+'%</em></div>'+
+ '<div class="bar"><i style="width:'+rate+'%"></i><b title="门槛 34/48"></b></div>'+
+ '<div class="pair"><span>'+(r.loss||0)+' 负　'+(r.timeout||0)+' 超时</span><small>'+d.pairs_won+' / 24 对双胜</small></div>'+
+ '<small>起点 0　'+d.by_start[0].win+'/24　·　起点 1　'+d.by_start[1].win+'/24</small></article>';
+}).join("");
+let table='<thead><tr><th rowspan="2">开发地图</th>';
+for(const k of Object.keys(opponents)) table+='<th colspan="7" class="divider">'+opponents[k]+'</th>';
+table+='</tr><tr>'+Object.keys(opponents).map(()=>seeds.map(s=>'<th colspan="2" class="divider">'+s+'</th>').join("")+'<th>胜场</th>').join("")+'</tr></thead><tbody>';
+for(const map of [...new Set(rows.map(r=>r.map_id))]){
+ const games=rows.filter(x=>x.map_id===map);
+ table+='<tr><th class="name">'+games[0].name+'</th>';
+ for(const op in opponents){
+  const entries=games.filter(r=>r.opponent===op);
+  for(const r of entries) table+='<td class="'+(r.start?"":"divider")+'"><button data-no="'+r.id+'" class="game '+r.outcome+'" aria-label="第 '+r.id+' 局，'+labels[r.outcome]+'" title="'+r.seed+' · 起点 '+r.start+' · '+labels[r.outcome]+'">'+digits(r.id)+' '+labels[r.outcome]+'</button></td>';
+  table+='<td><strong>'+entries.filter(r=>r.outcome==="win").length+'/6</strong></td>';
+ }
+ table+='</tr>';
+}
+get("games").innerHTML=table+"</tbody>";
+function show(id){
+ const r=me(id),base=data.round+"/"+digits(id)+"/",again=data.proof+"/repeat-"+digits(id)+"/replay/";
+ document.querySelectorAll(".game").forEach(b=>{const active=Number(b.dataset.no)===id;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});
+ const box=get("detail");
+ box.style.borderLeftColor="var(--"+(r.outcome==="timeout"?"wait":r.outcome)+")";
+ box.innerHTML='<div class="pair"><h3>#'+digits(id)+'　'+r.name+' · '+opponents[r.opponent]+'　'+labels[r.outcome]+'</h3><small>种子 '+r.seed+'　/　绯隼起点 '+r.start+'　/　'+(r.pressure?"侦察后增兵":"驻防转装甲")+'</small></div>'+
+ '<div class="grid">'+[["侦察目击",r.scout],["首次回矿",r.ore_paid],["首次进攻",r.first_push],["终局步数",r.ticks],["操作量 P99",r.p99],["单帧峰值",r.peak]].map(([title,v])=>cell(title,fmt(v))).join("")+'</div>'+
+ '<p class="note">进入重整 '+r.regroups+' 次　·　再次集结 '+r.reassembled+' 次　·　回放匹配 '+fmt(r.replayed)+' 步　·　终局 <span class="digest">'+r.final+'</span></p>'+
+ '<div class="links"><a href="'+base+'stdout.txt">计分日志</a><a href="'+base+'config.json">本局配置</a><a href="'+base+'result.json">审计与判决</a><a href="'+base+'frames.txt">帧哈希</a><a href="'+again+'match.json">回放文件</a><a href="'+again+'verified.json">复核凭据</a></div>';
+}
+get("games").addEventListener("click",e=>{const b=e.target.closest("button[data-no]");if(b)show(Number(b.dataset.no));});
+get("emphasis").addEventListener("change",e=>{const filter=e.target.value;document.body.dataset.filter=filter;const target=rows.find(r=>r.outcome===filter)||rows[0];show(target.id);});
+get("audit").innerHTML=cell("逐帧回放匹配",fmt(rows.reduce((s,r)=>s+r.replayed,0)))+cell("最高单局 P99",fmt(data.tally.max_p99))+cell("最大帧操作量",fmt(data.tally.peak))+cell("援助 / 机器人失效","0 / 0");
+get("hash").textContent="SHA-256　"+rows[0].module;
+get("paired").href=data.round+"/paired-test.txt";get("proof").href=data.proof+"/verified.json";
+show(1);
+</script></body></html>

@@ -1,0 +1,111 @@
+{
+  "aggregate_sha256": "433e595cc9fc554a2aa7baa9da6c37da5281eb83f66c1071d777b2d06f6a1dcf",
+  "archive_count": 6,
+  "archive_files": 9169,
+  "baseline": "m1-opening-a",
+  "bench_sha256": "c34b438ba67e303a3e238c80b03d9b37db723f53ea39c7cd19a0c35ccbb1d162",
+  "condition": "E29",
+  "date": "2026-12-30",
+  "files": {
+    "artifacts/0.2.0/ScarletKestrel.wasm": "1908b8e4582022b90ee9b164925f6963202ba04c8d531ebcf4e6d5c180d6d6d2",
+    "bot/.cargo/config.toml": "f762013b199aa5adaab12585613130118462fbeb8a5164db0300c253222e0cbe",
+    "bot/Cargo.lock": "809f19751e95b323bd88685b0032b825adbd113fcdd7fd17fb4eed1da628b435",
+    "bot/Cargo.toml": "d892466815e72d20be92a7f34aa8cf90f3e5aec34245c5c1eaca709ac3838437",
+    "bot/src/economy.rs": "35564e0b73468d9e14a1dd04a9cceee650026ff634a187db37c4146f3551331e",
+    "bot/src/lib.rs": "52ace5b1dedb2b66650721e9254c979ab50920beabfb90a1f9740750ccea1cca",
+    "bot/src/regroup.rs": "05f2ac8b438594a014bc44c31cdf4c9f9ff594ef6a92502663c1c88a69989d29",
+    "bot/src/seat/log.rs": "33859ca0e17cbdd442b7b40c783e9bdba72beda9764c8fe020a4f869fcfb7cc9",
+    "bot/src/seat/mod.rs": "cdec6655e7a473dc24720f580028a36a2715a687bf3f3f6f019f69f2d005db86",
+    "bot/src/seat/tuning.rs": "0c7813010e6716f784ba8c05b29842852b6e784f8f810c165dff875fcaf1b1b4",
+    "bot/src/seat/view.rs": "eb0e308ae02cf3c0e4d441afe21d569c27bf75e53baf74b304d260e98f68e569",
+    "bot/src/strategy.rs": "c4fdd5778bf343f6929aa0b40c8551c75bde833d87296e64859139ef6973fa3f",
+    "docs/M2.md": "811bdc0480431a39f21e0d395a42224039e0185a76a0462641fe10eba99e0946",
+    "evaluation/battle.json": "016a6877c738e50059e12c4e81c0ef66cccde6ce8c6cbd55a07917033de41d92",
+    "evaluation/development.json": "e38943ee778aee554340e4eab89ccd35b0cf2ac0a41c125c40bd52efb191beeb",
+    "evaluation/sources.json": "2dc7035d40bda0ecaa2bbe601f0d998af50777838cdb03bc1cb36cf5cbfcc677",
+    "evaluation/绯隼AI-原版评测清单.json": "870bd917aab1bc2372c4847cc7c076f7a4f3e9b747d618a2645357c56a6351ed",
+    "experiments/m2/archives/armor.json": "8df219972039212f85426b7ed5a437b252c010466fd71c4c7be5b2af10ff84ef",
+    "experiments/m2/archives/armor.zip": "6433b0a135617f4e0b5d19181e6b56d68bbee7dee06f6eee502d2655d7d82c64",
+    "experiments/m2/archives/opening.json": "b7c8fbdf4545644ef0aeeb8264f4e79573db264cd71280430d307e877b7ca46a",
+    "experiments/m2/archives/opening.zip": "d6f222c02ad21490532c484cfb7a1556ec62b1d9fa73e645ccce4a8bde1ef322",
+    "experiments/m2/archives/parameters.json": "06e0aa62cbcd5eabecd362ff22428caade6b3338f2cffed6a2817665162f2a26",
+    "experiments/m2/archives/parameters.zip": "f81a7a92805fe7dded34bbeaa39736819598a50fe26f1025d0f6adfa4e37abc1",
+    "experiments/m2/archives/proof.json": "8de3d38dfe68b46465b14dad4faa8404d0a7b92138193253fbebe14839688848",
+    "experiments/m2/archives/proof.zip": "8a53e12e5310ce7aff2cf2650f1d9a75cde96ce7aa157a0886d0670629ea9c5e",
+    "experiments/m2/archives/scores.json": "feeeefe419146c3a431eb5cb6ec176b68090f071344563ffc36535780478d361",
+    "experiments/m2/archives/scores.zip": "3d3c35e53600f96db33bf1da88cbed1258430191fa10f221ea956bfcb6c72f69",
+    "experiments/m2/archives/scouting.json": "29d394d81a328c60fb3de373df005c0cddb970a7b9cc1404d94af4d3f102642b",
+    "experiments/m2/archives/scouting.zip": "89765cba54e4e668425af178959a879dd15d5a3dd97e4a4f2cd8490565111163",
+    "experiments/m2/reaudit.json": "b10e7465639da89aefc20243cd9bdec71c268e40e77cb01e1cb5d4f63b9b07bf",
+    "experiments/m2/report/index.html": "8df19cbf16261e3a238e0d846eb1395e03e8008caaf319949b8b4db55a037cbf",
+    "experiments/m2/report/matches.csv": "e3fda801d85bdf22c8c2b2c67632e6486f2133b576fefb97ebee4034674e7530",
+    "experiments/m2/report/summary.json": "988ae991b28fc2fe48be129449cc64b95b1ce5dcd615825bc549ce06086d0104",
+    "experiments/m2/seat-test.txt": "b8d13b877d8a51d6460385416affab7961912e9914fb37d3c917c5835cf71654",
+    "experiments/m2/trials.csv": "9d2594d45766a9824ea9b1adb8fd4ca9c5985ce3397cd49118b32db6ae7f22dd",
+    "patches/vera20k-v0.5.4.patch": "c29597cdf3f2f1f883b02d2c1d0e11629c989ae9c50f91a0d19aa2f8587341a7"
+  },
+  "frame_checks": 1447761,
+  "module": {
+    "bytes": 27869,
+    "exports": [
+      "on_frame",
+      "on_scenario_start"
+    ],
+    "host_max_pages": 512,
+    "imports": [
+      "find",
+      "frame",
+      "get",
+      "log",
+      "lookup",
+      "order"
+    ],
+    "initial_pages": 17,
+    "sha256": "1908b8e4582022b90ee9b164925f6963202ba04c8d531ebcf4e6d5c180d6d6d2"
+  },
+  "opponent_sha256": "ce4b824b302fa2e10e520978645877c5b11881f95c767f68592a6698e704705f",
+  "proof": "m2-proof-20261230T104439424488Z",
+  "receipt_sha256": "ff3c4f20ce492e8a06d5d4491b638fe4d283d507d9fe2f8aeaae4a0194132977",
+  "round": "m2-e29-full-20261230T103901332808Z",
+  "scope": "development YR 1v1 American mirror",
+  "source_commit": "a2df45220c6a36350ca0a4584188020b81d4ba63",
+  "sources": {
+    "engine": {
+      "commit": "1ebc53b1a7bad5f46c19577e611f12b13ff0e1c4",
+      "tag": "v0.5.4",
+      "url": "https://github.com/YuriPlanet/vera20k.git"
+    },
+    "manifest_sha256": "870bd917aab1bc2372c4847cc7c076f7a4f3e9b747d618a2645357c56a6351ed",
+    "plan_sha256": "9a627c692ca9652e1edbf8a0fd24a8c7c85de7eff230d9ecaf3895cfc2f01846",
+    "retail_dependencies": {
+      "langmd.mix": "a7962ebad4bc7bfdadeb9e8800cdb5d159972f04c755865624029fae67e44789",
+      "language.mix": "de845d622f35075dd1df0dceb1f6249aa557efc6329bb987795e71a4fb25321d"
+    },
+    "sdk": {
+      "commit": "faa7dfea0f65b671e7c84937b679f0c3d0accdfb",
+      "rust": "0.1.0",
+      "url": "https://github.com/YuriPlanet/wasm-sdk.git"
+    }
+  },
+  "summary": {
+    "counts": {
+      "skylyn": {
+        "timeout": 8,
+        "win": 40
+      },
+      "vera": {
+        "loss": 14,
+        "win": 34
+      }
+    },
+    "full": true,
+    "healthy": true,
+    "max_p99": 54915,
+    "peak": 78501,
+    "threshold": true,
+    "ticks": 1447761
+  },
+  "tactic_commit": "25760fa49327c59b8b35a758de1bd85ae57a5146",
+  "tag": "v0.2.0-m2",
+  "version": "0.2.0"
+}

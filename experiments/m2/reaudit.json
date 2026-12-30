@@ -1,0 +1,1170 @@
+[
+  {
+    "cases": 8,
+    "directory": "m2-e00-A-20261230T095504698884Z",
+    "id": "e00-A",
+    "module": "9110c530eb8911e780f2de24067da454eae701da47e97f424e24195db19fb807",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {
+          "win": 4
+        },
+        "vera": {
+          "loss": 4
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 41941,
+      "peak": 77451,
+      "threshold": false,
+      "ticks": 107538
+    }
+  },
+  {
+    "cases": 8,
+    "directory": "m2-e01-regroup-20261230T095622059901Z",
+    "id": "e01-regroup",
+    "module": "e6bdac2042cc9e42a1f130e52b4be3a6b354ea073690a891e3c5d24edba2eda6",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {
+          "win": 4
+        },
+        "vera": {
+          "loss": 4
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 45785,
+      "peak": 77451,
+      "threshold": false,
+      "ticks": 113313
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e01-wide-20261230T095833193106Z",
+    "id": "e01-wide",
+    "module": "e6bdac2042cc9e42a1f130e52b4be3a6b354ea073690a891e3c5d24edba2eda6",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 15,
+          "win": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 51170,
+      "peak": 77451,
+      "threshold": false,
+      "ticks": 294399
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e02-gi-20261230T095944541613Z",
+    "id": "e02-gi",
+    "module": "9c81ebc5535685269d05fa5cedab2ff42e4b349bfc0b4627fff05e658dec4524",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 16
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 49503,
+      "peak": 77506,
+      "threshold": false,
+      "ticks": 283235
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e03-deploy-20261230T100056064228Z",
+    "id": "e03-deploy",
+    "module": "44ade80a5c485a9be8134fcf683310bcbdc29cdc164d577e972a18964fb79f7c",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 16
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 49778,
+      "peak": 77506,
+      "threshold": false,
+      "ticks": 309060
+    }
+  },
+  {
+    "cases": 4,
+    "directory": "m2-e04-air-20261230T100219999445Z",
+    "id": "e04-air",
+    "module": "e8db284d417b66ac1a5f63c92ddc5301385d302613a3d8611bbf963222fd1b3a",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 4
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 32887,
+      "peak": 77532,
+      "threshold": false,
+      "ticks": 44909
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e05-post-20261230T100444736214Z",
+    "id": "e05-post",
+    "module": "40b4000d0616e95440e49aed2b881522c2cb70f40e1fe27a8feaf177f1eab358",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 16
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 60494,
+      "peak": 85560,
+      "threshold": false,
+      "ticks": 362755
+    }
+  },
+  {
+    "cases": 4,
+    "directory": "m2-e06-tech-20261230T100605207237Z",
+    "id": "e06-tech",
+    "module": "9dfdd28c0719b722c8ab3133b870d4f66a55ffd2d81800149919ca0117b8a30f",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 4
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 43208,
+      "peak": 77119,
+      "threshold": false,
+      "ticks": 79017
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e07-ref-20261230T100706829796Z",
+    "id": "e07-ref",
+    "module": "84c6422b7fb51b5c606d49f21147aa93d605de3f16e3abfcb020be2cbd2aac20",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 15,
+          "timeout": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 54314,
+      "peak": 83268,
+      "threshold": false,
+      "ticks": 418326
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e08-mix-20261230T100800121827Z",
+    "id": "e08-mix",
+    "module": "007bce693a9b7c5489fc86a314c609ef684c689ede240d47149de1fd993a42c9",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 15,
+          "timeout": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 57296,
+      "peak": 85994,
+      "threshold": false,
+      "ticks": 445883
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e09-nine-20261230T100909291231Z",
+    "id": "e09-nine",
+    "module": "33fdf3e5a9cd92bdf166db4da040421ec7b5acb9a31316bc0032277418dd74d7",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 15,
+          "win": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 56796,
+      "peak": 79803,
+      "threshold": false,
+      "ticks": 410687
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e10-invest-20261230T101019492657Z",
+    "id": "e10-invest",
+    "module": "dd996d87a0dda17a798214cfb7d0455b9d7507f71e60b2290ae34e208052a656",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 15,
+          "timeout": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 50631,
+      "peak": 77637,
+      "threshold": false,
+      "ticks": 339180
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e11-para-20261230T101139900714Z",
+    "id": "e11-para",
+    "module": "c1965f93306af1fde2560c8ee83dcd8e8bb1b9426f468a3c470107efabc0fd30",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 15,
+          "win": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 56829,
+      "peak": 79860,
+      "threshold": false,
+      "ticks": 410687
+    }
+  },
+  {
+    "cases": 4,
+    "directory": "m2-e12-ready-20261230T101306179247Z",
+    "id": "e12-ready",
+    "module": "88613bd0c3ddf05550fabc3b305da1a13b8232ec392c7b673f6806fafcc9e3c9",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 4
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 61186,
+      "peak": 89639,
+      "threshold": false,
+      "ticks": 95166
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e13-aa-20261230T101345207534Z",
+    "id": "e13-aa",
+    "module": "e4fbfd777f90639db7c45d8e37db4f18544a8cee47a86dd93ac9a155ab38a47f",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 14,
+          "timeout": 2
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 72287,
+      "peak": 111620,
+      "threshold": false,
+      "ticks": 502491
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e14-armor-20261230T101520713216Z",
+    "id": "e14-armor",
+    "module": "2c649abf534ad0051a12da1ebf3aeb705b13c8b644a11353cd4ed73c974919c4",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 14,
+          "timeout": 2
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 81476,
+      "peak": 109166,
+      "threshold": false,
+      "ticks": 441944
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e15-rush-20261230T101637308974Z",
+    "id": "e15-rush",
+    "module": "5f24361a274c013365813a95c52a9300d48800000206dd59818bb92134d54bab",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 15,
+          "timeout": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 72677,
+      "peak": 101500,
+      "threshold": false,
+      "ticks": 454423
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e16-four-20261230T101721811102Z",
+    "id": "e16-four",
+    "module": "dac0bdd4a6f5b65b2bd86084325f0fb871bb93b11b855ef3841c315e4563e56f",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 14,
+          "timeout": 1,
+          "win": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 72494,
+      "peak": 108976,
+      "threshold": false,
+      "ticks": 401845
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e17-cross-20261230T101814446390Z",
+    "id": "e17-cross",
+    "module": "1c1237326347e4e0f0b3a67b0087b29e9f4e1b9f3e42020dad8108d48f18cbc7",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 13,
+          "timeout": 3
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87506,
+      "peak": 112683,
+      "threshold": false,
+      "ticks": 449741
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e18-column-20261230T101924853897Z",
+    "id": "e18-column",
+    "module": "b5176d00b5c217ab7bc98aa6b26fa2ec2b903178d5422a0587a880e67bd33847",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 12,
+          "win": 4
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 46788,
+      "peak": 75444,
+      "threshold": false,
+      "ticks": 252189
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e19-barracks-20261230T102016754898Z",
+    "id": "e19-barracks",
+    "module": "7788089ce90e8610d6f76cb014312f4b571703ac48d57a52c73b275b2fd31368",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 8,
+          "win": 8
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 46693,
+      "peak": 69177,
+      "threshold": false,
+      "ticks": 163567
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e20-four-20261230T102106260387Z",
+    "id": "e20-four",
+    "module": "f8a6e0fdff5edfc4204a09044f7b800c3fb34f3f945e71bdfeb04ab78f8b2c3f",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 10,
+          "win": 6
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 46248,
+      "peak": 54232,
+      "threshold": false,
+      "ticks": 210789
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e21-25-20261230T102210370732Z",
+    "id": "e21-25",
+    "module": "dc3d19f86543c2b2df77852b5812638b9a3635a8be4e25c480997e0d7888e139",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 9,
+          "win": 7
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 44409,
+      "peak": 74548,
+      "threshold": false,
+      "ticks": 180000
+    }
+  },
+  {
+    "cases": 96,
+    "directory": "m2-e19-full-20261230T102258177876Z",
+    "id": "e19-full",
+    "module": "7788089ce90e8610d6f76cb014312f4b571703ac48d57a52c73b275b2fd31368",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {
+          "opponent_failure": 45,
+          "win": 3
+        },
+        "vera": {
+          "loss": 23,
+          "win": 25
+        }
+      },
+      "full": true,
+      "healthy": false,
+      "max_p99": 46693,
+      "peak": 72133,
+      "threshold": false,
+      "ticks": 775635
+    }
+  },
+  {
+    "cases": 32,
+    "directory": "m2-e22-observe-20261230T102459129583Z",
+    "id": "e22-observe",
+    "module": "a1707a5dbc70afb808018c5876e791776c1227895813f58bab586b2a848ec7db",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {
+          "win": 16
+        },
+        "vera": {
+          "loss": 15,
+          "win": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 51996,
+      "peak": 77451,
+      "threshold": false,
+      "ticks": 497509
+    }
+  },
+  {
+    "cases": 32,
+    "directory": "m2-e23-adapt-20261230T102654382980Z",
+    "id": "e23-adapt",
+    "module": "95af8344c88c56e4513f95a21ddbd89fd8d317a4089fbda40001535a60e7674b",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {
+          "timeout": 6,
+          "win": 10
+        },
+        "vera": {
+          "loss": 9,
+          "win": 7
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 47527,
+      "peak": 73178,
+      "threshold": false,
+      "ticks": 606240
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e24-fast-20261230T102818549387Z",
+    "id": "e24-fast",
+    "module": "958e3794eef1bcc03cffcd206e707e9bf63cfce7a842f45eabcda94e9cb7a540",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 16
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 43916,
+      "peak": 65015,
+      "threshold": false,
+      "ticks": 226599
+    }
+  },
+  {
+    "cases": 32,
+    "directory": "m2-e25-seven-20261230T102925597155Z",
+    "id": "e25-seven",
+    "module": "7593b80e91d032f13677f62757ba05a3c817dd9f75854427e0b39a4cfef96890",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {
+          "timeout": 2,
+          "win": 14
+        },
+        "vera": {
+          "loss": 10,
+          "win": 6
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 47530,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 485989
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e26-24-20261230T103027810501Z",
+    "id": "e26-24",
+    "module": "b2126579df8b687acdab11cf8ffaff3d82a915b2d741004a413d193efee56df5",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 8,
+          "win": 8
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 48647,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 170718
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g02-01-20261230T103253214653Z",
+    "id": "g02-01",
+    "module": "9f19d420014cbaeeda4811cd1e240b2700cfb76050b8db4a3b1156a1d7060f57",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 10,
+          "win": 6
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 44659,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 197832
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g02-02-20261230T103319137249Z",
+    "id": "g02-02",
+    "module": "53b3bf2adfc1b5af8ad7c2a68360a4a2c2b0bcb323c26b12c18f095c4f97fd6e",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 10,
+          "win": 6
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 47291,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 196149
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g02-03-20261230T103345277778Z",
+    "id": "g02-03",
+    "module": "0209a391cb20dee348ea7e29fe05c9f11957936ea220edf80919f62fc326b0b3",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 10,
+          "timeout": 1,
+          "win": 5
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 46598,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 263199
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g02-04-20261230T103419702113Z",
+    "id": "g02-04",
+    "module": "d5814366e89755f6e46cc69b6368fa686af4f28933c64b11c400a695d1360f3f",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 10,
+          "win": 6
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 47292,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 192109
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g02-05-20261230T103444237763Z",
+    "id": "g02-05",
+    "module": "3e276e3fe7f788d13e96d365512c0d13c3277686195a0f8ca66b2d11ebf3c1a8",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 9,
+          "win": 7
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 45293,
+      "peak": 71780,
+      "threshold": false,
+      "ticks": 197482
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g02-06-20261230T103513663934Z",
+    "id": "g02-06",
+    "module": "66948c01414af0dcef9a04093e32308ae61eb91cd231ec99dbbd7c06829a176e",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 11,
+          "win": 5
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 46928,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 199694
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e27-march-20261230T103536228756Z",
+    "id": "e27-march",
+    "module": "731fa10bd8b66a162ad7ea820c13c1a705536bffca8109c94f9d6908733cc545",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 7,
+          "win": 9
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 49735,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 155021
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g02-07-20261230T103539291856Z",
+    "id": "g02-07",
+    "module": "c33c85cc3e4a7a9d8a3494c9df8d60b6189fb85071961dfc7a7093b49d9f27e2",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 10,
+          "win": 6
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 50608,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 189070
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g02-08-20261230T103612005056Z",
+    "id": "g02-08",
+    "module": "25b57d6c777a3fbe9c1f2854813829dc3f8fad093f06e798c2e58b42597668e5",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 9,
+          "win": 7
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 45794,
+      "peak": 69274,
+      "threshold": false,
+      "ticks": 184832
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g03-01-20261230T103701697002Z",
+    "id": "g03-01",
+    "module": "9db17924dce3b0133c8dbfc2a00a2ea6bb9144307f6d4e2a260fdb628619ce30",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 7,
+          "timeout": 1,
+          "win": 8
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 49764,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 190717
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g03-02-20261230T103730183382Z",
+    "id": "g03-02",
+    "module": "fb2e64adc28437f39de64013e4f8a55796defabc000b88ca771ab79c12e0d152",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 6,
+          "win": 10
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 50273,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 162122
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e28-actors-20261230T103743350803Z",
+    "id": "e28-actors",
+    "module": "88d9eb3d9c95ed470a11e668db49c8630257f97ecdf81d7d1bf81583f313e865",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 6,
+          "win": 10
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 50324,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 163192
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g03-03-20261230T103754370814Z",
+    "id": "g03-03",
+    "module": "3676005dc5402e369fe11b0793ca59ec2d5a02e7b608eab210bba937a0cac11f",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 6,
+          "win": 10
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 49566,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 144558
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g03-04-20261230T103821411766Z",
+    "id": "g03-04",
+    "module": "1908b8e4582022b90ee9b164925f6963202ba04c8d531ebcf4e6d5c180d6d6d2",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 4,
+          "win": 12
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 48571,
+      "peak": 71803,
+      "threshold": false,
+      "ticks": 166202
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g03-05-20261230T103846687292Z",
+    "id": "g03-05",
+    "module": "6297f7e1a3ccd5d0651361f5b04194c6c446345604aae367ea76654566395ab5",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 8,
+          "win": 8
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 46920,
+      "peak": 68368,
+      "threshold": false,
+      "ticks": 154811
+    }
+  },
+  {
+    "cases": 96,
+    "directory": "m2-e29-full-20261230T103901332808Z",
+    "id": "e29-full",
+    "module": "1908b8e4582022b90ee9b164925f6963202ba04c8d531ebcf4e6d5c180d6d6d2",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {
+          "timeout": 8,
+          "win": 40
+        },
+        "vera": {
+          "loss": 14,
+          "win": 34
+        }
+      },
+      "full": true,
+      "healthy": true,
+      "max_p99": 54915,
+      "peak": 78501,
+      "threshold": true,
+      "ticks": 1447761
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g03-06-20261230T103909519718Z",
+    "id": "g03-06",
+    "module": "440b21dfbe53b006b3bb3467ee77a7094b78afcb933cec0bfbb220657606a356",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 7,
+          "win": 9
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 49769,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 165318
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g03-07-20261230T103942951517Z",
+    "id": "g03-07",
+    "module": "9109e7589338e046ae94af581991748429baca5f7e210bb0b48672754d0127ba",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 5,
+          "win": 11
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 49732,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 164379
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-g03-08-20261230T104014995440Z",
+    "id": "g03-08",
+    "module": "26fa6df98fc9725575a99b987f9aab44e28cb23233dba68998401cd4e1906fe9",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 6,
+          "win": 10
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 49766,
+      "peak": 72604,
+      "threshold": false,
+      "ticks": 152627
+    }
+  },
+  {
+    "cases": 16,
+    "directory": "m2-e30-interval-20261230T104038942602Z",
+    "id": "e30-interval",
+    "module": "20cd7b7d042f0c4b82d3aece5654254b2bcf562bbb6210d820b87c799b0cd4f4",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 5,
+          "win": 11
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 49086,
+      "peak": 71803,
+      "threshold": false,
+      "ticks": 138697
+    }
+  },
+  {
+    "cases": 8,
+    "directory": "m2-g04-01-20261230T104204760825Z",
+    "id": "g04-01",
+    "module": "aaec32a56c247c5470e3a370b297a2517d6c4f19e1ebfed0e0b4991a3925df10",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 5,
+          "win": 3
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 44469,
+      "peak": 60105,
+      "threshold": false,
+      "ticks": 94984
+    }
+  },
+  {
+    "cases": 8,
+    "directory": "m2-g04-02-20261230T104230733800Z",
+    "id": "g04-02",
+    "module": "879f106b3809984877cacfca8e4288f16b94aa86cabd199166dce5efa28d3abb",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 4,
+          "timeout": 1,
+          "win": 3
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 44848,
+      "peak": 64123,
+      "threshold": false,
+      "ticks": 123887
+    }
+  },
+  {
+    "cases": 8,
+    "directory": "m2-g04-03-20261230T104304247169Z",
+    "id": "g04-03",
+    "module": "3bffde309b3c65b43ad7854a146617f9563791a57833093c5f0788a317069143",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 6,
+          "win": 2
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 44657,
+      "peak": 61658,
+      "threshold": false,
+      "ticks": 120034
+    }
+  },
+  {
+    "cases": 8,
+    "directory": "m2-g04-04-20261230T104334264042Z",
+    "id": "g04-04",
+    "module": "07eec24687aaba6b265a305a8ba845e905a39adc5f835a99df96e830e8f5775d",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 7,
+          "win": 1
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 41726,
+      "peak": 64567,
+      "threshold": false,
+      "ticks": 107686
+    }
+  },
+  {
+    "cases": 8,
+    "directory": "m2-g04-05-20261230T104400669958Z",
+    "id": "g04-05",
+    "module": "2fd2efc45eae86d7aa992b0fbb7642d92ed3e5abb1b751d934e5624a44091b2e",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 3,
+          "win": 5
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 44728,
+      "peak": 59892,
+      "threshold": false,
+      "ticks": 102225
+    }
+  },
+  {
+    "cases": 8,
+    "directory": "m2-g04-06-20261230T104420107981Z",
+    "id": "g04-06",
+    "module": "ea7d0af6ccc9ae43ce64c54f00f98c24b88f3d73834a2e8498dfbf8b11e7f498",
+    "validated_tally": {
+      "counts": {
+        "skylyn": {},
+        "vera": {
+          "loss": 5,
+          "win": 3
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 44137,
+      "peak": 64040,
+      "threshold": false,
+      "ticks": 98795
+    }
+  }
+]

@@ -1,64 +1,67 @@
 # 绯隼 AI · Scarlet Kestrel
 
-原版《尤里的复仇》1.001 的独立电脑席位机器人。Rust 编译为 Wasm，在 VERA20K 0.5.4 的 StandardPlayer 权限内行动。Python 只在局外组织试验、审计与报告。
+**M2 通过。** 在原版《尤里的复仇》1.001 的美国镜像开发集上，0.2.0 / E29 对 VERA AI 为 34 胜 14 负，对 SkyLyn Experimental 0.1.3 为 40 胜 8 超时。每位对手的分母为 48，完整 96 局均独立复跑和重算。成绩仅覆盖开发集。留出、复验、预留及多人尚未开放。
 
-**M0、M1 已完成。** 美国镜像首轮 8 局，对 VERA AI 0 胜 4 负，对 SkyLyn 4 胜 0 负。结果来自两张开发图和种子 1021。尚未达到稳定击败两位对手的目标。
+[当前模块](artifacts/0.2.0/ScarletKestrel.wasm)　·　[交互赛报](experiments/m2/report/index.html)　·　[完整分析](docs/M2.md)　·　[进度交接](STATUS.md)　·　[设计](docs/设计.md)
 
-[当前进度](STATUS.md)　·　[交付模块](artifacts/0.1.0-a/ScarletKestrel.wasm)　·　[首轮报告](docs/M1.md)　·　[离线赛报](experiments/m1/index.html)　·　[设计与边界](docs/设计.md)
+## 在本机复核
 
-## 在本机运行
-
-使用 PowerShell，在项目根目录运行。已配置独立环境和保留版 A，无需启动日常客户端。
+在 PowerShell 进入项目根目录，执行下方命令从原始证据重算判决、对照逐帧状态与回放，无须重新比赛。
 
 ```powershell
 Set-Location -LiteralPath 'I:\Red Alert 2\ScarletKestrel'
-python -X utf8 -m tools.arena round --jobs 3
+python -X utf8 -m tools.m2_verify runs/m2-e29-full-20261230T103901332808Z --proof runs/m2-proof-20261230T104439424488Z
 ```
 
-上面的命令先用实际 Wasm 做同观测检查，再跑清单中 8 个原始编号、8 局确定性复跑和单独的录制重算。每局最多 40,000 步。新数据进入 runs/round-时间戳，包含完整的启动参数、模块副本、场次记录、按帧哈希、审计、重放和指标。无须清理历史结果。只想检查开局时可执行 `python -X utf8 -m tools.arena smoke --id 13 --ticks 6000`，不计成绩。
-
-**请保持 StandardPlayer。** 不要直接把候选复制到日常 Bots 目录当作普通开放席位运行。首版在开放权限下会拒绝下单。工具为同目录中的候选和对手分配不同策略，绯隼用 --standard-bot 1，SkyLyn 保持发布默认权限。
-
-## 看结果，无需重跑
-
-- [交互赛报](experiments/m1/index.html) 用浏览器直接打开。切换首轮、对照和开局差异，展开场次可查看日志、审计、回放链接。
-- [首轮 A 数据](experiments/m1/A.csv) 和 [对照 B 数据](experiments/m1/B.csv) 以 UTF-8 BOM 保存。名为 tick 的时间量指模拟步。
-- [原始证据包](experiments/m0-m1-evidence.zip) 与 [逐文件指纹](experiments/m0-m1-evidence.json) 包含 14 组实验。请保留本机原始 runs。新工作区若无 runs，在空目录解包恢复同一层级后再核对。
-- 原版工具与配套评测器的证据见 [M0](docs/M0.md)。首轮及选择 A 的依据见 [M1](docs/M1.md)。
+要用预装的独立工具重新运行完整 96 局，执行下面这条命令。每次都会建立带时间戳的新目录。
 
 ```powershell
-python -X utf8 -m tools.evidence check experiments/m0-m1-evidence.json --raw
-python -X utf8 -m tools.verify runs/round-m1-a-20261230T090229810429Z runs/proof-m1-a-20261230T090645816674Z --all-replays
-python -X utf8 -m tools.verify runs/round-m1-b-20261230T090454168988Z
-python -X utf8 -m tools.verify runs/round-20261230T091127922715Z --all-replays
+python -X utf8 -m tools.develop reproduce all "E29 local development repeat" --jobs 6
 ```
 
-## 开发与重建
+如需对新一轮再独立复跑和单独重放，可将其输出目录作为 tools.m2_verify 的第一个参数并加上 --reproduce --jobs 6。完整重放入口会先检查该轮通过两个独立门槛。仅核对原始成绩时，请使用本节第一条复核命令，不重复计分。
 
-本机验证的依赖为 Git、Python 3.15.2 标准库、MSVC、Rust 1.99.1 及 wasm32-unknown-unknown。首次构建会用到网络和正常的本机工具链缓存。固定版本和额外语言归档哈希见 [sources.json](evaluation/sources.json)。原始游戏输入仍须在清单指定的路径，且文件与登记哈希相符。
+## 如何查看数据
 
-| 操作 | 项目根目录命令 |
+- [逐局互动表](experiments/m2/report/index.html) 在本地浏览器中打开。选择 96 个编号之一可查看命令、日志、哈希与回放。可突出显示负局或超时局。
+- [逐局 CSV](experiments/m2/report/matches.csv) · [汇总 JSON](experiments/m2/report/summary.json) · [55 批实验台账](experiments/m2/trials.csv) · [归档与复算记录](experiments/m2/README.md)。
+- 实验文件在 runs，解释性文档和冻结压缩包在 experiments。更换工作区后需在空目录按原始相对路径恢复 scores 和 proof，才可重新校验或直接查看每局日志。命令核验还会校验本机的绝对路径。
+
+## 运行原则
+
+绯隼是独立的 StandardPlayer 电脑席位。Rust/Wasm 根据本席当前可见信息、己方状态、公开规则及已探索地形决策。Python 在局外组织实验与审计。禁止按地图名、种子、起点序号或对手身份切换战术。四域保持自管，六项援助都必须为零。失效和接管无法带来胜场。
+
+**不要把该模块当作日常客户端的开放权限机器人使用。** 在普通 Compatibility 席位上，绯隼会拒绝下单。本项目的组局脚本明确传入 --standard-bot 1，SkyLyn 保持发布默认权限，VERA 使用原生 Adaptive。无需启动日常客户端。独立 lab/retail 只含七个固定归档，日常客户端、Mods、Extended、高清包、副驾驶、存档和快捷方式均不进入评测进程。
+
+## 构建与测试
+
+本机验证使用 Git、Python 3.15.2 标准库、MSVC、Rust 1.99.1 和 wasm32-unknown-unknown。额外的独立接口测试使用 Node.js 24，无第三方 npm 包。固定提交和哈希见 [版本锁](evaluation/sources.json)。首次准备使用 Git 和正常的本机工具链缓存。零售输入与对手仍须在原始清单指定的位置。
+
+| 用途 | 项目根目录命令 |
 | --- | --- |
-| 新检出的工作区初始化 | `python -X utf8 -m tools.build setup` |
-| 校验原版输入与本地副本 | `python -X utf8 -m tools.workspace` |
-| 重新编译候选 | `python -X utf8 -m tools.build bot` |
-| 重建评测工具或测试夹具 | `python -X utf8 -m tools.build engine` 或 `python -X utf8 -m tools.build probe` |
-| Rust 纯策略单测 | `cargo +1.99.1 test --manifest-path bot/Cargo.toml --target x86_64-pc-windows-msvc --lib --locked` |
-| Python 审计与历史记录回归 | `python -X utf8 -m unittest discover -s tests -v` |
-| 宿主权限与组局测试 | `python -X utf8 -m tools.build engine-tests` |
-| 跑基准对手、拒绝、接管和超时检查 | `python -X utf8 -m tools.arena m0 --jobs 3` |
+| 新工作区拉取依赖及编译 | `python -X utf8 -m tools.build setup` |
+| 验证资源和独立副本 | `python -X utf8 -m tools.workspace` |
+| 重建工作副本 | `python -X utf8 -m tools.build bot` |
+| Rust 策略单测 | `cargo +1.99.1 test --manifest-path bot/Cargo.toml --target x86_64-pc-windows-msvc --lib --locked` |
+| Python 计分、隔离、回归 | `python -X utf8 -m unittest discover -s tests -v` |
+| E29 真实 Wasm 受控观测 | `node tests/seat.mjs artifacts/0.2.0/ScarletKestrel.wasm` |
+| 标准权限和组局测试 | `python -X utf8 -m tools.build engine-tests` |
+| M0 对照、超时与接管夹具 | `python -X utf8 -m tools.arena m0 --jobs 3` |
+| 再核对 16 种开发布局 | `python -X utf8 -m tools.admit` |
+| 仅筛选 VERA 的 16 场配对 | `python -X utf8 -m tools.develop screen v16 "Recorded comparison" --jobs 6` |
+| 列示每批试验结果 | `python -X utf8 -m tools.ledger` |
 
-编译候选会更新 lab/Bots/ScarletKestrel.wasm。每份新字节及源码先放入 lab/candidates/<SHA-256>。已交付的版本在 artifacts 下，禁止覆盖。不要从项目根直接调用裸 cargo build 编译 Wasm，bot/.cargo/config.toml 的目标特性和重定位压缩需要从 bot 目录生效。根目录的 tools.build 已处理此事。
+工作候选写入 lab/Bots/ScarletKestrel.wasm，每个新哈希的源码及字节会另存至 lab/candidates。正式评测时，候选和对手按候选哈希隔离在 lab/match-bots。每局保留原始输出、实际席位、每帧状态和审计，重复局另存。禁止覆盖 artifacts 下的交付文件。编译时要让 bot/.cargo/config.toml 生效，根目录下使用 tools.build 已处理。
 
-## 目录与约束
+## 版本与目录
 
-| 路径 | 内容 |
+| 位置 | 内容 |
 | --- | --- |
-| bot | 本席查询、规则决策、编队与 Wasm 入口。 |
-| tools、tests、patches | Python 工具、负向夹具和相对 v0.5.4 的独立评测补丁。 |
-| evaluation | [原始赛程](evaluation/绯隼AI-原版评测清单.json)、输入指纹和 [冻结规则](evaluation/battle.json)。 |
-| docs、experiments | [原始规划书](docs/绯隼AI-项目规划书.md)、阶段文档和 [实验索引](experiments/README.md)。 |
-| external | 固定提交的引擎副本及 SDK，独立于日常安装，不纳入外层 Git。 |
-| lab、runs | 工具二进制、白名单资源、独立 Bots、逐局证据。大文件按实验归档。 |
+| bot、tools、tests | Rust 机器人、局外评测与测试。 |
+| evaluation、patches | [原始清单](evaluation/绯隼AI-原版评测清单.json)、[开发图准入](evaluation/development.json)、冻结规则与评测补丁。 |
+| docs、experiments | [原始规划](docs/绯隼AI-项目规划书.md)、[M0](docs/M0.md)、[M1](docs/M1.md)、[M2](docs/M2.md) 及各阶段记录。 |
+| external | 固定版本的引擎副本和 SDK，不进入项目外层 Git。 |
+| lab、runs | 构建目录、独立资源和原始证据。 |
+| artifacts | [M1 基线 A](artifacts/0.1.0-a/ScarletKestrel.wasm)、[M1 对照 B](artifacts/0.1.0-b/ScarletKestrel.wasm)、[M2 版本 E29](artifacts/0.2.0/ScarletKestrel.wasm)。 |
 
-只开放 development，目前评测入口已核验其中两张图。留出、复验、预留地图不用于开发。不得用全局日志训练或控制机器人。版本库仅在本机维护，未创建远程仓库。原版游戏资产和 SkyLyn 不进入源代码包。SDK 授权文本见 [MIT](artifacts/LICENSE-wasm-sdk.txt)，引擎及其补丁涉及的原有代码遵循 external/vera20k/LICENSE-GPL 与 LEGAL.md。
+M1 的旧版工具仅衡量两张图特定开局，不支持使用步兵提前取胜的 M2 功能判定。复核 M1 原始记录使用 `python -X utf8 -m tools.verify runs/round-m1-a-20261230T090229810429Z runs/proof-m1-a-20261230T090645816674Z --all-replays`。工作区只在本机维护。SDK 使用 [MIT](artifacts/LICENSE-wasm-sdk.txt)，引擎及补丁涉及的原有代码遵循 external/vera20k/LICENSE-GPL 和 LEGAL.md。禁止上传游戏资产、机器人和实验日志。

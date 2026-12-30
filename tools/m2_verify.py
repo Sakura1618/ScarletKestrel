@@ -6,7 +6,7 @@ import shutil
 from . import arena, develop, wasm
 from .workspace import (ROOT, INPUT, SOURCES, CONFIG, CANDIDATE, SIM, SKY, check, digest,
                         require, save, verify_retail, schedule)
-from .verify import read, verify_single, replay
+from .verify import read, verify_single, replay, player_events
 
 
 def validate_guest(log):
@@ -65,14 +65,24 @@ def reproduce(source,jobs):
         def run_one(row):
             i=row["id"]
             fresh=develop.match(dest,i,bot,spec,repeat=True,replay=True)
-            return same_result(row,fresh,dest/f"repeat-{i:03}")
+            return same_result(row,fresh,dest/f"repeat-{i:03}",source/f"{i:03}")
         checks=arena.parallel(run_one,rows,jobs)
         save(dest/"verified.json",dict(sha256=spec["sha256"],checks=checks,score=summary))
         print("Verified replay frames",sum(c["ticks"] for c in checks),flush=True)
         return dest
 
 
-def same_result(row, fresh, folder):
+def same_result(row, fresh, folder, original):
+    require(list(player_events(original)) == list(player_events(folder)), "guest event divergence")
+    require((original/"frames.txt").read_bytes() == (folder/"frames.txt").read_bytes(),
+            "per-step state and network checksum divergence")
+    base = read(original/"cmd.json")
+    require("--ticks" in base and base[-2:] == ["--frame-hashes","frames.txt"],
+            "absent limit")
+    expected = base[:-2]
+    expected[expected.index("--ticks")+1] = str(row["ticks"])
+    expected += ["--record-skirmish-replay","match.json","--verify-recording"]
+    require(read(folder/"replay/cmd.json") == expected, "noncanonical replay command")
     for k in ("id","candidate","opening","end","final","ticks","frames","result","bots"):
         require(fresh[k]==row[k],f"{folder.name} divergent {k}")
     cert=replay(folder,row)
@@ -95,7 +105,7 @@ def verify(root, proof=None, full=False):
                 n=row["id"]
                 folder=proof/f"repeat-{n:03}"
                 again=verify_single(folder,n,sha,spec["bench"],"m2_repeat",develop.pinned_path(sha))
-                checks.append(same_result(row,again,folder))
+                checks.append(same_result(row,again,folder,root/f"{n:03}"))
             require(read(proof/"verified.json")==dict(sha256=sha,checks=checks,score=summary),
                     "invalid verification certificate")
         return summary
