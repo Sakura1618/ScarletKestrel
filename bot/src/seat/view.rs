@@ -209,6 +209,10 @@ impl View {
         out
     }
 
+    pub fn deployed(&self, o: &Own) -> bool {
+        get(o.actor, Prop::Deployed) == Ok(1)
+    }
+
     pub fn visible_enemy(&self, t: Techno) -> bool {
         get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Enemy as i64)
     }
