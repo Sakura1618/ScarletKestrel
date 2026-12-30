@@ -140,7 +140,7 @@ impl Base {
 
     pub fn vehicle(self, imminent: bool) -> Kind {
         if self.miners == 0
-            || (!imminent && self.miners < 3)
+            || (!imminent && self.miners < 2)
             || (!imminent && self.miners < 4 && self.tanks >= 3 && self.cash > 1100)
         {
             Kind::Miner

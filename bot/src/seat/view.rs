@@ -213,6 +213,19 @@ impl View {
         get(o.actor, Prop::Deployed) == Ok(1)
     }
 
+    pub fn paradrop(&self) -> Option<TypeRef> {
+        let weapon = TypeRef::super_weapon("AmerParaDropSpecial").ok()?;
+        let mut available = Find::super_weapons()
+            .owned_by(self.me)
+            .of_type(weapon)
+            .where_prop(Prop::Ready, Op::Eq, 1);
+        let mut raw = [0; 1];
+        if let Ok((1, _)) = available.page(&mut raw, 0) {
+            Some(weapon)
+        } else {
+            None
+        }
+    }
     pub fn visible_enemy(&self, t: Techno) -> bool {
         get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Enemy as i64)
     }

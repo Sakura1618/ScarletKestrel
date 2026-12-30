@@ -21,6 +21,7 @@ struct Player {
     next_scout: i32,
     dispatched: bool,
     scouts_trained: i32,
+    defenders: i32,
     travelled: bool,
     scout_contact: bool,
     intercepts: i32,
@@ -55,6 +56,7 @@ impl Player {
             next_scout: 0,
             dispatched: false,
             scouts_trained: 0,
+            defenders: 0,
             travelled: false,
             scout_contact: false,
             intercepts: 0,
@@ -243,6 +245,18 @@ impl Player {
         {
             self.last_train = now;
             self.scouts_trained += 1;
+        } else if base.barracks > 0
+            && self.defenders < 6
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+        {
+            let k = if self.defenders % 2 == 1 {
+                Kind::Guardian
+            } else {
+                Kind::Gi
+            };
+            if self.view.permitted(k) && self.submit(Order::queue_production(self.view.ty(k))) {
+                self.defenders += 1;
+            }
         }
         if base.factories > 0 {
             self.queue_checks += 1;
@@ -255,7 +269,7 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            if base.miners >= 3 && base.labs == 0 && !self.intel.imminent {
+            if base.miners >= 2 && base.labs == 0 && !self.intel.imminent {
                 return;
             }
             let k = base.vehicle(self.intel.imminent);
@@ -337,6 +351,19 @@ impl Player {
         }
 
         if now % 300 == 4 {
+            let mut special = [0; 6];
+            for v in &visible.live[..visible.n] {
+                match v.kind {
+                    Kind::Prism => special[0] += 1,
+                    Kind::Mirage => special[1] += 1,
+                    Kind::Fort => special[2] += 1,
+                    Kind::Orca => special[3] += 1,
+                    Kind::Miner => special[4] += 1,
+                    Kind::Seal => special[5] += 1,
+                    _ => {}
+                }
+            }
+            event("SK visible", &special);
             let mut types = [0; 6];
             for v in &visible.live[..visible.n] {
                 if v.contact.structure {
@@ -372,6 +399,15 @@ impl Player {
                 .min()
                 .unwrap_or(-1);
             event("SK defense", &[guards as i32, nearest, roster.base.tanks]);
+        }
+        if now % 60 == 4
+            && roster.base.air > 0
+            && let Some(sw) = self.view.paradrop()
+        {
+            let target = self.view.rally(home, goal);
+            if self.submit(Order::launch_super_weapon(sw, cell(target))) {
+                event("SK para", &[]);
+            }
         }
         if now % 60 == 4 {
             let mut gunners = [Techno(0); 32];
