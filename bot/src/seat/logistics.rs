@@ -1,0 +1,219 @@
+use super::*;
+
+impl Player {
+    pub(super) fn mining(&mut self, now: i32, roster: &Roster, home: Point) {
+        if self.view.side == Faction::Yuri && RICH_MINES > 0 {
+            if now >= self.ore_survey || self.mines_seen != roster.base.refineries {
+                self.ore_survey = now + 900;
+                self.mines_seen = roster.base.refineries;
+                if let Some((at, score)) = self.view.rich_ore(home, roster) {
+                    self.ore = Some(at);
+                    event("SK minerals", &[at.x, at.y, score, self.mines_seen]);
+                } else {
+                    self.ore = None;
+                }
+            }
+        } else if self.ore.is_none_or(|p| !self.view.known_ore(p)) {
+            self.ore = self.view.ore(home);
+        }
+        if self.view.side != Faction::Yuri
+            && let Some(p) = self.ore
+            && now - self.last_mining >= 90
+        {
+            for m in roster.iter().filter(|e| e.kind == Kind::Miner) {
+                if (m.mission == Mission::Guard as i64 || m.mission == Mission::Sleep as i64)
+                    && self.submit(Order::harvest(&[m.actor], cell(p)))
+                {
+                    self.last_mining = now;
+                    event("SK harvest", &[]);
+                }
+            }
+        }
+    }
+
+    pub(super) fn extra_wave(&self) -> bool {
+        self.infantry_pressure && (self.view.side != Faction::Allied || self.foreign_line)
+    }
+
+    pub(super) fn rifles(&self) -> i32 {
+        if self.view.side == Faction::Allied && self.extra_wave() {
+            FOREIGN_LIMIT
+        } else {
+            self.view.side.rifle_limit(self.infantry_pressure)
+        }
+    }
+
+    fn fund_pressure(&self, roster: &Roster, now: i32) -> Option<Kind> {
+        let b = roster.base;
+        if self.view.side == Faction::Yuri
+            && ORE_FIRST > 0
+            && b.power > 0
+            && b.reserve >= 0
+            && now < 6000
+        {
+            if b.refineries < ORE_FIRST && self.view.permitted(Kind::Refinery) {
+                return Some(Kind::Refinery);
+            }
+            if b.barracks < BARRACKS {
+                return Some(Kind::Barracks);
+            }
+        }
+        if self.view.side != Faction::Allied
+            && self.extra_wave()
+            && b.barracks > 0
+            && b.power > 0
+            && b.refineries > 0
+            && b.refineries < EARLY_REFINERIES
+            && now < self.view.side.push_until()
+        {
+            let power_need = if self.view.side == Faction::Yuri {
+                0
+            } else {
+                50
+            };
+            return Some(if b.reserve < power_need {
+                Kind::Power
+            } else {
+                Kind::Refinery
+            });
+        }
+        None
+    }
+
+    pub(super) fn construct(&mut self, now: i32, roster: &Roster, home: Point) {
+        if self.view.own(Prop::Factory_Building_Ready) != 0 {
+            let k = self.view.kind(self.view.own(Prop::Factory_Building_Type));
+            if k == Kind::Other {
+                return;
+            }
+            if k == Kind::Dock && self.place_failures >= 24 {
+                self.navy.retry = now + 1800;
+                if self.submit(Order::cancel_production(self.view.ty(k))) {
+                    event("SK dock_cancel", &[]);
+                }
+                return;
+            }
+            let mut sites = [0; 192];
+            let anchor = if self.place_failures >= 4 {
+                let choices = [Kind::Factory, Kind::Refinery, Kind::Power, Kind::Barracks];
+                roster
+                    .get(choices[(self.place_failures % 4) as usize])
+                    .map_or(home, |o| o.at)
+            } else {
+                home
+            };
+            let n = self.view.sites(k, anchor, &mut sites);
+            let mut selected = None;
+            let mut best = i32::MAX;
+            for &c in &sites[..n] {
+                let p = point(Cell(c));
+                if self.placement == Some((k, p)) && n > 1 {
+                    continue;
+                }
+                let cost = economy::site_cost(k, p, home, self.ore, self.frontier.unwrap_or(home));
+                if cost < best && self.view.foundation_known(k, p) {
+                    selected = Some(p);
+                    best = cost;
+                }
+            }
+            if let Some(p) = selected {
+                self.placement = Some((k, p));
+                if self.submit(Order::place_ready_building(self.view.ty(k), cell(p))) {
+                    event(
+                        "SK place",
+                        &[k as i32, p.x, p.y, self.place_failures as i32],
+                    );
+                }
+            } else if self.place_failures.is_multiple_of(45) {
+                event("SK blocked", &[k as i32, n as i32]);
+            }
+            self.place_failures = self.place_failures.saturating_add(1);
+            return;
+        }
+        self.placement = None;
+        self.place_failures = 0;
+        if self.view.own(Prop::Factory_Building_Queued) == 0
+            && let Some(k) = self
+                .fund_pressure(roster, now)
+                .or_else(|| self.naval_plan(now, roster))
+                .or_else(|| {
+                    self.view.side.building(
+                        roster.base,
+                        now,
+                        self.infantry_pressure,
+                        self.attacks > 0,
+                    )
+                })
+            && !(k == Kind::Factory
+                && self.view.side == Faction::Yuri
+                && ORE_FIRST > 0
+                && !self.infantry_pressure
+                && self.industry.is_none_or(|t| now - t < 240)
+                && now < SCOUT_DEADLINE)
+            && !(k == Kind::Factory
+                && self.extra_wave()
+                && now < self.view.side.push_until()
+                && self.infantry_orders < self.rifles())
+            && self.view.permitted(k)
+            && self.submit(Order::queue_production(self.view.ty(k)))
+        {
+            event("SK build", &[k as i32]);
+        }
+    }
+
+    pub(super) fn train(&mut self, now: i32, roster: &Roster) {
+        let base = roster.base;
+        self.produce_ship(roster);
+        if self.view.own(Prop::Factory_Infantry_Ready) != 0 {
+            self.submit(Order::take_product(2));
+        } else if base.barracks > 0
+            && base.scouts == 0
+            && self.scouts_trained < self.view.side.scout_limit()
+            && !self.found_base
+            && now >= self.next_scout
+            && now - self.last_train > 180
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Scout)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Scout)))
+        {
+            self.last_train = now;
+            self.scouts_trained += 1;
+        } else if self.infantry_orders < self.rifles()
+            && base.barracks > 0
+            && (self.view.side != Faction::Yuri
+                || base.refineries >= WAIT_MINES
+                || now >= 5300
+                || self.intel.imminent
+                || self.infantry_orders < 7)
+            && (self.infantry_orders < 60
+                || roster.iter().filter(|u| u.kind == Kind::Rifle).count() < 60)
+            && self.view.own(Prop::Factory_Infantry_Queued) == 0
+            && self.view.permitted(Kind::Rifle)
+            && self.submit(Order::queue_production(self.view.ty(Kind::Rifle)))
+        {
+            self.infantry_orders += 1;
+        }
+        if base.factories > 0 {
+            self.queue_checks += 1;
+            if self.view.own(Prop::Factory_Vehicle_Queued) == 0
+                && self.view.own(Prop::Factory_Vehicle_Ready) == 0
+            {
+                self.production_idle += 1;
+            }
+        }
+        if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
+            self.submit(Order::take_product(3));
+        } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
+            let choice = self.view.side.vehicle(
+                base,
+                now,
+                self.infantry_pressure,
+                self.attacks > 0,
+                self.intel.imminent,
+            );
+            if self.view.permitted(choice) {
+                self.submit(Order::queue_production(self.view.ty(choice)));
+            }
+        }
+    }
+}

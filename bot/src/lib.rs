@@ -2,7 +2,6 @@
 #![deny(unsafe_op_in_unsafe_fn)]
 
 pub mod assault;
-pub mod charge;
 pub mod economy;
 pub mod faction;
 pub mod ore;

@@ -33,54 +33,36 @@ pub const SCREEN: i32 = 0;
 pub const FIRST_SQUAD: usize = 38;
 pub const SCOUTS: i32 = 1;
 pub const PUSH_UNTIL: i32 = 9900;
-pub const FOREIGN_LIMIT: i32 = 48;
+pub const FOREIGN_LIMIT: i32 = 52;
 pub const SUPPRESSION: i32 = 36;
 pub const FIRE_TEAM: usize = 6;
 pub const VOLLEY_FRAMES: i32 = 24;
 
-pub const ENGINEERS: i32 = 0;
-pub const INFILTRATE: i32 = 21;
-pub const CAPTURE_D2: i32 = 625;
-pub const FIRST_RAID: i32 = 0;
-pub const YARD_WEIGHT: i32 = 48;
-
-pub const NAVY_AFTER: i32 = 1800;
-pub const SHIPS: usize = 0;
+pub const NAVY_AFTER: i32 = 14500;
+pub const SHIPS: usize = 1;
 pub const HEAVY_FLEET: i32 = 1;
-
-pub const FLIGHT: i32 = 0;
-pub const AIR_SCREEN: i32 = 1;
-pub const BOMBERS: usize = 5;
-pub const AIR_PERIOD: i32 = 120;
-
-pub const SPECIALISTS: i32 = 0;
-pub const SPECIAL_AFTER: i32 = 9;
 
 pub const EARLY_REFINERIES: i32 = 2;
 
-pub const DRONES: i32 = 0;
-pub const ORE_FIRST: i32 = 0;
+pub const ORE_FIRST: i32 = 2;
 pub const WAIT_MINES: i32 = 0;
 pub const WALK: i32 = 0;
-pub const SCOUT_DEADLINE: i32 = 4800;
+pub const SCOUT_DEADLINE: i32 = 6000;
 
-pub const WHEEL: i32 = 0;
+pub const WHEEL: i32 = 1;
 pub const OFFSET: i32 = 25;
 pub const SETBACK: i32 = 12;
 pub const FORM_UP: usize = 9;
 pub const FREE_FIRE: i32 = 0;
 
-pub const ESCORT_COUNT: i32 = 0;
-pub const KEEP_MINING: i32 = 1;
-pub const DEPART: i32 = 24;
-pub const CONVOY_FRAMES: i32 = 6300;
-
 pub const RICH_MINES: i32 = 1;
-pub const OVERLAP: i32 = 240;
+pub const OVERLAP: i32 = 1000;
 
-pub const CHARGE: i32 = 64;
-pub const DRIVE: i32 = 36;
-
-pub const BATTERY: i32 = 0;
-pub const BATTERY_AFTER: i32 = 1;
-pub const ESCORTS: i32 = 2;
+// Composition is decided from our opening MCV and observed pressure.
+pub const ALLIED_PUSH: i32 = 9000;
+pub const YURI_PUSH: i32 = 10500;
+pub const YURI_HOME: i32 = 12;
+pub const YURI_FIELD: i32 = 86;
+pub const YURI_SQUAD: usize = 24;
+pub const SOVIET_WHEEL: i32 = 0;
+pub const YURI_WHEEL: i32 = 3;

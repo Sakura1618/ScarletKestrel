@@ -1,0 +1,510 @@
+use super::*;
+
+impl Player {
+    fn assault_order(
+        &mut self,
+        now: i32,
+        roster: &Roster,
+        home: Point,
+        seen: &[Contact],
+        live: usize,
+        nominal: Point,
+    ) -> Point {
+        let Some(goal) = self.frontier else {
+            return nominal;
+        };
+        let mut points = [Point::default(); view::MAX_OWN];
+        let mut count = 0;
+        let mut idle = 0;
+        for u in roster.iter().filter(|u| u.kind == Kind::Rifle) {
+            points[count] = u.at;
+            count += 1;
+            if u.mission == Mission::Guard as i64 && u.at.distance2(home) < 400 {
+                idle += 1;
+            }
+        }
+        let force = Force {
+            home,
+            goal,
+            live,
+            idle,
+            riflemen: &points[..count],
+            attacks: self.attacks,
+            committed: self.engaged,
+            found: self.found_base,
+        };
+        if self.view.side.wheel() > 0 && self.extra_wave() {
+            use crate::route::Turn;
+            self.approach.direct();
+            match self.route.step(now, &force, seen, self.view.side.wheel()) {
+                Turn::Direct => {}
+                Turn::Begin(p) => {
+                    event("SK arc", &[p.x, p.y]);
+                    return p;
+                }
+                Turn::Rally(p) => return p,
+                Turn::End(near, ticks) => {
+                    self.last_move = now - REORDER;
+                    event("SK grouped", &[near as i32, ticks]);
+                }
+            }
+        }
+        let action = self.approach.plan(now, nominal, seen, &force);
+        if let Some((p, hazard, side)) = action.flank {
+            event("SK flank", &[p.x, p.y, hazard.x, hazard.y, side]);
+        }
+        if let Some((near, elapsed)) = action.turned {
+            if action.diverted {
+                event("SK diverted", &[elapsed, near as i32]);
+                self.last_move = now - REORDER;
+            }
+            event("SK turned", &[near as i32, elapsed, idle as i32]);
+        }
+        if action.breach {
+            event("SK breach", &[]);
+        }
+        if let Some((threat, economy)) = action.search
+            && now % 300 == 4
+        {
+            event("SK search", &[i32::from(threat), i32::from(economy)]);
+        }
+        action.destination
+    }
+
+    fn check_line(&mut self, now: i32, roster: &Roster) {
+        if self.view.side != Faction::Allied
+            || !self.infantry_pressure
+            || !self.engaged
+            || self.line.advancing(now)
+        {
+            return;
+        }
+        let mut held = 0;
+        let mut reloading = 0;
+        for u in roster
+            .iter()
+            .filter(|u| u.kind == Kind::Rifle && self.view.deployed(u))
+        {
+            held += 1;
+            if self.view.rearming(u) {
+                reloading += 1;
+            }
+        }
+        if self.line.sample(now, held, reloading) {
+            self.last_move = now - REORDER;
+            event("SK advance", &[held as i32, reloading as i32]);
+        }
+    }
+
+    fn cover_fire(
+        &mut self,
+        now: i32,
+        roster: &Roster,
+        contacts: &[Contact],
+        visible: &view::Sight,
+    ) {
+        use crate::volley::{Assignments, SHOOTERS, TARGETS};
+        if self.view.side == Faction::Allied || !self.infantry_pressure || now % VOLLEY_FRAMES != 4
+        {
+            return;
+        }
+        let mut plan = Assignments::default();
+        let mut assigned = [(Techno(0), TARGETS); SHOOTERS];
+        let mut used = 0;
+        let mut targets = 0u32;
+        for o in roster
+            .iter()
+            .filter(|v| v.kind == Kind::Rifle)
+            .take(SHOOTERS)
+        {
+            if let Some(i) = plan.pick(o.at, contacts) {
+                targets |= 1 << i;
+                assigned[used] = (o.actor, i);
+                used += 1;
+            }
+        }
+        if used > 0 && now % 120 == 4 {
+            event("SK volley", &[used as i32, targets.count_ones() as i32]);
+        }
+        while targets != 0 {
+            let i = targets.trailing_zeros() as usize;
+            targets &= targets - 1;
+            let target = visible.live[i].target;
+            if !self.view.visible_enemy(target) {
+                continue;
+            }
+            let mut group = [Techno(0); SHOOTERS];
+            let mut count = 0;
+            for &(unit, index) in &assigned[..used] {
+                if index == i {
+                    group[count] = unit;
+                    count += 1;
+                }
+            }
+            self.submit(Order::attack(&group[..count], target));
+        }
+    }
+
+    pub(super) fn maneuver(&mut self, now: i32, roster: &Roster, home: Point) {
+        let Some(goal) = self.frontier else {
+            return;
+        };
+        let visible = self.view.enemies();
+        let mut observations = [Contact::default(); MAX_SEEN];
+        for (i, e) in visible.live[..visible.n].iter().enumerate() {
+            observations[i] = e.contact;
+        }
+        let contacts = &observations[..visible.n];
+        self.intel.observe(now, home, contacts);
+        if self.industry.is_none()
+            && contacts
+                .iter()
+                .any(|v| matches!(v.kind, Kind::Factory | Kind::Tank | Kind::Support))
+        {
+            self.industry = Some(now);
+            event("SK industry", &[]);
+        }
+        self.approach.observe(now, goal, contacts);
+        let riflemen = visible.live[..visible.n]
+            .iter()
+            .filter(|v| v.contact.kind == Kind::Rifle)
+            .count();
+        if !self.infantry_pressure
+            && self.view.side.rifle_limit(true) > 0
+            && (riflemen >= CONTACTS
+                || (self.view.side != Faction::Allied
+                    && contacts.iter().filter(|v| v.kind == Kind::Scout).count() >= 2))
+            && (roster.base.factories == 0 || self.view.side == Faction::Yuri)
+            && self.attacks == 0
+            && now
+                <= if self.view.side == Faction::Yuri {
+                    SCOUT_DEADLINE
+                } else {
+                    3300
+                }
+        {
+            self.infantry_pressure = true;
+            self.foreign_line = visible.live[..visible.n].iter().any(|v| {
+                v.contact.kind == Kind::Rifle
+                    && matches!(v.family, Some(Faction::Soviet | Faction::Yuri))
+            });
+            if self.extra_wave() {
+                event("SK reserve", &[self.rifles()]);
+            }
+            event(
+                "SK line",
+                &[riflemen as i32, self.infantry_orders, roster.base.cash],
+            );
+        }
+        if now % 120 == 4 && now <= 6000 {
+            let mut counts = [0; 6];
+            for v in &visible.live[..visible.n] {
+                counts[match v.contact.kind {
+                    Kind::Rifle => 0,
+                    Kind::Scout => 1,
+                    Kind::Barracks => 2,
+                    Kind::Factory => 3,
+                    Kind::Tank | Kind::Support => 4,
+                    _ => 5,
+                }] += 1;
+            }
+            event("SK recon", &counts);
+        }
+        if now % 300 == 4 && now > 1200 {
+            let mut counts = [0; 6];
+            for u in roster
+                .iter()
+                .filter(|u| matches!(u.kind, Kind::Rifle | Kind::Tank | Kind::Support))
+            {
+                counts[match u.kind {
+                    Kind::Rifle => 0,
+                    Kind::Tank => 1,
+                    _ => 2,
+                }] += 1;
+                counts[3] += i32::from(self.view.rearming(u));
+                counts[4] += i32::from(u.at.distance2(goal) < 225);
+                counts[5] += i32::from(u.at.distance2(home) < 225);
+            }
+            event("SK ranks", &counts);
+            let mut opponents = [0; 6];
+            for v in contacts {
+                opponents[match v.kind {
+                    Kind::Rifle => 0,
+                    Kind::Scout => 1,
+                    Kind::Tank | Kind::Support => 2,
+                    Kind::Miner => 3,
+                    _ if v.structure => 4,
+                    _ => 5,
+                }] += 1;
+            }
+            event("SK spotted", &opponents);
+            let mut structures = [0; 6];
+            for v in contacts.iter().filter(|c| c.structure) {
+                structures[match v.kind {
+                    Kind::Yard => 0,
+                    Kind::Barracks => 1,
+                    Kind::Factory => 2,
+                    Kind::Refinery => 3,
+                    Kind::Power => 4,
+                    _ => 5,
+                }] += 1;
+            }
+            event("SK sites", &structures);
+        }
+        if !self.contacted && !contacts.is_empty() {
+            self.contacted = true;
+            event(
+                "SK contact",
+                &[
+                    roster.base.tanks,
+                    roster.base.scouts,
+                    visible.n as i32,
+                    roster.base.cash,
+                ],
+            );
+        }
+        if !self.found_base && self.intel.clue().is_some() {
+            self.found_base = true;
+            event(
+                "SK found_base",
+                &[roster.base.tanks, roster.base.scouts, visible.n as i32],
+            );
+        }
+        if let Some(dog) = roster.get(Kind::Scout) {
+            let away = dog.at.distance2(home);
+            if self.dispatched && away >= 144 {
+                if !self.travelled {
+                    event("SK scout_away", &[away]);
+                    self.travelled = true;
+                }
+                if !self.scout_contact
+                    && let Some(c) = contacts
+                        .iter()
+                        .filter(|c| c.at.distance2(dog.at) <= 100)
+                        .min_by_key(|c| c.at.distance2(dog.at))
+                {
+                    event(
+                        "SK scout_visual",
+                        &[
+                            away,
+                            c.at.distance2(dog.at),
+                            visible.n as i32,
+                            roster.base.cash,
+                        ],
+                    );
+                    self.scout_contact = true;
+                }
+            }
+            if !self.dispatched && self.submit(Order::move_to(&[dog.actor], cell(goal))) {
+                event("SK scout", &[]);
+                self.dispatched = true;
+                self.next_scout = now + 480;
+            }
+            if self.dispatched
+                && !self.found_base
+                && now >= self.next_scout
+                && dog.at.distance2(goal) > 36
+            {
+                self.dispatched = false;
+            }
+        } else {
+            self.dispatched = false
+        }
+
+        self.watch_sea(now, &visible);
+        self.navigate(now, roster, goal, &visible);
+        self.check_line(now, roster);
+        let deployable = self.view.side == Faction::Allied;
+        let mut mobile = [Techno(0); 64];
+        let mut nmobile = 0;
+        let mut toggle = [Techno(0); 64];
+        let mut ntoggle = 0;
+        let mut crew = 0;
+        let mut army = [Techno(0); 64];
+        let mut n = 0;
+        for o in roster
+            .iter()
+            .filter(|e| matches!(e.kind, Kind::Tank | Kind::Support | Kind::Rifle))
+            .take(64)
+        {
+            let in_bay = matches!(o.kind, Kind::Tank | Kind::Support)
+                && roster
+                    .iter()
+                    .any(|f| f.kind == Kind::Factory && at_exit(o.at, f.at));
+            if in_bay && now % 120 == 4 {
+                event("SK in_bay", &[o.at.x, o.at.y, o.mission as i32]);
+            }
+            if o.kind == Kind::Rifle && !self.infantry_pressure {
+                if deployable && now > 3300 && !self.view.deployed(o) && ntoggle < 64 {
+                    toggle[ntoggle] = o.actor;
+                    ntoggle += 1;
+                }
+                continue;
+            }
+            let deployed = deployable && o.kind == Kind::Rifle && self.view.deployed(o);
+            if deployed {
+                crew += 1;
+            }
+            let hold = deployable && o.kind == Kind::Rifle && self.line.deploy(now, o.at, contacts);
+            if hold != deployed {
+                toggle[ntoggle] = o.actor;
+                ntoggle += 1;
+            } else if !hold && !in_bay {
+                mobile[nmobile] = o.actor;
+                nmobile += 1;
+            }
+            army[n] = o.actor;
+            n += 1;
+        }
+        if now % DEPLOY_PERIOD == 4 && ntoggle > 0 {
+            self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
+        }
+        if now % 300 == 4 && self.infantry_orders > 0 {
+            event("SK platoon", &[n as i32, crew, ntoggle as i32]);
+        }
+        let nearby = roster
+            .iter()
+            .filter(|u| {
+                (matches!(u.kind, Kind::Tank | Kind::Support)
+                    || (self.infantry_pressure && u.kind == Kind::Rifle))
+                    && u.at.distance2(home) <= 144
+            })
+            .count();
+        let prior = self.phase;
+        self.phase = self.phase.step(self.engaged, n, nearby);
+        if self.phase == Phase::Returning {
+            self.engaged = false;
+            if prior != self.phase {
+                self.fallbacks += 1;
+                event("SK regroup", &[n as i32, nearby as i32]);
+                self.last_order = Objective::Wait;
+                self.recall = now - 180;
+            }
+            if !self.intel.imminent {
+                if now - self.recall >= 120 && nearby < n {
+                    let rally = self.view.rally(home, goal);
+                    if self.submit(Order::move_to(&army[..n], cell(rally))) {
+                        self.recall = now;
+                        event("SK withdraw", &[n as i32, nearby as i32]);
+                    }
+                }
+                return;
+            }
+        } else if prior == Phase::Returning && n > 0 {
+            event("SK assembled", &[n as i32, nearby as i32]);
+        }
+        if n == 0 {
+            self.engaged = false;
+            self.last_order = Objective::Wait;
+            return;
+        }
+        if self.infantry_pressure
+            && self.infantry_orders > 0
+            && self.infantry_orders < self.view.side.squad() as i32 + 4
+            && n < self.view.side.squad()
+            && !self.engaged
+            && !self.intel.imminent
+        {
+            return;
+        }
+        if !self.infantry_pressure
+            && self.attacks == 0
+            && n < self.view.side.column()
+            && !self.intel.imminent
+        {
+            return;
+        }
+        let mut order = self.intel.objective(home, goal, n, self.engaged, contacts);
+        if order == Objective::Wait
+            && !self.infantry_pressure
+            && self.view.side != Faction::Allied
+            && n >= self.view.side.column()
+        {
+            order = Objective::Push(self.intel.clue().unwrap_or(goal));
+        }
+        if self.infantry_pressure
+            && let Objective::Push(p) = order
+        {
+            order = Objective::Push(self.assault_order(now, roster, home, contacts, n, p));
+        }
+        let destination = match order {
+            Objective::Wait => return,
+            Objective::Intercept(p) => p,
+            Objective::Push(p) => p,
+        };
+        let elapsed = now - self.last_move;
+        if (elapsed >= REORDER
+            || order != self.last_order && elapsed >= REDIRECT
+            || self.line.advancing(now) && elapsed >= RESUME)
+            && nmobile > 0
+            && self.submit(
+                if (deployable || WALK > 0 || self.route.active())
+                    && self.infantry_pressure
+                    && matches!(order, Objective::Push(_))
+                {
+                    Order::move_to(&mobile[..nmobile], cell(destination))
+                } else {
+                    Order::attack_move(&mobile[..nmobile], cell(destination))
+                },
+            )
+        {
+            self.last_move = now;
+            self.last_order = order;
+            if matches!(order, Objective::Intercept(_)) {
+                if self.intercepts == 0 {
+                    event("SK intercept", &[n as i32, visible.n as i32]);
+                }
+                self.intercepts += 1;
+            }
+            if matches!(order, Objective::Push(_)) {
+                self.engaged = true;
+                self.attacks += 1;
+                if self.attacks == 1 || self.attacks % 12 == 0 {
+                    event("SK assault", &[n as i32, visible.n as i32, self.attacks]);
+                }
+            }
+        }
+        if !self.route.active() || FREE_FIRE > 0 {
+            self.cover_fire(now, roster, contacts, &visible);
+        }
+        // Short range fire control. The target token is never kept across frames.
+        if now - self.last_focus >= 36 {
+            self.last_focus = now;
+            let mut group = [Techno(0); 16];
+            let lead = roster
+                .iter()
+                .filter(|o| o.kind == Kind::Tank)
+                .min_by_key(|o| o.at.distance2(destination));
+            let Some(lead) = lead else { return };
+            let enemy = visible.live[..visible.n]
+                .iter()
+                .filter(|v| v.contact.at.distance2(lead.at) <= 36)
+                .min_by_key(|v| {
+                    (
+                        -armor_priority(v.contact),
+                        v.contact.at.distance2(lead.at),
+                        v.contact.at,
+                    )
+                });
+            if let Some(v) = enemy
+                && self.view.visible_enemy(v.target)
+            {
+                let mut count = 0;
+                for o in roster
+                    .iter()
+                    .filter(|o| o.kind == Kind::Tank && o.at.distance2(v.contact.at) <= 42)
+                    .take(16)
+                {
+                    group[count] = o.actor;
+                    count += 1;
+                }
+                if count > 0
+                    && self.submit(Order::attack(&group[..count], v.target))
+                    && self.attacks < 4
+                {
+                    event("SK focus", &[count as i32]);
+                }
+            }
+        }
+    }
+}

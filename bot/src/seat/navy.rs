@@ -15,9 +15,20 @@ pub(super) struct Fleet {
     next: i32,
     last_water: usize,
     commissioned: usize,
+    sea_contact: Option<i32>,
+    investing: bool,
 }
 
 impl Player {
+    pub(super) fn watch_sea(&mut self, now: i32, sight: &Sight) {
+        if sight.live[..sight.n]
+            .iter()
+            .any(|o| matches!(o.contact.kind, Kind::Ship | Kind::Heavy | Kind::Dock))
+        {
+            self.navy.sea_contact = Some(now);
+        }
+    }
+
     pub(super) fn survey(&mut self, now: i32, roster: &Roster, home: Point) {
         if SHIPS == 0
             || now < self.navy.survey
@@ -44,10 +55,24 @@ impl Player {
         }
     }
 
-    pub(super) fn naval_plan(&self, now: i32, roster: &Roster) -> Option<Kind> {
+    pub(super) fn naval_plan(&mut self, now: i32, roster: &Roster) -> Option<Kind> {
         let b = roster.base;
+        if !self.navy.investing {
+            let contact = self.navy.sea_contact.is_some_and(|t| now - t <= 1200);
+            let stalled = now >= NAVY_AFTER
+                && (self.fallbacks >= 2 || !self.found_base || (self.attacks > 35 && now >= 21600));
+            if !self.navy.berth
+                || !(contact || stalled)
+                || b.cash < 1250
+                || b.miners < 2
+                || b.factories == 0
+            {
+                return None;
+            }
+            self.navy.investing = true;
+            event("SK offshore", &[i32::from(contact), self.fallbacks, b.cash]);
+        }
         if SHIPS == 0
-            || now < NAVY_AFTER
             || now < self.navy.retry
             || b.refineries < 1
             || b.power < 1
@@ -57,6 +82,9 @@ impl Player {
             return None;
         }
         if roster.get(Kind::Dock).is_none() {
+            if self.navy.commissioned >= SHIPS {
+                return None;
+            }
             return (self.navy.berth && self.view.permitted(Kind::Dock)).then_some(
                 if b.reserve < 25 {
                     Kind::Power

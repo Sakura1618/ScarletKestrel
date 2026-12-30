@@ -1,7 +1,7 @@
 //! One bounded infantry approach. Score both sides using only live sightings at commitment.
 use crate::economy::Kind;
 use crate::strategy::{Contact, Point};
-use crate::tuning::{FORM_UP, OFFSET, SETBACK, WHEEL};
+use crate::tuning::{FORM_UP, OFFSET, SETBACK};
 
 #[derive(Copy, Clone, Debug)]
 struct Leg {
@@ -83,18 +83,17 @@ impl Route {
     pub fn step(
         &mut self,
         now: i32,
-        home: Point,
-        goal: Point,
+        force: &crate::assault::Force<'_>,
         contacts: &[Contact],
-        group: &[Point],
-        idle: usize,
+        mode: i32,
     ) -> Turn {
+        let (home, goal, group, idle) = (force.home, force.goal, force.riflemen, force.idle);
         if !self.decided {
             self.decided = true;
-            if WHEEL == 3 {
+            if mode == 3 {
                 return Turn::Direct;
             }
-            let Some(via) = choose(home, goal, contacts, OFFSET, SETBACK, WHEEL == 1) else {
+            let Some(via) = choose(home, goal, contacts, OFFSET, SETBACK, mode == 1) else {
                 return Turn::Direct;
             };
             let limit = 720 + 24 * home.distance2(via).isqrt();

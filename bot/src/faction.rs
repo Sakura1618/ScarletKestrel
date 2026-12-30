@@ -71,8 +71,26 @@ impl Faction {
         match (self, pressure) {
             (Self::Allied, true) => WAVE_LIMIT,
             (Self::Allied, false) => RESERVE,
+            (Self::Yuri, true) => YURI_FIELD,
+            (Self::Yuri, false) => YURI_HOME,
             (_, true) => FIELD_RIFLES,
             (_, false) => HOME_RIFLES,
+        }
+    }
+
+    pub fn wheel(self) -> i32 {
+        match self {
+            Self::Allied => WHEEL,
+            Self::Soviet => SOVIET_WHEEL,
+            Self::Yuri => YURI_WHEEL,
+        }
+    }
+
+    pub fn push_until(self) -> i32 {
+        match self {
+            Self::Allied => ALLIED_PUSH,
+            Self::Soviet => PUSH_UNTIL,
+            Self::Yuri => YURI_PUSH,
         }
     }
 
@@ -81,10 +99,10 @@ impl Faction {
     }
 
     pub fn squad(self) -> usize {
-        if self == Self::Allied {
-            FIRST_GROUP
-        } else {
-            FIRST_SQUAD
+        match self {
+            Self::Allied => FIRST_GROUP,
+            Self::Soviet => FIRST_SQUAD,
+            Self::Yuri => YURI_SQUAD,
         }
     }
 
