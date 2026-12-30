@@ -37,7 +37,9 @@ impl Player {
     }
 
     pub(super) fn rifles(&self) -> i32 {
-        if self.view.side == Faction::Allied && self.extra_wave() {
+        if self.response.conscripts(self.view.side) {
+            RUSH_LIMIT
+        } else if self.view.side == Faction::Allied && self.extra_wave() {
             FOREIGN_LIMIT
         } else {
             self.view.side.rifle_limit(self.infantry_pressure)
@@ -74,19 +76,13 @@ impl Player {
         {
             return Some(Kind::Barracks);
         }
-        let mines = if self.view.side == Faction::Yuri {
-            YURI_MINES
-        } else if self.view.side == Faction::Allied {
-            ALLIED_MINES
-        } else {
-            EARLY_REFINERIES
-        };
+        let mines = self.response.mines(self.view.side);
         if self.extra_wave()
             && b.barracks > 0
             && b.power > 0
             && b.refineries > 0
             && b.refineries < mines
-            && now < self.view.side.push_until()
+            && now < self.response.deadline(self.view.side)
         {
             let power_need = if self.view.side == Faction::Yuri {
                 0
@@ -104,7 +100,12 @@ impl Player {
 
     fn supply_front(&self, now: i32, b: economy::Base) -> bool {
         (self.combined || self.joint_push())
-            && now < REPLACE_BY
+            && now
+                < match self.view.side {
+                    Faction::Yuri => YURI_REPLACE,
+                    Faction::Soviet => SOVIET_REPLACE,
+                    Faction::Allied => REPLACE_BY,
+                }
             && b.miners > 0
             && b.factories > 0
             && b.refineries > 0
@@ -200,7 +201,7 @@ impl Player {
             && !(k == Kind::Factory
                 && !self.joint_push()
                 && self.extra_wave()
-                && now < self.view.side.push_until()
+                && now < self.response.deadline(self.view.side)
                 && self.infantry_orders < self.rifles())
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))

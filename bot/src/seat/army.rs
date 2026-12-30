@@ -264,6 +264,15 @@ impl Player {
                 }
         {
             self.infantry_pressure = true;
+            let mut composition = [0; 3];
+            for v in &visible.live[..visible.n] {
+                if v.contact.kind == Kind::Rifle
+                    && let Some(f) = v.family
+                {
+                    composition[f as usize] += 1;
+                }
+            }
+            self.response.identify(composition);
             self.foreign_line = visible.live[..visible.n].iter().any(|v| {
                 v.contact.kind == Kind::Rifle
                     && matches!(v.family, Some(Faction::Soviet | Faction::Yuri))
@@ -530,8 +539,8 @@ impl Player {
         if !self.joint_push()
             && self.infantry_pressure
             && self.infantry_orders > 0
-            && self.infantry_orders < self.view.side.squad() as i32 + 4
-            && n < self.view.side.squad()
+            && self.infantry_orders < self.response.squad(self.view.side) as i32 + 4
+            && n < self.response.squad(self.view.side)
             && !self.engaged
             && !self.intel.imminent
         {

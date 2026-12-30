@@ -61,7 +61,7 @@ pub const OVERLAP: i32 = 1000;
 // Composition is decided from our opening MCV and observed pressure.
 pub const ALLIED_PUSH: i32 = 9000;
 pub const YURI_PUSH: i32 = 10500;
-pub const YURI_HOME: i32 = 10;
+pub const YURI_HOME: i32 = 8;
 pub const YURI_FIELD: i32 = 86;
 pub const YURI_SQUAD: usize = 24;
 pub const SOVIET_WHEEL: i32 = 0;
@@ -84,8 +84,8 @@ pub const MARGIN: i32 = 2;
 pub const MIX_AT: i32 = 3;
 
 pub const ALLIED_MIX: i32 = 2;
-pub const YURI_MIX: i32 = 1;
-pub const YURI_MIX_HEAVY: i32 = 1;
+pub const YURI_MIX: i32 = 2;
+pub const YURI_MIX_HEAVY: i32 = 2;
 
 pub const OIL_LIMIT: i32 = 0;
 pub const OIL_RANGE: i32 = 576;
@@ -105,13 +105,21 @@ pub const REJOIN: i32 = 15;
 pub const SHARE: usize = 3;
 pub const FAN_ORDERS: i32 = 24;
 
-pub const YURI_BARRACKS: i32 = 1;
+pub const YURI_BARRACKS: i32 = 2;
 pub const YURI_REINFORCE: i32 = 2;
 pub const YURI_MINES: i32 = 2;
-pub const REPLAN_UNTIL: i32 = 3000;
+pub const REPLAN_UNTIL: i32 = 0;
 
 pub const REPLACE_BY: i32 = 9400;
 
 pub const ARMOR_LEAD: i32 = 0;
 pub const FOOT_SCREEN: i32 = 12;
 pub const SUPPORT_RESUME: i32 = 1;
+
+pub const YURI_REPLACE: i32 = 0;
+pub const RUSH_SQUAD: usize = 28;
+pub const RUSH_MINES: i32 = 1;
+pub const RUSH_END: i32 = 18000;
+pub const RUSH_LIMIT: i32 = 200;
+
+pub const SOVIET_REPLACE: i32 = 0;

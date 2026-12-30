@@ -8,6 +8,7 @@ pub mod fire_control;
 pub mod formation;
 pub mod ore;
 pub mod regroup;
+pub mod response;
 pub mod route;
 pub mod strategy;
 pub mod tuning;
