@@ -2,7 +2,7 @@
 use super::{Kind, Player, Point, Roster, event};
 use crate::{
     faction::Faction,
-    tuning::{BRAWL_OIL, OIL_HOLD, OIL_LIMIT, OIL_RANGE},
+    tuning::{BRAWL_OIL, CONSCRIPT_OIL, OIL_AFTER, OIL_HOLD, OIL_LIMIT, OIL_RANGE},
 };
 use vera20k_sdk::prelude::*;
 
@@ -54,7 +54,11 @@ impl Player {
         let Some(site) = target else {
             return;
         };
-        if !(self.view.side == Faction::Allied
+        let front = self.view.side != Faction::Allied
+            && self.response.line == Some(Faction::Soviet)
+            && CONSCRIPT_OIL > 0;
+        if !(front
+            || self.view.side == Faction::Allied
             || ((self.view.side == Faction::Soviet
                 || (BRAWL_OIL > 0 && self.view.side == Faction::Yuri))
                 && self.response.line == Some(Faction::Yuri)))
@@ -74,7 +78,10 @@ impl Player {
             {
                 event("SK claim", &[summary[5]]);
             }
-        } else if !self.intel.imminent && now < 6200 {
+        } else if !self.intel.imminent
+            && now < 6200
+            && (!front || (self.infantry_orders >= OIL_AFTER && CONSCRIPT_OIL == 1))
+        {
             self.oil.until = now + 90;
         }
     }

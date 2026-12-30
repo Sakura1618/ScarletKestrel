@@ -159,4 +159,6 @@ pub const FIRST_RAID: i32 = 0;
 pub const BRAWL: i32 = 1;
 pub const BRAWL_REPLAN: i32 = 1;
 pub const BRAWL_OIL: i32 = 0;
+pub const CONSCRIPT_OIL: i32 = 1;
+pub const OIL_AFTER: i32 = 0;
 pub const LATE_PRESSURE: i32 = 0;
