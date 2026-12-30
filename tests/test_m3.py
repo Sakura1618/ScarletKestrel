@@ -180,3 +180,30 @@ class PromotionTests(unittest.TestCase):
         self.assertLess(selection_key(clean,True),selection_key(quick,True))
         fewer=dict(clean,score=(0,-11,-5,45000))
         self.assertLess(selection_key(quick,True),selection_key(fewer,True))
+
+class FrontStudyTests(unittest.TestCase):
+    def test_sample_windows_and_absent_data(self):
+        from tools.m3_front import analyze
+        log={"assault":[(3100,[18,1,1])],
+             "ranks":[(3005,[20,0,0,2,0,0]),(3305,[23,0,0,0,1,0]),
+                      (3605,[26,0,0,8,3,0]),(4805,[18,0,0,0,9,0])],
+             "spotted":[(3605,[8,0,0,1,0,0]),(4805,[0,0,0,0,0,0]),
+                        (5105,[2,0,0,2,0,0])],"base":[(4201,[0,120,1,1,0,0])]}
+        data=analyze(log)
+        self.assertEqual(data["first_fire_sample"],3605)
+        self.assertEqual(data["rifles_on_contact"],26)
+        self.assertEqual(data["rifles_after_1200"],18)
+        self.assertEqual(data["visible_miners"],1)
+        self.assertEqual(data["low_funds"],4201)
+        self.assertIsNone(data["rifles_4500"])
+        self.assertIsNone(analyze({})["visible_miners"])
+
+    def test_deltas_never_combine_different_games(self):
+        from tools.m3_front import paired
+        a=dict(key="YS001",verdict="loss")
+        b=dict(key="YS001",verdict="win")
+        c=dict(key="YS002",verdict="win")
+        self.assertEqual(paired([a],[b]),{"gain":["YS001"]})
+        self.assertEqual(paired([b],[a]),{"regression":["YS001"]})
+        with self.assertRaises(ValueError):
+            paired([a],[c])
