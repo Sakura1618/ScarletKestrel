@@ -1,0 +1,117 @@
+{
+  "label": "c115-field",
+  "groups": "YS",
+  "question": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions.",
+  "base": {
+    "OPEN_STYLE": 1,
+    "REINFORCED_SQUAD": 35
+  },
+  "variants": [
+    {},
+    {
+      "REINFORCED_SQUAD": 23
+    },
+    {
+      "REINFORCED_SQUAD": 25
+    },
+    {
+      "REINFORCED_SQUAD": 27
+    },
+    {
+      "REINFORCED_SQUAD": 29
+    },
+    {
+      "REINFORCED_SQUAD": 31
+    },
+    {
+      "REINFORCED_SQUAD": 32
+    },
+    {
+      "REINFORCED_SQUAD": 33
+    },
+    {
+      "REINFORCED_SQUAD": 34
+    },
+    {
+      "REINFORCED_SQUAD": 36
+    },
+    {
+      "REINFORCED_SQUAD": 37
+    },
+    {
+      "REINFORCED_SQUAD": 38
+    },
+    {
+      "REINFORCED_SQUAD": 39
+    },
+    {
+      "REINFORCED_SQUAD": 40
+    },
+    {
+      "REINFORCED_SQUAD": 42
+    },
+    {
+      "OPEN_STYLE": 2,
+      "REINFORCED_SQUAD": 18
+    },
+    {
+      "OPEN_STYLE": 2,
+      "REINFORCED_SQUAD": 23
+    },
+    {
+      "OPEN_STYLE": 2,
+      "REINFORCED_SQUAD": 28
+    },
+    {
+      "OPEN_STYLE": 2,
+      "REINFORCED_SQUAD": 31
+    },
+    {
+      "OPEN_STYLE": 2,
+      "REINFORCED_SQUAD": 35
+    },
+    {
+      "OPEN_STYLE": 2,
+      "REINFORCED_SQUAD": 38
+    },
+    {
+      "OPEN_STYLE": 0,
+      "REINFORCED_SQUAD": 18
+    },
+    {
+      "OPEN_STYLE": 0,
+      "REINFORCED_SQUAD": 23
+    },
+    {
+      "OPEN_STYLE": 0,
+      "REINFORCED_SQUAD": 28
+    },
+    {
+      "OPEN_STYLE": 0,
+      "REINFORCED_SQUAD": 31
+    },
+    {
+      "OPEN_STYLE": 0,
+      "REINFORCED_SQUAD": 35
+    },
+    {
+      "OPEN_STYLE": 0,
+      "REINFORCED_SQUAD": 38
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "25,26,27,28,73,74,77,78",
+      "advance": 6
+    },
+    {
+      "selection": "13,14,15,16,17,18,29,30,61,62,63,64,65,66,75,76",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
