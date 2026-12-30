@@ -1,0 +1,4178 @@
+[
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19839,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 81048,
+        "peak": 150131,
+        "ticks": 19838
+      },
+      {
+        "events": {},
+        "guards": 8223,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 72856,
+        "peak": 133947,
+        "ticks": 8222
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 32740,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 53061,
+        "peak": 141758,
+        "ticks": 32739
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 28461,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 61273,
+        "peak": 140826,
+        "ticks": 28460
+      },
+      {
+        "events": {},
+        "guards": 7132,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 80120,
+        "peak": 136540,
+        "ticks": 7131
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14272,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 54773,
+        "peak": 148125,
+        "ticks": 14271
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 20693,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 51513,
+        "peak": 135292,
+        "ticks": 20692
+      },
+      {
+        "events": {},
+        "guards": 6048,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 90599,
+        "peak": 144162,
+        "ticks": 6047
+      }
+    ],
+    "label": "c83-volley-s1-01",
+    "results": "98efba23fbb3ef7be41ee8e257b9aa794c1516da8ed93b37272c8a97a301ce7f",
+    "run": "m3-c83-volley-s1-01-20261230T211021698455Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 0,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "166f7589af9ac23f09ca3b823f6bac42edd652b4c8a7b60d08f1e66ff94cfaf1",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90599,
+      "mirror_wins": 0,
+      "peak": 150131,
+      "ticks": 137400,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14392,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 72149,
+        "peak": 151412,
+        "ticks": 14391
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14493,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 64052,
+        "peak": 130637,
+        "ticks": 14492
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29636,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49884,
+        "peak": 135276,
+        "ticks": 29635
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19264,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 52369,
+        "peak": 138885,
+        "ticks": 19263
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21453,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 58367,
+        "peak": 133172,
+        "ticks": 21452
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16645,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 61575,
+        "peak": 143868,
+        "ticks": 16644
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27564,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 66886,
+        "peak": 137856,
+        "ticks": 27563
+      },
+      {
+        "events": {},
+        "guards": 7983,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 80057,
+        "peak": 140258,
+        "ticks": 7982
+      }
+    ],
+    "label": "c83-volley-s1-02",
+    "results": "655b0febbce75e7b701147b12da45198dffcae85f3503c95ef808770588202da",
+    "run": "m3-c83-volley-s1-02-20261230T211127506527Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "295bd392ffdf05bc5b63c768f15ee8fc53a97da7983670bbbcaa1eb0c1f0df41",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 80057,
+      "mirror_wins": 0,
+      "peak": 151412,
+      "ticks": 151422,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14392,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 72149,
+        "peak": 151412,
+        "ticks": 14391
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14493,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 64052,
+        "peak": 130637,
+        "ticks": 14492
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29636,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49884,
+        "peak": 135276,
+        "ticks": 29635
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19264,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 52369,
+        "peak": 138885,
+        "ticks": 19263
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21453,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 58367,
+        "peak": 133172,
+        "ticks": 21452
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16645,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 61575,
+        "peak": 143868,
+        "ticks": 16644
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27564,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 66886,
+        "peak": 137856,
+        "ticks": 27563
+      },
+      {
+        "events": {},
+        "guards": 7983,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 80057,
+        "peak": 140258,
+        "ticks": 7982
+      }
+    ],
+    "label": "c83-volley-s1-03",
+    "results": "62b0ebdfd2a27a4218e501cbb732d9bd10e12b578f3f0dbf20dc89152edd5aa6",
+    "run": "m3-c83-volley-s1-03-20261230T211236419210Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 2,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "1d125fa9b6d4c1d4c588420acd10f21e6d0c8bc73ef01b2f809422bb1931d495",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 80057,
+      "mirror_wins": 0,
+      "peak": 151412,
+      "ticks": 151422,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19907,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 68018,
+        "peak": 151412,
+        "ticks": 19906
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14493,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 64052,
+        "peak": 130637,
+        "ticks": 14492
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29885,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49178,
+        "peak": 136038,
+        "ticks": 29884
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19264,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 52369,
+        "peak": 138885,
+        "ticks": 19263
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24908,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 74605,
+        "peak": 133172,
+        "ticks": 24907
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17804,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 64380,
+        "peak": 143868,
+        "ticks": 17803
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 27708,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 66722,
+        "peak": 137856,
+        "ticks": 27707
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 34876,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 67319,
+        "peak": 140258,
+        "ticks": 34875
+      }
+    ],
+    "label": "c83-volley-s1-04",
+    "results": "0d24cc36bd7f2824b725291c4f8c0719c24a5047c5105b30430d41a9057936b7",
+    "run": "m3-c83-volley-s1-04-20261230T211340004008Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 3,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "af01f06dea13ff4c83ab102819f77baa28e549cc9cc9d751fe37455057e065b6",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 74605,
+      "mirror_wins": 0,
+      "peak": 151412,
+      "ticks": 188837,
+      "total": 8,
+      "wins": 0
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14709,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 75339,
+        "peak": 153472,
+        "ticks": 14708
+      },
+      {
+        "events": {},
+        "guards": 7779,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 76396,
+        "peak": 135730,
+        "ticks": 7778
+      },
+      {
+        "events": {},
+        "guards": 8871,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 63873,
+        "peak": 136194,
+        "ticks": 8870
+      },
+      {
+        "events": {},
+        "guards": 6473,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 88419,
+        "peak": 138885,
+        "ticks": 6472
+      },
+      {
+        "events": {},
+        "guards": 6902,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 76865,
+        "peak": 133172,
+        "ticks": 6901
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15803,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 63462,
+        "peak": 143868,
+        "ticks": 15802
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22830,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 59439,
+        "peak": 137856,
+        "ticks": 22829
+      },
+      {
+        "events": {},
+        "guards": 8001,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 80059,
+        "peak": 140258,
+        "ticks": 8000
+      }
+    ],
+    "label": "c83-volley-s1-05",
+    "results": "5ba05604ece3e7dc9d34595ed48d33a0932f5e6a73c7442dec0ea6da1e3478cf",
+    "run": "m3-c83-volley-s1-05-20261230T211458091162Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 4,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "6b5acd3735e31b573b7272d7882f820ea82f19999c0675eb4565e72b0208f15a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 88419,
+      "mirror_wins": 0,
+      "peak": 153472,
+      "ticks": 91360,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14392,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 72149,
+        "peak": 151412,
+        "ticks": 14391
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14341,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 67435,
+        "peak": 130637,
+        "ticks": 14340
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29636,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49884,
+        "peak": 135276,
+        "ticks": 29635
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19264,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 52369,
+        "peak": 138885,
+        "ticks": 19263
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21223,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 56998,
+        "peak": 133172,
+        "ticks": 21222
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16645,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 61575,
+        "peak": 143868,
+        "ticks": 16644
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27564,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 66886,
+        "peak": 137856,
+        "ticks": 27563
+      },
+      {
+        "events": {},
+        "guards": 8090,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 79621,
+        "peak": 140258,
+        "ticks": 8089
+      }
+    ],
+    "label": "c83-volley-s1-06",
+    "results": "492c67a3d3b89dd9572304a99af5b0b6fa07bce43328bedaea17785abc0d71ae",
+    "run": "m3-c83-volley-s1-06-20261230T211548988536Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 5,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "586ccdabe512c4662d270400cf9f0f93de50c36ce806338850e2aee85ed1d9f2",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 79621,
+      "mirror_wins": 0,
+      "peak": 151412,
+      "ticks": 151147,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14392,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 72149,
+        "peak": 151412,
+        "ticks": 14391
+      },
+      {
+        "events": {},
+        "guards": 9084,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 69922,
+        "peak": 130215,
+        "ticks": 9083
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29229,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 48815,
+        "peak": 135276,
+        "ticks": 29228
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19264,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 52369,
+        "peak": 138885,
+        "ticks": 19263
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15357,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 74345,
+        "peak": 133172,
+        "ticks": 15356
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13215,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 60682,
+        "peak": 142126,
+        "ticks": 13214
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 20451,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 54164,
+        "peak": 134464,
+        "ticks": 20450
+      },
+      {
+        "events": {},
+        "guards": 8457,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 79049,
+        "peak": 140258,
+        "ticks": 8456
+      }
+    ],
+    "label": "c83-volley-s1-07",
+    "results": "988bface465b8d89fcd570f84dd34c696737147eb30ff90ee825d6cf4f51cd24",
+    "run": "m3-c83-volley-s1-07-20261230T211834823237Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 6,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "8e661b371b229bd25a8c1fd0844cfecd8090972faebb2de5dfe6c123a3887a85",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 79049,
+      "mirror_wins": 0,
+      "peak": 151412,
+      "ticks": 129441,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14392,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 72149,
+        "peak": 151412,
+        "ticks": 14391
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14493,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 64052,
+        "peak": 130637,
+        "ticks": 14492
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29636,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49884,
+        "peak": 135276,
+        "ticks": 29635
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19264,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 52369,
+        "peak": 138885,
+        "ticks": 19263
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15923,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 61194,
+        "peak": 133172,
+        "ticks": 15922
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16645,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 61575,
+        "peak": 143868,
+        "ticks": 16644
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27564,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 66886,
+        "peak": 137856,
+        "ticks": 27563
+      },
+      {
+        "events": {},
+        "guards": 7983,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 80057,
+        "peak": 140258,
+        "ticks": 7982
+      }
+    ],
+    "label": "c83-volley-s1-08",
+    "results": "339c02025ad438cf08505cc38ff6d5187f7b2ad09c273d28dc6b0a75db775d74",
+    "run": "m3-c83-volley-s1-08-20261230T211922926494Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 7,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "7c652047e66e61658138caad35709350f82efcbed538b14ca0fd311eb9809d86",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 80057,
+      "mirror_wins": 0,
+      "peak": 151412,
+      "ticks": 145892,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14659,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 77162,
+        "peak": 139781,
+        "ticks": 14658
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12896,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 69037,
+        "peak": 127481,
+        "ticks": 12895
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20622,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 51200,
+        "peak": 131097,
+        "ticks": 20621
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21336,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 49647,
+        "peak": 136086,
+        "ticks": 21335
+      },
+      {
+        "events": {},
+        "guards": 10143,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 66952,
+        "peak": 133172,
+        "ticks": 10142
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17645,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 60173,
+        "peak": 146113,
+        "ticks": 17644
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23052,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 49954,
+        "peak": 136130,
+        "ticks": 23051
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 24129,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 61084,
+        "peak": 140258,
+        "ticks": 24128
+      }
+    ],
+    "label": "c83-volley-s1-09",
+    "results": "0ac6568a31f8a15b3582208d4cabe227931145d37c096971692e36002c9988e9",
+    "run": "m3-c83-volley-s1-09-20261230T212020241998Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 1
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "ef38738af22a2d7224d19527fb19121e2ce4f6003d53e1b3ec36f7cf3d44f640",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 77162,
+      "mirror_wins": 0,
+      "peak": 146113,
+      "ticks": 144474,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16748,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78511,
+        "peak": 155790,
+        "ticks": 16747
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17373,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 61845,
+        "peak": 141029,
+        "ticks": 17372
+      },
+      {
+        "events": {},
+        "guards": 6560,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 71576,
+        "peak": 144610,
+        "ticks": 6559
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25339,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 54721,
+        "peak": 148385,
+        "ticks": 25338
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16811,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 74013,
+        "peak": 139379,
+        "ticks": 16810
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14695,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 64380,
+        "peak": 159087,
+        "ticks": 14694
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 25309,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 58231,
+        "peak": 141296,
+        "ticks": 25308
+      },
+      {
+        "events": {},
+        "guards": 5939,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 89391,
+        "peak": 140258,
+        "ticks": 5938
+      }
+    ],
+    "label": "c83-volley-s1-10",
+    "results": "75f38abd2b026b46b59a1c86c600852217acd6303147ce5645dd3430b12fd525",
+    "run": "m3-c83-volley-s1-10-20261230T212115590336Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 12
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "b2b691a3556d192c2654ee606bcaa6b43157e12c8a703f1f39aa43506a30f7ca",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 89391,
+      "mirror_wins": 0,
+      "peak": 159087,
+      "ticks": 128766,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15741,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 80160,
+        "peak": 156744,
+        "ticks": 15740
+      },
+      {
+        "events": {},
+        "guards": 8031,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 71944,
+        "peak": 137914,
+        "ticks": 8030
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22467,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 46007,
+        "peak": 143693,
+        "ticks": 22466
+      },
+      {
+        "events": {},
+        "guards": 7282,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 77561,
+        "peak": 138857,
+        "ticks": 7281
+      },
+      {
+        "events": {},
+        "guards": 6968,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 78604,
+        "peak": 133710,
+        "ticks": 6967
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15049,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 59857,
+        "peak": 147698,
+        "ticks": 15048
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19302,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 57669,
+        "peak": 142853,
+        "ticks": 19301
+      },
+      {
+        "events": {},
+        "guards": 8879,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 74902,
+        "peak": 140258,
+        "ticks": 8878
+      }
+    ],
+    "label": "c83-volley-s1-11",
+    "results": "c652535d08526d5288601248ab2f39827e6d58b85d5818bf1846e241a41c385c",
+    "run": "m3-c83-volley-s1-11-20261230T212211035789Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 130,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "2616e6c973c9574e27ee5ddbbe22297c2aba6462718ec7a7140147638ead70cd",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 80160,
+      "mirror_wins": 0,
+      "peak": 156744,
+      "ticks": 103711,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15592,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78628,
+        "peak": 151444,
+        "ticks": 15591
+      },
+      {
+        "events": {},
+        "guards": 8074,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 72390,
+        "peak": 128771,
+        "ticks": 8073
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23151,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 50454,
+        "peak": 137047,
+        "ticks": 23150
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17546,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 54700,
+        "peak": 138314,
+        "ticks": 17545
+      },
+      {
+        "events": {},
+        "guards": 9390,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 71379,
+        "peak": 133172,
+        "ticks": 9389
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15565,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 66208,
+        "peak": 151404,
+        "ticks": 15564
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 29470,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 58942,
+        "peak": 134624,
+        "ticks": 29469
+      },
+      {
+        "events": {},
+        "guards": 8221,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 79616,
+        "peak": 140258,
+        "ticks": 8220
+      }
+    ],
+    "label": "c83-volley-s1-12",
+    "results": "0678bd7baa6763abd21f9ea20eaf8c62c776099d5f884cdc8c2e93b2d6e7cc30",
+    "run": "m3-c83-volley-s1-12-20261230T212312562494Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 50,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "0a2523e29551a0113a72a320644b6822d177dc4df74b4436bc26b69a25338f9b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 79616,
+      "mirror_wins": 0,
+      "peak": 151444,
+      "ticks": 127001,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13657,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 77722,
+        "peak": 145958,
+        "ticks": 13656
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14618,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 83705,
+        "peak": 126337,
+        "ticks": 14617
+      },
+      {
+        "events": {},
+        "guards": 7728,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 69079,
+        "peak": 135319,
+        "ticks": 7727
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22479,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 52602,
+        "peak": 140148,
+        "ticks": 22478
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16580,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 65708,
+        "peak": 135727,
+        "ticks": 16579
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17129,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 59231,
+        "peak": 142735,
+        "ticks": 17128
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 26091,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 56185,
+        "peak": 132041,
+        "ticks": 26090
+      },
+      {
+        "events": {},
+        "guards": 12371,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 64718,
+        "peak": 142594,
+        "ticks": 12370
+      }
+    ],
+    "label": "c83-volley-s1-13",
+    "results": "33db79e100a422952fc350fe220c4e08c9f35d9cdd89e5195b46fb335998fe56",
+    "run": "m3-c83-volley-s1-13-20261230T212426329395Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 1,
+        "REST": 1,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "dc7e81db103377bca5a21c4cc45b261d776478b80ce6dafa5bb2136646a94087",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 83705,
+      "mirror_wins": 0,
+      "peak": 145958,
+      "ticks": 130645,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14414,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 77404,
+        "peak": 144521,
+        "ticks": 14413
+      },
+      {
+        "events": {},
+        "guards": 7972,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 76925,
+        "peak": 129249,
+        "ticks": 7971
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29575,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 56908,
+        "peak": 139342,
+        "ticks": 29574
+      },
+      {
+        "events": {},
+        "guards": 6230,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 92219,
+        "peak": 143032,
+        "ticks": 6229
+      },
+      {
+        "events": {},
+        "guards": 7381,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 79888,
+        "peak": 138773,
+        "ticks": 7380
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16531,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 62885,
+        "peak": 142026,
+        "ticks": 16530
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23787,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 63120,
+        "peak": 131078,
+        "ticks": 23786
+      },
+      {
+        "events": {},
+        "guards": 7023,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 84077,
+        "peak": 145410,
+        "ticks": 7022
+      }
+    ],
+    "label": "c83-volley-s1-14",
+    "results": "a22f2348b28c9e3bc984ef0706aa7e8f1c93703870559d696f1090aee86c8566",
+    "run": "m3-c83-volley-s1-14-20261230T212530085558Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 1,
+        "REST": 2,
+        "RUN_UP": 6
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "e6ab5fe120ace0f3364914608e50c10aeeb4b9214f67e175c2e3afbc96ecab4a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 92219,
+      "mirror_wins": 0,
+      "peak": 145410,
+      "ticks": 112905,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13771,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 90575,
+        "peak": 143619,
+        "ticks": 13770
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18170,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 73261,
+        "peak": 131271,
+        "ticks": 18169
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25481,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 57057,
+        "peak": 136465,
+        "ticks": 25480
+      },
+      {
+        "events": {},
+        "guards": 6410,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 113496,
+        "peak": 139702,
+        "ticks": 6409
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26964,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 66807,
+        "peak": 138774,
+        "ticks": 26963
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13935,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 65565,
+        "peak": 146398,
+        "ticks": 13934
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22411,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 59469,
+        "peak": 138635,
+        "ticks": 22410
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 26106,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 67855,
+        "peak": 145411,
+        "ticks": 26105
+      }
+    ],
+    "label": "c83-volley-s1-15",
+    "results": "18e97dca7f0e642e5e52a3ca9bd8d412b13815f2a2fb230c86d731fc6834c269",
+    "run": "m3-c83-volley-s1-15-20261230T212616235729Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 1,
+        "REST": 2,
+        "RUN_UP": 6,
+        "VOLLEY_FRAMES": 12
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "e33996bdad223eb3596c0889f45a623693edc0d78e06cc80432bc8f466db39fa",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113496,
+      "mirror_wins": 0,
+      "peak": 146398,
+      "ticks": 153240,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12802,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 103246,
+        "peak": 155738,
+        "ticks": 12801
+      },
+      {
+        "events": {},
+        "guards": 9124,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 82089,
+        "peak": 157205,
+        "ticks": 9123
+      },
+      {
+        "events": {},
+        "guards": 5566,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 89267,
+        "peak": 155681,
+        "ticks": 5565
+      },
+      {
+        "events": {},
+        "guards": 5711,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 114831,
+        "peak": 147193,
+        "ticks": 5710
+      },
+      {
+        "events": {},
+        "guards": 6901,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98015,
+        "peak": 151318,
+        "ticks": 6900
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20601,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 77228,
+        "peak": 148928,
+        "ticks": 20600
+      },
+      {
+        "events": {},
+        "guards": 8239,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 111186,
+        "peak": 152360,
+        "ticks": 8238
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 28217,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 67770,
+        "peak": 156776,
+        "ticks": 28216
+      }
+    ],
+    "label": "c83-volley-s1-16",
+    "results": "9a3b50bd560966546dfaca877ce578d5c70d19ce214dfc94e07273aeab1135c3",
+    "run": "m3-c83-volley-s1-16-20261230T212722099464Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "LIQUIDATE": 8,
+        "PRIORITY": 1,
+        "REST": 2,
+        "RUN_UP": 6,
+        "VOLLEY_FRAMES": 12
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "707b447ba3410bfb778ad06515e4c286ec10e1e0772117ea05936b3119720610",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114831,
+      "mirror_wins": 0,
+      "peak": 157205,
+      "ticks": 97153,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 102430,
+        "peak": 185254,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8482,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 81268,
+        "peak": 151013,
+        "ticks": 8481
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23512,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 54605,
+        "peak": 163271,
+        "ticks": 23511
+      },
+      {
+        "events": {},
+        "guards": 6115,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 101540,
+        "peak": 160971,
+        "ticks": 6114
+      },
+      {
+        "events": {},
+        "guards": 7914,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 101110,
+        "peak": 159959,
+        "ticks": 7913
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21200,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 78631,
+        "peak": 168647,
+        "ticks": 21199
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 82178,
+        "peak": 152658,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8141,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 87357,
+        "peak": 162354,
+        "ticks": 8140
+      }
+    ],
+    "label": "c83-volley-s1-17",
+    "results": "8ea9c878f80349a7e709d0b6fb4958c77ffea9302b1de34f193366211687d96c",
+    "run": "m3-c83-volley-s1-17-20261230T212820110567Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "LIQUIDATE": 8,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 6,
+        "YURI_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "8bafe89ad0c5439bb56001024fe9ed19e38a8060ff0ef37e444be74484454357",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102430,
+      "mirror_wins": 0,
+      "peak": 185254,
+      "ticks": 94456,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15286,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 91428,
+        "peak": 174777,
+        "ticks": 15285
+      },
+      {
+        "events": {},
+        "guards": 8817,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 83970,
+        "peak": 149575,
+        "ticks": 8816
+      },
+      {
+        "events": {},
+        "guards": 12566,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 67498,
+        "peak": 167535,
+        "ticks": 12565
+      },
+      {
+        "events": {},
+        "guards": 6855,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 93440,
+        "peak": 167602,
+        "ticks": 6854
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18288,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 86488,
+        "peak": 157604,
+        "ticks": 18287
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16968,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 80622,
+        "peak": 171255,
+        "ticks": 16967
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 91946,
+        "peak": 164172,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7383,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 85209,
+        "peak": 154900,
+        "ticks": 7382
+      }
+    ],
+    "label": "c83-volley-s1-18",
+    "results": "1a645e5e305b81cb15351d7a378d1c04620e684e0e010732df2f146c0761c76b",
+    "run": "m3-c83-volley-s1-18-20261230T212908147757Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "LIQUIDATE": 8,
+        "MUSTER_GAP": 0,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 6,
+        "YURI_SQUAD": 35
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "5d0cce03f69bd9604fcafb6c657c0e1c9b107bee895864dbd47c1b0ca4da31cc",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 93440,
+      "mirror_wins": 0,
+      "peak": 174777,
+      "ticks": 92522,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19617,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 89709,
+        "peak": 160239,
+        "ticks": 19616
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16297,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 90150,
+        "peak": 154731,
+        "ticks": 16296
+      },
+      {
+        "events": {},
+        "guards": 5895,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 94213,
+        "peak": 134978,
+        "ticks": 5894
+      },
+      {
+        "events": {},
+        "guards": 5872,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 102830,
+        "peak": 133119,
+        "ticks": 5871
+      },
+      {
+        "events": {},
+        "guards": 6159,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 110465,
+        "peak": 153352,
+        "ticks": 6158
+      },
+      {
+        "events": {},
+        "guards": 7368,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 111868,
+        "peak": 154509,
+        "ticks": 7367
+      },
+      {
+        "events": {},
+        "guards": 9953,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 86791,
+        "peak": 154873,
+        "ticks": 9952
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18842,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 71276,
+        "peak": 154351,
+        "ticks": 18841
+      },
+      {
+        "events": {},
+        "guards": 7802,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 106607,
+        "peak": 170053,
+        "ticks": 7801
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12243,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 99557,
+        "peak": 155159,
+        "ticks": 12242
+      },
+      {
+        "events": {},
+        "guards": 6688,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 124859,
+        "peak": 160864,
+        "ticks": 6687
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 37206,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 62357,
+        "peak": 155075,
+        "ticks": 37205
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21034,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 74653,
+        "peak": 156197,
+        "ticks": 21033
+      },
+      {
+        "events": {},
+        "guards": 6659,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 125006,
+        "peak": 172485,
+        "ticks": 6658
+      },
+      {
+        "events": {},
+        "guards": 6879,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 105707,
+        "peak": 146130,
+        "ticks": 6878
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23334,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 57925,
+        "peak": 153238,
+        "ticks": 23333
+      }
+    ],
+    "label": "c83-volley-s2-16",
+    "results": "152f2c1d95370a4759bb9ced94eb0269c56b47c8d1cc4dbe76ae9cf68b05029f",
+    "run": "m3-c83-volley-s2-16-20261230T212949692600Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "LIQUIDATE": 8,
+        "PRIORITY": 1,
+        "REST": 2,
+        "RUN_UP": 6,
+        "VOLLEY_FRAMES": 12
+      },
+      "stage": 2,
+      "variant": 16
+    },
+    "sha256": "707b447ba3410bfb778ad06515e4c286ec10e1e0772117ea05936b3119720610",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 125006,
+      "mirror_wins": 0,
+      "peak": 172485,
+      "ticks": 211832,
+      "total": 16,
+      "wins": 10
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 82107,
+        "peak": 175043,
+        "ticks": 18663
+      },
+      {
+        "events": {},
+        "guards": 9968,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 82554,
+        "peak": 143005,
+        "ticks": 9967
+      },
+      {
+        "events": {},
+        "guards": 7443,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 80523,
+        "peak": 147664,
+        "ticks": 7442
+      },
+      {
+        "events": {},
+        "guards": 6399,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 89797,
+        "peak": 148884,
+        "ticks": 6398
+      },
+      {
+        "events": {},
+        "guards": 6919,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 88569,
+        "peak": 150030,
+        "ticks": 6918
+      },
+      {
+        "events": {},
+        "guards": 7541,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90702,
+        "peak": 169649,
+        "ticks": 7540
+      },
+      {
+        "events": {},
+        "guards": 7985,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 92853,
+        "peak": 155556,
+        "ticks": 7984
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 82208,
+        "peak": 160153,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 8695,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 109251,
+        "peak": 162359,
+        "ticks": 8694
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19037,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 90512,
+        "peak": 145280,
+        "ticks": 19036
+      },
+      {
+        "events": {},
+        "guards": 7671,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 115350,
+        "peak": 165174,
+        "ticks": 7670
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23410,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 66154,
+        "peak": 159895,
+        "ticks": 23409
+      },
+      {
+        "events": {},
+        "guards": 7004,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 115056,
+        "peak": 163308,
+        "ticks": 7003
+      },
+      {
+        "events": {},
+        "guards": 6912,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 133887,
+        "peak": 163530,
+        "ticks": 6911
+      },
+      {
+        "events": {},
+        "guards": 8781,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 79967,
+        "peak": 143398,
+        "ticks": 8780
+      },
+      {
+        "events": {},
+        "guards": 8015,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 83531,
+        "peak": 140802,
+        "ticks": 8014
+      }
+    ],
+    "label": "c83-volley-s2-17",
+    "results": "7b23b58afede33e1b339769ee7483d2122e9e97504f311b94767f5fe8d64f8cd",
+    "run": "m3-c83-volley-s2-17-20261230T213119696970Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "LIQUIDATE": 8,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 6,
+        "YURI_SQUAD": 31
+      },
+      "stage": 2,
+      "variant": 17
+    },
+    "sha256": "8bafe89ad0c5439bb56001024fe9ed19e38a8060ff0ef37e444be74484454357",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 133887,
+      "mirror_wins": 0,
+      "peak": 175043,
+      "ticks": 169550,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15905,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 86024,
+        "peak": 159201,
+        "ticks": 15904
+      },
+      {
+        "events": {},
+        "guards": 9031,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 94947,
+        "peak": 147395,
+        "ticks": 9030
+      },
+      {
+        "events": {},
+        "guards": 7340,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 81105,
+        "peak": 153060,
+        "ticks": 7339
+      },
+      {
+        "events": {},
+        "guards": 7631,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 84662,
+        "peak": 158297,
+        "ticks": 7630
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 28995,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 57575,
+        "peak": 163906,
+        "ticks": 28994
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 30092,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 51535,
+        "peak": 174276,
+        "ticks": 30091
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14991,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 84645,
+        "peak": 153978,
+        "ticks": 14990
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20560,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 74582,
+        "peak": 181514,
+        "ticks": 20559
+      },
+      {
+        "events": {},
+        "guards": 8847,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 104105,
+        "peak": 161887,
+        "ticks": 8846
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18748,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 87064,
+        "peak": 144924,
+        "ticks": 18747
+      },
+      {
+        "events": {},
+        "guards": 7548,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 122744,
+        "peak": 173260,
+        "ticks": 7547
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18532,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 57870,
+        "peak": 156199,
+        "ticks": 18531
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17801,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 77087,
+        "peak": 171845,
+        "ticks": 17800
+      },
+      {
+        "events": {},
+        "guards": 7043,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 121173,
+        "peak": 169478,
+        "ticks": 7042
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26626,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 55841,
+        "peak": 153076,
+        "ticks": 26625
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 26310,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 67564,
+        "peak": 161603,
+        "ticks": 26309
+      }
+    ],
+    "label": "c83-volley-s2-18",
+    "results": "0bc25cd502d89f6ce82c35ce5df7302414a770dc3e7b119e50addd95dc683555",
+    "run": "m3-c83-volley-s2-18-20261230T213235706365Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "LIQUIDATE": 8,
+        "MUSTER_GAP": 0,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 6,
+        "YURI_SQUAD": 35
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "5d0cce03f69bd9604fcafb6c657c0e1c9b107bee895864dbd47c1b0ca4da31cc",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 122744,
+      "mirror_wins": 0,
+      "peak": 181514,
+      "ticks": 265984,
+      "total": 16,
+      "wins": 7
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14052,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 75848,
+        "peak": 151188,
+        "ticks": 14051
+      },
+      {
+        "events": {},
+        "guards": 8284,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 77478,
+        "peak": 123359,
+        "ticks": 8283
+      },
+      {
+        "events": {},
+        "guards": 8776,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 64866,
+        "peak": 125673,
+        "ticks": 8775
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 73745,
+        "peak": 115338,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 24296,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 55851,
+        "peak": 136785,
+        "ticks": 24295
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29592,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 58748,
+        "peak": 148255,
+        "ticks": 29591
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15496,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 58262,
+        "peak": 141715,
+        "ticks": 15495
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17734,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 60077,
+        "peak": 151568,
+        "ticks": 17733
+      },
+      {
+        "events": {},
+        "guards": 8041,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 86724,
+        "peak": 155526,
+        "ticks": 8040
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21999,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 78116,
+        "peak": 133020,
+        "ticks": 21998
+      },
+      {
+        "events": {},
+        "guards": 6794,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 97158,
+        "peak": 146062,
+        "ticks": 6793
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 37733,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 55944,
+        "peak": 138981,
+        "ticks": 37732
+      },
+      {
+        "events": {},
+        "guards": 6168,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 97211,
+        "peak": 141296,
+        "ticks": 6167
+      },
+      {
+        "events": {},
+        "guards": 7468,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 96345,
+        "peak": 151714,
+        "ticks": 7467
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24689,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 56538,
+        "peak": 135553,
+        "ticks": 24688
+      },
+      {
+        "events": {},
+        "guards": 5933,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 103147,
+        "peak": 144294,
+        "ticks": 5932
+      }
+    ],
+    "label": "c83-volley-s2-05",
+    "results": "f9c1ad46240db3ef640caaada9ae93a3045341550f94d6cf6d684d2e6b3743c8",
+    "run": "m3-c83-volley-s2-05-20261230T213427130623Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 4,
+        "REST": 0,
+        "RUN_UP": 6
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "6b5acd3735e31b573b7272d7882f820ea82f19999c0675eb4565e72b0208f15a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103147,
+      "mirror_wins": 0,
+      "peak": 155526,
+      "ticks": 243292,
+      "total": 16,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14449,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 75873,
+        "peak": 157394,
+        "ticks": 14448
+      },
+      {
+        "events": {},
+        "guards": 8658,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 82946,
+        "peak": 121890,
+        "ticks": 8657
+      },
+      {
+        "events": {},
+        "guards": 6601,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 71649,
+        "peak": 128729,
+        "ticks": 6600
+      },
+      {
+        "events": {},
+        "guards": 6622,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 75286,
+        "peak": 119846,
+        "ticks": 6621
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24738,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 52373,
+        "peak": 139268,
+        "ticks": 24737
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23242,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 55161,
+        "peak": 147953,
+        "ticks": 23241
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14797,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 71929,
+        "peak": 140625,
+        "ticks": 14796
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16675,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 58276,
+        "peak": 145438,
+        "ticks": 16674
+      },
+      {
+        "events": {},
+        "guards": 8072,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 89903,
+        "peak": 155369,
+        "ticks": 8071
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10390,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 89198,
+        "peak": 131599,
+        "ticks": 10389
+      },
+      {
+        "events": {},
+        "guards": 6964,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 99366,
+        "peak": 151212,
+        "ticks": 6963
+      },
+      {
+        "events": {},
+        "guards": 6855,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 72999,
+        "peak": 139406,
+        "ticks": 6854
+      },
+      {
+        "events": {},
+        "guards": 7025,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 93226,
+        "peak": 139227,
+        "ticks": 7024
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20058,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 59308,
+        "peak": 153467,
+        "ticks": 20057
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17602,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 67009,
+        "peak": 131144,
+        "ticks": 17601
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 24744,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 65299,
+        "peak": 144559,
+        "ticks": 24743
+      }
+    ],
+    "label": "c83-volley-s2-14",
+    "results": "af4c06c2ef44d30ba36880ba2743676ac4d039d0aeed27aa58447dbb6d3a7888",
+    "run": "m3-c83-volley-s2-14-20261230T213614265806Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "PRIORITY": 1,
+        "REST": 2,
+        "RUN_UP": 6
+      },
+      "stage": 2,
+      "variant": 14
+    },
+    "sha256": "e6ab5fe120ace0f3364914608e50c10aeeb4b9214f67e175c2e3afbc96ecab4a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99366,
+      "mirror_wins": 0,
+      "peak": 157394,
+      "ticks": 217476,
+      "total": 16,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 102430,
+        "peak": 185254,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8482,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 81268,
+        "peak": 151013,
+        "ticks": 8481
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 82107,
+        "peak": 175043,
+        "ticks": 18663
+      },
+      {
+        "events": {},
+        "guards": 9968,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 82554,
+        "peak": 143005,
+        "ticks": 9967
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YS005",
+        "outcome": "timeout",
+        "p99": 58272,
+        "peak": 155452,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19407,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 70412,
+        "peak": 178798,
+        "ticks": 19406
+      },
+      {
+        "events": {},
+        "guards": 7443,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 80523,
+        "peak": 147664,
+        "ticks": 7442
+      },
+      {
+        "events": {},
+        "guards": 6399,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 89797,
+        "peak": 148884,
+        "ticks": 6398
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 8645,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 81375,
+        "peak": 170834,
+        "ticks": 8644
+      },
+      {
+        "events": {},
+        "guards": 6711,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 144066,
+        "ticks": 6710
+      },
+      {
+        "events": {},
+        "guards": 6714,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 83835,
+        "peak": 149544,
+        "ticks": 6713
+      },
+      {
+        "events": {},
+        "guards": 7124,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 83593,
+        "peak": 138999,
+        "ticks": 7123
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23512,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 54605,
+        "peak": 163271,
+        "ticks": 23511
+      },
+      {
+        "events": {},
+        "guards": 6115,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 101540,
+        "peak": 160971,
+        "ticks": 6114
+      },
+      {
+        "events": {},
+        "guards": 6919,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 88569,
+        "peak": 150030,
+        "ticks": 6918
+      },
+      {
+        "events": {},
+        "guards": 7541,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90702,
+        "peak": 169649,
+        "ticks": 7540
+      },
+      {
+        "events": {},
+        "guards": 6639,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94667,
+        "peak": 153908,
+        "ticks": 6638
+      },
+      {
+        "events": {},
+        "guards": 6170,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 94026,
+        "peak": 163879,
+        "ticks": 6169
+      },
+      {
+        "events": {},
+        "guards": 7914,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 101110,
+        "peak": 159959,
+        "ticks": 7913
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21200,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 78631,
+        "peak": 168647,
+        "ticks": 21199
+      },
+      {
+        "events": {},
+        "guards": 7985,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 92853,
+        "peak": 155556,
+        "ticks": 7984
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 82208,
+        "peak": 160153,
+        "ticks": 15121
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18910,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 84776,
+        "peak": 159746,
+        "ticks": 18909
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18393,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 72681,
+        "peak": 158372,
+        "ticks": 18392
+      },
+      {
+        "events": {},
+        "guards": 8695,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 109251,
+        "peak": 162359,
+        "ticks": 8694
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19037,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 90512,
+        "peak": 145280,
+        "ticks": 19036
+      },
+      {
+        "events": {},
+        "guards": 8877,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 109429,
+        "peak": 154919,
+        "ticks": 8876
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 83180,
+        "peak": 152042,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8788,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 101450,
+        "peak": 154515,
+        "ticks": 8787
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 101709,
+        "peak": 140788,
+        "ticks": 9843
+      },
+      {
+        "events": {},
+        "guards": 7671,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 115350,
+        "peak": 165174,
+        "ticks": 7670
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23410,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 66154,
+        "peak": 159895,
+        "ticks": 23409
+      },
+      {
+        "events": {},
+        "guards": 7422,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 114619,
+        "peak": 150347,
+        "ticks": 7421
+      },
+      {
+        "events": {},
+        "guards": 7996,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 102462,
+        "peak": 137730,
+        "ticks": 7995
+      },
+      {
+        "events": {},
+        "guards": 8978,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 97601,
+        "peak": 168833,
+        "ticks": 8977
+      },
+      {
+        "events": {},
+        "guards": 8401,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 84154,
+        "peak": 138449,
+        "ticks": 8400
+      },
+      {
+        "events": {},
+        "guards": 7004,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 115056,
+        "peak": 163308,
+        "ticks": 7003
+      },
+      {
+        "events": {},
+        "guards": 6912,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 133887,
+        "peak": 163530,
+        "ticks": 6911
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16232,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 77044,
+        "peak": 161629,
+        "ticks": 16231
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23174,
+        "key": "YS076",
+        "outcome": "loss",
+        "p99": 67249,
+        "peak": 175346,
+        "ticks": 23173
+      },
+      {
+        "events": {},
+        "guards": 6823,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 92291,
+        "peak": 169846,
+        "ticks": 6822
+      },
+      {
+        "events": {},
+        "guards": 6747,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 126272,
+        "peak": 163941,
+        "ticks": 6746
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 82178,
+        "peak": 152658,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8141,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 87357,
+        "peak": 162354,
+        "ticks": 8140
+      },
+      {
+        "events": {},
+        "guards": 8781,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 79967,
+        "peak": 143398,
+        "ticks": 8780
+      },
+      {
+        "events": {},
+        "guards": 8015,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 83531,
+        "peak": 140802,
+        "ticks": 8014
+      },
+      {
+        "events": {},
+        "guards": 7605,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 80431,
+        "peak": 160763,
+        "ticks": 7604
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22949,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 71839,
+        "peak": 170751,
+        "ticks": 22948
+      }
+    ],
+    "label": "c83-volley-s3-17",
+    "results": "cd49a2d94edad37005b6a158f47d38c5ca28354f489b74e17a4e5bb21de12c8e",
+    "run": "m3-c83-volley-s3-17-20261230T213748980029Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "LIQUIDATE": 8,
+        "PRIORITY": 1,
+        "REST": 0,
+        "RUN_UP": 6,
+        "YURI_SQUAD": 31
+      },
+      "stage": 3,
+      "variant": 17
+    },
+    "sha256": "8bafe89ad0c5439bb56001024fe9ed19e38a8060ff0ef37e444be74484454357",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 12,
+            "timeout": 1,
+            "win": 35
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 133887,
+      "mirror_wins": 0,
+      "peak": 185254,
+      "ticks": 566048,
+      "total": 48,
+      "wins": 35
+    }
+  },
+  {
+    "change": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12802,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 103246,
+        "peak": 155738,
+        "ticks": 12801
+      },
+      {
+        "events": {},
+        "guards": 9124,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 82089,
+        "peak": 157205,
+        "ticks": 9123
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19617,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 89709,
+        "peak": 160239,
+        "ticks": 19616
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16297,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 90150,
+        "peak": 154731,
+        "ticks": 16296
+      },
+      {
+        "events": {},
+        "guards": 10072,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103463,
+        "peak": 135803,
+        "ticks": 10071
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20070,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 77467,
+        "peak": 143789,
+        "ticks": 20069
+      },
+      {
+        "events": {},
+        "guards": 5895,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 94213,
+        "peak": 134978,
+        "ticks": 5894
+      },
+      {
+        "events": {},
+        "guards": 5872,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 102830,
+        "peak": 133119,
+        "ticks": 5871
+      },
+      {
+        "events": {},
+        "guards": 5788,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 99744,
+        "peak": 145990,
+        "ticks": 5787
+      },
+      {
+        "events": {},
+        "guards": 5785,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 101099,
+        "peak": 133700,
+        "ticks": 5784
+      },
+      {
+        "events": {},
+        "guards": 5332,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 93763,
+        "peak": 136229,
+        "ticks": 5331
+      },
+      {
+        "events": {},
+        "guards": 5668,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 99130,
+        "peak": 120172,
+        "ticks": 5667
+      },
+      {
+        "events": {},
+        "guards": 5566,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 89267,
+        "peak": 155681,
+        "ticks": 5565
+      },
+      {
+        "events": {},
+        "guards": 5711,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 114831,
+        "peak": 147193,
+        "ticks": 5710
+      },
+      {
+        "events": {},
+        "guards": 6159,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 110465,
+        "peak": 153352,
+        "ticks": 6158
+      },
+      {
+        "events": {},
+        "guards": 7368,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 111868,
+        "peak": 154509,
+        "ticks": 7367
+      },
+      {
+        "events": {},
+        "guards": 5523,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 101039,
+        "peak": 118581,
+        "ticks": 5522
+      },
+      {
+        "events": {},
+        "guards": 5944,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 114339,
+        "peak": 146458,
+        "ticks": 5943
+      },
+      {
+        "events": {},
+        "guards": 6901,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98015,
+        "peak": 151318,
+        "ticks": 6900
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20601,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 77228,
+        "peak": 148928,
+        "ticks": 20600
+      },
+      {
+        "events": {},
+        "guards": 9953,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 86791,
+        "peak": 154873,
+        "ticks": 9952
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18842,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 71276,
+        "peak": 154351,
+        "ticks": 18841
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YS041",
+        "outcome": "timeout",
+        "p99": 60910,
+        "peak": 154567,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14995,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 85334,
+        "peak": 148914,
+        "ticks": 14994
+      },
+      {
+        "events": {},
+        "guards": 7802,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 106607,
+        "peak": 170053,
+        "ticks": 7801
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12243,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 99557,
+        "peak": 155159,
+        "ticks": 12242
+      },
+      {
+        "events": {},
+        "guards": 8884,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 106907,
+        "peak": 157370,
+        "ticks": 8883
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17989,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 89199,
+        "peak": 155991,
+        "ticks": 17988
+      },
+      {
+        "events": {},
+        "guards": 8637,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 105764,
+        "peak": 154693,
+        "ticks": 8636
+      },
+      {
+        "events": {},
+        "guards": 8910,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 115123,
+        "peak": 138935,
+        "ticks": 8909
+      },
+      {
+        "events": {},
+        "guards": 6688,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 124859,
+        "peak": 160864,
+        "ticks": 6687
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 37206,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 62357,
+        "peak": 155075,
+        "ticks": 37205
+      },
+      {
+        "events": {},
+        "guards": 7119,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 123607,
+        "peak": 150818,
+        "ticks": 7118
+      },
+      {
+        "events": {},
+        "guards": 6227,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 100614,
+        "peak": 133117,
+        "ticks": 6226
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 124268,
+        "peak": 157543,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 96274,
+        "peak": 135429,
+        "ticks": 6624
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21034,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 74653,
+        "peak": 156197,
+        "ticks": 21033
+      },
+      {
+        "events": {},
+        "guards": 6659,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 125006,
+        "peak": 172485,
+        "ticks": 6658
+      },
+      {
+        "events": {},
+        "guards": 6951,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 112470,
+        "peak": 147298,
+        "ticks": 6950
+      },
+      {
+        "events": {},
+        "guards": 6506,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 126139,
+        "peak": 160210,
+        "ticks": 6505
+      },
+      {
+        "events": {},
+        "guards": 7347,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 78953,
+        "peak": 160950,
+        "ticks": 7346
+      },
+      {
+        "events": {},
+        "guards": 6560,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 126790,
+        "peak": 164053,
+        "ticks": 6559
+      },
+      {
+        "events": {},
+        "guards": 8239,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 111186,
+        "peak": 152360,
+        "ticks": 8238
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 28217,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 67770,
+        "peak": 156776,
+        "ticks": 28216
+      },
+      {
+        "events": {},
+        "guards": 6879,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 105707,
+        "peak": 146130,
+        "ticks": 6878
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23334,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 57925,
+        "peak": 153238,
+        "ticks": 23333
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21086,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 67947,
+        "peak": 137312,
+        "ticks": 21085
+      },
+      {
+        "events": {},
+        "guards": 7055,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 129109,
+        "peak": 165876,
+        "ticks": 7054
+      }
+    ],
+    "label": "c83-volley-s3-16",
+    "results": "e2bf55e43c41ca200ef6ee9a1dc32a0c28de701cb633676adf23c9dece2322ed",
+    "run": "m3-c83-volley-s3-16-20261230T214140527096Z",
+    "settings": {
+      "design": "7ca683dcea615aceb28e396b5c8c68c951372c6dad681f315fabc4dc8f9a6f4d",
+      "settings": {
+        "FIRE_MARGIN": 75,
+        "LIQUIDATE": 8,
+        "PRIORITY": 1,
+        "REST": 2,
+        "RUN_UP": 6,
+        "VOLLEY_FRAMES": 12
+      },
+      "stage": 3,
+      "variant": 16
+    },
+    "sha256": "707b447ba3410bfb778ad06515e4c286ec10e1e0772117ea05936b3119720610",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 12,
+            "timeout": 1,
+            "win": 35
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 129109,
+      "mirror_wins": 0,
+      "peak": 172485,
+      "ticks": 554682,
+      "total": 48,
+      "wins": 35
+    }
+  }
+]

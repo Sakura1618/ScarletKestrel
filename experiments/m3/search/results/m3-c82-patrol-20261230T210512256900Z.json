@@ -1,0 +1,472 @@
+{
+  "design": {
+    "base": {
+      "LIQUIDATE": 0,
+      "PARAS": 0,
+      "PATROL": 2,
+      "ROCKETS": 6,
+      "TRAIN_AFTER": 14
+    },
+    "groups": "AS",
+    "label": "c82-patrol",
+    "perfect_tiebreak": true,
+    "question": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest.",
+    "stages": [
+      {
+        "advance": 4,
+        "selection": "1,2,37,38,49,50"
+      },
+      {
+        "advance": 2,
+        "selection": "3,4,5,6,13,14,39,40,41,42,51,52,53,54,85,86"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "ROCKETS": 0
+      },
+      {
+        "ROCKETS": 4,
+        "TRAIN_AFTER": 20
+      },
+      {
+        "PATROL": 3,
+        "ROCKETS": 9,
+        "TRAIN_AFTER": 10
+      },
+      {
+        "FLIGHT_ROLE": 2,
+        "PATROL": 1,
+        "ROCKETS": 10,
+        "TRAIN_AFTER": 10
+      },
+      {
+        "FLIGHT_ROLE": 3,
+        "PATROL": 2,
+        "ROCKETS": 10,
+        "TRAIN_AFTER": 10
+      },
+      {
+        "FLIGHT_ROLE": 4,
+        "PATROL": 3,
+        "ROCKETS": 10,
+        "TRAIN_AFTER": 10
+      },
+      {
+        "PARAS": 1,
+        "ROCKETS": 4,
+        "TRAIN_AFTER": 17
+      },
+      {
+        "FLIGHT_ROLE": 3,
+        "PARAS": 1,
+        "ROCKETS": 6,
+        "TRAIN_AFTER": 14
+      },
+      {
+        "FLIGHT_ROLE": 1,
+        "PARAS": 1,
+        "PATROL": 2,
+        "ROCKETS": 9,
+        "TRAIN_AFTER": 11
+      },
+      {
+        "FLIGHT_ROLE": 2,
+        "PATROL": 1,
+        "ROCKETS": 7,
+        "TRAIN_AFTER": 21
+      },
+      {
+        "PARAS": 1,
+        "PATROL": 1,
+        "ROCKETS": 3,
+        "TRAIN_AFTER": 25
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        1,
+        9,
+        3,
+        2
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 1,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 2,
+            "ROCKETS": 0,
+            "TRAIN_AFTER": 14
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-02-20261230T210649443154Z",
+          "score": [
+            0,
+            -2,
+            0,
+            15207
+          ],
+          "sha": "615977cc536770587162d3fff03835d2b5bf8dfd2efe9855e4d353ecad9f4069"
+        },
+        {
+          "index": 9,
+          "params": {
+            "FLIGHT_ROLE": 1,
+            "LIQUIDATE": 0,
+            "PARAS": 1,
+            "PATROL": 2,
+            "ROCKETS": 9,
+            "TRAIN_AFTER": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-10-20261230T211813072781Z",
+          "score": [
+            0,
+            -2,
+            0,
+            31109
+          ],
+          "sha": "f31c5e45190ce1fe055a8908fbaca9d22f5af96b8d55246d3b0a437a969320a2"
+        },
+        {
+          "index": 3,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 3,
+            "ROCKETS": 9,
+            "TRAIN_AFTER": 10
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-04-20261230T210857408273Z",
+          "score": [
+            0,
+            -2,
+            0,
+            31121
+          ],
+          "sha": "f70413954230db10b30a312b7e864bf3f3b712acbc6f548f93713abc796e9769"
+        },
+        {
+          "index": 2,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 2,
+            "ROCKETS": 4,
+            "TRAIN_AFTER": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-03-20261230T210747967544Z",
+          "score": [
+            0,
+            -1,
+            0,
+            6830
+          ],
+          "sha": "cf97b3c3db05d0ecca2f586335c2cd78a005605f7231b042431b8b87c5efb3f9"
+        },
+        {
+          "index": 10,
+          "params": {
+            "FLIGHT_ROLE": 2,
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 1,
+            "ROCKETS": 7,
+            "TRAIN_AFTER": 21
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-11-20261230T211928912446Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8718
+          ],
+          "sha": "a91d8f653859f008232d7fb01d9b570df7e5e73f4ac02d357f550819fcb68f6d"
+        },
+        {
+          "index": 7,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 1,
+            "PATROL": 2,
+            "ROCKETS": 4,
+            "TRAIN_AFTER": 17
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-08-20261230T211359127867Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8730
+          ],
+          "sha": "44224c9fbafae2195cba123b4d96262355d7c815a83ca60a81ab48346ac0f2f4"
+        },
+        {
+          "index": 8,
+          "params": {
+            "FLIGHT_ROLE": 3,
+            "LIQUIDATE": 0,
+            "PARAS": 1,
+            "PATROL": 2,
+            "ROCKETS": 6,
+            "TRAIN_AFTER": 14
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-09-20261230T211511888448Z",
+          "score": [
+            0,
+            -1,
+            0,
+            9132
+          ],
+          "sha": "2671d7309f8f2d8b88684ddc011bf705078d0b5eda4dd17a6dbd4b16a8486d0a"
+        },
+        {
+          "index": 11,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 1,
+            "PATROL": 1,
+            "ROCKETS": 3,
+            "TRAIN_AFTER": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-12-20261230T212028512123Z",
+          "score": [
+            0,
+            -1,
+            0,
+            9541
+          ],
+          "sha": "a36a19a577a23b44249c106a36c0ed6f34c823ac919dc937dd4f4e2d6159f204"
+        },
+        {
+          "index": 0,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 2,
+            "ROCKETS": 6,
+            "TRAIN_AFTER": 14
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-01-20261230T210518469863Z",
+          "score": [
+            0,
+            -1,
+            0,
+            10215
+          ],
+          "sha": "032928898a58e53568ecad2c236ca7b351538f16f34ae8bf6a9832610e4d9de9"
+        },
+        {
+          "index": 4,
+          "params": {
+            "FLIGHT_ROLE": 2,
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 1,
+            "ROCKETS": 10,
+            "TRAIN_AFTER": 10
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-05-20261230T211007949944Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "0109bca340c5d50b3dcf44d21542bb6ae0881cc2e45244d8584d8a891265bf74"
+        },
+        {
+          "index": 5,
+          "params": {
+            "FLIGHT_ROLE": 3,
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 2,
+            "ROCKETS": 10,
+            "TRAIN_AFTER": 10
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-06-20261230T211121962740Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "2fb73c46080241489d6f142721cd651ce4acaa015d5cb09f8f8ab9774c01963e"
+        },
+        {
+          "index": 6,
+          "params": {
+            "FLIGHT_ROLE": 4,
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 3,
+            "ROCKETS": 10,
+            "TRAIN_AFTER": 10
+          },
+          "prior_perfect": true,
+          "run": "m3-c82-patrol-s1-07-20261230T211238116695Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "5587021b68145ac5b12efaedb73e70784c1bed392547b8aae117e7905f3a7681"
+        }
+      ]
+    },
+    {
+      "advance": [
+        1,
+        2
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 1,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 2,
+            "ROCKETS": 0,
+            "TRAIN_AFTER": 14
+          },
+          "prior_perfect": false,
+          "run": "m3-c82-patrol-s2-02-20261230T212127356369Z",
+          "score": [
+            0,
+            -8,
+            -3,
+            66274
+          ],
+          "sha": "615977cc536770587162d3fff03835d2b5bf8dfd2efe9855e4d353ecad9f4069"
+        },
+        {
+          "index": 2,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 2,
+            "ROCKETS": 4,
+            "TRAIN_AFTER": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c82-patrol-s2-03-20261230T212820317332Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            55131
+          ],
+          "sha": "cf97b3c3db05d0ecca2f586335c2cd78a005605f7231b042431b8b87c5efb3f9"
+        },
+        {
+          "index": 9,
+          "params": {
+            "FLIGHT_ROLE": 1,
+            "LIQUIDATE": 0,
+            "PARAS": 1,
+            "PATROL": 2,
+            "ROCKETS": 9,
+            "TRAIN_AFTER": 11
+          },
+          "prior_perfect": false,
+          "run": "m3-c82-patrol-s2-10-20261230T212308579696Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            77351
+          ],
+          "sha": "f31c5e45190ce1fe055a8908fbaca9d22f5af96b8d55246d3b0a437a969320a2"
+        },
+        {
+          "index": 3,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 3,
+            "ROCKETS": 9,
+            "TRAIN_AFTER": 10
+          },
+          "prior_perfect": false,
+          "run": "m3-c82-patrol-s2-04-20261230T212548233634Z",
+          "score": [
+            0,
+            -2,
+            0,
+            38835
+          ],
+          "sha": "f70413954230db10b30a312b7e864bf3f3b712acbc6f548f93713abc796e9769"
+        }
+      ]
+    },
+    {
+      "advance": [
+        1
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 1,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 2,
+            "ROCKETS": 0,
+            "TRAIN_AFTER": 14
+          },
+          "prior_perfect": false,
+          "run": "m3-c82-patrol-s3-02-20261230T213053043814Z",
+          "score": [
+            0,
+            -36,
+            -16,
+            251866
+          ],
+          "sha": "615977cc536770587162d3fff03835d2b5bf8dfd2efe9855e4d353ecad9f4069"
+        },
+        {
+          "index": 2,
+          "params": {
+            "LIQUIDATE": 0,
+            "PARAS": 0,
+            "PATROL": 2,
+            "ROCKETS": 4,
+            "TRAIN_AFTER": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c82-patrol-s3-03-20261230T213427162499Z",
+          "score": [
+            0,
+            -25,
+            -8,
+            195010
+          ],
+          "sha": "cf97b3c3db05d0ecca2f586335c2cd78a005605f7231b042431b8b87c5efb3f9"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c82-patrol-20261230T210512256900Z"
+}

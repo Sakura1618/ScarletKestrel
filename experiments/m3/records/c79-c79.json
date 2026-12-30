@@ -1,0 +1,3764 @@
+[
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15060,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 76663,
+        "peak": 145484,
+        "ticks": 15059
+      },
+      {
+        "events": {},
+        "guards": 8164,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 73627,
+        "peak": 139132,
+        "ticks": 8163
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18902,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 45871,
+        "peak": 137937,
+        "ticks": 18901
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18492,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 51064,
+        "peak": 141290,
+        "ticks": 18491
+      },
+      {
+        "events": {},
+        "guards": 7388,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 76249,
+        "peak": 136092,
+        "ticks": 7387
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16547,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 58291,
+        "peak": 159663,
+        "ticks": 16546
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18033,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 58534,
+        "peak": 128654,
+        "ticks": 18032
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 24893,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 65614,
+        "peak": 137846,
+        "ticks": 24892
+      }
+    ],
+    "label": "c79-tempo-s1-01",
+    "results": "416598bf5ce6239854d9f079152d09264d0f0666ae8bb438773b0eb39202c7b3",
+    "run": "m3-c79-tempo-s1-01-20261230T205721537505Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 8,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "fe1459f9b8cdc876d9ef9fa21568f43424a97dc77e7a5634c88f1e25d86a1ad2",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 76663,
+      "mirror_wins": 0,
+      "peak": 159663,
+      "ticks": 127471,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15172,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 69768,
+        "peak": 137920,
+        "ticks": 15171
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13060,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 63620,
+        "peak": 136726,
+        "ticks": 13059
+      },
+      {
+        "events": {},
+        "guards": 8206,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 66158,
+        "peak": 135326,
+        "ticks": 8205
+      },
+      {
+        "events": {},
+        "guards": 5713,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 91782,
+        "peak": 132789,
+        "ticks": 5712
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14651,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 69520,
+        "peak": 126857,
+        "ticks": 14650
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20132,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 57625,
+        "peak": 144373,
+        "ticks": 20131
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 16800,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 63011,
+        "peak": 129359,
+        "ticks": 16799
+      },
+      {
+        "events": {},
+        "guards": 5514,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 99799,
+        "peak": 160435,
+        "ticks": 5513
+      }
+    ],
+    "label": "c79-tempo-s1-02",
+    "results": "8d203173bad5285de3de31c6c46d1b836e83b116538db53c1f0cf492c818f707",
+    "run": "m3-c79-tempo-s1-02-20261230T205825669193Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 13,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "42df46b249b056fc5a64cf40e2c193d2186171ab32dd911579727b869e88cd27",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99799,
+      "mirror_wins": 0,
+      "peak": 160435,
+      "ticks": 99240,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14585,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71983,
+        "peak": 141895,
+        "ticks": 14584
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11727,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 60892,
+        "peak": 132640,
+        "ticks": 11726
+      },
+      {
+        "events": {},
+        "guards": 8206,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 66158,
+        "peak": 135326,
+        "ticks": 8205
+      },
+      {
+        "events": {},
+        "guards": 5713,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 91782,
+        "peak": 132789,
+        "ticks": 5712
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15916,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 68839,
+        "peak": 129475,
+        "ticks": 15915
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17174,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 59781,
+        "peak": 126616,
+        "ticks": 17173
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19456,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 57189,
+        "peak": 124738,
+        "ticks": 19455
+      },
+      {
+        "events": {},
+        "guards": 7010,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 83441,
+        "peak": 138351,
+        "ticks": 7009
+      }
+    ],
+    "label": "c79-tempo-s1-03",
+    "results": "f88cfc6b80b4ed4b95b56ff2eba852bd4fa76939f25cec7e5449f24be2d45df2",
+    "run": "m3-c79-tempo-s1-03-20261230T205907835171Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 18,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "3c2a34ccec72a9a34ee3d0d54abd86c04093b79217641c904197f7e9d9c2b96d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 91782,
+      "mirror_wins": 0,
+      "peak": 141895,
+      "ticks": 99779,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16390,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71998,
+        "peak": 142317,
+        "ticks": 16389
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14835,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 61863,
+        "peak": 134209,
+        "ticks": 14834
+      },
+      {
+        "events": {},
+        "guards": 8206,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 66158,
+        "peak": 135326,
+        "ticks": 8205
+      },
+      {
+        "events": {},
+        "guards": 5713,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 91782,
+        "peak": 132789,
+        "ticks": 5712
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 16342,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 70349,
+        "peak": 133603,
+        "ticks": 16341
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19816,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 59762,
+        "peak": 127465,
+        "ticks": 19815
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19456,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 57189,
+        "peak": 124738,
+        "ticks": 19455
+      },
+      {
+        "events": {},
+        "guards": 7010,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 83441,
+        "peak": 138351,
+        "ticks": 7009
+      }
+    ],
+    "label": "c79-tempo-s1-04",
+    "results": "c4ff0ad1334a49ec378c101a607f189a4ef1b9ab14c065919ef2bb3bd4d99b72",
+    "run": "m3-c79-tempo-s1-04-20261230T205956719681Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "d14ae419fceb295d6295e07971bb813eee1326305e206e1f4f91e62fff57405c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 91782,
+      "mirror_wins": 0,
+      "peak": 142317,
+      "ticks": 107760,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14585,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71983,
+        "peak": 141895,
+        "ticks": 14584
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11727,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 60892,
+        "peak": 132640,
+        "ticks": 11726
+      },
+      {
+        "events": {},
+        "guards": 4966,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 74163,
+        "peak": 133369,
+        "ticks": 4965
+      },
+      {
+        "events": {},
+        "guards": 5274,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 87727,
+        "peak": 135201,
+        "ticks": 5273
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15916,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 68839,
+        "peak": 129475,
+        "ticks": 15915
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17174,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 59781,
+        "peak": 126616,
+        "ticks": 17173
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22886,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 52659,
+        "peak": 157052,
+        "ticks": 22885
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21539,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 53060,
+        "peak": 136973,
+        "ticks": 21538
+      }
+    ],
+    "label": "c79-tempo-s1-05",
+    "results": "04b9fd5cd4ccc96d23e7b518d5e83cec119fe7b9ec2c829436dd8110ca4167c1",
+    "run": "m3-c79-tempo-s1-05-20261230T210045717352Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 18,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 13
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "90eb48a94ee220ec54755886118a2492df66e710a1587ba9049218761231e948",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87727,
+      "mirror_wins": 0,
+      "peak": 157052,
+      "ticks": 114059,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13272,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 81790,
+        "peak": 150438,
+        "ticks": 13271
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13977,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 70302,
+        "peak": 134160,
+        "ticks": 13976
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23969,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 54737,
+        "peak": 139645,
+        "ticks": 23968
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23744,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 50655,
+        "peak": 139979,
+        "ticks": 23743
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14588,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 71998,
+        "peak": 143843,
+        "ticks": 14587
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19816,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 59762,
+        "peak": 127465,
+        "ticks": 19815
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 25236,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 60200,
+        "peak": 137147,
+        "ticks": 25235
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21459,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 61333,
+        "peak": 147453,
+        "ticks": 21458
+      }
+    ],
+    "label": "c79-tempo-s1-06",
+    "results": "face5d78e583a5bdbf2589b5e4b9518e1768cbf0fc810a39586e1bc1c3026a49",
+    "run": "m3-c79-tempo-s1-06-20261230T210135026590Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 23
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "a57ae6654335b097c80a9c7d1cc883d00ccedd83e2c7e113d6430a154d393881",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 81790,
+      "mirror_wins": 0,
+      "peak": 150438,
+      "ticks": 156053,
+      "total": 8,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20116,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 74653,
+        "peak": 162444,
+        "ticks": 20115
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13989,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 68699,
+        "peak": 150802,
+        "ticks": 13988
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27178,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 57003,
+        "peak": 141722,
+        "ticks": 27177
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 89725,
+        "peak": 140723,
+        "ticks": 6829
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16770,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 67973,
+        "peak": 140303,
+        "ticks": 16769
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20168,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 62219,
+        "peak": 138215,
+        "ticks": 20167
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22884,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 56389,
+        "peak": 137940,
+        "ticks": 22883
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23057,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 57488,
+        "peak": 136469,
+        "ticks": 23056
+      }
+    ],
+    "label": "c79-tempo-s1-07",
+    "results": "c2238539abe3e60056489ac6ab1d0450f09fbb72ab544b77eb09fb5484be873d",
+    "run": "m3-c79-tempo-s1-07-20261230T210235196488Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "aac11f55286a2bfe62cb62daae9b9b4bba972ec4209d1fc059d5b017491d0723",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 89725,
+      "mirror_wins": 0,
+      "peak": 162444,
+      "ticks": 150984,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14856,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78056,
+        "peak": 144616,
+        "ticks": 14855
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14588,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 73158,
+        "peak": 134667,
+        "ticks": 14587
+      },
+      {
+        "events": {},
+        "guards": 5365,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 78166,
+        "peak": 134604,
+        "ticks": 5364
+      },
+      {
+        "events": {},
+        "guards": 5447,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 92282,
+        "peak": 134188,
+        "ticks": 5446
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15650,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 66804,
+        "peak": 134712,
+        "ticks": 15649
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15233,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 61895,
+        "peak": 129040,
+        "ticks": 15232
+      },
+      {
+        "events": {},
+        "guards": 6492,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 79404,
+        "peak": 139358,
+        "ticks": 6491
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23113,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 47905,
+        "peak": 139177,
+        "ticks": 23112
+      }
+    ],
+    "label": "c79-tempo-s1-08",
+    "results": "32fd507f58ff798e09b4548933107d5ea480a2d79b0e474795b2c7a22a812671",
+    "run": "m3-c79-tempo-s1-08-20261230T210333820723Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "963471552fd1c43921e3a208182350f2646c3f370e44e9934d2f0bf1da446b9d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 92282,
+      "mirror_wins": 0,
+      "peak": 144616,
+      "ticks": 100736,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13389,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71762,
+        "peak": 130051,
+        "ticks": 13388
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14921,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 68178,
+        "peak": 127418,
+        "ticks": 14920
+      },
+      {
+        "events": {},
+        "guards": 5476,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 74826,
+        "peak": 126651,
+        "ticks": 5475
+      },
+      {
+        "events": {},
+        "guards": 6308,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 81602,
+        "peak": 126580,
+        "ticks": 6307
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15804,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 57291,
+        "peak": 116737,
+        "ticks": 15803
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18064,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 57223,
+        "peak": 113115,
+        "ticks": 18063
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18385,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 58110,
+        "peak": 122965,
+        "ticks": 18384
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21229,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 68476,
+        "peak": 134002,
+        "ticks": 21228
+      }
+    ],
+    "label": "c79-tempo-s1-09",
+    "results": "4d5e212587220a832e50a995e3e7908cd98737259535e475aeb0e23550286d9d",
+    "run": "m3-c79-tempo-s1-09-20261230T210426057606Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_BARRACKS": 3,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "20c8882cac97829902fb37983565fe654cc469f1b6d8037f3fe29503c4bae6c9",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 81602,
+      "mirror_wins": 0,
+      "peak": 134002,
+      "ticks": 113568,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14567,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71957,
+        "peak": 127514,
+        "ticks": 14566
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14858,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 72058,
+        "peak": 126735,
+        "ticks": 14857
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17996,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 47381,
+        "peak": 135505,
+        "ticks": 17995
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22211,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 54206,
+        "peak": 131381,
+        "ticks": 22210
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15176,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 56284,
+        "peak": 123846,
+        "ticks": 15175
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18064,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 57223,
+        "peak": 113115,
+        "ticks": 18063
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23311,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 63399,
+        "peak": 135868,
+        "ticks": 23310
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 20385,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 59636,
+        "peak": 110236,
+        "ticks": 20384
+      }
+    ],
+    "label": "c79-tempo-s1-10",
+    "results": "c2d295d3926d995a3af0dc44c7400b53612a756c2867769b9855918acd58e9cd",
+    "run": "m3-c79-tempo-s1-10-20261230T210514454410Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_BARRACKS": 3,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 24
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "2486705b5d0e4a63b30d2cc435ac7511988de8453036feee5558e6de4829425c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 72058,
+      "mirror_wins": 0,
+      "peak": 135868,
+      "ticks": 146560,
+      "total": 8,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16097,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 73560,
+        "peak": 109105,
+        "ticks": 16096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14996,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 65519,
+        "peak": 110806,
+        "ticks": 14995
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16458,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49878,
+        "peak": 116052,
+        "ticks": 16457
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17081,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 51086,
+        "peak": 118580,
+        "ticks": 17080
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13457,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 55527,
+        "peak": 114489,
+        "ticks": 13456
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20433,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 62274,
+        "peak": 120719,
+        "ticks": 20432
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20840,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 50691,
+        "peak": 125691,
+        "ticks": 20839
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22382,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 46906,
+        "peak": 128407,
+        "ticks": 22381
+      }
+    ],
+    "label": "c79-tempo-s1-11",
+    "results": "47c7a361379bc3b9a9037c97621a1b13b2920297678c83f8e5ece3476e41dc66",
+    "run": "m3-c79-tempo-s1-11-20261230T210619390404Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_BARRACKS": 4,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 26
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "a6a32300eb3a2023306524e4f7619a828508b46686f825011eea2650f90f58b6",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 73560,
+      "mirror_wins": 0,
+      "peak": 128407,
+      "ticks": 141736,
+      "total": 8,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16253,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 72551,
+        "peak": 116563,
+        "ticks": 16252
+      },
+      {
+        "events": {},
+        "guards": 9441,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 67744,
+        "peak": 120540,
+        "ticks": 9440
+      },
+      {
+        "events": {},
+        "guards": 11316,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 55828,
+        "peak": 133277,
+        "ticks": 11315
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12937,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 61490,
+        "peak": 128316,
+        "ticks": 12936
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18105,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 61114,
+        "peak": 123703,
+        "ticks": 18104
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21270,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 61386,
+        "peak": 123036,
+        "ticks": 21269
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20064,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 60100,
+        "peak": 115458,
+        "ticks": 20063
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22025,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 53259,
+        "peak": 136149,
+        "ticks": 22024
+      }
+    ],
+    "label": "c79-tempo-s1-12",
+    "results": "bb491d23b6ee210e1c2531921c62c40a2e3a9af33e7f58326a6a72ed896d3b87",
+    "run": "m3-c79-tempo-s1-12-20261230T210717994814Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_BARRACKS": 1,
+        "YURI_HOME": 22,
+        "YURI_MINES": 1,
+        "YURI_REINFORCE": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "531e55b77449a502ae51c22f92b113103dbde02c984a2affc139599c7a985552",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 72551,
+      "mirror_wins": 0,
+      "peak": 136149,
+      "ticks": 131403,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13389,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71762,
+        "peak": 130051,
+        "ticks": 13388
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14921,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 68178,
+        "peak": 127418,
+        "ticks": 14920
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27132,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 49936,
+        "peak": 125154,
+        "ticks": 27131
+      },
+      {
+        "events": {},
+        "guards": 5592,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 80613,
+        "peak": 131286,
+        "ticks": 5591
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15804,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 57291,
+        "peak": 116737,
+        "ticks": 15803
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18064,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 57223,
+        "peak": 113115,
+        "ticks": 18063
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23629,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 62081,
+        "peak": 142278,
+        "ticks": 23628
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22714,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 61481,
+        "peak": 133695,
+        "ticks": 22713
+      }
+    ],
+    "label": "c79-tempo-s1-13",
+    "results": "44a83a8b44aea9411a502b8ab29c1ef24ca589cd9897662ca427d9e4153d01b2",
+    "run": "m3-c79-tempo-s1-13-20261230T210815485089Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_BARRACKS": 3,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 11
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "0c2e5a9dcbd8cd1214a831ce8fbd8914e3dc3d6793b47bf2a9ba199810ba9322",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 80613,
+      "mirror_wins": 0,
+      "peak": 142278,
+      "ticks": 141237,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18337,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 70265,
+        "peak": 145226,
+        "ticks": 18336
+      },
+      {
+        "events": {},
+        "guards": 8377,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 71614,
+        "peak": 134789,
+        "ticks": 8376
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 25459,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 52517,
+        "peak": 123775,
+        "ticks": 25458
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 38020,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 54578,
+        "peak": 157289,
+        "ticks": 38019
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16795,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 76901,
+        "peak": 125598,
+        "ticks": 16794
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23577,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 67450,
+        "peak": 150559,
+        "ticks": 23576
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21132,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 51462,
+        "peak": 107962,
+        "ticks": 21131
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19933,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 45645,
+        "peak": 62664,
+        "ticks": 19932
+      }
+    ],
+    "label": "c79-tempo-s1-14",
+    "results": "f3732ccb1f1533512c9e3ba25fe2eeff9e6a66eaf5c623b88a2acb31fe838bf4",
+    "run": "m3-c79-tempo-s1-14-20261230T210907820111Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "ORE_FIRST": 1,
+        "REPLAN_UNTIL": 4600,
+        "YURI_HOME": 18,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "e912b71e3d9a345c6cefc75b84ea0dd67add839ea59b6dcdf4200e6f40513768",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 76901,
+      "mirror_wins": 0,
+      "peak": 157289,
+      "ticks": 171622,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17561,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 71857,
+        "peak": 131735,
+        "ticks": 17560
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12709,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 71568,
+        "peak": 135815,
+        "ticks": 12708
+      },
+      {
+        "events": {},
+        "guards": 6413,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 73061,
+        "peak": 125097,
+        "ticks": 6412
+      },
+      {
+        "events": {},
+        "guards": 6001,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 75173,
+        "peak": 121568,
+        "ticks": 6000
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 29041,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 66089,
+        "peak": 140435,
+        "ticks": 29040
+      },
+      {
+        "events": {},
+        "guards": 9014,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 75985,
+        "peak": 142672,
+        "ticks": 9013
+      },
+      {
+        "events": {},
+        "guards": 7748,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 73594,
+        "peak": 139329,
+        "ticks": 7747
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20897,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 63440,
+        "peak": 139498,
+        "ticks": 20896
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 86210,
+        "peak": 140580,
+        "ticks": 8250
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19664,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 68037,
+        "peak": 120415,
+        "ticks": 19663
+      },
+      {
+        "events": {},
+        "guards": 7625,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 80123,
+        "peak": 136222,
+        "ticks": 7624
+      },
+      {
+        "events": {},
+        "guards": 5605,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 67474,
+        "peak": 112309,
+        "ticks": 5604
+      },
+      {
+        "events": {},
+        "guards": 5732,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 99752,
+        "peak": 131150,
+        "ticks": 5731
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18430,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 60161,
+        "peak": 149237,
+        "ticks": 18429
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22838,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 58682,
+        "peak": 140465,
+        "ticks": 22837
+      },
+      {
+        "events": {},
+        "guards": 5050,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 107263,
+        "peak": 146574,
+        "ticks": 5049
+      }
+    ],
+    "label": "c79-tempo-s2-08",
+    "results": "452947022c3c585c5e379afa2be81f545f003c9612e67efe4c3cfe8c3a4412c9",
+    "run": "m3-c79-tempo-s2-08-20261230T211010367990Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 2,
+      "variant": 8
+    },
+    "sha256": "963471552fd1c43921e3a208182350f2646c3f370e44e9934d2f0bf1da446b9d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107263,
+      "mirror_wins": 0,
+      "peak": 149237,
+      "ticks": 202563,
+      "total": 16,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14602,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 75872,
+        "peak": 140988,
+        "ticks": 14601
+      },
+      {
+        "events": {},
+        "guards": 8816,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 74980,
+        "peak": 138793,
+        "ticks": 8815
+      },
+      {
+        "events": {},
+        "guards": 6378,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 69639,
+        "peak": 125387,
+        "ticks": 6377
+      },
+      {
+        "events": {},
+        "guards": 5758,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 76638,
+        "peak": 121502,
+        "ticks": 5757
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29011,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 54467,
+        "peak": 132764,
+        "ticks": 29010
+      },
+      {
+        "events": {},
+        "guards": 6641,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 81619,
+        "peak": 141409,
+        "ticks": 6640
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 36029,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 56782,
+        "peak": 139924,
+        "ticks": 36028
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15889,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 59577,
+        "peak": 140533,
+        "ticks": 15888
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14084,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 67616,
+        "peak": 135247,
+        "ticks": 14083
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16483,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 74921,
+        "peak": 125112,
+        "ticks": 16482
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21446,
+        "key": "YS061",
+        "outcome": "loss",
+        "p99": 62804,
+        "peak": 147082,
+        "ticks": 21445
+      },
+      {
+        "events": {},
+        "guards": 7321,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 61864,
+        "peak": 119260,
+        "ticks": 7320
+      },
+      {
+        "events": {},
+        "guards": 5625,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 99595,
+        "peak": 129778,
+        "ticks": 5624
+      },
+      {
+        "events": {},
+        "guards": 5930,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 99725,
+        "peak": 143999,
+        "ticks": 5929
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 21866,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 65612,
+        "peak": 121107,
+        "ticks": 21865
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24757,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 60679,
+        "peak": 150665,
+        "ticks": 24756
+      }
+    ],
+    "label": "c79-tempo-s2-02",
+    "results": "5e2485bddbf18edd5ba60a4ceaaf55ee7facc4c45e56c875ff4906c77e43ed6f",
+    "run": "m3-c79-tempo-s2-02-20261230T211130754980Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 13,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "42df46b249b056fc5a64cf40e2c193d2186171ab32dd911579727b869e88cd27",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99725,
+      "mirror_wins": 0,
+      "peak": 150665,
+      "ticks": 240620,
+      "total": 16,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14596,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 73165,
+        "peak": 132839,
+        "ticks": 14595
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15486,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 73560,
+        "peak": 123735,
+        "ticks": 15485
+      },
+      {
+        "events": {},
+        "guards": 6378,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 69639,
+        "peak": 125387,
+        "ticks": 6377
+      },
+      {
+        "events": {},
+        "guards": 5758,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 76638,
+        "peak": 121502,
+        "ticks": 5757
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29011,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 54467,
+        "peak": 132764,
+        "ticks": 29010
+      },
+      {
+        "events": {},
+        "guards": 5275,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 97508,
+        "peak": 138690,
+        "ticks": 5274
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19974,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 65814,
+        "peak": 139779,
+        "ticks": 19973
+      },
+      {
+        "events": {},
+        "guards": 7550,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 72197,
+        "peak": 120588,
+        "ticks": 7549
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19028,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 68555,
+        "peak": 142533,
+        "ticks": 19027
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23221,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 73422,
+        "peak": 122961,
+        "ticks": 23220
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YS061",
+        "outcome": "timeout",
+        "p99": 43304,
+        "peak": 130395,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 6521,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 63276,
+        "peak": 121224,
+        "ticks": 6520
+      },
+      {
+        "events": {},
+        "guards": 5625,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 99595,
+        "peak": 129778,
+        "ticks": 5624
+      },
+      {
+        "events": {},
+        "guards": 6299,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 95961,
+        "peak": 141082,
+        "ticks": 6298
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17750,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 63502,
+        "peak": 121746,
+        "ticks": 17749
+      },
+      {
+        "events": {},
+        "guards": 5165,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 101648,
+        "peak": 143297,
+        "ticks": 5164
+      }
+    ],
+    "label": "c79-tempo-s2-03",
+    "results": "d7900b3976b402e557058165e0cbe5e1b876b8a396a7108e3f9e32f6a281a665",
+    "run": "m3-c79-tempo-s2-03-20261230T211312957306Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 18,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 2,
+      "variant": 3
+    },
+    "sha256": "3c2a34ccec72a9a34ee3d0d54abd86c04093b79217641c904197f7e9d9c2b96d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "timeout": 1,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101648,
+      "mirror_wins": 0,
+      "peak": 143297,
+      "ticks": 227622,
+      "total": 16,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14190,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 74855,
+        "peak": 130144,
+        "ticks": 14189
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15948,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 69703,
+        "peak": 134099,
+        "ticks": 15947
+      },
+      {
+        "events": {},
+        "guards": 6378,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 69639,
+        "peak": 125387,
+        "ticks": 6377
+      },
+      {
+        "events": {},
+        "guards": 5758,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 76638,
+        "peak": 121502,
+        "ticks": 5757
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29011,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 54467,
+        "peak": 132764,
+        "ticks": 29010
+      },
+      {
+        "events": {},
+        "guards": 5275,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 97508,
+        "peak": 138690,
+        "ticks": 5274
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18375,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 66393,
+        "peak": 144425,
+        "ticks": 18374
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23106,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 75910,
+        "peak": 140059,
+        "ticks": 23105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16669,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 63501,
+        "peak": 137359,
+        "ticks": 16668
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17880,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 92872,
+        "peak": 120196,
+        "ticks": 17879
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18710,
+        "key": "YS061",
+        "outcome": "loss",
+        "p99": 61579,
+        "peak": 138672,
+        "ticks": 18709
+      },
+      {
+        "events": {},
+        "guards": 6521,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 63276,
+        "peak": 121224,
+        "ticks": 6520
+      },
+      {
+        "events": {},
+        "guards": 5625,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 99595,
+        "peak": 129778,
+        "ticks": 5624
+      },
+      {
+        "events": {},
+        "guards": 6299,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 95961,
+        "peak": 141082,
+        "ticks": 6298
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17750,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 63502,
+        "peak": 121746,
+        "ticks": 17749
+      },
+      {
+        "events": {},
+        "guards": 5165,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 101648,
+        "peak": 143297,
+        "ticks": 5164
+      }
+    ],
+    "label": "c79-tempo-s2-04",
+    "results": "25c020577e32057d01db9e3310095190f746dc855d06b33449800c567c9d4a10",
+    "run": "m3-c79-tempo-s2-04-20261230T211446853978Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 2,
+      "variant": 4
+    },
+    "sha256": "d14ae419fceb295d6295e07971bb813eee1326305e206e1f4f91e62fff57405c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101648,
+      "mirror_wins": 0,
+      "peak": 144425,
+      "ticks": 212644,
+      "total": 16,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14596,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 73165,
+        "peak": 132839,
+        "ticks": 14595
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15486,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 73560,
+        "peak": 123735,
+        "ticks": 15485
+      },
+      {
+        "events": {},
+        "guards": 5297,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 68490,
+        "peak": 124292,
+        "ticks": 5296
+      },
+      {
+        "events": {},
+        "guards": 5704,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 68510,
+        "peak": 115844,
+        "ticks": 5703
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 25802,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 54416,
+        "peak": 133703,
+        "ticks": 25801
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21860,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 47264,
+        "peak": 141682,
+        "ticks": 21859
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19974,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 65814,
+        "peak": 139779,
+        "ticks": 19973
+      },
+      {
+        "events": {},
+        "guards": 7550,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 72197,
+        "peak": 120588,
+        "ticks": 7549
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19028,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 68555,
+        "peak": 142533,
+        "ticks": 19027
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23221,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 73422,
+        "peak": 122961,
+        "ticks": 23220
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YS061",
+        "outcome": "timeout",
+        "p99": 43304,
+        "peak": 130395,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 5603,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 66229,
+        "peak": 117644,
+        "ticks": 5602
+      },
+      {
+        "events": {},
+        "guards": 5578,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 91795,
+        "peak": 132863,
+        "ticks": 5577
+      },
+      {
+        "events": {},
+        "guards": 5934,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 83416,
+        "peak": 136787,
+        "ticks": 5933
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22750,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 59954,
+        "peak": 142805,
+        "ticks": 22749
+      },
+      {
+        "events": {},
+        "guards": 5386,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 97157,
+        "peak": 140901,
+        "ticks": 5385
+      }
+    ],
+    "label": "c79-tempo-s2-05",
+    "results": "f1fc22e2e660740bd54e248f4a09ac890e2a1832302e566e52b3a1849276c7ed",
+    "run": "m3-c79-tempo-s2-05-20261230T211606436872Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 18,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 13
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "90eb48a94ee220ec54755886118a2492df66e710a1587ba9049218761231e948",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "timeout": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97157,
+      "mirror_wins": 0,
+      "peak": 142805,
+      "ticks": 243754,
+      "total": 16,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 3",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14856,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78056,
+        "peak": 144616,
+        "ticks": 14855
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14588,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 73158,
+        "peak": 134667,
+        "ticks": 14587
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17561,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 71857,
+        "peak": 131735,
+        "ticks": 17560
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12709,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 71568,
+        "peak": 135815,
+        "ticks": 12708
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15976,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 65682,
+        "peak": 135018,
+        "ticks": 15975
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20939,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 69195,
+        "peak": 136692,
+        "ticks": 20938
+      },
+      {
+        "events": {},
+        "guards": 6413,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 73061,
+        "peak": 125097,
+        "ticks": 6412
+      },
+      {
+        "events": {},
+        "guards": 6001,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 75173,
+        "peak": 121568,
+        "ticks": 6000
+      },
+      {
+        "events": {},
+        "guards": 6491,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 77241,
+        "peak": 134998,
+        "ticks": 6490
+      },
+      {
+        "events": {},
+        "guards": 5992,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 72054,
+        "peak": 118582,
+        "ticks": 5991
+      },
+      {
+        "events": {},
+        "guards": 5996,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 74635,
+        "peak": 129276,
+        "ticks": 5995
+      },
+      {
+        "events": {},
+        "guards": 6596,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 69754,
+        "peak": 118582,
+        "ticks": 6595
+      },
+      {
+        "events": {},
+        "guards": 5365,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 78166,
+        "peak": 134604,
+        "ticks": 5364
+      },
+      {
+        "events": {},
+        "guards": 5447,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 92282,
+        "peak": 134188,
+        "ticks": 5446
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 29041,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 66089,
+        "peak": 140435,
+        "ticks": 29040
+      },
+      {
+        "events": {},
+        "guards": 9014,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 75985,
+        "peak": 142672,
+        "ticks": 9013
+      },
+      {
+        "events": {},
+        "guards": 5781,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 86913,
+        "peak": 118120,
+        "ticks": 5780
+      },
+      {
+        "events": {},
+        "guards": 6548,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 82006,
+        "peak": 134188,
+        "ticks": 6547
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15650,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 66804,
+        "peak": 134712,
+        "ticks": 15649
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15233,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 61895,
+        "peak": 129040,
+        "ticks": 15232
+      },
+      {
+        "events": {},
+        "guards": 7748,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 73594,
+        "peak": 139329,
+        "ticks": 7747
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20897,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 63440,
+        "peak": 139498,
+        "ticks": 20896
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14846,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 75349,
+        "peak": 139713,
+        "ticks": 14845
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19353,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 68912,
+        "peak": 135512,
+        "ticks": 19352
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 86210,
+        "peak": 140580,
+        "ticks": 8250
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19664,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 68037,
+        "peak": 120415,
+        "ticks": 19663
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15109,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 74987,
+        "peak": 142369,
+        "ticks": 15108
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20306,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 68370,
+        "peak": 127806,
+        "ticks": 20305
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16535,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 73069,
+        "peak": 132210,
+        "ticks": 16534
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16919,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 69368,
+        "peak": 121744,
+        "ticks": 16918
+      },
+      {
+        "events": {},
+        "guards": 7625,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 80123,
+        "peak": 136222,
+        "ticks": 7624
+      },
+      {
+        "events": {},
+        "guards": 5605,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 67474,
+        "peak": 112309,
+        "ticks": 5604
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22411,
+        "key": "YS063",
+        "outcome": "loss",
+        "p99": 59643,
+        "peak": 131031,
+        "ticks": 22410
+      },
+      {
+        "events": {},
+        "guards": 5721,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 69464,
+        "peak": 127393,
+        "ticks": 5720
+      },
+      {
+        "events": {},
+        "guards": 6358,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 93538,
+        "peak": 129695,
+        "ticks": 6357
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 26713,
+        "key": "YS066",
+        "outcome": "loss",
+        "p99": 67890,
+        "peak": 132789,
+        "ticks": 26712
+      },
+      {
+        "events": {},
+        "guards": 5732,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 99752,
+        "peak": 131150,
+        "ticks": 5731
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18430,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 60161,
+        "peak": 149237,
+        "ticks": 18429
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20060,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 61272,
+        "peak": 131150,
+        "ticks": 20059
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18554,
+        "key": "YS076",
+        "outcome": "loss",
+        "p99": 57135,
+        "peak": 147012,
+        "ticks": 18553
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20466,
+        "key": "YS077",
+        "outcome": "loss",
+        "p99": 61509,
+        "peak": 150850,
+        "ticks": 20465
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 13860,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 69576,
+        "peak": 147990,
+        "ticks": 13859
+      },
+      {
+        "events": {},
+        "guards": 6492,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 79404,
+        "peak": 139358,
+        "ticks": 6491
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23113,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 47905,
+        "peak": 139177,
+        "ticks": 23112
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22838,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 58682,
+        "peak": 140465,
+        "ticks": 22837
+      },
+      {
+        "events": {},
+        "guards": 5050,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 107263,
+        "peak": 146574,
+        "ticks": 5049
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 25249,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 59104,
+        "peak": 130637,
+        "ticks": 25248
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14124,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 78774,
+        "peak": 151764,
+        "ticks": 14123
+      }
+    ],
+    "label": "c79-tempo-s3-08",
+    "results": "f5fce56108851994e242e5f1f0bc7a53fee077ffe064c272bf2f515251c5e15f",
+    "run": "m3-c79-tempo-s3-08-20261230T211855333518Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "YURI_HOME": 24,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 3,
+      "variant": 8
+    },
+    "sha256": "963471552fd1c43921e3a208182350f2646c3f370e44e9934d2f0bf1da446b9d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 28,
+            "win": 20
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107263,
+      "mirror_wins": 0,
+      "peak": 151764,
+      "ticks": 654178,
+      "total": 48,
+      "wins": 20
+    }
+  },
+  {
+    "change": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression. Stage 3",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14585,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71983,
+        "peak": 141895,
+        "ticks": 14584
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11727,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 60892,
+        "peak": 132640,
+        "ticks": 11726
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14596,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 73165,
+        "peak": 132839,
+        "ticks": 14595
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15486,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 73560,
+        "peak": 123735,
+        "ticks": 15485
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14319,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 72108,
+        "peak": 130935,
+        "ticks": 14318
+      },
+      {
+        "events": {},
+        "guards": 7249,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 82135,
+        "peak": 133845,
+        "ticks": 7248
+      },
+      {
+        "events": {},
+        "guards": 6378,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 69639,
+        "peak": 125387,
+        "ticks": 6377
+      },
+      {
+        "events": {},
+        "guards": 5758,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 76638,
+        "peak": 121502,
+        "ticks": 5757
+      },
+      {
+        "events": {},
+        "guards": 5008,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 86908,
+        "peak": 134924,
+        "ticks": 5007
+      },
+      {
+        "events": {},
+        "guards": 5990,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 70332,
+        "peak": 118509,
+        "ticks": 5989
+      },
+      {
+        "events": {},
+        "guards": 5916,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 74082,
+        "peak": 127683,
+        "ticks": 5915
+      },
+      {
+        "events": {},
+        "guards": 6439,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 68068,
+        "peak": 117514,
+        "ticks": 6438
+      },
+      {
+        "events": {},
+        "guards": 8206,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 66158,
+        "peak": 135326,
+        "ticks": 8205
+      },
+      {
+        "events": {},
+        "guards": 5713,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 91782,
+        "peak": 132789,
+        "ticks": 5712
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 29011,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 54467,
+        "peak": 132764,
+        "ticks": 29010
+      },
+      {
+        "events": {},
+        "guards": 5275,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 97508,
+        "peak": 138690,
+        "ticks": 5274
+      },
+      {
+        "events": {},
+        "guards": 6094,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 78015,
+        "peak": 115190,
+        "ticks": 6093
+      },
+      {
+        "events": {},
+        "guards": 5939,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 89940,
+        "peak": 132789,
+        "ticks": 5938
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15916,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 68839,
+        "peak": 129475,
+        "ticks": 15915
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17174,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 59781,
+        "peak": 126616,
+        "ticks": 17173
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19974,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 65814,
+        "peak": 139779,
+        "ticks": 19973
+      },
+      {
+        "events": {},
+        "guards": 7550,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 72197,
+        "peak": 120588,
+        "ticks": 7549
+      },
+      {
+        "events": {},
+        "guards": 6391,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 93013,
+        "peak": 151826,
+        "ticks": 6390
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15995,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 67253,
+        "peak": 143293,
+        "ticks": 15994
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19028,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 68555,
+        "peak": 142533,
+        "ticks": 19027
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23221,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 73422,
+        "peak": 122961,
+        "ticks": 23220
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18397,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 71343,
+        "peak": 133584,
+        "ticks": 18396
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15294,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 68328,
+        "peak": 126901,
+        "ticks": 15293
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14543,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 73789,
+        "peak": 137186,
+        "ticks": 14542
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17290,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 73759,
+        "peak": 120839,
+        "ticks": 17289
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YS061",
+        "outcome": "timeout",
+        "p99": 43304,
+        "peak": 130395,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 6521,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 63276,
+        "peak": 121224,
+        "ticks": 6520
+      },
+      {
+        "events": {},
+        "guards": 6041,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 98263,
+        "peak": 131845,
+        "ticks": 6040
+      },
+      {
+        "events": {},
+        "guards": 5912,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 66249,
+        "peak": 124875,
+        "ticks": 5911
+      },
+      {
+        "events": {},
+        "guards": 5888,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 96194,
+        "peak": 129892,
+        "ticks": 5887
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 14841,
+        "key": "YS066",
+        "outcome": "loss",
+        "p99": 60842,
+        "peak": 121949,
+        "ticks": 14840
+      },
+      {
+        "events": {},
+        "guards": 5625,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 99595,
+        "peak": 129778,
+        "ticks": 5624
+      },
+      {
+        "events": {},
+        "guards": 6299,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 95961,
+        "peak": 141082,
+        "ticks": 6298
+      },
+      {
+        "events": {},
+        "guards": 5378,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 99671,
+        "peak": 129778,
+        "ticks": 5377
+      },
+      {
+        "events": {},
+        "guards": 5877,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 99156,
+        "peak": 135827,
+        "ticks": 5876
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13575,
+        "key": "YS077",
+        "outcome": "loss",
+        "p99": 74970,
+        "peak": 153453,
+        "ticks": 13574
+      },
+      {
+        "events": {},
+        "guards": 5362,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 91607,
+        "peak": 139818,
+        "ticks": 5361
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19456,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 57189,
+        "peak": 124738,
+        "ticks": 19455
+      },
+      {
+        "events": {},
+        "guards": 7010,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 83441,
+        "peak": 138351,
+        "ticks": 7009
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17750,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 63502,
+        "peak": 121746,
+        "ticks": 17749
+      },
+      {
+        "events": {},
+        "guards": 5165,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 101648,
+        "peak": 143297,
+        "ticks": 5164
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17003,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 53567,
+        "peak": 113791,
+        "ticks": 17002
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 26917,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 60790,
+        "peak": 144085,
+        "ticks": 26916
+      }
+    ],
+    "label": "c79-tempo-s3-03",
+    "results": "b7eba71247998b61ad96db4c986001bd2234725bc0fe75756c442f3b4406d8cd",
+    "run": "m3-c79-tempo-s3-03-20261230T212211117263Z",
+    "settings": {
+      "design": "31b119991446de25f94d086743d70e158f894baaf974a22f1bfd64cdd5c030d4",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "YURI_HOME": 18,
+        "YURI_MINES": 1,
+        "YURI_SQUAD": 18
+      },
+      "stage": 3,
+      "variant": 3
+    },
+    "sha256": "3c2a34ccec72a9a34ee3d0d54abd86c04093b79217641c904197f7e9d9c2b96d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 22,
+            "timeout": 1,
+            "win": 25
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101648,
+      "mirror_wins": 0,
+      "peak": 153453,
+      "ticks": 579035,
+      "total": 48,
+      "wins": 25
+    }
+  }
+]

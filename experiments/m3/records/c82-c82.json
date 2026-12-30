@@ -1,0 +1,3068 @@
+[
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10216,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 95463,
+        "peak": 116424,
+        "ticks": 10215
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15416,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 76078,
+        "peak": 109213,
+        "ticks": 15415
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22387,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 88341,
+        "peak": 124341,
+        "ticks": 22386
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22282,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 92978,
+        "peak": 130334,
+        "ticks": 22281
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18711,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 88583,
+        "peak": 124147,
+        "ticks": 18710
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19777,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 84242,
+        "peak": 125071,
+        "ticks": 19776
+      }
+    ],
+    "label": "c82-patrol-s1-01",
+    "results": "a86ac9d1f592f1eb20ee99f67888fa652477fbb4291a7fa7a13b1936ca85544f",
+    "run": "m3-c82-patrol-s1-01-20261230T210518469863Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 2,
+        "ROCKETS": 6,
+        "TRAIN_AFTER": 14
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "032928898a58e53568ecad2c236ca7b351538f16f34ae8bf6a9832610e4d9de9",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95463,
+      "mirror_wins": 0,
+      "peak": 130334,
+      "ticks": 108783,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7179,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 88764,
+        "peak": 112063,
+        "ticks": 7178
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15038,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 68749,
+        "peak": 97056,
+        "ticks": 15037
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16893,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 50305,
+        "peak": 94753,
+        "ticks": 16892
+      },
+      {
+        "events": {},
+        "guards": 8030,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 67726,
+        "peak": 86203,
+        "ticks": 8029
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18278,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 71908,
+        "peak": 100221,
+        "ticks": 18277
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17138,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 77965,
+        "peak": 101591,
+        "ticks": 17137
+      }
+    ],
+    "label": "c82-patrol-s1-02",
+    "results": "e0ca6c976f949320288cbc426477cb8100202e36f574d1d737a2d1d87f1e26ee",
+    "run": "m3-c82-patrol-s1-02-20261230T210649443154Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 2,
+        "ROCKETS": 0,
+        "TRAIN_AFTER": 14
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "615977cc536770587162d3fff03835d2b5bf8dfd2efe9855e4d353ecad9f4069",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 88764,
+      "mirror_wins": 0,
+      "peak": 112063,
+      "ticks": 82550,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6831,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 74474,
+        "peak": 89272,
+        "ticks": 6830
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15557,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 67505,
+        "peak": 84901,
+        "ticks": 15556
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23104,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 54650,
+        "peak": 78803,
+        "ticks": 23103
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20718,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 61702,
+        "peak": 85627,
+        "ticks": 20717
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19759,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 77307,
+        "peak": 98916,
+        "ticks": 19758
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18737,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 74833,
+        "peak": 92798,
+        "ticks": 18736
+      }
+    ],
+    "label": "c82-patrol-s1-03",
+    "results": "e3b55d2100c64ff1b6b25847cfbbd996473e4402ab345f5d7e52da1d9adad95a",
+    "run": "m3-c82-patrol-s1-03-20261230T210747967544Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 2,
+        "ROCKETS": 4,
+        "TRAIN_AFTER": 20
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "cf97b3c3db05d0ecca2f586335c2cd78a005605f7231b042431b8b87c5efb3f9",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 77307,
+      "mirror_wins": 0,
+      "peak": 98916,
+      "ticks": 104700,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11592,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 102021,
+        "peak": 125327,
+        "ticks": 11591
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16817,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 90870,
+        "peak": 121054,
+        "ticks": 16816
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23236,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 99206,
+        "peak": 126197,
+        "ticks": 23235
+      },
+      {
+        "events": {},
+        "guards": 13484,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 83632,
+        "peak": 104000,
+        "ticks": 13483
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19531,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 124466,
+        "peak": 168708,
+        "ticks": 19530
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21999,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 100127,
+        "peak": 140997,
+        "ticks": 21998
+      }
+    ],
+    "label": "c82-patrol-s1-04",
+    "results": "09b9ccf86229379f8022ca5489c2ec48741154f4f89303f85df7d755ad49510b",
+    "run": "m3-c82-patrol-s1-04-20261230T210857408273Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 3,
+        "ROCKETS": 9,
+        "TRAIN_AFTER": 10
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "f70413954230db10b30a312b7e864bf3f3b712acbc6f548f93713abc796e9769",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124466,
+      "mirror_wins": 0,
+      "peak": 168708,
+      "ticks": 106653,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17912,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 94426,
+        "peak": 120286,
+        "ticks": 17911
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18158,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 84810,
+        "peak": 113370,
+        "ticks": 18157
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21893,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 90437,
+        "peak": 116626,
+        "ticks": 21892
+      },
+      {
+        "events": {},
+        "guards": 22345,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 93989,
+        "peak": 124264,
+        "ticks": 22344
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24913,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 97312,
+        "peak": 129899,
+        "ticks": 24912
+      },
+      {
+        "events": {},
+        "guards": 16306,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 92347,
+        "peak": 118667,
+        "ticks": 16305
+      }
+    ],
+    "label": "c82-patrol-s1-05",
+    "results": "8b79e4910433636ecc9e0d339c6250bbb32f978eff1b9187a5491b5e1c0c2448",
+    "run": "m3-c82-patrol-s1-05-20261230T211007949944Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "FLIGHT_ROLE": 2,
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 1,
+        "ROCKETS": 10,
+        "TRAIN_AFTER": 10
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "0109bca340c5d50b3dcf44d21542bb6ae0881cc2e45244d8584d8a891265bf74",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97312,
+      "mirror_wins": 0,
+      "peak": 129899,
+      "ticks": 121521,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17208,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 70579,
+        "peak": 92219,
+        "ticks": 17207
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18480,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 88619,
+        "peak": 113552,
+        "ticks": 18479
+      },
+      {
+        "events": {},
+        "guards": 20633,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 92179,
+        "peak": 116429,
+        "ticks": 20632
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24155,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 79532,
+        "peak": 100376,
+        "ticks": 24154
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21709,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 94988,
+        "peak": 130910,
+        "ticks": 21708
+      },
+      {
+        "events": {},
+        "guards": 18412,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 85191,
+        "peak": 106204,
+        "ticks": 18411
+      }
+    ],
+    "label": "c82-patrol-s1-06",
+    "results": "ca55f07029a83a51a391e610f1ef717e1ba74a526d015c0608d9c6385200908b",
+    "run": "m3-c82-patrol-s1-06-20261230T211121962740Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "FLIGHT_ROLE": 3,
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 2,
+        "ROCKETS": 10,
+        "TRAIN_AFTER": 10
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "2fb73c46080241489d6f142721cd651ce4acaa015d5cb09f8f8ab9774c01963e",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94988,
+      "mirror_wins": 0,
+      "peak": 130910,
+      "ticks": 120591,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16089,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 89390,
+        "peak": 112361,
+        "ticks": 16088
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15054,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 84388,
+        "peak": 120262,
+        "ticks": 15053
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21557,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 92481,
+        "peak": 129547,
+        "ticks": 21556
+      },
+      {
+        "events": {},
+        "guards": 13480,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 77272,
+        "peak": 92768,
+        "ticks": 13479
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 29530,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 96278,
+        "peak": 142530,
+        "ticks": 29529
+      },
+      {
+        "events": {},
+        "guards": 20769,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 84683,
+        "peak": 112390,
+        "ticks": 20768
+      }
+    ],
+    "label": "c82-patrol-s1-07",
+    "results": "d9a8dc55e3af9ecec80c881184b6537218eeefbbbd1990d3240eba7b5da773f7",
+    "run": "m3-c82-patrol-s1-07-20261230T211238116695Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "FLIGHT_ROLE": 4,
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 3,
+        "ROCKETS": 10,
+        "TRAIN_AFTER": 10
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "5587021b68145ac5b12efaedb73e70784c1bed392547b8aae117e7905f3a7681",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96278,
+      "mirror_wins": 0,
+      "peak": 142530,
+      "ticks": 116473,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8731,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 90316,
+        "peak": 111252,
+        "ticks": 8730
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18225,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 81945,
+        "peak": 112451,
+        "ticks": 18224
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22701,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 74429,
+        "peak": 111369,
+        "ticks": 22700
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16300,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 86047,
+        "peak": 118687,
+        "ticks": 16299
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14149,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 85837,
+        "peak": 122805,
+        "ticks": 14148
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17718,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 81852,
+        "peak": 111185,
+        "ticks": 17717
+      }
+    ],
+    "label": "c82-patrol-s1-08",
+    "results": "b1f1494c3ff4c8579d961a6056d9dc5e793e7ce3ed889a151f463ef0ccd22257",
+    "run": "m3-c82-patrol-s1-08-20261230T211359127867Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 1,
+        "PATROL": 2,
+        "ROCKETS": 4,
+        "TRAIN_AFTER": 17
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "44224c9fbafae2195cba123b4d96262355d7c815a83ca60a81ab48346ac0f2f4",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90316,
+      "mirror_wins": 0,
+      "peak": 122805,
+      "ticks": 97818,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9133,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 75778,
+        "peak": 108763,
+        "ticks": 9132
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16860,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 86579,
+        "peak": 115245,
+        "ticks": 16859
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14397,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 96394,
+        "peak": 128274,
+        "ticks": 14396
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21575,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 91565,
+        "peak": 118035,
+        "ticks": 21574
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15002,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 87950,
+        "peak": 121201,
+        "ticks": 15001
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18341,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 78177,
+        "peak": 97420,
+        "ticks": 18340
+      }
+    ],
+    "label": "c82-patrol-s1-09",
+    "results": "87303e294f1312b01f5b7c29333212dd202366a4e044c3cf89dd53bc1cc546de",
+    "run": "m3-c82-patrol-s1-09-20261230T211511888448Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "FLIGHT_ROLE": 3,
+        "LIQUIDATE": 0,
+        "PARAS": 1,
+        "PATROL": 2,
+        "ROCKETS": 6,
+        "TRAIN_AFTER": 14
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "2671d7309f8f2d8b88684ddc011bf705078d0b5eda4dd17a6dbd4b16a8486d0a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96394,
+      "mirror_wins": 0,
+      "peak": 128274,
+      "ticks": 95302,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9665,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 112090,
+        "peak": 141458,
+        "ticks": 9664
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18286,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 91892,
+        "peak": 113908,
+        "ticks": 18285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19851,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 107760,
+        "peak": 154588,
+        "ticks": 19850
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17990,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 93072,
+        "peak": 131915,
+        "ticks": 17989
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21446,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 101837,
+        "peak": 139545,
+        "ticks": 21445
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21818,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 94843,
+        "peak": 121727,
+        "ticks": 21817
+      }
+    ],
+    "label": "c82-patrol-s1-10",
+    "results": "29d2b293a8800f50a41eb888e7a3c1192b48721a0a27d0478622c1137ad2b4d2",
+    "run": "m3-c82-patrol-s1-10-20261230T211813072781Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "FLIGHT_ROLE": 1,
+        "LIQUIDATE": 0,
+        "PARAS": 1,
+        "PATROL": 2,
+        "ROCKETS": 9,
+        "TRAIN_AFTER": 11
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "f31c5e45190ce1fe055a8908fbaca9d22f5af96b8d55246d3b0a437a969320a2",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 112090,
+      "mirror_wins": 0,
+      "peak": 154588,
+      "ticks": 109050,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13198,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 71267,
+        "peak": 91172,
+        "ticks": 13197
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14771,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 71421,
+        "peak": 92338,
+        "ticks": 14770
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17225,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 53855,
+        "peak": 84205,
+        "ticks": 17224
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17541,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 63608,
+        "peak": 75505,
+        "ticks": 17540
+      },
+      {
+        "events": {},
+        "guards": 8719,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 69783,
+        "peak": 84942,
+        "ticks": 8718
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19240,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 73428,
+        "peak": 91190,
+        "ticks": 19239
+      }
+    ],
+    "label": "c82-patrol-s1-11",
+    "results": "2ca1709a586911abce7d449c97fd0db64b10206c08ffdd74729a3970de75750f",
+    "run": "m3-c82-patrol-s1-11-20261230T211928912446Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "FLIGHT_ROLE": 2,
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 1,
+        "ROCKETS": 7,
+        "TRAIN_AFTER": 21
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "a91d8f653859f008232d7fb01d9b570df7e5e73f4ac02d357f550819fcb68f6d",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 73428,
+      "mirror_wins": 0,
+      "peak": 92338,
+      "ticks": 90688,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18113,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 81457,
+        "peak": 102759,
+        "ticks": 18112
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14129,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 69667,
+        "peak": 89039,
+        "ticks": 14128
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18401,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 62684,
+        "peak": 85333,
+        "ticks": 18400
+      },
+      {
+        "events": {},
+        "guards": 9542,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 56443,
+        "peak": 78118,
+        "ticks": 9541
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15513,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 78942,
+        "peak": 103331,
+        "ticks": 15512
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17583,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 77643,
+        "peak": 104054,
+        "ticks": 17582
+      }
+    ],
+    "label": "c82-patrol-s1-12",
+    "results": "9e3f81214d70897dbe5f4fbc24ca2f6444d59698e20fed961c21745e24270f88",
+    "run": "m3-c82-patrol-s1-12-20261230T212028512123Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 1,
+        "PATROL": 1,
+        "ROCKETS": 3,
+        "TRAIN_AFTER": 25
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "a36a19a577a23b44249c106a36c0ed6f34c823ac919dc937dd4f4e2d6159f204",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 81457,
+      "mirror_wins": 0,
+      "peak": 104054,
+      "ticks": 93275,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18817,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 61676,
+        "peak": 111357,
+        "ticks": 18816
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15446,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 69576,
+        "peak": 104156,
+        "ticks": 15445
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15412,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 68980,
+        "peak": 112097,
+        "ticks": 15411
+      },
+      {
+        "events": {},
+        "guards": 8010,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 72877,
+        "peak": 95671,
+        "ticks": 8009
+      },
+      {
+        "events": {},
+        "guards": 6183,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 76827,
+        "peak": 95752,
+        "ticks": 6182
+      },
+      {
+        "events": {},
+        "guards": 5752,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 68551,
+        "peak": 82763,
+        "ticks": 5751
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17404,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 53769,
+        "peak": 98970,
+        "ticks": 17403
+      },
+      {
+        "events": {},
+        "guards": 8284,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 68963,
+        "peak": 85989,
+        "ticks": 8283
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17452,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 59047,
+        "peak": 100766,
+        "ticks": 17451
+      },
+      {
+        "events": {},
+        "guards": 8663,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 72596,
+        "peak": 104645,
+        "ticks": 8662
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19027,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 75180,
+        "peak": 104113,
+        "ticks": 19026
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18519,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 71319,
+        "peak": 99792,
+        "ticks": 18518
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15961,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 69976,
+        "peak": 98476,
+        "ticks": 15960
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20147,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 78509,
+        "peak": 109269,
+        "ticks": 20146
+      },
+      {
+        "events": {},
+        "guards": 7106,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 74321,
+        "peak": 87718,
+        "ticks": 7105
+      },
+      {
+        "events": {},
+        "guards": 6872,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 73848,
+        "peak": 108126,
+        "ticks": 6871
+      }
+    ],
+    "label": "c82-patrol-s2-02",
+    "results": "0b4b6edb2392573d917213e305c58f1614a44be0dda3451220e1287de9ea83f7",
+    "run": "m3-c82-patrol-s2-02-20261230T212127356369Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 2,
+        "ROCKETS": 0,
+        "TRAIN_AFTER": 14
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "615977cc536770587162d3fff03835d2b5bf8dfd2efe9855e4d353ecad9f4069",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 8,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 78509,
+      "mirror_wins": 0,
+      "peak": 112097,
+      "ticks": 209039,
+      "total": 16,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10909,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 111304,
+        "peak": 143483,
+        "ticks": 10908
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18270,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 85562,
+        "peak": 119286,
+        "ticks": 18269
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22816,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 110257,
+        "peak": 140192,
+        "ticks": 22815
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19291,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 87658,
+        "peak": 138397,
+        "ticks": 19290
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22533,
+        "key": "AS013",
+        "outcome": "loss",
+        "p99": 76609,
+        "peak": 96638,
+        "ticks": 22532
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19987,
+        "key": "AS014",
+        "outcome": "loss",
+        "p99": 59508,
+        "peak": 87906,
+        "ticks": 19986
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22422,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 102850,
+        "peak": 140877,
+        "ticks": 22421
+      },
+      {
+        "events": {},
+        "guards": 12506,
+        "key": "AS040",
+        "outcome": "loss",
+        "p99": 86037,
+        "peak": 101150,
+        "ticks": 12505
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22873,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 92981,
+        "peak": 132410,
+        "ticks": 22872
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25059,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 98704,
+        "peak": 145042,
+        "ticks": 25058
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19592,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 94764,
+        "peak": 130725,
+        "ticks": 19591
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18926,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 78972,
+        "peak": 110209,
+        "ticks": 18925
+      },
+      {
+        "events": {},
+        "guards": 15855,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 118882,
+        "peak": 166242,
+        "ticks": 15854
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 27775,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 99060,
+        "peak": 136660,
+        "ticks": 27774
+      },
+      {
+        "events": {},
+        "guards": 22356,
+        "key": "AS085",
+        "outcome": "loss",
+        "p99": 71342,
+        "peak": 98685,
+        "ticks": 22355
+      },
+      {
+        "events": {},
+        "guards": 19601,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 70163,
+        "peak": 89123,
+        "ticks": 19600
+      }
+    ],
+    "label": "c82-patrol-s2-10",
+    "results": "426c273378c805fb94fbe7eab73957a22a5a211b6d814c8b95038accf71d0ebc",
+    "run": "m3-c82-patrol-s2-10-20261230T212308579696Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "FLIGHT_ROLE": 1,
+        "LIQUIDATE": 0,
+        "PARAS": 1,
+        "PATROL": 2,
+        "ROCKETS": 9,
+        "TRAIN_AFTER": 11
+      },
+      "stage": 2,
+      "variant": 10
+    },
+    "sha256": "f31c5e45190ce1fe055a8908fbaca9d22f5af96b8d55246d3b0a437a969320a2",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 12,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 118882,
+      "mirror_wins": 0,
+      "peak": 166242,
+      "ticks": 320755,
+      "total": 16,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11805,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 99605,
+        "peak": 126380,
+        "ticks": 11804
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16726,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 82121,
+        "peak": 120781,
+        "ticks": 16725
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17357,
+        "key": "AS005",
+        "outcome": "loss",
+        "p99": 94516,
+        "peak": 122437,
+        "ticks": 17356
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20738,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 75753,
+        "peak": 121478,
+        "ticks": 20737
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23049,
+        "key": "AS013",
+        "outcome": "loss",
+        "p99": 84075,
+        "peak": 108799,
+        "ticks": 23048
+      },
+      {
+        "events": {},
+        "guards": 22715,
+        "key": "AS014",
+        "outcome": "loss",
+        "p99": 95155,
+        "peak": 118164,
+        "ticks": 22714
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25278,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 84553,
+        "peak": 108718,
+        "ticks": 25277
+      },
+      {
+        "events": {},
+        "guards": 15021,
+        "key": "AS040",
+        "outcome": "loss",
+        "p99": 87649,
+        "peak": 112981,
+        "ticks": 15020
+      },
+      {
+        "events": {},
+        "guards": 13436,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 81483,
+        "peak": 98128,
+        "ticks": 13435
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18200,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 81256,
+        "peak": 103052,
+        "ticks": 18199
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 27032,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 103044,
+        "peak": 152522,
+        "ticks": 27031
+      },
+      {
+        "events": {},
+        "guards": 19277,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 81918,
+        "peak": 116864,
+        "ticks": 19276
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23983,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 95259,
+        "peak": 126496,
+        "ticks": 23982
+      },
+      {
+        "events": {},
+        "guards": 18044,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 74264,
+        "peak": 90886,
+        "ticks": 18043
+      },
+      {
+        "events": {},
+        "guards": 16705,
+        "key": "AS085",
+        "outcome": "loss",
+        "p99": 72454,
+        "peak": 88457,
+        "ticks": 16704
+      },
+      {
+        "events": {},
+        "guards": 18502,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 75260,
+        "peak": 94571,
+        "ticks": 18501
+      }
+    ],
+    "label": "c82-patrol-s2-04",
+    "results": "a901db1bfe602625a99a2413bf1d8e0cf37d7c9050968583d4bb38063bb33e62",
+    "run": "m3-c82-patrol-s2-04-20261230T212548233634Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 3,
+        "ROCKETS": 9,
+        "TRAIN_AFTER": 10
+      },
+      "stage": 2,
+      "variant": 4
+    },
+    "sha256": "f70413954230db10b30a312b7e864bf3f3b712acbc6f548f93713abc796e9769",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 14,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103044,
+      "mirror_wins": 0,
+      "peak": 152522,
+      "ticks": 307852,
+      "total": 16,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7677,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 73703,
+        "peak": 88742,
+        "ticks": 7676
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15555,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 69875,
+        "peak": 88094,
+        "ticks": 15554
+      },
+      {
+        "events": {},
+        "guards": 7239,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 71722,
+        "peak": 89272,
+        "ticks": 7238
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18653,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 67041,
+        "peak": 81821,
+        "ticks": 18652
+      },
+      {
+        "events": {},
+        "guards": 6070,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 66656,
+        "peak": 79888,
+        "ticks": 6069
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24547,
+        "key": "AS014",
+        "outcome": "loss",
+        "p99": 39151,
+        "peak": 73891,
+        "ticks": 24546
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20277,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 65000,
+        "peak": 95251,
+        "ticks": 20276
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19307,
+        "key": "AS040",
+        "outcome": "loss",
+        "p99": 60535,
+        "peak": 77386,
+        "ticks": 19306
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19795,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 65312,
+        "peak": 89775,
+        "ticks": 19794
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22699,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 86846,
+        "peak": 103916,
+        "ticks": 22698
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15960,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 70815,
+        "peak": 89436,
+        "ticks": 15959
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17922,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 69503,
+        "peak": 87023,
+        "ticks": 17921
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18470,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 73017,
+        "peak": 96392,
+        "ticks": 18469
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19978,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 75282,
+        "peak": 95308,
+        "ticks": 19977
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11690,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 58098,
+        "peak": 79641,
+        "ticks": 11689
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22460,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 76273,
+        "peak": 109688,
+        "ticks": 22459
+      }
+    ],
+    "label": "c82-patrol-s2-03",
+    "results": "1ca13d377bdfe3efadd297fa4630aa14c8e2c9f9a907b42d86d2b79a284e44ef",
+    "run": "m3-c82-patrol-s2-03-20261230T212820317332Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 2,
+        "ROCKETS": 4,
+        "TRAIN_AFTER": 20
+      },
+      "stage": 2,
+      "variant": 3
+    },
+    "sha256": "cf97b3c3db05d0ecca2f586335c2cd78a005605f7231b042431b8b87c5efb3f9",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 11,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 86846,
+      "mirror_wins": 0,
+      "peak": 109688,
+      "ticks": 268283,
+      "total": 16,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 7179,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 88764,
+        "peak": 112063,
+        "ticks": 7178
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15038,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 68749,
+        "peak": 97056,
+        "ticks": 15037
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18817,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 61676,
+        "peak": 111357,
+        "ticks": 18816
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15446,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 69576,
+        "peak": 104156,
+        "ticks": 15445
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15412,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 68980,
+        "peak": 112097,
+        "ticks": 15411
+      },
+      {
+        "events": {},
+        "guards": 8010,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 72877,
+        "peak": 95671,
+        "ticks": 8009
+      },
+      {
+        "events": {},
+        "guards": 6183,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 76827,
+        "peak": 95752,
+        "ticks": 6182
+      },
+      {
+        "events": {},
+        "guards": 5752,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 68551,
+        "peak": 82763,
+        "ticks": 5751
+      },
+      {
+        "events": {},
+        "guards": 6350,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 77079,
+        "peak": 96219,
+        "ticks": 6349
+      },
+      {
+        "events": {},
+        "guards": 6114,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 73497,
+        "peak": 88290,
+        "ticks": 6113
+      },
+      {
+        "events": {},
+        "guards": 6445,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 76827,
+        "peak": 97084,
+        "ticks": 6444
+      },
+      {
+        "events": {},
+        "guards": 6406,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 70337,
+        "peak": 87606,
+        "ticks": 6405
+      },
+      {
+        "events": {},
+        "guards": 6072,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 63242,
+        "peak": 93483,
+        "ticks": 6071
+      },
+      {
+        "events": {},
+        "guards": 5593,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 77922,
+        "peak": 94830,
+        "ticks": 5592
+      },
+      {
+        "events": {},
+        "guards": 5559,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 82506,
+        "peak": 99358,
+        "ticks": 5558
+      },
+      {
+        "events": {},
+        "guards": 7102,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 77617,
+        "peak": 93519,
+        "ticks": 7101
+      },
+      {
+        "events": {},
+        "guards": 5902,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 83071,
+        "peak": 96950,
+        "ticks": 5901
+      },
+      {
+        "events": {},
+        "guards": 6906,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 79736,
+        "peak": 95427,
+        "ticks": 6905
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16893,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 50305,
+        "peak": 94753,
+        "ticks": 16892
+      },
+      {
+        "events": {},
+        "guards": 8030,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 67726,
+        "peak": 86203,
+        "ticks": 8029
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17404,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 53769,
+        "peak": 98970,
+        "ticks": 17403
+      },
+      {
+        "events": {},
+        "guards": 8284,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 68963,
+        "peak": 85989,
+        "ticks": 8283
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17452,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 59047,
+        "peak": 100766,
+        "ticks": 17451
+      },
+      {
+        "events": {},
+        "guards": 8663,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 72596,
+        "peak": 104645,
+        "ticks": 8662
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18278,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 71908,
+        "peak": 100221,
+        "ticks": 18277
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17138,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 77965,
+        "peak": 101591,
+        "ticks": 17137
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19027,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 75180,
+        "peak": 104113,
+        "ticks": 19026
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18519,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 71319,
+        "peak": 99792,
+        "ticks": 18518
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15961,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 69976,
+        "peak": 98476,
+        "ticks": 15960
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20147,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 78509,
+        "peak": 109269,
+        "ticks": 20146
+      },
+      {
+        "events": {},
+        "guards": 6651,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 83061,
+        "peak": 106443,
+        "ticks": 6650
+      },
+      {
+        "events": {},
+        "guards": 7413,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 66366,
+        "peak": 80736,
+        "ticks": 7412
+      },
+      {
+        "events": {},
+        "guards": 6946,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 78400,
+        "peak": 94901,
+        "ticks": 6945
+      },
+      {
+        "events": {},
+        "guards": 6477,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 84105,
+        "peak": 100460,
+        "ticks": 6476
+      },
+      {
+        "events": {},
+        "guards": 6577,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 78016,
+        "peak": 94899,
+        "ticks": 6576
+      },
+      {
+        "events": {},
+        "guards": 6457,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 82540,
+        "peak": 99862,
+        "ticks": 6456
+      },
+      {
+        "events": {},
+        "guards": 5903,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 72941,
+        "peak": 89659,
+        "ticks": 5902
+      },
+      {
+        "events": {},
+        "guards": 5956,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 71471,
+        "peak": 88351,
+        "ticks": 5955
+      },
+      {
+        "events": {},
+        "guards": 5932,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 71961,
+        "peak": 87669,
+        "ticks": 5931
+      },
+      {
+        "events": {},
+        "guards": 5823,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 73846,
+        "peak": 89288,
+        "ticks": 5822
+      },
+      {
+        "events": {},
+        "guards": 6379,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 77003,
+        "peak": 95294,
+        "ticks": 6378
+      },
+      {
+        "events": {},
+        "guards": 8362,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 67264,
+        "peak": 88055,
+        "ticks": 8361
+      },
+      {
+        "events": {},
+        "guards": 7106,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 74321,
+        "peak": 87718,
+        "ticks": 7105
+      },
+      {
+        "events": {},
+        "guards": 6872,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 73848,
+        "peak": 108126,
+        "ticks": 6871
+      },
+      {
+        "events": {},
+        "guards": 10101,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 67778,
+        "peak": 88084,
+        "ticks": 10100
+      },
+      {
+        "events": {},
+        "guards": 6371,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 49501,
+        "peak": 82893,
+        "ticks": 6370
+      },
+      {
+        "events": {},
+        "guards": 6460,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 70378,
+        "peak": 91286,
+        "ticks": 6459
+      },
+      {
+        "events": {},
+        "guards": 6154,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 56662,
+        "peak": 78677,
+        "ticks": 6153
+      }
+    ],
+    "label": "c82-patrol-s3-02",
+    "results": "42dec24d5675416fb063c14c35ead8998f777ae865d5ff703855950de6331bfa",
+    "run": "m3-c82-patrol-s3-02-20261230T213053043814Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 2,
+        "ROCKETS": 0,
+        "TRAIN_AFTER": 14
+      },
+      "stage": 3,
+      "variant": 2
+    },
+    "sha256": "615977cc536770587162d3fff03835d2b5bf8dfd2efe9855e4d353ecad9f4069",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 12,
+            "win": 36
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 88764,
+      "mirror_wins": 0,
+      "peak": 112097,
+      "ticks": 461974,
+      "total": 48,
+      "wins": 36
+    }
+  },
+  {
+    "change": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 6831,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 74474,
+        "peak": 89272,
+        "ticks": 6830
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15557,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 67505,
+        "peak": 84901,
+        "ticks": 15556
+      },
+      {
+        "events": {},
+        "guards": 7677,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 73703,
+        "peak": 88742,
+        "ticks": 7676
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15555,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 69875,
+        "peak": 88094,
+        "ticks": 15554
+      },
+      {
+        "events": {},
+        "guards": 7239,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 71722,
+        "peak": 89272,
+        "ticks": 7238
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18653,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 67041,
+        "peak": 81821,
+        "ticks": 18652
+      },
+      {
+        "events": {},
+        "guards": 6070,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 66656,
+        "peak": 79888,
+        "ticks": 6069
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24547,
+        "key": "AS014",
+        "outcome": "loss",
+        "p99": 39151,
+        "peak": 73891,
+        "ticks": 24546
+      },
+      {
+        "events": {},
+        "guards": 6403,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 66979,
+        "peak": 82867,
+        "ticks": 6402
+      },
+      {
+        "events": {},
+        "guards": 6237,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 64567,
+        "peak": 75540,
+        "ticks": 6236
+      },
+      {
+        "events": {},
+        "guards": 7042,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 67024,
+        "peak": 81835,
+        "ticks": 7041
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16591,
+        "key": "AS018",
+        "outcome": "loss",
+        "p99": 46580,
+        "peak": 76300,
+        "ticks": 16590
+      },
+      {
+        "events": {},
+        "guards": 5196,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 53515,
+        "peak": 76185,
+        "ticks": 5195
+      },
+      {
+        "events": {},
+        "guards": 5699,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 67897,
+        "peak": 81350,
+        "ticks": 5698
+      },
+      {
+        "events": {},
+        "guards": 5837,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 71103,
+        "peak": 82362,
+        "ticks": 5836
+      },
+      {
+        "events": {},
+        "guards": 6320,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 65249,
+        "peak": 76553,
+        "ticks": 6319
+      },
+      {
+        "events": {},
+        "guards": 6391,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 69132,
+        "peak": 82177,
+        "ticks": 6390
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12792,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 63889,
+        "peak": 78903,
+        "ticks": 12791
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23104,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 54650,
+        "peak": 78803,
+        "ticks": 23103
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20718,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 61702,
+        "peak": 85627,
+        "ticks": 20717
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20277,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 65000,
+        "peak": 95251,
+        "ticks": 20276
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19307,
+        "key": "AS040",
+        "outcome": "loss",
+        "p99": 60535,
+        "peak": 77386,
+        "ticks": 19306
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19795,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 65312,
+        "peak": 89775,
+        "ticks": 19794
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22699,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 86846,
+        "peak": 103916,
+        "ticks": 22698
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19759,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 77307,
+        "peak": 98916,
+        "ticks": 19758
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18737,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 74833,
+        "peak": 92798,
+        "ticks": 18736
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15960,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 70815,
+        "peak": 89436,
+        "ticks": 15959
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17922,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 69503,
+        "peak": 87023,
+        "ticks": 17921
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18470,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 73017,
+        "peak": 96392,
+        "ticks": 18469
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19978,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 75282,
+        "peak": 95308,
+        "ticks": 19977
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11190,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 64870,
+        "peak": 80953,
+        "ticks": 11189
+      },
+      {
+        "events": {},
+        "guards": 7676,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 56943,
+        "peak": 68897,
+        "ticks": 7675
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27711,
+        "key": "AS063",
+        "outcome": "loss",
+        "p99": 43799,
+        "peak": 76157,
+        "ticks": 27710
+      },
+      {
+        "events": {},
+        "guards": 6460,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 70654,
+        "peak": 84920,
+        "ticks": 6459
+      },
+      {
+        "events": {},
+        "guards": 7551,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 65854,
+        "peak": 77970,
+        "ticks": 7550
+      },
+      {
+        "events": {},
+        "guards": 7074,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 71269,
+        "peak": 87745,
+        "ticks": 7073
+      },
+      {
+        "events": {},
+        "guards": 5951,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 63547,
+        "peak": 79831,
+        "ticks": 5950
+      },
+      {
+        "events": {},
+        "guards": 6262,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 62902,
+        "peak": 75018,
+        "ticks": 6261
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16118,
+        "key": "AS075",
+        "outcome": "loss",
+        "p99": 60372,
+        "peak": 78862,
+        "ticks": 16117
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23605,
+        "key": "AS076",
+        "outcome": "loss",
+        "p99": 53546,
+        "peak": 82125,
+        "ticks": 23604
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23208,
+        "key": "AS077",
+        "outcome": "loss",
+        "p99": 61869,
+        "peak": 80097,
+        "ticks": 23207
+      },
+      {
+        "events": {},
+        "guards": 6650,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 61582,
+        "peak": 79995,
+        "ticks": 6649
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11690,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 58098,
+        "peak": 79641,
+        "ticks": 11689
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22460,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 76273,
+        "peak": 109688,
+        "ticks": 22459
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24780,
+        "key": "AS087",
+        "outcome": "loss",
+        "p99": 66673,
+        "peak": 83212,
+        "ticks": 24779
+      },
+      {
+        "events": {},
+        "guards": 6176,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 47599,
+        "peak": 70592,
+        "ticks": 6175
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21956,
+        "key": "AS089",
+        "outcome": "loss",
+        "p99": 68445,
+        "peak": 87375,
+        "ticks": 21955
+      },
+      {
+        "events": {},
+        "guards": 6161,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 48123,
+        "peak": 68358,
+        "ticks": 6160
+      }
+    ],
+    "label": "c82-patrol-s3-03",
+    "results": "8ba6343bcde789c77690df6c45845fe29aee95218131a339288523bbaf8aa1ea",
+    "run": "m3-c82-patrol-s3-03-20261230T213427162499Z",
+    "settings": {
+      "design": "de39a46146607d465b74f073a94d32076a0496daf3c18d68b0c060e4d46d28bd",
+      "settings": {
+        "LIQUIDATE": 0,
+        "PARAS": 0,
+        "PATROL": 2,
+        "ROCKETS": 4,
+        "TRAIN_AFTER": 20
+      },
+      "stage": 3,
+      "variant": 3
+    },
+    "sha256": "cf97b3c3db05d0ecca2f586335c2cd78a005605f7231b042431b8b87c5efb3f9",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 23,
+            "win": 25
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 86846,
+      "mirror_wins": 0,
+      "peak": 109688,
+      "ticks": 659994,
+      "total": 48,
+      "wins": 25
+    }
+  }
+]

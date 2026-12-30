@@ -106,11 +106,32 @@
       "sha256": "50609a90d933a21d75a8eb9e89ad3e757fdc089766ac981586760bb0d651ffa6"
     },
     {
+      "files": 3511,
+      "index": "31c11e4080a97cc4dd3fb51f0692f5fcae18c54d50e9e4b4270ac204f1a498a2",
+      "name": "c79-c79.zip",
+      "record": "417cca8516561621fd82e2bd8d1d4c7cd574f082da39b82138dbb46ecd3ba848",
+      "sha256": "24065d9b46462500c7efb539e06783a0354ceb651490fe3d04527ae0d26de5fc"
+    },
+    {
       "files": 1644,
       "index": "db6346d8e5eb257d425587d6d565ed38903c344a6841227b3693301f4be49c6a",
       "name": "c80-c81.zip",
       "record": "b7ee1bc86584815ac6be18679bd20f213724a17b6051629e8a9251266f2976d8",
       "sha256": "ea3bfae51457a76eb7e1e9e8a4f08c0418d9466eab051a723f8dabbb059a46c8"
+    },
+    {
+      "files": 2915,
+      "index": "0c04c21df20240b232139da60e6eaa0a7d959770e46e2cd840c9893de5143318",
+      "name": "c82-c82.zip",
+      "record": "b0091af363abf037e912ecfa6fdfbfb01f99e9d4b4f554ff7a26b866afd2ab94",
+      "sha256": "7bca40f106850395f82889ccf0549ce35e55d8a0b72e996172206c2b53307bc3"
+    },
+    {
+      "files": 4075,
+      "index": "f13964e8c89ab697bd40fe6411ab6865124fe071f6197a817b21304e12336910",
+      "name": "c83-c83.zip",
+      "record": "a9fcea0937b24a622041ae080f82b9e5d9584aced18cf3fb9c0e925dbdbc29d4",
+      "sha256": "93fda8d98b0c6e1b169b38fce9073553a20fb2683cf73d65367f3e29308f4046"
     },
     {
       "files": 1151,
@@ -125,16 +146,44 @@
       "name": "c87-c87.zip",
       "record": "36d61d1f5d747226ce1e414efec37a1d6e3fab09bb2069788f91e0a286ce0e7b",
       "sha256": "731ef58a539b0ee45d9e2a63b586e5f092d0042d125f90cf2d49a47e88e5aa66"
+    },
+    {
+      "files": 749,
+      "index": "2fbeb47c6f844726163a347d6be421219148008ba2f6ea6870fc1409748e1e67",
+      "name": "c89-c89.zip",
+      "record": "80a72c427f408a63aa00e21bb472a9c11ab48ab6791d9edc6848472c81bd0baa",
+      "sha256": "0fa1618a66be88550a44b756cc713fd1d02d28f695e26410ebeb15508a54b862"
+    },
+    {
+      "files": 514,
+      "index": "03058a63130ab5b4f0750d33a6c92c8d20e58e775d655de4ba4e4e5591957234",
+      "name": "c90-c91.zip",
+      "record": "53066623fd0af44432fba71b87de7bc71824383d0eec3e436af10146ff7f60bf",
+      "sha256": "eae422b453b3a695061e3283cefa901c9d25924be3a7ca12db4b233dd0caa5bf"
+    },
+    {
+      "files": 749,
+      "index": "55452296588b1724a988c92b9eb571e7317141b0d99b0c1542f78f1446e2461c",
+      "name": "c92-c92.zip",
+      "record": "fdfea527ba0a0365e7c666179d2d057fcdfc3e690cf651dd6e7841765d3105b8",
+      "sha256": "e6b3f5f472ab5794fc0429e392c114e6751b55babb9f4854e5c9db969906b478"
+    },
+    {
+      "files": 401,
+      "index": "2732ea1db733f15adbe464c159b8907ac4ff27932bc7af5c09380337a095283e",
+      "name": "c96-c96.zip",
+      "record": "7c62725b6cb10b8925ef98daa2e5cb769f2e5bbbb8ea538ee3a237eab7896f49",
+      "sha256": "5574509308a26a3d54c1a16d1f47a7505b90744a072ca6b87aef3e06b7790f7b"
     }
   ],
   "totals": {
-    "batches": 356,
-    "games": 10224,
-    "guards": 140956836,
-    "loss": 3376,
+    "batches": 425,
+    "games": 11354,
+    "guards": 156304847,
+    "loss": 3890,
     "opponent_failure": 57,
-    "ticks": 140946612,
-    "timeout": 108,
-    "win": 6683
+    "ticks": 156293493,
+    "timeout": 114,
+    "win": 7293
   }
 }

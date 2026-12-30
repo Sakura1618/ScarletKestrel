@@ -1,0 +1,505 @@
+{
+  "design": {
+    "base": {
+      "MUSTER_GAP": 0,
+      "YURI_HOME": 8,
+      "YURI_MINES": 1,
+      "YURI_SQUAD": 18
+    },
+    "groups": "YS",
+    "label": "c79-tempo",
+    "perfect_tiebreak": true,
+    "question": "Can uninterrupted training up to the first conscript sight bring enough Initiates to the field before armed miners and armor? Test earlier production, departure and rally independently and in small combinations. Changes before contact require a separate six-group regression.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "1,2,25,26,37,38,85,86"
+      },
+      {
+        "advance": 2,
+        "selection": "3,4,13,14,27,28,39,40,49,50,61,62,73,74,87,88"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "YURI_HOME": 13
+      },
+      {
+        "YURI_HOME": 18
+      },
+      {
+        "YURI_HOME": 24
+      },
+      {
+        "YURI_HOME": 18,
+        "YURI_SQUAD": 13
+      },
+      {
+        "YURI_HOME": 24,
+        "YURI_SQUAD": 23
+      },
+      {
+        "YURI_HOME": 24,
+        "YURI_SQUAD": 28
+      },
+      {
+        "MUSTER_GAP": 11,
+        "YURI_HOME": 24,
+        "YURI_SQUAD": 18
+      },
+      {
+        "YURI_BARRACKS": 3,
+        "YURI_HOME": 24
+      },
+      {
+        "YURI_BARRACKS": 3,
+        "YURI_HOME": 24,
+        "YURI_SQUAD": 24
+      },
+      {
+        "YURI_BARRACKS": 4,
+        "YURI_HOME": 24,
+        "YURI_SQUAD": 26
+      },
+      {
+        "YURI_BARRACKS": 1,
+        "YURI_HOME": 22,
+        "YURI_REINFORCE": 1
+      },
+      {
+        "YURI_BARRACKS": 3,
+        "YURI_HOME": 24,
+        "YURI_SQUAD": 11
+      },
+      {
+        "ORE_FIRST": 1,
+        "REPLAN_UNTIL": 4600,
+        "YURI_HOME": 18,
+        "YURI_SQUAD": 18
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        7,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 7,
+          "params": {
+            "MUSTER_GAP": 11,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-08-20261230T210333820723Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            17301
+          ],
+          "sha": "963471552fd1c43921e3a208182350f2646c3f370e44e9934d2f0bf1da446b9d"
+        },
+        {
+          "index": 1,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 13,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-02-20261230T205825669193Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            19430
+          ],
+          "sha": "42df46b249b056fc5a64cf40e2c193d2186171ab32dd911579727b869e88cd27"
+        },
+        {
+          "index": 2,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 18,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-03-20261230T205907835171Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            20926
+          ],
+          "sha": "3c2a34ccec72a9a34ee3d0d54abd86c04093b79217641c904197f7e9d9c2b96d"
+        },
+        {
+          "index": 3,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-04-20261230T205956719681Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            20926
+          ],
+          "sha": "d14ae419fceb295d6295e07971bb813eee1326305e206e1f4f91e62fff57405c"
+        },
+        {
+          "index": 4,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 18,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 13
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-05-20261230T210045717352Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            10238
+          ],
+          "sha": "90eb48a94ee220ec54755886118a2492df66e710a1587ba9049218761231e948"
+        },
+        {
+          "index": 8,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_BARRACKS": 3,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-09-20261230T210426057606Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            11782
+          ],
+          "sha": "20c8882cac97829902fb37983565fe654cc469f1b6d8037f3fe29503c4bae6c9"
+        },
+        {
+          "index": 0,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 8,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-01-20261230T205721537505Z",
+          "score": [
+            0,
+            -2,
+            0,
+            15550
+          ],
+          "sha": "fe1459f9b8cdc876d9ef9fa21568f43424a97dc77e7a5634c88f1e25d86a1ad2"
+        },
+        {
+          "index": 11,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_BARRACKS": 1,
+            "YURI_HOME": 22,
+            "YURI_MINES": 1,
+            "YURI_REINFORCE": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-12-20261230T210717994814Z",
+          "score": [
+            0,
+            -2,
+            0,
+            20755
+          ],
+          "sha": "531e55b77449a502ae51c22f92b113103dbde02c984a2affc139599c7a985552"
+        },
+        {
+          "index": 12,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_BARRACKS": 3,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-13-20261230T210815485089Z",
+          "score": [
+            0,
+            -1,
+            0,
+            5591
+          ],
+          "sha": "0c2e5a9dcbd8cd1214a831ce8fbd8914e3dc3d6793b47bf2a9ba199810ba9322"
+        },
+        {
+          "index": 6,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-07-20261230T210235196488Z",
+          "score": [
+            0,
+            -1,
+            0,
+            6829
+          ],
+          "sha": "aac11f55286a2bfe62cb62daae9b9b4bba972ec4209d1fc059d5b017491d0723"
+        },
+        {
+          "index": 13,
+          "params": {
+            "MUSTER_GAP": 0,
+            "ORE_FIRST": 1,
+            "REPLAN_UNTIL": 4600,
+            "YURI_HOME": 18,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-14-20261230T210907820111Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8376
+          ],
+          "sha": "e912b71e3d9a345c6cefc75b84ea0dd67add839ea59b6dcdf4200e6f40513768"
+        },
+        {
+          "index": 5,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 23
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-06-20261230T210135026590Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "a57ae6654335b097c80a9c7d1cc883d00ccedd83e2c7e113d6430a154d393881"
+        },
+        {
+          "index": 9,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_BARRACKS": 3,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 24
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-10-20261230T210514454410Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "2486705b5d0e4a63b30d2cc435ac7511988de8453036feee5558e6de4829425c"
+        },
+        {
+          "index": 10,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_BARRACKS": 4,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 26
+          },
+          "prior_perfect": true,
+          "run": "m3-c79-tempo-s1-11-20261230T210619390404Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "a6a32300eb3a2023306524e4f7619a828508b46686f825011eea2650f90f58b6"
+        }
+      ]
+    },
+    {
+      "advance": [
+        7,
+        2
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 7,
+          "params": {
+            "MUSTER_GAP": 11,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c79-tempo-s2-08-20261230T211010367990Z",
+          "score": [
+            0,
+            -9,
+            -2,
+            61430
+          ],
+          "sha": "963471552fd1c43921e3a208182350f2646c3f370e44e9934d2f0bf1da446b9d"
+        },
+        {
+          "index": 2,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 18,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c79-tempo-s2-03-20261230T211312957306Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            48563
+          ],
+          "sha": "3c2a34ccec72a9a34ee3d0d54abd86c04093b79217641c904197f7e9d9c2b96d"
+        },
+        {
+          "index": 3,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c79-tempo-s2-04-20261230T211446853978Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            41014
+          ],
+          "sha": "d14ae419fceb295d6295e07971bb813eee1326305e206e1f4f91e62fff57405c"
+        },
+        {
+          "index": 4,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 18,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 13
+          },
+          "prior_perfect": false,
+          "run": "m3-c79-tempo-s2-05-20261230T211606436872Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            41045
+          ],
+          "sha": "90eb48a94ee220ec54755886118a2492df66e710a1587ba9049218761231e948"
+        },
+        {
+          "index": 1,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 13,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c79-tempo-s2-02-20261230T211130754980Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            46462
+          ],
+          "sha": "42df46b249b056fc5a64cf40e2c193d2186171ab32dd911579727b869e88cd27"
+        }
+      ]
+    },
+    {
+      "advance": [
+        2
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 2,
+          "params": {
+            "MUSTER_GAP": 0,
+            "YURI_HOME": 18,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c79-tempo-s3-03-20261230T212211117263Z",
+          "score": [
+            0,
+            -25,
+            -8,
+            152959
+          ],
+          "sha": "3c2a34ccec72a9a34ee3d0d54abd86c04093b79217641c904197f7e9d9c2b96d"
+        },
+        {
+          "index": 7,
+          "params": {
+            "MUSTER_GAP": 11,
+            "YURI_HOME": 24,
+            "YURI_MINES": 1,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c79-tempo-s3-08-20261230T211855333518Z",
+          "score": [
+            0,
+            -20,
+            -6,
+            128206
+          ],
+          "sha": "963471552fd1c43921e3a208182350f2646c3f370e44e9934d2f0bf1da446b9d"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c79-tempo-20261230T205715425624Z"
+}

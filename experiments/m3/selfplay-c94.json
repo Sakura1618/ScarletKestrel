@@ -1,0 +1,452 @@
+[
+  {
+    "batch": "m3-fleet-20261230T213940689692Z",
+    "diagnostic": "4cd52159e07b59f64ec2ccf579209cd4dd493f68dd563a992ae5739d56bc27ef",
+    "games": [
+      {
+        "case": "SY073",
+        "frame_digest": "d9427c5f8f9539e6d7cc8fef2987e91f7f6dbb15a024c8aeecb510ab07065116",
+        "guest": "65202c933b5c71df0a857d6c4cfc157b4fed734786c0e66ece4e46072307842c",
+        "observations": [
+          {
+            "berth": true,
+            "events": {
+              "escort": 0,
+              "fleet": 0,
+              "keel": 0,
+              "offshore": 0,
+              "refused": 0,
+              "salvo": 0,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": null,
+              "keel": null,
+              "offshore": null,
+              "salvo": null
+            },
+            "naval_targets": 0,
+            "positions": 0
+          },
+          {
+            "berth": false,
+            "events": {
+              "escort": 0,
+              "fleet": 0,
+              "keel": 0,
+              "offshore": 0,
+              "refused": 0,
+              "salvo": 0,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": null,
+              "keel": null,
+              "offshore": null,
+              "salvo": null
+            },
+            "naval_targets": 0,
+            "positions": 0
+          }
+        ],
+        "peak": 219760,
+        "result_from_first_seat": "loss",
+        "ticks": 7596
+      },
+      {
+        "case": "SY074",
+        "frame_digest": "0750a9ed5ce3bf9f00187e72c418915f7048d3135ad9ffb4122018f012916595",
+        "guest": "65202c933b5c71df0a857d6c4cfc157b4fed734786c0e66ece4e46072307842c",
+        "observations": [
+          {
+            "berth": false,
+            "events": {
+              "escort": 0,
+              "fleet": 0,
+              "keel": 0,
+              "offshore": 0,
+              "refused": 0,
+              "salvo": 0,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": null,
+              "keel": null,
+              "offshore": null,
+              "salvo": null
+            },
+            "naval_targets": 0,
+            "positions": 0
+          },
+          {
+            "berth": true,
+            "events": {
+              "escort": 0,
+              "fleet": 0,
+              "keel": 0,
+              "offshore": 0,
+              "refused": 0,
+              "salvo": 0,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": null,
+              "keel": null,
+              "offshore": null,
+              "salvo": null
+            },
+            "naval_targets": 0,
+            "positions": 0
+          }
+        ],
+        "peak": 225347,
+        "result_from_first_seat": "loss",
+        "ticks": 7523
+      }
+    ],
+    "guest": "65202c933b5c71df0a857d6c4cfc157b4fed734786c0e66ece4e46072307842c",
+    "recorded": false,
+    "scored": false,
+    "total_ticks": 15119
+  },
+  {
+    "batch": "m3-fleet-20261230T214127443421Z",
+    "diagnostic": "e30e28708a6e82c09ec0b0734945c201707e729dea3ce39957853a07819ae454",
+    "games": [
+      {
+        "case": "AS073",
+        "frame_digest": "9060b0a86fe5cfc93f5049a036e83668062eeec179132c03023e47527d95dcfd",
+        "guest": "7fde9015e531e88585f628eadaae0cc4c20604dfb07c07da5bb249f9dba3bf7c",
+        "observations": [
+          {
+            "berth": true,
+            "events": {
+              "escort": 2,
+              "fleet": 69,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 55,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": 11211,
+              "keel": 7941,
+              "offshore": 4981,
+              "salvo": 9701
+            },
+            "naval_targets": 42,
+            "positions": 17
+          },
+          {
+            "berth": true,
+            "events": {
+              "escort": 2,
+              "fleet": 99,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 77,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": 9717,
+              "keel": 7545,
+              "offshore": 4411,
+              "salvo": 9797
+            },
+            "naval_targets": 25,
+            "positions": 23
+          }
+        ],
+        "peak": 104345,
+        "recording": {
+          "checks": 24406,
+          "final": "707ee5d7bc34577e",
+          "sha256": "d4bc9259f84f6a06bee8098aa24b5f9230788bb5a1df0553de2269278215646c"
+        },
+        "result_from_first_seat": "win",
+        "ticks": 24406
+      },
+      {
+        "case": "AS074",
+        "frame_digest": "1a09213c7858f1965f76dc4987337326198b333206ddb18d1cc5166dfabe1330",
+        "guest": "7fde9015e531e88585f628eadaae0cc4c20604dfb07c07da5bb249f9dba3bf7c",
+        "observations": [
+          {
+            "berth": true,
+            "events": {
+              "escort": 1,
+              "fleet": 140,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 123,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": 9705,
+              "keel": 7533,
+              "offshore": 4573,
+              "salvo": 9605
+            },
+            "naval_targets": 67,
+            "positions": 18
+          },
+          {
+            "berth": true,
+            "events": {
+              "escort": 1,
+              "fleet": 9,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 9,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": 12345,
+              "keel": 8967,
+              "offshore": 4981,
+              "salvo": 10853
+            },
+            "naval_targets": 0,
+            "positions": 2
+          }
+        ],
+        "peak": 107542,
+        "recording": {
+          "checks": 18877,
+          "final": "70e82bd9f7429acd",
+          "sha256": "1ca091bc272513767fd11f0992f6d8b11829641d77ca8dab0125767d98677c0e"
+        },
+        "result_from_first_seat": "win",
+        "ticks": 18877
+      },
+      {
+        "case": "SY073",
+        "frame_digest": "7a9a9998eb4ac988f102e90a5db03e898d60232114b4bdee245b5dbbb8c75c9a",
+        "guest": "7fde9015e531e88585f628eadaae0cc4c20604dfb07c07da5bb249f9dba3bf7c",
+        "observations": [
+          {
+            "berth": true,
+            "events": {
+              "escort": 1,
+              "fleet": 101,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 87,
+              "sea_range": 3
+            },
+            "first": {
+              "escort": 16065,
+              "keel": 8865,
+              "offshore": 4981,
+              "salvo": 11141
+            },
+            "naval_targets": 3,
+            "positions": 13
+          },
+          {
+            "berth": true,
+            "events": {
+              "escort": 0,
+              "fleet": 137,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 128,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": null,
+              "keel": 5619,
+              "offshore": 4411,
+              "salvo": 8069
+            },
+            "naval_targets": 80,
+            "positions": 12
+          }
+        ],
+        "peak": 137623,
+        "recording": {
+          "checks": 20354,
+          "final": "cd4ff026f785ae41",
+          "sha256": "cfecc975da4592391a3dc8dc5c881b277eec8d971661ce94035d64bbda0c1ebc"
+        },
+        "result_from_first_seat": "win",
+        "ticks": 20354
+      },
+      {
+        "case": "SY074",
+        "frame_digest": "13253629852c1d00c9e44de4491617e009db3ca0c8df4c07c0458120c57aaa17",
+        "guest": "7fde9015e531e88585f628eadaae0cc4c20604dfb07c07da5bb249f9dba3bf7c",
+        "observations": [
+          {
+            "berth": true,
+            "events": {
+              "escort": 2,
+              "fleet": 53,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 36,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": 5589,
+              "keel": 8487,
+              "offshore": 4411,
+              "salvo": 7205
+            },
+            "naval_targets": 19,
+            "positions": 19
+          },
+          {
+            "berth": true,
+            "events": {
+              "escort": 0,
+              "fleet": 337,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 332,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": null,
+              "keel": 6189,
+              "offshore": 4981,
+              "salvo": 7685
+            },
+            "naval_targets": 276,
+            "positions": 15
+          }
+        ],
+        "peak": 171597,
+        "recording": {
+          "checks": 40000,
+          "final": "32af70187cba6243",
+          "sha256": "79e7d7a698e1cf9a5cbf25a76384dd987eebb44d42b37c11793b8f0543b0551f"
+        },
+        "result_from_first_seat": "timeout",
+        "ticks": 40000
+      },
+      {
+        "case": "YA073",
+        "frame_digest": "712c5df4308448e168b88ff97e8883b5344cef8031f5216589520107858eaa4d",
+        "guest": "7fde9015e531e88585f628eadaae0cc4c20604dfb07c07da5bb249f9dba3bf7c",
+        "observations": [
+          {
+            "berth": true,
+            "events": {
+              "escort": 0,
+              "fleet": 45,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 41,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": null,
+              "keel": 6327,
+              "offshore": 5119,
+              "salvo": 7589
+            },
+            "naval_targets": 8,
+            "positions": 9
+          },
+          {
+            "berth": true,
+            "events": {
+              "escort": 2,
+              "fleet": 155,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 131,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": 5733,
+              "keel": 7533,
+              "offshore": 4573,
+              "salvo": 6917
+            },
+            "naval_targets": 51,
+            "positions": 29
+          }
+        ],
+        "peak": 132297,
+        "recording": {
+          "checks": 23818,
+          "final": "8aa6d5c12a0b41cf",
+          "sha256": "cfdb9a83a04a990e69119e2c22e37aff928edcecbaa2a66e98578468e4e2af94"
+        },
+        "result_from_first_seat": "win",
+        "ticks": 23818
+      },
+      {
+        "case": "YA074",
+        "frame_digest": "8c8b370488546db853c67681b06903d33c0c116390602d9afde4d6cf39bc298f",
+        "guest": "7fde9015e531e88585f628eadaae0cc4c20604dfb07c07da5bb249f9dba3bf7c",
+        "observations": [
+          {
+            "berth": true,
+            "events": {
+              "escort": 0,
+              "fleet": 339,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 330,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": null,
+              "keel": 5619,
+              "offshore": 4411,
+              "salvo": 8261
+            },
+            "naval_targets": 317,
+            "positions": 15
+          },
+          {
+            "berth": true,
+            "events": {
+              "escort": 0,
+              "fleet": 319,
+              "keel": 1,
+              "offshore": 1,
+              "refused": 0,
+              "salvo": 156,
+              "sea_range": 0
+            },
+            "first": {
+              "escort": null,
+              "keel": 7941,
+              "offshore": 4981,
+              "salvo": 9797
+            },
+            "naval_targets": 6,
+            "positions": 24
+          }
+        ],
+        "peak": 128559,
+        "recording": {
+          "checks": 40000,
+          "final": "1e6f2bab2c124956",
+          "sha256": "6b23495dd7ece830f3f07e97abdcd4a46fbfcc44abcbadb1e08ee92918cfb442"
+        },
+        "result_from_first_seat": "timeout",
+        "ticks": 40000
+      }
+    ],
+    "guest": "7fde9015e531e88585f628eadaae0cc4c20604dfb07c07da5bb249f9dba3bf7c",
+    "recorded": true,
+    "scored": false,
+    "total_ticks": 167455
+  }
+]

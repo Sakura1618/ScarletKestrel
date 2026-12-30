@@ -1,0 +1,589 @@
+{
+  "design": {
+    "base": {
+      "FIRE_MARGIN": 75,
+      "PRIORITY": 1,
+      "REST": 0,
+      "RUN_UP": 6
+    },
+    "groups": "YS",
+    "label": "c83-volley",
+    "perfect_tiebreak": true,
+    "question": "How does choosing targets for all currently visible shooters together compare with the C67 nearest-shooter-only method? Measure range, overkill, threat priority, reload discipline and the influence of the one-time construction tradeoff.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "1,2,25,26,37,38,85,86"
+      },
+      {
+        "advance": 2,
+        "selection": "3,4,13,14,27,28,39,40,49,50,61,62,73,74,87,88"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {
+        "PRIORITY": 0
+      },
+      {},
+      {
+        "PRIORITY": 2
+      },
+      {
+        "PRIORITY": 3
+      },
+      {
+        "PRIORITY": 4
+      },
+      {
+        "PRIORITY": 5
+      },
+      {
+        "PRIORITY": 6
+      },
+      {
+        "PRIORITY": 7
+      },
+      {
+        "RUN_UP": 1
+      },
+      {
+        "RUN_UP": 12
+      },
+      {
+        "FIRE_MARGIN": 130
+      },
+      {
+        "FIRE_MARGIN": 50
+      },
+      {
+        "REST": 1
+      },
+      {
+        "REST": 2
+      },
+      {
+        "REST": 2,
+        "VOLLEY_FRAMES": 12
+      },
+      {
+        "LIQUIDATE": 8,
+        "REST": 2,
+        "VOLLEY_FRAMES": 12
+      },
+      {
+        "LIQUIDATE": 8,
+        "YURI_SQUAD": 31
+      },
+      {
+        "LIQUIDATE": 8,
+        "MUSTER_GAP": 0,
+        "YURI_SQUAD": 35
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        15,
+        16,
+        17,
+        4,
+        13
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 15,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "LIQUIDATE": 8,
+            "PRIORITY": 1,
+            "REST": 2,
+            "RUN_UP": 6,
+            "VOLLEY_FRAMES": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-16-20261230T212722099464Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            48337
+          ],
+          "sha": "707b447ba3410bfb778ad06515e4c286ec10e1e0772117ea05936b3119720610"
+        },
+        {
+          "index": 16,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "LIQUIDATE": 8,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 6,
+            "YURI_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-17-20261230T212820110567Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            49746
+          ],
+          "sha": "8bafe89ad0c5439bb56001024fe9ed19e38a8060ff0ef37e444be74484454357"
+        },
+        {
+          "index": 17,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "LIQUIDATE": 8,
+            "MUSTER_GAP": 0,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 6,
+            "YURI_SQUAD": 35
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-18-20261230T212908147757Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            41983
+          ],
+          "sha": "5d0cce03f69bd9604fcafb6c657c0e1c9b107bee895864dbd47c1b0ca4da31cc"
+        },
+        {
+          "index": 4,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 4,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-05-20261230T211458091162Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            38021
+          ],
+          "sha": "6b5acd3735e31b573b7272d7882f820ea82f19999c0675eb4565e72b0208f15a"
+        },
+        {
+          "index": 13,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 1,
+            "REST": 2,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-14-20261230T212530085558Z",
+          "score": [
+            0,
+            -4,
+            0,
+            28602
+          ],
+          "sha": "e6ab5fe120ace0f3364914608e50c10aeeb4b9214f67e175c2e3afbc96ecab4a"
+        },
+        {
+          "index": 10,
+          "params": {
+            "FIRE_MARGIN": 130,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-11-20261230T212211035789Z",
+          "score": [
+            0,
+            -4,
+            0,
+            31156
+          ],
+          "sha": "2616e6c973c9574e27ee5ddbbe22297c2aba6462718ec7a7140147638ead70cd"
+        },
+        {
+          "index": 0,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 0,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-01-20261230T211021698455Z",
+          "score": [
+            0,
+            -3,
+            0,
+            21400
+          ],
+          "sha": "166f7589af9ac23f09ca3b823f6bac42edd652b4c8a7b60d08f1e66ff94cfaf1"
+        },
+        {
+          "index": 11,
+          "params": {
+            "FIRE_MARGIN": 50,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-12-20261230T212312562494Z",
+          "score": [
+            0,
+            -3,
+            0,
+            25682
+          ],
+          "sha": "0a2523e29551a0113a72a320644b6822d177dc4df74b4436bc26b69a25338f9b"
+        },
+        {
+          "index": 9,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-10-20261230T212115590336Z",
+          "score": [
+            0,
+            -2,
+            0,
+            12497
+          ],
+          "sha": "b2b691a3556d192c2654ee606bcaa6b43157e12c8a703f1f39aa43506a30f7ca"
+        },
+        {
+          "index": 6,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 6,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-07-20261230T211834823237Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17539
+          ],
+          "sha": "8e661b371b229bd25a8c1fd0844cfecd8090972faebb2de5dfe6c123a3887a85"
+        },
+        {
+          "index": 12,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 1,
+            "REST": 1,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-13-20261230T212426329395Z",
+          "score": [
+            0,
+            -2,
+            0,
+            20097
+          ],
+          "sha": "dc7e81db103377bca5a21c4cc45b261d776478b80ce6dafa5bb2136646a94087"
+        },
+        {
+          "index": 14,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 1,
+            "REST": 2,
+            "RUN_UP": 6,
+            "VOLLEY_FRAMES": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-15-20261230T212616235729Z",
+          "score": [
+            0,
+            -1,
+            0,
+            6409
+          ],
+          "sha": "e33996bdad223eb3596c0889f45a623693edc0d78e06cc80432bc8f466db39fa"
+        },
+        {
+          "index": 1,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-02-20261230T211127506527Z",
+          "score": [
+            0,
+            -1,
+            0,
+            7982
+          ],
+          "sha": "295bd392ffdf05bc5b63c768f15ee8fc53a97da7983670bbbcaa1eb0c1f0df41"
+        },
+        {
+          "index": 2,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 2,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-03-20261230T211236419210Z",
+          "score": [
+            0,
+            -1,
+            0,
+            7982
+          ],
+          "sha": "1d125fa9b6d4c1d4c588420acd10f21e6d0c8bc73ef01b2f809422bb1931d495"
+        },
+        {
+          "index": 7,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 7,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-08-20261230T211922926494Z",
+          "score": [
+            0,
+            -1,
+            0,
+            7982
+          ],
+          "sha": "7c652047e66e61658138caad35709350f82efcbed538b14ca0fd311eb9809d86"
+        },
+        {
+          "index": 5,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 5,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-06-20261230T211548988536Z",
+          "score": [
+            0,
+            -1,
+            0,
+            8089
+          ],
+          "sha": "586ccdabe512c4662d270400cf9f0f93de50c36ce806338850e2aee85ed1d9f2"
+        },
+        {
+          "index": 8,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-09-20261230T212020241998Z",
+          "score": [
+            0,
+            -1,
+            0,
+            10142
+          ],
+          "sha": "ef38738af22a2d7224d19527fb19121e2ce4f6003d53e1b3ec36f7cf3d44f640"
+        },
+        {
+          "index": 3,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 3,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c83-volley-s1-04-20261230T211340004008Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "af01f06dea13ff4c83ab102819f77baa28e549cc9cc9d751fe37455057e065b6"
+        }
+      ]
+    },
+    {
+      "advance": [
+        16,
+        15
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 16,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "LIQUIDATE": 8,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 6,
+            "YURI_SQUAD": 31
+          },
+          "prior_perfect": false,
+          "run": "m3-c83-volley-s2-17-20261230T213119696970Z",
+          "score": [
+            0,
+            -13,
+            -5,
+            108442
+          ],
+          "sha": "8bafe89ad0c5439bb56001024fe9ed19e38a8060ff0ef37e444be74484454357"
+        },
+        {
+          "index": 15,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "LIQUIDATE": 8,
+            "PRIORITY": 1,
+            "REST": 2,
+            "RUN_UP": 6,
+            "VOLLEY_FRAMES": 12
+          },
+          "prior_perfect": false,
+          "run": "m3-c83-volley-s2-16-20261230T212949692600Z",
+          "score": [
+            0,
+            -10,
+            -3,
+            75508
+          ],
+          "sha": "707b447ba3410bfb778ad06515e4c286ec10e1e0772117ea05936b3119720610"
+        },
+        {
+          "index": 13,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 1,
+            "REST": 2,
+            "RUN_UP": 6
+          },
+          "prior_perfect": false,
+          "run": "m3-c83-volley-s2-14-20261230T213614265806Z",
+          "score": [
+            0,
+            -8,
+            -3,
+            61179
+          ],
+          "sha": "e6ab5fe120ace0f3364914608e50c10aeeb4b9214f67e175c2e3afbc96ecab4a"
+        },
+        {
+          "index": 4,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "PRIORITY": 4,
+            "REST": 0,
+            "RUN_UP": 6
+          },
+          "prior_perfect": false,
+          "run": "m3-c83-volley-s2-05-20261230T213427130623Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            57709
+          ],
+          "sha": "6b5acd3735e31b573b7272d7882f820ea82f19999c0675eb4565e72b0208f15a"
+        },
+        {
+          "index": 17,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "LIQUIDATE": 8,
+            "MUSTER_GAP": 0,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 6,
+            "YURI_SQUAD": 35
+          },
+          "prior_perfect": false,
+          "run": "m3-c83-volley-s2-18-20261230T213235706365Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            65965
+          ],
+          "sha": "5d0cce03f69bd9604fcafb6c657c0e1c9b107bee895864dbd47c1b0ca4da31cc"
+        }
+      ]
+    },
+    {
+      "advance": [
+        16
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 16,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "LIQUIDATE": 8,
+            "PRIORITY": 1,
+            "REST": 0,
+            "RUN_UP": 6,
+            "YURI_SQUAD": 31
+          },
+          "prior_perfect": false,
+          "run": "m3-c83-volley-s3-17-20261230T213748980029Z",
+          "score": [
+            0,
+            -35,
+            -14,
+            281656
+          ],
+          "sha": "8bafe89ad0c5439bb56001024fe9ed19e38a8060ff0ef37e444be74484454357"
+        },
+        {
+          "index": 15,
+          "params": {
+            "FIRE_MARGIN": 75,
+            "LIQUIDATE": 8,
+            "PRIORITY": 1,
+            "REST": 2,
+            "RUN_UP": 6,
+            "VOLLEY_FRAMES": 12
+          },
+          "prior_perfect": false,
+          "run": "m3-c83-volley-s3-16-20261230T214140527096Z",
+          "score": [
+            0,
+            -35,
+            -13,
+            255406
+          ],
+          "sha": "707b447ba3410bfb778ad06515e4c286ec10e1e0772117ea05936b3119720610"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c83-volley-20261230T211015782788Z"
+}
