@@ -1,0 +1,6162 @@
+[
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16740,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 98491,
+        "peak": 184793,
+        "ticks": 16739
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14813,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 114397,
+        "peak": 188936,
+        "ticks": 14812
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24126,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 81881,
+        "peak": 177234,
+        "ticks": 24125
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23658,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 74330,
+        "peak": 194871,
+        "ticks": 23657
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23495,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 125839,
+        "peak": 183607,
+        "ticks": 23494
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19394,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 107136,
+        "peak": 180417,
+        "ticks": 19393
+      }
+    ],
+    "label": "c40-depth-s1-01",
+    "results": "6409bdd3011aff85e1f00acef621238b7d83c2c3ab1fca230a3f6355601d6915",
+    "run": "m3-c40-depth-s1-01-20261230T180506159714Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "2a3cbf469247325fdd51cae48850abab5fc24ef638a45cc808f50cdcbec3c7c2",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 125839,
+      "mirror_wins": 0,
+      "peak": 194871,
+      "ticks": 122220,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18307,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 99081,
+        "peak": 184793,
+        "ticks": 18306
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17260,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 116174,
+        "peak": 188936,
+        "ticks": 17259
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16159,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 103603,
+        "peak": 177234,
+        "ticks": 16158
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20013,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77238,
+        "peak": 194871,
+        "ticks": 20012
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16106,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 141785,
+        "peak": 183607,
+        "ticks": 16105
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17538,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 128214,
+        "peak": 180417,
+        "ticks": 17537
+      }
+    ],
+    "label": "c40-depth-s1-02",
+    "results": "8f9510a6566cc8bb34e207d5dade27eb45720cae57b0fdc0f32a550f40b8bfc1",
+    "run": "m3-c40-depth-s1-02-20261230T180647501067Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 200,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 18000
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "865547a347f0af307dcb8c604d6929e6785d2fec3f0fbaba62b3930cddc43f62",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 141785,
+      "mirror_wins": 0,
+      "peak": 194871,
+      "ticks": 105377,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19140,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 108680,
+        "peak": 179836,
+        "ticks": 19139
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22272,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 118691,
+        "peak": 189757,
+        "ticks": 22271
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20806,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99849,
+        "peak": 168643,
+        "ticks": 20805
+      },
+      {
+        "events": {},
+        "guards": 21424,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 101194,
+        "peak": 186599,
+        "ticks": 21423
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16492,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 119507,
+        "peak": 174897,
+        "ticks": 16491
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19768,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 105520,
+        "peak": 170063,
+        "ticks": 19767
+      }
+    ],
+    "label": "c40-depth-s1-03",
+    "results": "3abf3c9c8c3c714ff230d94ad5df12d1d3226193758944817eef13c08f6851d9",
+    "run": "m3-c40-depth-s1-03-20261230T180819428440Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 3,
+        "FIELD_RIFLES": 200,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 18000
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "0d3732278ee6eaf516e188381bad19036673edc5ea7f99f4316e1644b5712361",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 119507,
+      "mirror_wins": 0,
+      "peak": 189757,
+      "ticks": 119896,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18107,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 96747,
+        "peak": 181303,
+        "ticks": 18106
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14279,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 114606,
+        "peak": 198905,
+        "ticks": 14278
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19331,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 97097,
+        "peak": 201823,
+        "ticks": 19330
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21586,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 94630,
+        "peak": 204261,
+        "ticks": 21585
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15294,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 117775,
+        "peak": 199151,
+        "ticks": 15293
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20944,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 102047,
+        "peak": 176184,
+        "ticks": 20943
+      }
+    ],
+    "label": "c40-depth-s1-04",
+    "results": "fde230035c5724a05d460509e5aa3b3fa6c98fcab5a85ba37644936f368d7ebb",
+    "run": "m3-c40-depth-s1-04-20261230T180952102314Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 200,
+        "FIRST_SQUAD": 50,
+        "PUSH_UNTIL": 18000
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "9e4f440223536bababd9ae0363630b802773b155a5c6faf40ec14bd150fc0d25",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 117775,
+      "mirror_wins": 0,
+      "peak": 204261,
+      "ticks": 109535,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12279,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 113275,
+        "peak": 177290,
+        "ticks": 12278
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15219,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 99971,
+        "peak": 185757,
+        "ticks": 15218
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16927,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 114084,
+        "peak": 166317,
+        "ticks": 16926
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18763,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 74316,
+        "peak": 193257,
+        "ticks": 18762
+      },
+      {
+        "events": {},
+        "guards": 18061,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 117782,
+        "peak": 179736,
+        "ticks": 18060
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18801,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 115494,
+        "peak": 192307,
+        "ticks": 18800
+      }
+    ],
+    "label": "c40-depth-s1-05",
+    "results": "70c02031805cf513a4ee3aedd7340d549cc4951c2d70949dc9a7d5dd84618b96",
+    "run": "m3-c40-depth-s1-05-20261230T181115751763Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 1,
+        "FIELD_RIFLES": 200,
+        "FIRST_SQUAD": 28,
+        "PUSH_UNTIL": 18000
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "518e25dfef084bf1632c27eab5bcf8f35c1b6effa214f7ba2ac2d2b79546f7c8",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 117782,
+      "mirror_wins": 0,
+      "peak": 193257,
+      "ticks": 100044,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Yuri combine twelve initiates and two lashers upon confirmed industry. Log only seen neutral facilities to review expansion feasibility.",
+    "details": [
+      {
+        "events": {},
+        "guards": 10903,
+        "key": "YA007",
+        "outcome": "win",
+        "p99": 53921,
+        "peak": 65633,
+        "ticks": 10902
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16791,
+        "key": "YA008",
+        "outcome": "win",
+        "p99": 54104,
+        "peak": 79236,
+        "ticks": 16790
+      },
+      {
+        "events": {},
+        "guards": 11737,
+        "key": "YA009",
+        "outcome": "win",
+        "p99": 51649,
+        "peak": 63250,
+        "ticks": 11736
+      },
+      {
+        "events": {},
+        "guards": 13350,
+        "key": "YA010",
+        "outcome": "win",
+        "p99": 53640,
+        "peak": 76227,
+        "ticks": 13349
+      },
+      {
+        "events": {},
+        "guards": 11331,
+        "key": "YA011",
+        "outcome": "win",
+        "p99": 51476,
+        "peak": 63972,
+        "ticks": 11330
+      },
+      {
+        "events": {},
+        "guards": 12129,
+        "key": "YA012",
+        "outcome": "win",
+        "p99": 50992,
+        "peak": 76371,
+        "ticks": 12128
+      },
+      {
+        "events": {},
+        "guards": 10594,
+        "key": "YA019",
+        "outcome": "win",
+        "p99": 46992,
+        "peak": 63285,
+        "ticks": 10593
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14752,
+        "key": "YA020",
+        "outcome": "win",
+        "p99": 49657,
+        "peak": 72332,
+        "ticks": 14751
+      },
+      {
+        "events": {},
+        "guards": 10504,
+        "key": "YA031",
+        "outcome": "win",
+        "p99": 47821,
+        "peak": 62146,
+        "ticks": 10503
+      },
+      {
+        "events": {},
+        "guards": 12121,
+        "key": "YA032",
+        "outcome": "win",
+        "p99": 50959,
+        "peak": 73088,
+        "ticks": 12120
+      },
+      {
+        "events": {},
+        "guards": 12619,
+        "key": "YA043",
+        "outcome": "win",
+        "p99": 55788,
+        "peak": 75310,
+        "ticks": 12618
+      },
+      {
+        "events": {},
+        "guards": 13718,
+        "key": "YA044",
+        "outcome": "win",
+        "p99": 56886,
+        "peak": 91788,
+        "ticks": 13717
+      },
+      {
+        "events": {},
+        "guards": 12282,
+        "key": "YA047",
+        "outcome": "win",
+        "p99": 59122,
+        "peak": 69369,
+        "ticks": 12281
+      },
+      {
+        "events": {},
+        "guards": 14180,
+        "key": "YA048",
+        "outcome": "win",
+        "p99": 55102,
+        "peak": 93724,
+        "ticks": 14179
+      },
+      {
+        "events": {},
+        "guards": 12985,
+        "key": "YA055",
+        "outcome": "win",
+        "p99": 54604,
+        "peak": 73370,
+        "ticks": 12984
+      },
+      {
+        "events": {},
+        "guards": 13099,
+        "key": "YA056",
+        "outcome": "win",
+        "p99": 53882,
+        "peak": 103396,
+        "ticks": 13098
+      },
+      {
+        "events": {},
+        "guards": 12560,
+        "key": "YA059",
+        "outcome": "win",
+        "p99": 58219,
+        "peak": 73827,
+        "ticks": 12559
+      },
+      {
+        "events": {},
+        "guards": 13390,
+        "key": "YA060",
+        "outcome": "win",
+        "p99": 53161,
+        "peak": 100966,
+        "ticks": 13389
+      },
+      {
+        "events": {},
+        "guards": 12592,
+        "key": "YA067",
+        "outcome": "win",
+        "p99": 49675,
+        "peak": 80692,
+        "ticks": 12591
+      },
+      {
+        "events": {},
+        "guards": 12193,
+        "key": "YA068",
+        "outcome": "win",
+        "p99": 55463,
+        "peak": 86975,
+        "ticks": 12192
+      },
+      {
+        "events": {},
+        "guards": 11464,
+        "key": "YA071",
+        "outcome": "win",
+        "p99": 50819,
+        "peak": 80638,
+        "ticks": 11463
+      },
+      {
+        "events": {
+          "regroup": 9
+        },
+        "guards": 40001,
+        "key": "YA072",
+        "outcome": "timeout",
+        "p99": 49758,
+        "peak": 76436,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 11295,
+        "key": "YA079",
+        "outcome": "win",
+        "p99": 53185,
+        "peak": 98300,
+        "ticks": 11294
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14795,
+        "key": "YA080",
+        "outcome": "win",
+        "p99": 51866,
+        "peak": 121751,
+        "ticks": 14794
+      },
+      {
+        "events": {},
+        "guards": 11826,
+        "key": "YA091",
+        "outcome": "win",
+        "p99": 50581,
+        "peak": 66333,
+        "ticks": 11825
+      },
+      {
+        "events": {},
+        "guards": 11891,
+        "key": "YA092",
+        "outcome": "win",
+        "p99": 52801,
+        "peak": 63033,
+        "ticks": 11890
+      },
+      {
+        "events": {},
+        "guards": 12934,
+        "key": "YS007",
+        "outcome": "win",
+        "p99": 54512,
+        "peak": 68109,
+        "ticks": 12933
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23171,
+        "key": "YS008",
+        "outcome": "win",
+        "p99": 56910,
+        "peak": 76104,
+        "ticks": 23170
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16630,
+        "key": "YS009",
+        "outcome": "win",
+        "p99": 53897,
+        "peak": 73285,
+        "ticks": 16629
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 29890,
+        "key": "YS010",
+        "outcome": "opponent_failure",
+        "p99": 70251,
+        "peak": 90199,
+        "ticks": 29889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16913,
+        "key": "YS011",
+        "outcome": "win",
+        "p99": 51908,
+        "peak": 76120,
+        "ticks": 16912
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24067,
+        "key": "YS012",
+        "outcome": "opponent_failure",
+        "p99": 61810,
+        "peak": 84842,
+        "ticks": 24066
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14460,
+        "key": "YS019",
+        "outcome": "win",
+        "p99": 51051,
+        "peak": 68581,
+        "ticks": 14459
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 32282,
+        "key": "YS020",
+        "outcome": "win",
+        "p99": 54252,
+        "peak": 79732,
+        "ticks": 32281
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20042,
+        "key": "YS031",
+        "outcome": "win",
+        "p99": 49252,
+        "peak": 70083,
+        "ticks": 20041
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15854,
+        "key": "YS032",
+        "outcome": "win",
+        "p99": 54984,
+        "peak": 83760,
+        "ticks": 15853
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16572,
+        "key": "YS043",
+        "outcome": "win",
+        "p99": 56717,
+        "peak": 79507,
+        "ticks": 16571
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21697,
+        "key": "YS044",
+        "outcome": "win",
+        "p99": 59620,
+        "peak": 93930,
+        "ticks": 21696
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16100,
+        "key": "YS047",
+        "outcome": "win",
+        "p99": 55679,
+        "peak": 84260,
+        "ticks": 16099
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20914,
+        "key": "YS048",
+        "outcome": "win",
+        "p99": 56867,
+        "peak": 96871,
+        "ticks": 20913
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23323,
+        "key": "YS055",
+        "outcome": "win",
+        "p99": 59876,
+        "peak": 82294,
+        "ticks": 23322
+      },
+      {
+        "events": {},
+        "guards": 14388,
+        "key": "YS056",
+        "outcome": "win",
+        "p99": 55923,
+        "peak": 102289,
+        "ticks": 14387
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18075,
+        "key": "YS059",
+        "outcome": "win",
+        "p99": 56329,
+        "peak": 74038,
+        "ticks": 18074
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23407,
+        "key": "YS060",
+        "outcome": "win",
+        "p99": 60264,
+        "peak": 102289,
+        "ticks": 23406
+      },
+      {
+        "events": {
+          "regroup": 10
+        },
+        "guards": 40001,
+        "key": "YS067",
+        "outcome": "timeout",
+        "p99": 56125,
+        "peak": 81318,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14980,
+        "key": "YS068",
+        "outcome": "win",
+        "p99": 51797,
+        "peak": 79337,
+        "ticks": 14979
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 26682,
+        "key": "YS071",
+        "outcome": "win",
+        "p99": 58739,
+        "peak": 84182,
+        "ticks": 26681
+      },
+      {
+        "events": {},
+        "guards": 13432,
+        "key": "YS072",
+        "outcome": "win",
+        "p99": 50471,
+        "peak": 83076,
+        "ticks": 13431
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17678,
+        "key": "YS079",
+        "outcome": "win",
+        "p99": 53666,
+        "peak": 96105,
+        "ticks": 17677
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14702,
+        "key": "YS080",
+        "outcome": "win",
+        "p99": 52274,
+        "peak": 118877,
+        "ticks": 14701
+      },
+      {
+        "events": {},
+        "guards": 12762,
+        "key": "YS091",
+        "outcome": "win",
+        "p99": 51852,
+        "peak": 62007,
+        "ticks": 12761
+      },
+      {
+        "events": {},
+        "guards": 15224,
+        "key": "YS092",
+        "outcome": "win",
+        "p99": 49764,
+        "peak": 92183,
+        "ticks": 15223
+      }
+    ],
+    "label": "c41-columns",
+    "results": "3e002d83421d64fdc67003b1165c8393bc7c855f146570ff575824b7134c0167",
+    "run": "m3-c41-columns-20261230T181124161062Z",
+    "settings": null,
+    "sha256": "3cbfe56fb96e36c5446742c8c17e40397ac4b2b8023399173975a2910dc586af",
+    "summary": {
+      "counts": {
+        "YA": {
+          "skylyn": {
+            "timeout": 1,
+            "win": 25
+          }
+        },
+        "YS": {
+          "skylyn": {
+            "opponent_failure": 2,
+            "timeout": 1,
+            "win": 23
+          }
+        }
+      },
+      "full": false,
+      "healthy": false,
+      "max_p99": 70251,
+      "mirror_wins": 0,
+      "peak": 121751,
+      "ticks": 871230,
+      "total": 52,
+      "wins": 48
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16491,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 101263,
+        "peak": 161313,
+        "ticks": 16490
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12135,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 113955,
+        "peak": 199087,
+        "ticks": 12134
+      },
+      {
+        "events": {},
+        "guards": 15062,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104775,
+        "peak": 162341,
+        "ticks": 15061
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28756,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 65225,
+        "peak": 179775,
+        "ticks": 28755
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17578,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 105267,
+        "peak": 177566,
+        "ticks": 17577
+      },
+      {
+        "events": {},
+        "guards": 11738,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 121520,
+        "peak": 169059,
+        "ticks": 11737
+      }
+    ],
+    "label": "c40-depth-s1-06",
+    "results": "62511bc5931caf2ce7867987b2aad57434bd5b8a70452b6c35bd53f140ea6cff",
+    "run": "m3-c40-depth-s1-06-20261230T181241398031Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 1,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 25,
+        "PUSH_UNTIL": 9900
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "94b723ba77d4ae78c27e844aa158280d138d32bd41ebceee28327285ebe4e0bc",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 121520,
+      "mirror_wins": 0,
+      "peak": 199087,
+      "ticks": 101754,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22610,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 98322,
+        "peak": 200206,
+        "ticks": 22609
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14819,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 119023,
+        "peak": 201462,
+        "ticks": 14818
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23138,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 82754,
+        "peak": 188046,
+        "ticks": 23137
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21387,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77462,
+        "peak": 205740,
+        "ticks": 21386
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24010,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 114371,
+        "peak": 178702,
+        "ticks": 24009
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20836,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 101374,
+        "peak": 179780,
+        "ticks": 20835
+      }
+    ],
+    "label": "c40-depth-s1-07",
+    "results": "e68b682ed1bfcf84b98332e6660eace4338d19ae9b771ef16e2280b3ef6bea1e",
+    "run": "m3-c40-depth-s1-07-20261230T181413261917Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 45,
+        "PUSH_UNTIL": 9900
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "f5e9ed020e04c22fbe7c30f9031da738fde79ba5ac8859737c87ea813d79d6a0",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 119023,
+      "mirror_wins": 0,
+      "peak": 205740,
+      "ticks": 126794,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21480,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 115790,
+        "peak": 176113,
+        "ticks": 21479
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15078,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 134096,
+        "peak": 196818,
+        "ticks": 15077
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21630,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 85820,
+        "peak": 197819,
+        "ticks": 21629
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23212,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 78830,
+        "peak": 201351,
+        "ticks": 23211
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25031,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 106347,
+        "peak": 192794,
+        "ticks": 25030
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23563,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 97817,
+        "peak": 175338,
+        "ticks": 23562
+      }
+    ],
+    "label": "c40-depth-s1-08",
+    "results": "8bcfad2af3c1f2446fec29c18a9eebf6890758e8ba0e80c34eae96859c61aa1c",
+    "run": "m3-c40-depth-s1-08-20261230T181622437024Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 52,
+        "PUSH_UNTIL": 9900
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "cdb7e6fd4ed02ade4f2282fda73c35d9cad0b218e84feed3197c508db80caa69",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 134096,
+      "mirror_wins": 0,
+      "peak": 201351,
+      "ticks": 129988,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19275,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 94401,
+        "peak": 170686,
+        "ticks": 19274
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15864,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 101471,
+        "peak": 200645,
+        "ticks": 15863
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21067,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 78811,
+        "peak": 181885,
+        "ticks": 21066
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23650,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 67557,
+        "peak": 197252,
+        "ticks": 23649
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 28486,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 114551,
+        "peak": 199020,
+        "ticks": 28485
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22160,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 90527,
+        "peak": 172311,
+        "ticks": 22159
+      }
+    ],
+    "label": "c40-depth-s1-09",
+    "results": "2f886cf1df2b28083addc76bfe3b432551a3b273c3c0e790de061c15a130b2ae",
+    "run": "m3-c40-depth-s1-09-20261230T181821991094Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 32,
+        "PUSH_UNTIL": 9900
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "40dd267952c51ce030eae0b4edca456dcbfd01876edde6d52a66cbe00ab7bd30",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114551,
+      "mirror_wins": 0,
+      "peak": 200645,
+      "ticks": 130496,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16740,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 98560,
+        "peak": 184862,
+        "ticks": 16739
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14813,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 114455,
+        "peak": 188994,
+        "ticks": 14812
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14462,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 88379,
+        "peak": 175472,
+        "ticks": 14461
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26828,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 69411,
+        "peak": 205315,
+        "ticks": 26827
+      },
+      {
+        "events": {},
+        "guards": 13846,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 104164,
+        "peak": 169190,
+        "ticks": 13845
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19394,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 107205,
+        "peak": 180486,
+        "ticks": 19393
+      }
+    ],
+    "label": "c40-depth-s1-10",
+    "results": "b39bef9aa1115d4d4ae8afee64d4c12a51262fc90124d31c1548a23c0b7ad164",
+    "run": "m3-c40-depth-s1-10-20261230T182017663824Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "SOVIET_WHEEL": 3
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "ffe83aba7a651339e09d82d8cc56a8666dc7a9e63f1250423018ff1114bf1ebb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114455,
+      "mirror_wins": 0,
+      "peak": 205315,
+      "ticks": 106077,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "After sighting a neutral oil derrick in engineering range, spend the normal cost of one engineer; no new orders after loss of contact.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12270,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 77592,
+        "peak": 110804,
+        "ticks": 12269
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14332,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 68337,
+        "peak": 102979,
+        "ticks": 14331
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12463,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 77572,
+        "peak": 110799,
+        "ticks": 12462
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14677,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 67527,
+        "peak": 99992,
+        "ticks": 14676
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20752,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 70638,
+        "peak": 108471,
+        "ticks": 20751
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28702,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 52283,
+        "peak": 94297,
+        "ticks": 28701
+      },
+      {
+        "events": {},
+        "guards": 12019,
+        "key": "SA001",
+        "outcome": "win",
+        "p99": 110082,
+        "peak": 156570,
+        "ticks": 12018
+      },
+      {
+        "events": {},
+        "guards": 11874,
+        "key": "SA002",
+        "outcome": "win",
+        "p99": 124517,
+        "peak": 161085,
+        "ticks": 11873
+      },
+      {
+        "events": {},
+        "guards": 10760,
+        "key": "SA003",
+        "outcome": "win",
+        "p99": 110870,
+        "peak": 153580,
+        "ticks": 10759
+      },
+      {
+        "events": {},
+        "guards": 11019,
+        "key": "SA004",
+        "outcome": "win",
+        "p99": 120012,
+        "peak": 155763,
+        "ticks": 11018
+      },
+      {
+        "events": {},
+        "guards": 10491,
+        "key": "SA005",
+        "outcome": "win",
+        "p99": 112631,
+        "peak": 155519,
+        "ticks": 10490
+      },
+      {
+        "events": {},
+        "guards": 10322,
+        "key": "SA006",
+        "outcome": "win",
+        "p99": 121493,
+        "peak": 155787,
+        "ticks": 10321
+      },
+      {
+        "events": {},
+        "guards": 12921,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 133930,
+        "peak": 197925,
+        "ticks": 12920
+      },
+      {
+        "events": {},
+        "guards": 11260,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 153915,
+        "peak": 194778,
+        "ticks": 11259
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17752,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 122751,
+        "peak": 199366,
+        "ticks": 17751
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21107,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 103330,
+        "peak": 193222,
+        "ticks": 21106
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22304,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 94068,
+        "peak": 190007,
+        "ticks": 22303
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24190,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 107648,
+        "peak": 194655,
+        "ticks": 24189
+      },
+      {
+        "events": {},
+        "guards": 14473,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 138849,
+        "peak": 184995,
+        "ticks": 14472
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22557,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 104726,
+        "peak": 177666,
+        "ticks": 22556
+      },
+      {
+        "events": {},
+        "guards": 13366,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 142670,
+        "peak": 184550,
+        "ticks": 13365
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26781,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 102825,
+        "peak": 203534,
+        "ticks": 26780
+      },
+      {
+        "events": {},
+        "guards": 11291,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 134699,
+        "peak": 202191,
+        "ticks": 11290
+      },
+      {
+        "events": {},
+        "guards": 9946,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 138255,
+        "peak": 202683,
+        "ticks": 9945
+      },
+      {
+        "events": {},
+        "guards": 12862,
+        "key": "YA001",
+        "outcome": "win",
+        "p99": 119558,
+        "peak": 157236,
+        "ticks": 12861
+      },
+      {
+        "events": {},
+        "guards": 12392,
+        "key": "YA002",
+        "outcome": "win",
+        "p99": 103365,
+        "peak": 135644,
+        "ticks": 12391
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 34007,
+        "key": "YA003",
+        "outcome": "win",
+        "p99": 83189,
+        "peak": 162307,
+        "ticks": 34006
+      },
+      {
+        "events": {},
+        "guards": 11154,
+        "key": "YA004",
+        "outcome": "win",
+        "p99": 99502,
+        "peak": 135908,
+        "ticks": 11153
+      },
+      {
+        "events": {},
+        "guards": 12477,
+        "key": "YA005",
+        "outcome": "win",
+        "p99": 113933,
+        "peak": 155344,
+        "ticks": 12476
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15636,
+        "key": "YA006",
+        "outcome": "loss",
+        "p99": 91290,
+        "peak": 130730,
+        "ticks": 15635
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21407,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 79409,
+        "peak": 186611,
+        "ticks": 21406
+      },
+      {
+        "events": {},
+        "guards": 10831,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 116147,
+        "peak": 178410,
+        "ticks": 10830
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21581,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 86426,
+        "peak": 186208,
+        "ticks": 21580
+      },
+      {
+        "events": {},
+        "guards": 12987,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 96842,
+        "peak": 153077,
+        "ticks": 12986
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20370,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 79957,
+        "peak": 194577,
+        "ticks": 20369
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19693,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 61353,
+        "peak": 158318,
+        "ticks": 19692
+      },
+      {
+        "events": {},
+        "guards": 12250,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 159663,
+        "peak": 198788,
+        "ticks": 12249
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21496,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 82810,
+        "peak": 117687,
+        "ticks": 21495
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21453,
+        "key": "YY003",
+        "outcome": "loss",
+        "p99": 54160,
+        "peak": 80399,
+        "ticks": 21452
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18449,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 77053,
+        "peak": 120376,
+        "ticks": 18448
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21612,
+        "key": "YY005",
+        "outcome": "loss",
+        "p99": 65284,
+        "peak": 90687,
+        "ticks": 21611
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22906,
+        "key": "YY006",
+        "outcome": "loss",
+        "p99": 72694,
+        "peak": 119882,
+        "ticks": 22905
+      }
+    ],
+    "label": "c42-oil",
+    "results": "28c35d66eadb6009fb879ee9c59cba2978ad55750e385842c56c3c540b47e051",
+    "run": "m3-c42-oil-20261230T182025670639Z",
+    "settings": null,
+    "sha256": "704440dd2dcf2d41503d044e26cfa4f031bc27cbdf61e40d61a413b1d4d9d427",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SA": {
+          "vera": {
+            "win": 6
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        },
+        "YA": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 159663,
+      "mirror_wins": 0,
+      "peak": 203534,
+      "ticks": 701150,
+      "total": 42,
+      "wins": 22
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16115,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 99870,
+        "peak": 192770,
+        "ticks": 16114
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14350,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 100747,
+        "peak": 184611,
+        "ticks": 14349
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14765,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 87754,
+        "peak": 111979,
+        "ticks": 14764
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24508,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 80404,
+        "peak": 119688,
+        "ticks": 24507
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15978,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 103493,
+        "peak": 198496,
+        "ticks": 15977
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16483,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 98304,
+        "peak": 199890,
+        "ticks": 16482
+      }
+    ],
+    "label": "c40-depth-s1-11",
+    "results": "08a4dbd291eee135847c66c8cb6c4e91b9bf8b196dffd27cc4edcd3b76e7a132",
+    "run": "m3-c40-depth-s1-11-20261230T182146221630Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "SOVIET_WHEEL": 1
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "61aae76204d6659aec579c2acc5469242a7979722d91bc33185420704156e883",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103493,
+      "mirror_wins": 0,
+      "peak": 199890,
+      "ticks": 102193,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24422,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 106845,
+        "peak": 189016,
+        "ticks": 24421
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13913,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 97481,
+        "peak": 126774,
+        "ticks": 13912
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20565,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 79569,
+        "peak": 186394,
+        "ticks": 20564
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25141,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75231,
+        "peak": 206972,
+        "ticks": 25140
+      },
+      {
+        "events": {},
+        "guards": 13895,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 119569,
+        "peak": 197403,
+        "ticks": 13894
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18486,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 97453,
+        "peak": 200919,
+        "ticks": 18485
+      }
+    ],
+    "label": "c40-depth-s1-12",
+    "results": "0e076648ba861e18102539b08638afe51ec15b99d4d74e22443477ce38ad407e",
+    "run": "m3-c40-depth-s1-12-20261230T182317081897Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "SOVIET_WHEEL": 2
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "ee2b458c33c693c9c6b3a46dbe5a56fb09c55199036d0d7aa39f6e488e760394",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 119569,
+      "mirror_wins": 0,
+      "peak": 206972,
+      "ticks": 116416,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16564,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 96798,
+        "peak": 185478,
+        "ticks": 16563
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15780,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 103718,
+        "peak": 185125,
+        "ticks": 15779
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19917,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 78235,
+        "peak": 171902,
+        "ticks": 19916
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20271,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 83230,
+        "peak": 180202,
+        "ticks": 20270
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18772,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 110262,
+        "peak": 174048,
+        "ticks": 18771
+      },
+      {
+        "events": {},
+        "guards": 13971,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 121341,
+        "peak": 164676,
+        "ticks": 13970
+      }
+    ],
+    "label": "c40-depth-s1-13",
+    "results": "41982adc315cbb91c6f6e586efa90890c9874c99d2e238d7264175784f97f139",
+    "run": "m3-c40-depth-s1-13-20261230T182444497110Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "BARRACKS": 3,
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "86b3adc063b6197dd81ebcd37f45e20e7639f41253bf5c2f72404244e43de4aa",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 121341,
+      "mirror_wins": 0,
+      "peak": 185478,
+      "ticks": 105269,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19152,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 106678,
+        "peak": 184752,
+        "ticks": 19151
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16981,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 122111,
+        "peak": 188936,
+        "ticks": 16980
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17045,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 82277,
+        "peak": 173538,
+        "ticks": 17044
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22613,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75809,
+        "peak": 191467,
+        "ticks": 22612
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23832,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 127594,
+        "peak": 176639,
+        "ticks": 23831
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20479,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 120704,
+        "peak": 167845,
+        "ticks": 20478
+      }
+    ],
+    "label": "c40-depth-s1-14",
+    "results": "2a0f3985ecc314394d58a23a8b431351eb8d229de834921f5288e2f1cf694e21",
+    "run": "m3-c40-depth-s1-14-20261230T182534378436Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRE_TEAM": 10,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "e30e4045311625a52dce9e97f073e65b4d8452d7b1e5462cb52d894341466766",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 127594,
+      "mirror_wins": 0,
+      "peak": 191467,
+      "ticks": 120096,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Basic forward turret, hold for the first local contact or release on a time limit. Include a hold-only and a placement-only control.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18340,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 82529,
+        "peak": 134475,
+        "ticks": 18339
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21911,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 104990,
+        "peak": 148635,
+        "ticks": 21910
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24423,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 97815,
+        "peak": 141334,
+        "ticks": 24422
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20261,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 103451,
+        "peak": 152874,
+        "ticks": 20260
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24047,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 105217,
+        "peak": 145103,
+        "ticks": 24046
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20947,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 109815,
+        "peak": 140999,
+        "ticks": 20946
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15910,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 98890,
+        "peak": 199817,
+        "ticks": 15909
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16709,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 140712,
+        "peak": 206947,
+        "ticks": 16708
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20297,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 94710,
+        "peak": 201505,
+        "ticks": 20296
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20484,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 93845,
+        "peak": 211614,
+        "ticks": 20483
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17547,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 108870,
+        "peak": 201574,
+        "ticks": 17546
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20587,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 104102,
+        "peak": 192032,
+        "ticks": 20586
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20356,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 83843,
+        "peak": 159923,
+        "ticks": 20355
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18528,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 89305,
+        "peak": 183731,
+        "ticks": 18527
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25444,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 60905,
+        "peak": 148822,
+        "ticks": 25443
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22480,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 73986,
+        "peak": 175451,
+        "ticks": 22479
+      },
+      {
+        "events": {},
+        "guards": 14888,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 113904,
+        "peak": 166547,
+        "ticks": 14887
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 32033,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 97477,
+        "peak": 147542,
+        "ticks": 32032
+      }
+    ],
+    "label": "c43-defense-01",
+    "results": "073f69d1753f8d05f7b212ce45d4b83c1d2dc4d6adfb14cbfb4618c67a5a0e8b",
+    "run": "m3-c43-defense-01-20261230T182535671429Z",
+    "settings": {
+      "COUNTER": 1,
+      "OIL_LIMIT": 0,
+      "STAND_UNTIL": 7800,
+      "TOWERS": 1
+    },
+    "sha256": "33ac3f903c174147880c7ebf0b7bd27cc78200fdb1ab372d193d59d7366d7acb",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 140712,
+      "mirror_wins": 0,
+      "peak": 211614,
+      "ticks": 375174,
+      "total": 18,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19647,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 110513,
+        "peak": 188352,
+        "ticks": 19646
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14489,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 114045,
+        "peak": 189632,
+        "ticks": 14488
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16242,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 87417,
+        "peak": 181053,
+        "ticks": 16241
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14432,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 81221,
+        "peak": 203971,
+        "ticks": 14431
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18113,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 127855,
+        "peak": 187973,
+        "ticks": 18112
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21232,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 111930,
+        "peak": 192608,
+        "ticks": 21231
+      }
+    ],
+    "label": "c40-depth-s1-15",
+    "results": "dc726d90c13462493b5359bfa66893cbb0c69a139f6210f4764aee43079d9614",
+    "run": "m3-c40-depth-s1-15-20261230T182632409728Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRE_TEAM": 3,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "208935551999a16eba436d04f4c512ac0a113b9b021c8ab66eb14f5c52ffc053",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 127855,
+      "mirror_wins": 0,
+      "peak": 203971,
+      "ticks": 104149,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18977,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 80524,
+        "peak": 188625,
+        "ticks": 18976
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15503,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 93007,
+        "peak": 188937,
+        "ticks": 15502
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18722,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 82044,
+        "peak": 180137,
+        "ticks": 18721
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18376,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 68311,
+        "peak": 198280,
+        "ticks": 18375
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18724,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 89051,
+        "peak": 178617,
+        "ticks": 18723
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20556,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 86984,
+        "peak": 170011,
+        "ticks": 20555
+      }
+    ],
+    "label": "c40-depth-s1-16",
+    "results": "96ba8f4ebb60fcb2906ba9440c6f621689c1bbab47a4d001a33786ece2a77be9",
+    "run": "m3-c40-depth-s1-16-20261230T182717550002Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "VOLLEY_FRAMES": 48
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "e6783d09556d40e5c89b7260656ec8bc7da05c3d905a2295e48933e61bfa78c1",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 93007,
+      "mirror_wins": 0,
+      "peak": 198280,
+      "ticks": 110852,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Basic forward turret, hold for the first local contact or release on a time limit. Include a hold-only and a placement-only control.",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19593,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 85712,
+        "peak": 157118,
+        "ticks": 19592
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18693,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 119390,
+        "peak": 151010,
+        "ticks": 18692
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26631,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 99082,
+        "peak": 151008,
+        "ticks": 26630
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21042,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 111756,
+        "peak": 161351,
+        "ticks": 21041
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23465,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 108789,
+        "peak": 154335,
+        "ticks": 23464
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21644,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 123650,
+        "peak": 155140,
+        "ticks": 21643
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20718,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 96611,
+        "peak": 212273,
+        "ticks": 20717
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14744,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 116159,
+        "peak": 209120,
+        "ticks": 14743
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21002,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 95047,
+        "peak": 200852,
+        "ticks": 21001
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22410,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 89045,
+        "peak": 204918,
+        "ticks": 22409
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14292,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 141917,
+        "peak": 205536,
+        "ticks": 14291
+      },
+      {
+        "events": {},
+        "guards": 18912,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 137603,
+        "peak": 193530,
+        "ticks": 18911
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19138,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 81763,
+        "peak": 177127,
+        "ticks": 19137
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21756,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 86377,
+        "peak": 209990,
+        "ticks": 21755
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18621,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 67407,
+        "peak": 174267,
+        "ticks": 18620
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22218,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 79065,
+        "peak": 176516,
+        "ticks": 22217
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 40001,
+        "key": "YS049",
+        "outcome": "timeout",
+        "p99": 97314,
+        "peak": 173727,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24049,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 83345,
+        "peak": 172647,
+        "ticks": 24048
+      }
+    ],
+    "label": "c43-defense-02",
+    "results": "4fdd0bda80575d3d65969f9acb69d9f58db0849f15617ed7a34b6974b4fac7cd",
+    "run": "m3-c43-defense-02-20261230T182721331119Z",
+    "settings": {
+      "COUNTER": 1,
+      "OIL_LIMIT": 0,
+      "STAND_UNTIL": 9200,
+      "TOWERS": 2
+    },
+    "sha256": "f1b368fd0d1404a4e6af8c3e033a1e3a92b64d99ac70f44e007ca263c625d2f6",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "timeout": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 141917,
+      "mirror_wins": 0,
+      "peak": 212273,
+      "ticks": 388911,
+      "total": 18,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18735,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 110520,
+        "peak": 178988,
+        "ticks": 18734
+      },
+      {
+        "events": {},
+        "guards": 19191,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 128747,
+        "peak": 188365,
+        "ticks": 19190
+      },
+      {
+        "events": {},
+        "guards": 14601,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 118107,
+        "peak": 177948,
+        "ticks": 14600
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20698,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75948,
+        "peak": 186000,
+        "ticks": 20697
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16279,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 104266,
+        "peak": 173840,
+        "ticks": 16278
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19698,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 118250,
+        "peak": 170783,
+        "ticks": 19697
+      }
+    ],
+    "label": "c40-depth-s1-17",
+    "results": "b5a22f25e2027777766f8348d458aa6672ca4f742000421a7e080c548fc98068",
+    "run": "m3-c40-depth-s1-17-20261230T182802435704Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "SUPPRESSION": 20
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "93e44b93f871f22596c88371945477d9c0ff6c5881e039311497622918b45a6a",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 128747,
+      "mirror_wins": 0,
+      "peak": 188365,
+      "ticks": 109196,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20570,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 91247,
+        "peak": 190852,
+        "ticks": 20569
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17997,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 118884,
+        "peak": 190267,
+        "ticks": 17996
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25309,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 102226,
+        "peak": 180539,
+        "ticks": 25308
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20795,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72166,
+        "peak": 199378,
+        "ticks": 20794
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23256,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 126145,
+        "peak": 198011,
+        "ticks": 23255
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19080,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 115877,
+        "peak": 187474,
+        "ticks": 19079
+      }
+    ],
+    "label": "c40-depth-s1-18",
+    "results": "f657221c6a82b6dba6467cf1e328effdb6443119f7a7045c22b053f680fc077e",
+    "run": "m3-c40-depth-s1-18-20261230T182845866426Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "SUPPRESSION": 49
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "5fd21e141dd796253d52cce847e46cf11de50003c23ae2f4da0053812846ac17",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 126145,
+      "mirror_wins": 0,
+      "peak": 199378,
+      "ticks": 127001,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Basic forward turret, hold for the first local contact or release on a time limit. Include a hold-only and a placement-only control.",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15867,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 85136,
+        "peak": 105173,
+        "ticks": 15866
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13939,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 119446,
+        "peak": 155508,
+        "ticks": 13938
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20475,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 108287,
+        "peak": 151782,
+        "ticks": 20474
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18730,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 107921,
+        "peak": 151747,
+        "ticks": 18729
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18659,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 117650,
+        "peak": 160901,
+        "ticks": 18658
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22430,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 108971,
+        "peak": 150325,
+        "ticks": 22429
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20368,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 108240,
+        "peak": 203308,
+        "ticks": 20367
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15136,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 143737,
+        "peak": 211796,
+        "ticks": 15135
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20122,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 95974,
+        "peak": 201802,
+        "ticks": 20121
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14447,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 93632,
+        "peak": 208706,
+        "ticks": 14446
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23703,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 103356,
+        "peak": 206735,
+        "ticks": 23702
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18078,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 104523,
+        "peak": 200295,
+        "ticks": 18077
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14913,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 79034,
+        "peak": 166531,
+        "ticks": 14912
+      },
+      {
+        "events": {},
+        "guards": 20449,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 94038,
+        "peak": 188547,
+        "ticks": 20448
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 28785,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 81155,
+        "peak": 152323,
+        "ticks": 28784
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16223,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 81099,
+        "peak": 190525,
+        "ticks": 16222
+      },
+      {
+        "events": {},
+        "guards": 19615,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 97402,
+        "peak": 151060,
+        "ticks": 19614
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28280,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 130809,
+        "peak": 168209,
+        "ticks": 28279
+      }
+    ],
+    "label": "c43-defense-03",
+    "results": "2f7ee7f4e57d1e7ebfbc76cf4017a102accd9ee7aa6f0c4f538c1e23cf19002a",
+    "run": "m3-c43-defense-03-20261230T182902184379Z",
+    "settings": {
+      "COUNTER": 1,
+      "OIL_LIMIT": 0,
+      "STAND_UNTIL": 7800,
+      "TOWERS": 0
+    },
+    "sha256": "88b6c971fddc7df781fff5ddf64a0d181596cd60bfeb1b78515ed097ab855772",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 143737,
+      "mirror_wins": 0,
+      "peak": 211796,
+      "ticks": 350201,
+      "total": 18,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20054,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 92025,
+        "peak": 184792,
+        "ticks": 20053
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20922,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 113035,
+        "peak": 193542,
+        "ticks": 20921
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24795,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 81421,
+        "peak": 177233,
+        "ticks": 24794
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24309,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 69059,
+        "peak": 197248,
+        "ticks": 24308
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17674,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 132093,
+        "peak": 184952,
+        "ticks": 17673
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20100,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 117917,
+        "peak": 180416,
+        "ticks": 20099
+      }
+    ],
+    "label": "c40-depth-s1-19",
+    "results": "0816a10877985ee3ca56e019ae6577a2b649072208ecd74f9203b379bd6b76fa",
+    "run": "m3-c40-depth-s1-19-20261230T182951555129Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "WALK": 1
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "8b75654b5000200b21a4f7623b9d84c2051388d4a89f1b3111d32d0c1882cdb6",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 132093,
+      "mirror_wins": 0,
+      "peak": 197248,
+      "ticks": 127848,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19976,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 96468,
+        "peak": 173464,
+        "ticks": 19975
+      },
+      {
+        "events": {},
+        "guards": 11171,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 130188,
+        "peak": 185155,
+        "ticks": 11170
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26262,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 81565,
+        "peak": 181152,
+        "ticks": 26261
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22532,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 69794,
+        "peak": 207832,
+        "ticks": 22531
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20723,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 95685,
+        "peak": 183310,
+        "ticks": 20722
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21428,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 87532,
+        "peak": 189238,
+        "ticks": 21427
+      }
+    ],
+    "label": "c40-depth-s1-20",
+    "results": "5cd90142fbcee25054c1d95e415818ccaaa29638db78908f52c646c8ade5f4f1",
+    "run": "m3-c40-depth-s1-20-20261230T183052912635Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "REORDER": 240,
+        "VOLLEY_FRAMES": 36
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "fee9459fccec4452e5b839d22fa12a4ed83da09333891d139a9ea44f15a107eb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 130188,
+      "mirror_wins": 0,
+      "peak": 207832,
+      "ticks": 122086,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Basic forward turret, hold for the first local contact or release on a time limit. Include a hold-only and a placement-only control.",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14287,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 65984,
+        "peak": 133888,
+        "ticks": 14286
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14996,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 68929,
+        "peak": 125141,
+        "ticks": 14995
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22468,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 50430,
+        "peak": 128206,
+        "ticks": 22467
+      },
+      {
+        "events": {},
+        "guards": 8857,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 63618,
+        "peak": 128614,
+        "ticks": 8856
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19630,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 67496,
+        "peak": 131334,
+        "ticks": 19629
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17526,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 79933,
+        "peak": 127986,
+        "ticks": 17525
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17773,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 130396,
+        "peak": 192295,
+        "ticks": 17772
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21349,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 126410,
+        "peak": 181134,
+        "ticks": 21348
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24354,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 92924,
+        "peak": 206281,
+        "ticks": 24353
+      },
+      {
+        "events": {},
+        "guards": 13663,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 105564,
+        "peak": 194664,
+        "ticks": 13662
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18835,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 117809,
+        "peak": 194936,
+        "ticks": 18834
+      },
+      {
+        "events": {},
+        "guards": 12168,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 136243,
+        "peak": 179729,
+        "ticks": 12167
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21859,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 75147,
+        "peak": 174136,
+        "ticks": 21858
+      },
+      {
+        "events": {},
+        "guards": 11439,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86267,
+        "peak": 142724,
+        "ticks": 11438
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24445,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 52769,
+        "peak": 137515,
+        "ticks": 24444
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20342,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 79526,
+        "peak": 136602,
+        "ticks": 20341
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25287,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 80151,
+        "peak": 136853,
+        "ticks": 25286
+      },
+      {
+        "events": {},
+        "guards": 14678,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 98901,
+        "peak": 136748,
+        "ticks": 14677
+      }
+    ],
+    "label": "c43-defense-04",
+    "results": "f008ebb2c502ab3df72e4ee8b386a138b214e3be865247cecbe32df3742826aa",
+    "run": "m3-c43-defense-04-20261230T183053260989Z",
+    "settings": {
+      "OIL_LIMIT": 0,
+      "STAND_UNTIL": 0,
+      "TOWERS": 1
+    },
+    "sha256": "25eb85e88a1394c972dfcf9443e0123c52be4468c420ee483ba29f4317d8eb57",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        },
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        },
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 136243,
+      "mirror_wins": 0,
+      "peak": 206281,
+      "ticks": 323938,
+      "total": 18,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11888,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 121532,
+        "peak": 166568,
+        "ticks": 11887
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26211,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 91391,
+        "peak": 174040,
+        "ticks": 26210
+      },
+      {
+        "events": {},
+        "guards": 10592,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 116416,
+        "peak": 167521,
+        "ticks": 10591
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12751,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 120069,
+        "peak": 180984,
+        "ticks": 12750
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16583,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 104114,
+        "peak": 173951,
+        "ticks": 16582
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26763,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 82556,
+        "peak": 186436,
+        "ticks": 26762
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16096,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 94057,
+        "peak": 178381,
+        "ticks": 16095
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 31800,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 76995,
+        "peak": 186534,
+        "ticks": 31799
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17634,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 123214,
+        "peak": 187674,
+        "ticks": 17633
+      },
+      {
+        "events": {},
+        "guards": 13486,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 113626,
+        "peak": 168885,
+        "ticks": 13485
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19246,
+        "key": "SS053",
+        "outcome": "loss",
+        "p99": 116652,
+        "peak": 194842,
+        "ticks": 19245
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14489,
+        "key": "SS054",
+        "outcome": "loss",
+        "p99": 98509,
+        "peak": 149071,
+        "ticks": 14488
+      },
+      {
+        "events": {},
+        "guards": 13681,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 91208,
+        "peak": 166480,
+        "ticks": 13680
+      },
+      {
+        "events": {},
+        "guards": 7461,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 95598,
+        "peak": 155957,
+        "ticks": 7460
+      }
+    ],
+    "label": "c40-depth-s2-06",
+    "results": "9e0a1d7dbbaf18268a38034e682ee3c3438a4dd6a3d2a480db45e008ca89f130",
+    "run": "m3-c40-depth-s2-06-20261230T183211024853Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 1,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 25,
+        "PUSH_UNTIL": 9900
+      },
+      "stage": 2,
+      "variant": 6
+    },
+    "sha256": "94b723ba77d4ae78c27e844aa158280d138d32bd41ebceee28327285ebe4e0bc",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 10,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 123214,
+      "mirror_wins": 0,
+      "peak": 194842,
+      "ticks": 238667,
+      "total": 14,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10326,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 122372,
+        "peak": 179620,
+        "ticks": 10325
+      },
+      {
+        "events": {},
+        "guards": 9217,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 138379,
+        "peak": 186056,
+        "ticks": 9216
+      },
+      {
+        "events": {},
+        "guards": 13942,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 105252,
+        "peak": 186803,
+        "ticks": 13941
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12828,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100113,
+        "peak": 182350,
+        "ticks": 12827
+      },
+      {
+        "events": {},
+        "guards": 15974,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 111402,
+        "peak": 178995,
+        "ticks": 15973
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18626,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 91811,
+        "peak": 187386,
+        "ticks": 18625
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15852,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 96957,
+        "peak": 176758,
+        "ticks": 15851
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20575,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 89323,
+        "peak": 194532,
+        "ticks": 20574
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19468,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 121496,
+        "peak": 189881,
+        "ticks": 19467
+      },
+      {
+        "events": {},
+        "guards": 12909,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 121535,
+        "peak": 177472,
+        "ticks": 12908
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17005,
+        "key": "SS053",
+        "outcome": "loss",
+        "p99": 122041,
+        "peak": 190906,
+        "ticks": 17004
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23653,
+        "key": "SS054",
+        "outcome": "loss",
+        "p99": 103029,
+        "peak": 148810,
+        "ticks": 23652
+      },
+      {
+        "events": {},
+        "guards": 11467,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 95271,
+        "peak": 173174,
+        "ticks": 11466
+      },
+      {
+        "events": {},
+        "guards": 7221,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 99751,
+        "peak": 167396,
+        "ticks": 7220
+      }
+    ],
+    "label": "c40-depth-s2-05",
+    "results": "0ffb16c33400ad4903f71b4edb54888202a64fc5ccde9a181e7a2207d4b92726",
+    "run": "m3-c40-depth-s2-05-20261230T183358436498Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 1,
+        "FIELD_RIFLES": 200,
+        "FIRST_SQUAD": 28,
+        "PUSH_UNTIL": 18000
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "518e25dfef084bf1632c27eab5bcf8f35c1b6effa214f7ba2ac2d2b79546f7c8",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 7,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138379,
+      "mirror_wins": 0,
+      "peak": 194532,
+      "ticks": 209049,
+      "total": 14,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21374,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 117267,
+        "peak": 179264,
+        "ticks": 21373
+      },
+      {
+        "events": {},
+        "guards": 10648,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 151443,
+        "peak": 187291,
+        "ticks": 10647
+      },
+      {
+        "events": {},
+        "guards": 11929,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 130829,
+        "peak": 181705,
+        "ticks": 11928
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15683,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 104283,
+        "peak": 183739,
+        "ticks": 15682
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16797,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 101976,
+        "peak": 179630,
+        "ticks": 16796
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23037,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 91115,
+        "peak": 189956,
+        "ticks": 23036
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 37286,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 86003,
+        "peak": 186805,
+        "ticks": 37285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22955,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 88974,
+        "peak": 183085,
+        "ticks": 22954
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20950,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 96122,
+        "peak": 178313,
+        "ticks": 20949
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21730,
+        "key": "SS052",
+        "outcome": "loss",
+        "p99": 88130,
+        "peak": 174068,
+        "ticks": 21729
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15365,
+        "key": "SS053",
+        "outcome": "loss",
+        "p99": 120977,
+        "peak": 190407,
+        "ticks": 15364
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24975,
+        "key": "SS054",
+        "outcome": "loss",
+        "p99": 108697,
+        "peak": 152920,
+        "ticks": 24974
+      },
+      {
+        "events": {},
+        "guards": 10645,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 102872,
+        "peak": 189847,
+        "ticks": 10644
+      },
+      {
+        "events": {},
+        "guards": 9003,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 99221,
+        "peak": 177622,
+        "ticks": 9002
+      }
+    ],
+    "label": "c40-depth-s2-17",
+    "results": "1eefc8272d4c8a30fbfe05d79695c9c73158d158587f8dcb2d468f6153953227",
+    "run": "m3-c40-depth-s2-17-20261230T183558285177Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "SUPPRESSION": 20
+      },
+      "stage": 2,
+      "variant": 17
+    },
+    "sha256": "93e44b93f871f22596c88371945477d9c0ff6c5881e039311497622918b45a6a",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 10,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 151443,
+      "mirror_wins": 0,
+      "peak": 190407,
+      "ticks": 262363,
+      "total": 14,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19172,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 101547,
+        "peak": 176880,
+        "ticks": 19171
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17881,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 91034,
+        "peak": 180946,
+        "ticks": 17880
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23227,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 88748,
+        "peak": 186302,
+        "ticks": 23226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14258,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 101219,
+        "peak": 179855,
+        "ticks": 14257
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 40001,
+        "key": "SS039",
+        "outcome": "timeout",
+        "p99": 68974,
+        "peak": 177878,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18329,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 83402,
+        "peak": 194571,
+        "ticks": 18328
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21087,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 83583,
+        "peak": 178005,
+        "ticks": 21086
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23240,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 86883,
+        "peak": 196627,
+        "ticks": 23239
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17537,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 93683,
+        "peak": 195127,
+        "ticks": 17536
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21467,
+        "key": "SS052",
+        "outcome": "loss",
+        "p99": 88682,
+        "peak": 177803,
+        "ticks": 21466
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19255,
+        "key": "SS053",
+        "outcome": "loss",
+        "p99": 95437,
+        "peak": 196778,
+        "ticks": 19254
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17532,
+        "key": "SS054",
+        "outcome": "loss",
+        "p99": 93730,
+        "peak": 143424,
+        "ticks": 17531
+      },
+      {
+        "events": {
+          "fleet": 6,
+          "regroup": 3,
+          "salvo": 6
+        },
+        "guards": 40001,
+        "key": "SS073",
+        "outcome": "timeout",
+        "p99": 61032,
+        "peak": 174065,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 9638,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 92930,
+        "peak": 170472,
+        "ticks": 9637
+      }
+    ],
+    "label": "c40-depth-s2-20",
+    "results": "7ec6b366d03776b899a86ccac90d90fd8e43bd41dedf98e49df485ea2c1ad2a7",
+    "run": "m3-c40-depth-s2-20-20261230T183747599807Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "REORDER": 240,
+        "VOLLEY_FRAMES": 36
+      },
+      "stage": 2,
+      "variant": 20
+    },
+    "sha256": "fee9459fccec4452e5b839d22fa12a4ed83da09333891d139a9ea44f15a107eb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 11,
+            "timeout": 2,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101547,
+      "mirror_wins": 0,
+      "peak": 196778,
+      "ticks": 302611,
+      "total": 14,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11998,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 125981,
+        "peak": 191252,
+        "ticks": 11997
+      },
+      {
+        "events": {},
+        "guards": 13841,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 135952,
+        "peak": 192796,
+        "ticks": 13840
+      },
+      {
+        "events": {},
+        "guards": 16072,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 119472,
+        "peak": 194069,
+        "ticks": 16071
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14738,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 107206,
+        "peak": 184739,
+        "ticks": 14737
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23133,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 87040,
+        "peak": 175730,
+        "ticks": 23132
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23353,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78206,
+        "peak": 207560,
+        "ticks": 23352
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 35699,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 92058,
+        "peak": 189952,
+        "ticks": 35698
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25197,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 83977,
+        "peak": 190001,
+        "ticks": 25196
+      },
+      {
+        "events": {},
+        "guards": 13884,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 101301,
+        "peak": 172560,
+        "ticks": 13883
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21128,
+        "key": "SS052",
+        "outcome": "loss",
+        "p99": 101774,
+        "peak": 191648,
+        "ticks": 21127
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25238,
+        "key": "SS053",
+        "outcome": "loss",
+        "p99": 86948,
+        "peak": 181596,
+        "ticks": 25237
+      },
+      {
+        "events": {},
+        "guards": 15856,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 121435,
+        "peak": 148600,
+        "ticks": 15855
+      },
+      {
+        "events": {
+          "fleet": 76,
+          "regroup": 3,
+          "salvo": 73
+        },
+        "guards": 40001,
+        "key": "SS073",
+        "outcome": "timeout",
+        "p99": 71082,
+        "peak": 188073,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 9432,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 102898,
+        "peak": 167090,
+        "ticks": 9431
+      }
+    ],
+    "label": "c40-depth-s2-10",
+    "results": "ca9ca0d2905f58af1568d1854d83f6dee8503b6b8d61008743f6ed39062bcb42",
+    "run": "m3-c40-depth-s2-10-20261230T184023677702Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "SOVIET_WHEEL": 3
+      },
+      "stage": 2,
+      "variant": 10
+    },
+    "sha256": "ffe83aba7a651339e09d82d8cc56a8666dc7a9e63f1250423018ff1114bf1ebb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 7,
+            "timeout": 1,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135952,
+      "mirror_wins": 0,
+      "peak": 207560,
+      "ticks": 289556,
+      "total": 14,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21717,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 97857,
+        "peak": 195614,
+        "ticks": 21716
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15880,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 105668,
+        "peak": 140233,
+        "ticks": 15879
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20812,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 101865,
+        "peak": 187501,
+        "ticks": 20811
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14096,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 92875,
+        "peak": 114026,
+        "ticks": 14095
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15532,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90209,
+        "peak": 192195,
+        "ticks": 15531
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20494,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 83763,
+        "peak": 211107,
+        "ticks": 20493
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24190,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 83519,
+        "peak": 206696,
+        "ticks": 24189
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 28169,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 85579,
+        "peak": 210573,
+        "ticks": 28168
+      },
+      {
+        "events": {},
+        "guards": 11816,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 122644,
+        "peak": 196053,
+        "ticks": 11815
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16540,
+        "key": "SS052",
+        "outcome": "loss",
+        "p99": 98554,
+        "peak": 200954,
+        "ticks": 16539
+      },
+      {
+        "events": {},
+        "guards": 11411,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 122577,
+        "peak": 201262,
+        "ticks": 11410
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17247,
+        "key": "SS054",
+        "outcome": "loss",
+        "p99": 86885,
+        "peak": 169473,
+        "ticks": 17246
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20057,
+        "key": "SS073",
+        "outcome": "loss",
+        "p99": 86418,
+        "peak": 198612,
+        "ticks": 20056
+      },
+      {
+        "events": {},
+        "guards": 12027,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 82672,
+        "peak": 158773,
+        "ticks": 12026
+      }
+    ],
+    "label": "c40-depth-s2-12",
+    "results": "a1343cb9aaab52fad91a47e6ec61db44ced52883f1565cecd9d6b4306c572c66",
+    "run": "m3-c40-depth-s2-12-20261230T184245682930Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "SOVIET_WHEEL": 2
+      },
+      "stage": 2,
+      "variant": 12
+    },
+    "sha256": "ee2b458c33c693c9c6b3a46dbe5a56fb09c55199036d0d7aa39f6e488e760394",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 10,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 122644,
+      "mirror_wins": 0,
+      "peak": 211107,
+      "ticks": 249974,
+      "total": 14,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10326,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 122372,
+        "peak": 179620,
+        "ticks": 10325
+      },
+      {
+        "events": {},
+        "guards": 9217,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 138379,
+        "peak": 186056,
+        "ticks": 9216
+      },
+      {
+        "events": {},
+        "guards": 12279,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 113275,
+        "peak": 177290,
+        "ticks": 12278
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15219,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 99971,
+        "peak": 185757,
+        "ticks": 15218
+      },
+      {
+        "events": {},
+        "guards": 13942,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 105252,
+        "peak": 186803,
+        "ticks": 13941
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12828,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100113,
+        "peak": 182350,
+        "ticks": 12827
+      },
+      {
+        "events": {},
+        "guards": 8322,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 102701,
+        "peak": 156009,
+        "ticks": 8321
+      },
+      {
+        "events": {},
+        "guards": 7837,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 93342,
+        "peak": 146357,
+        "ticks": 7836
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 98597,
+        "peak": 153562,
+        "ticks": 8020
+      },
+      {
+        "events": {},
+        "guards": 6865,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 97380,
+        "peak": 168622,
+        "ticks": 6864
+      },
+      {
+        "events": {},
+        "guards": 8813,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 95424,
+        "peak": 155060,
+        "ticks": 8812
+      },
+      {
+        "events": {},
+        "guards": 8746,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 83728,
+        "peak": 152747,
+        "ticks": 8745
+      },
+      {
+        "events": {},
+        "guards": 7556,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 105849,
+        "peak": 165730,
+        "ticks": 7555
+      },
+      {
+        "events": {},
+        "guards": 6904,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 106019,
+        "peak": 162457,
+        "ticks": 6903
+      },
+      {
+        "events": {},
+        "guards": 7127,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 106981,
+        "peak": 171025,
+        "ticks": 7126
+      },
+      {
+        "events": {},
+        "guards": 6452,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 105838,
+        "peak": 158896,
+        "ticks": 6451
+      },
+      {
+        "events": {},
+        "guards": 6702,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 114847,
+        "peak": 185042,
+        "ticks": 6701
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19983,
+        "key": "SS030",
+        "outcome": "loss",
+        "p99": 52797,
+        "peak": 165989,
+        "ticks": 19982
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16927,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 114084,
+        "peak": 166317,
+        "ticks": 16926
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18763,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 74316,
+        "peak": 193257,
+        "ticks": 18762
+      },
+      {
+        "events": {},
+        "guards": 15974,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 111402,
+        "peak": 178995,
+        "ticks": 15973
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18626,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 91811,
+        "peak": 187386,
+        "ticks": 18625
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15852,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 96957,
+        "peak": 176758,
+        "ticks": 15851
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20575,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 89323,
+        "peak": 194532,
+        "ticks": 20574
+      },
+      {
+        "events": {},
+        "guards": 18061,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 117782,
+        "peak": 179736,
+        "ticks": 18060
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18801,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 115494,
+        "peak": 192307,
+        "ticks": 18800
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19468,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 121496,
+        "peak": 189881,
+        "ticks": 19467
+      },
+      {
+        "events": {},
+        "guards": 12909,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 121535,
+        "peak": 177472,
+        "ticks": 12908
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17005,
+        "key": "SS053",
+        "outcome": "loss",
+        "p99": 122041,
+        "peak": 190906,
+        "ticks": 17004
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23653,
+        "key": "SS054",
+        "outcome": "loss",
+        "p99": 103029,
+        "peak": 148810,
+        "ticks": 23652
+      },
+      {
+        "events": {},
+        "guards": 7676,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 118345,
+        "peak": 184707,
+        "ticks": 7675
+      },
+      {
+        "events": {},
+        "guards": 9566,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 107151,
+        "peak": 181379,
+        "ticks": 9565
+      },
+      {
+        "events": {},
+        "guards": 9180,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 112602,
+        "peak": 166197,
+        "ticks": 9179
+      },
+      {
+        "events": {},
+        "guards": 8753,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 112926,
+        "peak": 183674,
+        "ticks": 8752
+      },
+      {
+        "events": {},
+        "guards": 7803,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 114489,
+        "peak": 173281,
+        "ticks": 7802
+      },
+      {
+        "events": {},
+        "guards": 10280,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 108627,
+        "peak": 184916,
+        "ticks": 10279
+      },
+      {
+        "events": {},
+        "guards": 11467,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 95271,
+        "peak": 173174,
+        "ticks": 11466
+      },
+      {
+        "events": {},
+        "guards": 7221,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 99751,
+        "peak": 167396,
+        "ticks": 7220
+      },
+      {
+        "events": {},
+        "guards": 9146,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 98018,
+        "peak": 163770,
+        "ticks": 9145
+      },
+      {
+        "events": {},
+        "guards": 6883,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 100696,
+        "peak": 170224,
+        "ticks": 6882
+      },
+      {
+        "events": {},
+        "guards": 9872,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 103633,
+        "peak": 174127,
+        "ticks": 9871
+      },
+      {
+        "events": {},
+        "guards": 6589,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 103068,
+        "peak": 156398,
+        "ticks": 6588
+      },
+      {
+        "events": {},
+        "guards": 10157,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 100827,
+        "peak": 156343,
+        "ticks": 10156
+      },
+      {
+        "events": {},
+        "guards": 8314,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 96780,
+        "peak": 181439,
+        "ticks": 8313
+      },
+      {
+        "events": {},
+        "guards": 9870,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 88587,
+        "peak": 147178,
+        "ticks": 9869
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20198,
+        "key": "SS088",
+        "outcome": "loss",
+        "p99": 73760,
+        "peak": 156611,
+        "ticks": 20197
+      },
+      {
+        "events": {},
+        "guards": 8686,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 100915,
+        "peak": 189566,
+        "ticks": 8685
+      },
+      {
+        "events": {},
+        "guards": 10912,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 97677,
+        "peak": 150733,
+        "ticks": 10911
+      }
+    ],
+    "label": "c40-depth-s3-05",
+    "results": "db094fd4294d0c7f7d95974fe7e59c35f528f794132b547cec831a09475e076e",
+    "run": "m3-c40-depth-s3-05-20261230T184454312778Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 1,
+        "FIELD_RIFLES": 200,
+        "FIRST_SQUAD": 28,
+        "PUSH_UNTIL": 18000
+      },
+      "stage": 3,
+      "variant": 5
+    },
+    "sha256": "518e25dfef084bf1632c27eab5bcf8f35c1b6effa214f7ba2ac2d2b79546f7c8",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 13,
+            "win": 35
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138379,
+      "mirror_wins": 0,
+      "peak": 194532,
+      "ticks": 566278,
+      "total": 48,
+      "wins": 35
+    }
+  },
+  {
+    "change": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 11998,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 125981,
+        "peak": 191252,
+        "ticks": 11997
+      },
+      {
+        "events": {},
+        "guards": 13841,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 135952,
+        "peak": 192796,
+        "ticks": 13840
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16740,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 98560,
+        "peak": 184862,
+        "ticks": 16739
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14813,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 114455,
+        "peak": 188994,
+        "ticks": 14812
+      },
+      {
+        "events": {},
+        "guards": 16072,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 119472,
+        "peak": 194069,
+        "ticks": 16071
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14738,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 107206,
+        "peak": 184739,
+        "ticks": 14737
+      },
+      {
+        "events": {},
+        "guards": 8987,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 105731,
+        "peak": 174655,
+        "ticks": 8986
+      },
+      {
+        "events": {},
+        "guards": 8266,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 90323,
+        "peak": 180504,
+        "ticks": 8265
+      },
+      {
+        "events": {},
+        "guards": 10190,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 100685,
+        "peak": 174780,
+        "ticks": 10189
+      },
+      {
+        "events": {},
+        "guards": 7858,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 97643,
+        "peak": 183880,
+        "ticks": 7857
+      },
+      {
+        "events": {},
+        "guards": 9452,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88046,
+        "peak": 159809,
+        "ticks": 9451
+      },
+      {
+        "events": {},
+        "guards": 9046,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88917,
+        "peak": 166002,
+        "ticks": 9045
+      },
+      {
+        "events": {},
+        "guards": 7342,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 106906,
+        "peak": 173552,
+        "ticks": 7341
+      },
+      {
+        "events": {},
+        "guards": 8542,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 85132,
+        "peak": 172914,
+        "ticks": 8541
+      },
+      {
+        "events": {},
+        "guards": 7909,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 99125,
+        "peak": 184139,
+        "ticks": 7908
+      },
+      {
+        "events": {},
+        "guards": 11715,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 73146,
+        "peak": 156210,
+        "ticks": 11714
+      },
+      {
+        "events": {},
+        "guards": 7562,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 122703,
+        "peak": 180826,
+        "ticks": 7561
+      },
+      {
+        "events": {},
+        "guards": 8173,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 86474,
+        "peak": 184701,
+        "ticks": 8172
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14462,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 88379,
+        "peak": 175472,
+        "ticks": 14461
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26828,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 69411,
+        "peak": 205315,
+        "ticks": 26827
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23133,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 87040,
+        "peak": 175730,
+        "ticks": 23132
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23353,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78206,
+        "peak": 207560,
+        "ticks": 23352
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 35699,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 92058,
+        "peak": 189952,
+        "ticks": 35698
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25197,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 83977,
+        "peak": 190001,
+        "ticks": 25196
+      },
+      {
+        "events": {},
+        "guards": 13846,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 104164,
+        "peak": 169190,
+        "ticks": 13845
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19394,
+        "key": "SS050",
+        "outcome": "loss",
+        "p99": 107205,
+        "peak": 180486,
+        "ticks": 19393
+      },
+      {
+        "events": {},
+        "guards": 13884,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 101301,
+        "peak": 172560,
+        "ticks": 13883
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21128,
+        "key": "SS052",
+        "outcome": "loss",
+        "p99": 101774,
+        "peak": 191648,
+        "ticks": 21127
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25238,
+        "key": "SS053",
+        "outcome": "loss",
+        "p99": 86948,
+        "peak": 181596,
+        "ticks": 25237
+      },
+      {
+        "events": {},
+        "guards": 15856,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 121435,
+        "peak": 148600,
+        "ticks": 15855
+      },
+      {
+        "events": {},
+        "guards": 15832,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 93622,
+        "peak": 191466,
+        "ticks": 15831
+      },
+      {
+        "events": {},
+        "guards": 13620,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 101639,
+        "peak": 186340,
+        "ticks": 13619
+      },
+      {
+        "events": {},
+        "guards": 11000,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 103164,
+        "peak": 161746,
+        "ticks": 10999
+      },
+      {
+        "events": {},
+        "guards": 11782,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 111701,
+        "peak": 186354,
+        "ticks": 11781
+      },
+      {
+        "events": {},
+        "guards": 9560,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 105961,
+        "peak": 168985,
+        "ticks": 9559
+      },
+      {
+        "events": {},
+        "guards": 11522,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 117160,
+        "peak": 186725,
+        "ticks": 11521
+      },
+      {
+        "events": {
+          "fleet": 76,
+          "regroup": 3,
+          "salvo": 73
+        },
+        "guards": 40001,
+        "key": "SS073",
+        "outcome": "timeout",
+        "p99": 71082,
+        "peak": 188073,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 9432,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 102898,
+        "peak": 167090,
+        "ticks": 9431
+      },
+      {
+        "events": {},
+        "guards": 20463,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 79117,
+        "peak": 166986,
+        "ticks": 20462
+      },
+      {
+        "events": {},
+        "guards": 9376,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 83416,
+        "peak": 185347,
+        "ticks": 9375
+      },
+      {
+        "events": {},
+        "guards": 17230,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 105100,
+        "peak": 179197,
+        "ticks": 17229
+      },
+      {
+        "events": {},
+        "guards": 7458,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 116944,
+        "peak": 168574,
+        "ticks": 7457
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 28604,
+        "key": "SS085",
+        "outcome": "loss",
+        "p99": 66521,
+        "peak": 145487,
+        "ticks": 28603
+      },
+      {
+        "events": {},
+        "guards": 10387,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 87721,
+        "peak": 153833,
+        "ticks": 10386
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27662,
+        "key": "SS087",
+        "outcome": "loss",
+        "p99": 58236,
+        "peak": 164976,
+        "ticks": 27661
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 30485,
+        "key": "SS088",
+        "outcome": "loss",
+        "p99": 61556,
+        "peak": 158701,
+        "ticks": 30484
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21317,
+        "key": "SS089",
+        "outcome": "loss",
+        "p99": 67640,
+        "peak": 142653,
+        "ticks": 21316
+      },
+      {
+        "events": {},
+        "guards": 10756,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 100779,
+        "peak": 153959,
+        "ticks": 10755
+      }
+    ],
+    "label": "c40-depth-s3-10",
+    "results": "55687bb7bfa495f20c682eae422d19c3b1ed2edf769052dd30c27b2ed9153e25",
+    "run": "m3-c40-depth-s3-10-20261230T184806740023Z",
+    "settings": {
+      "design": "8edf69e80248f93d88761b883e2c1d599f325de569fff1d177950c3220fecafc",
+      "settings": {
+        "EARLY_REFINERIES": 2,
+        "FIELD_RIFLES": 110,
+        "FIRST_SQUAD": 38,
+        "PUSH_UNTIL": 9900,
+        "SOVIET_WHEEL": 3
+      },
+      "stage": 3,
+      "variant": 10
+    },
+    "sha256": "ffe83aba7a651339e09d82d8cc56a8666dc7a9e63f1250423018ff1114bf1ebb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 16,
+            "timeout": 1,
+            "win": 31
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135952,
+      "mirror_wins": 0,
+      "peak": 207560,
+      "ticks": 757701,
+      "total": 48,
+      "wins": 31
+    }
+  }
+]

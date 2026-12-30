@@ -1,0 +1,627 @@
+{
+  "design": {
+    "base": {
+      "EARLY_REFINERIES": 2,
+      "FIELD_RIFLES": 110,
+      "FIRST_SQUAD": 38,
+      "PUSH_UNTIL": 9900
+    },
+    "groups": "SS",
+    "label": "c40-depth",
+    "question": "Improve the response to a large visible infantry screen. Compare reinforcement duration, number of refineries, departure size and local suppression with C35.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "3,4,37,38,49,50"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,5,6,39,40,41,42,51,52,53,54,73,74"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "FIELD_RIFLES": 200,
+        "PUSH_UNTIL": 18000
+      },
+      {
+        "EARLY_REFINERIES": 3,
+        "FIELD_RIFLES": 200,
+        "PUSH_UNTIL": 18000
+      },
+      {
+        "FIELD_RIFLES": 200,
+        "FIRST_SQUAD": 50,
+        "PUSH_UNTIL": 18000
+      },
+      {
+        "EARLY_REFINERIES": 1,
+        "FIELD_RIFLES": 200,
+        "FIRST_SQUAD": 28,
+        "PUSH_UNTIL": 18000
+      },
+      {
+        "EARLY_REFINERIES": 1,
+        "FIRST_SQUAD": 25
+      },
+      {
+        "EARLY_REFINERIES": 2,
+        "FIRST_SQUAD": 45
+      },
+      {
+        "EARLY_REFINERIES": 2,
+        "FIRST_SQUAD": 52
+      },
+      {
+        "EARLY_REFINERIES": 2,
+        "FIRST_SQUAD": 32
+      },
+      {
+        "SOVIET_WHEEL": 3
+      },
+      {
+        "SOVIET_WHEEL": 1
+      },
+      {
+        "SOVIET_WHEEL": 2
+      },
+      {
+        "BARRACKS": 3
+      },
+      {
+        "FIRE_TEAM": 10
+      },
+      {
+        "FIRE_TEAM": 3
+      },
+      {
+        "VOLLEY_FRAMES": 48
+      },
+      {
+        "SUPPRESSION": 20
+      },
+      {
+        "SUPPRESSION": 49
+      },
+      {
+        "WALK": 1
+      },
+      {
+        "REORDER": 240,
+        "VOLLEY_FRAMES": 36
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        5,
+        4,
+        16,
+        19,
+        9,
+        11
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 5,
+          "params": {
+            "EARLY_REFINERIES": 1,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 25,
+            "PUSH_UNTIL": 9900
+          },
+          "run": "m3-c40-depth-s1-06-20261230T181241398031Z",
+          "score": [
+            0,
+            -2,
+            0,
+            26798
+          ],
+          "sha": "94b723ba77d4ae78c27e844aa158280d138d32bd41ebceee28327285ebe4e0bc"
+        },
+        {
+          "index": 4,
+          "params": {
+            "EARLY_REFINERIES": 1,
+            "FIELD_RIFLES": 200,
+            "FIRST_SQUAD": 28,
+            "PUSH_UNTIL": 18000
+          },
+          "run": "m3-c40-depth-s1-05-20261230T181115751763Z",
+          "score": [
+            0,
+            -2,
+            0,
+            30338
+          ],
+          "sha": "518e25dfef084bf1632c27eab5bcf8f35c1b6effa214f7ba2ac2d2b79546f7c8"
+        },
+        {
+          "index": 16,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "SUPPRESSION": 20
+          },
+          "run": "m3-c40-depth-s1-17-20261230T182802435704Z",
+          "score": [
+            0,
+            -2,
+            0,
+            33790
+          ],
+          "sha": "93e44b93f871f22596c88371945477d9c0ff6c5881e039311497622918b45a6a"
+        },
+        {
+          "index": 19,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "REORDER": 240,
+            "VOLLEY_FRAMES": 36
+          },
+          "run": "m3-c40-depth-s1-20-20261230T183052912635Z",
+          "score": [
+            0,
+            -1,
+            0,
+            11170
+          ],
+          "sha": "fee9459fccec4452e5b839d22fa12a4ed83da09333891d139a9ea44f15a107eb"
+        },
+        {
+          "index": 9,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "SOVIET_WHEEL": 3
+          },
+          "run": "m3-c40-depth-s1-10-20261230T182017663824Z",
+          "score": [
+            0,
+            -1,
+            0,
+            13845
+          ],
+          "sha": "ffe83aba7a651339e09d82d8cc56a8666dc7a9e63f1250423018ff1114bf1ebb"
+        },
+        {
+          "index": 11,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "SOVIET_WHEEL": 2
+          },
+          "run": "m3-c40-depth-s1-12-20261230T182317081897Z",
+          "score": [
+            0,
+            -1,
+            0,
+            13894
+          ],
+          "sha": "ee2b458c33c693c9c6b3a46dbe5a56fb09c55199036d0d7aa39f6e488e760394"
+        },
+        {
+          "index": 12,
+          "params": {
+            "BARRACKS": 3,
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900
+          },
+          "run": "m3-c40-depth-s1-13-20261230T182444497110Z",
+          "score": [
+            0,
+            -1,
+            0,
+            13970
+          ],
+          "sha": "86b3adc063b6197dd81ebcd37f45e20e7639f41253bf5c2f72404244e43de4aa"
+        },
+        {
+          "index": 0,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900
+          },
+          "run": "m3-c40-depth-s1-01-20261230T180506159714Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "2a3cbf469247325fdd51cae48850abab5fc24ef638a45cc808f50cdcbec3c7c2"
+        },
+        {
+          "index": 1,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 200,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 18000
+          },
+          "run": "m3-c40-depth-s1-02-20261230T180647501067Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "865547a347f0af307dcb8c604d6929e6785d2fec3f0fbaba62b3930cddc43f62"
+        },
+        {
+          "index": 2,
+          "params": {
+            "EARLY_REFINERIES": 3,
+            "FIELD_RIFLES": 200,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 18000
+          },
+          "run": "m3-c40-depth-s1-03-20261230T180819428440Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "0d3732278ee6eaf516e188381bad19036673edc5ea7f99f4316e1644b5712361"
+        },
+        {
+          "index": 3,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 200,
+            "FIRST_SQUAD": 50,
+            "PUSH_UNTIL": 18000
+          },
+          "run": "m3-c40-depth-s1-04-20261230T180952102314Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "9e4f440223536bababd9ae0363630b802773b155a5c6faf40ec14bd150fc0d25"
+        },
+        {
+          "index": 6,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 45,
+            "PUSH_UNTIL": 9900
+          },
+          "run": "m3-c40-depth-s1-07-20261230T181413261917Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "f5e9ed020e04c22fbe7c30f9031da738fde79ba5ac8859737c87ea813d79d6a0"
+        },
+        {
+          "index": 7,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 52,
+            "PUSH_UNTIL": 9900
+          },
+          "run": "m3-c40-depth-s1-08-20261230T181622437024Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "cdb7e6fd4ed02ade4f2282fda73c35d9cad0b218e84feed3197c508db80caa69"
+        },
+        {
+          "index": 8,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 32,
+            "PUSH_UNTIL": 9900
+          },
+          "run": "m3-c40-depth-s1-09-20261230T181821991094Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "40dd267952c51ce030eae0b4edca456dcbfd01876edde6d52a66cbe00ab7bd30"
+        },
+        {
+          "index": 10,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "SOVIET_WHEEL": 1
+          },
+          "run": "m3-c40-depth-s1-11-20261230T182146221630Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "61aae76204d6659aec579c2acc5469242a7979722d91bc33185420704156e883"
+        },
+        {
+          "index": 13,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRE_TEAM": 10,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900
+          },
+          "run": "m3-c40-depth-s1-14-20261230T182534378436Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "e30e4045311625a52dce9e97f073e65b4d8452d7b1e5462cb52d894341466766"
+        },
+        {
+          "index": 14,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRE_TEAM": 3,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900
+          },
+          "run": "m3-c40-depth-s1-15-20261230T182632409728Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "208935551999a16eba436d04f4c512ac0a113b9b021c8ab66eb14f5c52ffc053"
+        },
+        {
+          "index": 15,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "VOLLEY_FRAMES": 48
+          },
+          "run": "m3-c40-depth-s1-16-20261230T182717550002Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "e6783d09556d40e5c89b7260656ec8bc7da05c3d905a2295e48933e61bfa78c1"
+        },
+        {
+          "index": 17,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "SUPPRESSION": 49
+          },
+          "run": "m3-c40-depth-s1-18-20261230T182845866426Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "5fd21e141dd796253d52cce847e46cf11de50003c23ae2f4da0053812846ac17"
+        },
+        {
+          "index": 18,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "WALK": 1
+          },
+          "run": "m3-c40-depth-s1-19-20261230T182951555129Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "8b75654b5000200b21a4f7623b9d84c2051388d4a89f1b3111d32d0c1882cdb6"
+        }
+      ]
+    },
+    {
+      "advance": [
+        4,
+        9
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 4,
+          "params": {
+            "EARLY_REFINERIES": 1,
+            "FIELD_RIFLES": 200,
+            "FIRST_SQUAD": 28,
+            "PUSH_UNTIL": 18000
+          },
+          "run": "m3-c40-depth-s2-05-20261230T183358436498Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            81049
+          ],
+          "sha": "518e25dfef084bf1632c27eab5bcf8f35c1b6effa214f7ba2ac2d2b79546f7c8"
+        },
+        {
+          "index": 9,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "SOVIET_WHEEL": 3
+          },
+          "run": "m3-c40-depth-s2-10-20261230T184023677702Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            81077
+          ],
+          "sha": "ffe83aba7a651339e09d82d8cc56a8666dc7a9e63f1250423018ff1114bf1ebb"
+        },
+        {
+          "index": 16,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "SUPPRESSION": 20
+          },
+          "run": "m3-c40-depth-s2-17-20261230T183558285177Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            42221
+          ],
+          "sha": "93e44b93f871f22596c88371945477d9c0ff6c5881e039311497622918b45a6a"
+        },
+        {
+          "index": 5,
+          "params": {
+            "EARLY_REFINERIES": 1,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 25,
+            "PUSH_UNTIL": 9900
+          },
+          "run": "m3-c40-depth-s2-06-20261230T183211024853Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            46512
+          ],
+          "sha": "94b723ba77d4ae78c27e844aa158280d138d32bd41ebceee28327285ebe4e0bc"
+        },
+        {
+          "index": 11,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "SOVIET_WHEEL": 2
+          },
+          "run": "m3-c40-depth-s2-12-20261230T184245682930Z",
+          "score": [
+            0,
+            -4,
+            0,
+            56062
+          ],
+          "sha": "ee2b458c33c693c9c6b3a46dbe5a56fb09c55199036d0d7aa39f6e488e760394"
+        },
+        {
+          "index": 19,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "REORDER": 240,
+            "VOLLEY_FRAMES": 36
+          },
+          "run": "m3-c40-depth-s2-20-20261230T183747599807Z",
+          "score": [
+            0,
+            -1,
+            0,
+            9637
+          ],
+          "sha": "fee9459fccec4452e5b839d22fa12a4ed83da09333891d139a9ea44f15a107eb"
+        }
+      ]
+    },
+    {
+      "advance": [
+        4
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 4,
+          "params": {
+            "EARLY_REFINERIES": 1,
+            "FIELD_RIFLES": 200,
+            "FIRST_SQUAD": 28,
+            "PUSH_UNTIL": 18000
+          },
+          "run": "m3-c40-depth-s3-05-20261230T184454312778Z",
+          "score": [
+            0,
+            -35,
+            -14,
+            328393
+          ],
+          "sha": "518e25dfef084bf1632c27eab5bcf8f35c1b6effa214f7ba2ac2d2b79546f7c8"
+        },
+        {
+          "index": 9,
+          "params": {
+            "EARLY_REFINERIES": 2,
+            "FIELD_RIFLES": 110,
+            "FIRST_SQUAD": 38,
+            "PUSH_UNTIL": 9900,
+            "SOVIET_WHEEL": 3
+          },
+          "run": "m3-c40-depth-s3-10-20261230T184806740023Z",
+          "score": [
+            0,
+            -31,
+            -12,
+            348926
+          ],
+          "sha": "ffe83aba7a651339e09d82d8cc56a8666dc7a9e63f1250423018ff1114bf1ebb"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c40-depth-20261230T180500233058Z"
+}
