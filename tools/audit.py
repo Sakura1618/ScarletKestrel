@@ -173,6 +173,9 @@ def review(directory, config):
         require(all((f"Computer{n}" in left) != defeated[n-1] for n in (1, 2)), "winner discrepancy")
     else:
         require(not any(" match decided, left:" in x for x in lines), "inconsistent timeout")
+    if config["kind"] in ("round", "repeat", "smoke"):
+        require(any(re.fullmatch(r"module_log tick=1 ScarletKestrel\.wasm \(seat 2\): SK standard", x)
+                    for x in lines) or result == "technical_loss", "candidate failed admission")
     return dict(id=config["id"], kind=config["kind"], candidate=config["sha256"], result=result,
                 ticks=ticks, final=final, frames=frames, opening=state, end=end, bots=bots,
                 stdout_sha256=digest(directory / "stdout.txt"), stderr_sha256=digest(directory / "stderr.txt"))

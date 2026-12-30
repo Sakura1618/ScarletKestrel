@@ -2,6 +2,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import json
+import os
 import re
 import subprocess
 import sys
@@ -9,11 +10,13 @@ from .workspace import (ROOT, SIM, SKY, CANDIDATE, BOTS, DATA, CONFIG, ENGINE, S
                         SOURCES, INPUT, schedule, verify_retail, stamp, digest, output,
                         environment, require, save)
 from . import audit, wasm
+from .build import validate_sources
 
 
 def new_run(kind):
     require(re.fullmatch("[A-Za-z0-9_-]+", kind), "invalid run name")
     verify_retail()
+    validate_sources()
     root = ROOT / "runs" / (kind + "-" + stamp())
     root.mkdir()
     files = [SIM, SKY, CONFIG / "battle.json", *sorted((ROOT / "tools").glob("*.py")),
@@ -143,6 +146,19 @@ def m0(jobs):
     print("M0 OK", root)
 
 
+def paired_check(root):
+    # The test engine sees the exact module bytes submitted to this round.
+    cmd = [sys.executable, "-m", "tools.cargo_run", "--", "test", "--locked", "-p",
+           "vera20k-sim-ext", "--lib", "scarlet_replay_identical", "--", "--ignored", "--nocapture"]
+    log = root / "paired-test.txt"
+    with log.open("xb") as out:
+        subprocess.run(cmd, cwd=ENGINE, env=dict(os.environ, SCARLET_MODULE=str(root / CANDIDATE.name)),
+                       stdout=out, stderr=subprocess.STDOUT, check=True)
+    data = log.read_text(encoding="utf8", errors="replace")
+    require("1 passed; 0 failed" in data and all(f"scarlet variant {v}:" in data for v in range(4)),
+            "hidden-state invariance test missing")
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("action", choices=["m0", "round", "smoke"])
@@ -163,6 +179,7 @@ def main():
     if args.action == "smoke":
         execute(root, f"{args.id:03}", args.id, "smoke", ticks=args.ticks)
         return
+    paired_check(root)
     rows = parallel(lambda i: execute(root, f"{i:03}", i, "round"), M1, args.jobs)
     require(all(r["candidate"] == approved for r in rows), "module changed mid-round")
     save(root/"results.json", rows)

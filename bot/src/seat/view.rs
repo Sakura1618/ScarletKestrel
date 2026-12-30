@@ -1,0 +1,255 @@
+//! The only SDK read boundary. Never infer information from handle values,
+//! operation counts, pagination cursors or refused reads.
+use crate::economy::{Base, Kind, TYPES};
+use crate::strategy::{Contact, Point, building_score, scout_goal};
+use vera20k_sdk::get;
+use vera20k_sdk::prelude::*;
+
+pub const MAX_OWN: usize = 96;
+pub const MAX_SEEN: usize = 64;
+
+#[derive(Copy, Clone)]
+pub struct Own {
+    pub actor: Techno,
+    pub kind: Kind,
+    pub at: Point,
+    pub mission: i64,
+}
+
+pub struct Roster {
+    pub base: Base,
+    entries: [Own; MAX_OWN],
+    n: usize,
+}
+
+impl Roster {
+    pub fn iter(&self) -> impl Iterator<Item = &Own> {
+        self.entries[..self.n].iter()
+    }
+    pub fn get(&self, kind: Kind) -> Option<&Own> {
+        self.iter().find(|e| e.kind == kind)
+    }
+}
+
+#[derive(Copy, Clone)]
+pub struct Live {
+    pub target: Techno,
+    pub contact: Contact,
+}
+
+pub struct Sight {
+    pub live: [Live; MAX_SEEN],
+    pub n: usize,
+}
+
+pub struct View {
+    pub me: House,
+    types: [TypeRef; TYPES.len()],
+}
+
+pub fn point(c: Cell) -> Point {
+    Point::new(i32::from(c.x()), i32::from(c.y()))
+}
+pub fn cell(p: Point) -> Cell {
+    Cell::at(p.x as u16, p.y as u16)
+}
+
+impl View {
+    pub fn open() -> Option<Self> {
+        let me = House(get(Global, Prop::SeatHouse).ok()?);
+        // This runtime withholds even the seat's own controller metadata.
+        // Never enumerate any objects on a compatibility seat.
+        if me.is_none()
+            || get(me, Prop::ControlDomains) != Err(Status::Refused)
+            || get(me, Prop::Money).is_err()
+        {
+            return None;
+        }
+        let mut types = [TypeRef(0); TYPES.len()];
+        for (i, name) in TYPES.iter().enumerate() {
+            types[i] = TypeRef::techno_type(name).ok()?;
+        }
+        Some(Self { me, types })
+    }
+
+    pub fn own(&self, p: Prop) -> i64 {
+        get(self.me, p).unwrap_or(0)
+    }
+    pub fn defeated(&self) -> bool {
+        get(self.me, Prop::IsDefeated) != Ok(0)
+    }
+    pub fn ty(&self, k: Kind) -> TypeRef {
+        self.types.get(k as usize).copied().unwrap_or_default()
+    }
+    pub fn kind(&self, ty: i64) -> Kind {
+        self.types
+            .iter()
+            .position(|t| t.0 == ty)
+            .map_or(Kind::Other, |i| Kind::ALL[i])
+    }
+    pub fn permitted(&self, k: Kind) -> bool {
+        k != Kind::Other && get(self.ty(k), Prop::Buildable) == Ok(1)
+    }
+
+    pub fn roster(&self) -> Roster {
+        let mut out = Roster {
+            base: Base {
+                cash: self.own(Prop::Money) as i32,
+                reserve: (self.own(Prop::PowerOutput) - self.own(Prop::PowerDrain)) as i32,
+                ..Base::default()
+            },
+            entries: [Own {
+                actor: Techno(0),
+                kind: Kind::Other,
+                at: Point::default(),
+                mission: 0,
+            }; MAX_OWN],
+            n: 0,
+        };
+        let mut raw = [0; MAX_OWN];
+        let mut query = Find::objects()
+            .owned_by(self.me)
+            .seen_by(self.me)
+            .where_prop(Prop::OnMap, Op::Eq, 1);
+        if let Ok((n, _)) = query.page(&mut raw, 0) {
+            for &id in &raw[..n] {
+                let actor = Techno(id);
+                // An own-only property is required before accepting an actor.
+                // A visible disguise cannot become one of our controllable actors.
+                let Ok(mission) = get(actor, Prop::Mission) else {
+                    continue;
+                };
+                let Ok(raw_cell) = get(actor, Prop::Cell) else {
+                    continue;
+                };
+                let kind = self.kind(get(actor, Prop::Type).unwrap_or(0));
+                if kind == Kind::Other {
+                    continue;
+                }
+                out.entries[out.n] = Own {
+                    actor,
+                    kind,
+                    at: point(Cell(raw_cell)),
+                    mission,
+                };
+                out.n += 1;
+                out.base.add(kind);
+            }
+        }
+        out
+    }
+
+    pub fn public_goal(&self, home: Point) -> Option<Point> {
+        let mut choices = [home; 2];
+        for (n, p) in choices.iter_mut().enumerate() {
+            if let Ok(c) = get(Waypoint::number(n as u32), Prop::Cell) {
+                *p = point(Cell(c));
+            }
+        }
+        scout_goal(home, &choices)
+    }
+
+    pub fn enemies(&self) -> Sight {
+        let mut out = Sight {
+            live: [Live {
+                target: Techno(0),
+                contact: Contact::default(),
+            }; MAX_SEEN],
+            n: 0,
+        };
+        let mut query = Find::objects()
+            .seen_by(self.me)
+            .where_prop(Prop::OnMap, Op::Eq, 1)
+            .where_prop(Prop::Visible, Op::Eq, 1)
+            .where_prop(Prop::Relation, Op::Eq, Relation::Enemy as i64)
+            .where_prop(Prop::HealthPercent, Op::Gt, 0);
+        let mut raw = [0; MAX_SEEN];
+        if let Ok((n, _)) = query.page(&mut raw, 0) {
+            for &id in &raw[..n] {
+                let target = Techno(id);
+                if !self.visible_enemy(target) {
+                    continue;
+                }
+                let (Ok(c), Ok(category), Ok(t)) = (
+                    get(target, Prop::Cell),
+                    get(target, Prop::Category),
+                    get(target, Prop::Type),
+                ) else {
+                    continue;
+                };
+                let kind = self.kind(t);
+                let structure = category == Category::Building as i64;
+                let priority = if structure {
+                    building_score(kind)
+                } else {
+                    match kind {
+                        Kind::Tank => 8,
+                        Kind::Ifv => 6,
+                        Kind::Miner => 3,
+                        _ => 2,
+                    }
+                };
+                out.live[out.n] = Live {
+                    target,
+                    contact: Contact {
+                        at: point(Cell(c)),
+                        structure,
+                        priority,
+                    },
+                };
+                out.n += 1;
+            }
+        }
+        out
+    }
+
+    pub fn visible_enemy(&self, t: Techno) -> bool {
+        get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Enemy as i64)
+    }
+
+    pub fn ore(&self, home: Point) -> Option<Point> {
+        let mut cells = [0; 160];
+        let mut q = Find::cells()
+            .near(cell(home), 14 * 256)
+            .seen_by(self.me)
+            .where_prop(Prop::Revealed, Op::Eq, 1)
+            .where_prop(Prop::Ore, Op::Gt, 0);
+        let (n, _) = q.page(&mut cells, 0).ok()?;
+        cells[..n]
+            .iter()
+            .map(|&c| point(Cell(c)))
+            .min_by_key(|p| (p.distance2(home), *p))
+    }
+
+    pub fn known_ore(&self, p: Point) -> bool {
+        get(cell(p), Prop::Revealed) == Ok(1) && get(cell(p), Prop::Ore).is_ok_and(|v| v > 0)
+    }
+
+    pub fn sites(&self, k: Kind, center: Point, sites: &mut [i64]) -> usize {
+        let mut q = Find::cells()
+            .near(cell(center), 11 * 256)
+            .of_type(self.ty(k))
+            .seen_by(self.me)
+            .where_prop(Prop::Revealed, Op::Eq, 1)
+            .where_prop(Prop::Placeable, Op::Eq, 1);
+        q.page(sites, 0).map_or(0, |v| v.0)
+    }
+
+    pub fn foundation_known(&self, k: Kind, p: Point) -> bool {
+        let (w, h) = match k {
+            Kind::Power | Kind::Barracks => (2, 2),
+            Kind::Factory => (3, 5),
+            Kind::Refinery => (4, 3),
+            _ => return false,
+        };
+        // Conservative footprint including approaches.
+        for y in 0..h {
+            for x in 0..w {
+                if get(cell(p.shift(x, y)), Prop::Revealed) != Ok(1) {
+                    return false;
+                }
+            }
+        }
+        true
+    }
+}

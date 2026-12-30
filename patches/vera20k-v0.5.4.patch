@@ -423,10 +423,10 @@ index ed3c06161b949205e2f420b566a0fd51f8f27f08..5fb59be0c22e0a6a86b3c0a78bbcece3
                  ai_recorder: None,
              };
 diff --git a/src/sim/ext_modules/standard_reads_tests.rs b/src/sim/ext_modules/standard_reads_tests.rs
-index b271ae7cdc20dd01ce458ed830316b7fc8ad99e7..93b09501118abbcceb7a9f760262f3b23d7f32e8 100644
+index b271ae7cdc20dd01ce458ed830316b7fc8ad99e7..bc415719525597528c5dd144acae686695a6e44d 100644
 --- a/src/sim/ext_modules/standard_reads_tests.rs
 +++ b/src/sim/ext_modules/standard_reads_tests.rs
-@@ -2367,3 +2367,87 @@ mod player_proxy_tests;
+@@ -2367,3 +2367,179 @@ mod player_proxy_tests;
  
  #[path = "match_cheat_tests.rs"]
  mod match_cheat;
@@ -513,4 +513,96 @@ index b271ae7cdc20dd01ce458ed830316b7fc8ad99e7..93b09501118abbcceb7a9f760262f3b2
 +    let gate=StandardSeatView::new(&a.sim,&a.rules,0).unwrap();
 +    assert_ne!(gate.get(id as i64,property_id("Owner").unwrap()).unwrap(),(house_ref(1),Status::Ok));
 +    assert_ne!(gate.get(id as i64,property_id("Type").unwrap()).unwrap(),gate.get(a.own as i64,property_id("Type").unwrap()).unwrap());
++}
++
++// Run only on explicit request with a local candidate, never ship it in the engine.
++#[test]
++#[ignore = "requires SCARLET_MODULE, a StandardPlayer candidate"]
++fn scarlet_replay_identical_observations_in_real_guest() {
++    use crate::sim::ext_state::{PendingOrder,order_types::OrderCommand};
++    use crate::sim::world::{intern_rule_type_ids,FrameEffects};
++    use crate::map::waypoints::Waypoint;
++    use super::super::snapshot_view::capture_standard_snapshot;
++    let bytes=std::fs::read(std::env::var_os("SCARLET_MODULE").expect("path")).unwrap();
++    let rules=crate::rules::ruleset::RuleSet::from_ini(&clear_ground_ini(
++        "[Countries]\n0=Russians\n1=Americans\n\
++         [VehicleTypes]\n0=MTNK\n1=AMCV\n2=CMIN\n3=FV\n\
++         [InfantryTypes]\n0=ADOG\n1=E1\n\
++         [BuildingTypes]\n0=GACNST\n1=GAPOWR\n2=GAPILE\n3=GAREFN\n4=GAWEAP\n\
++         [MTNK]\nStrength=300\nSpeed=5\nLocomotor={4A582741-9839-11d1-B709-00A024DDAFD1}\nMovementZone=Normal\n\
++         [AMCV]\nStrength=400\nSpeed=4\nDeploysInto=GACNST\n\
++         [CMIN]\nStrength=500\nSpeed=4\n\
++         [FV]\nStrength=150\nSpeed=7\n\
++         [ADOG]\nStrength=60\nSpeed=7\n\
++         [E1]\nStrength=100\nSpeed=4\n\
++         [GACNST]\nStrength=1000\nConstructionYard=yes\nFactory=BuildingType\nFoundation=1x1\n\
++         [GAPOWR]\nStrength=600\nPower=200\nFoundation=1x1\n\
++         [GAPILE]\nStrength=600\nFactory=InfantryType\nFoundation=1x1\n\
++         [GAREFN]\nStrength=600\nFoundation=1x1\n\
++         [GAWEAP]\nStrength=800\nFactory=UnitType\nFoundation=1x1\n"
++    )).unwrap();
++    let sample=|variant:u32| {
++        let mut sim=crate::sim::arena_fixture::rival_arena(&rules,13);
++        intern_rule_type_ids(sim.interner_mut_for_test(),&rules);
++        sim.session_mut_for_test().install_waypoints(&std::collections::HashMap::from([
++            (0,Waypoint{index:0,rx:4,ry:4}), (1,Waypoint{index:1,rx:22,ry:22}),
++        ]));
++        sim.spawn_object("GACNST","Russians",4,4,0,&rules).unwrap();
++        sim.spawn_object("ADOG","Russians",5,6,0,&rules).unwrap();
++        for x in 5..11 {sim.spawn_object("MTNK","Russians",x,8,0,&rules).unwrap();}
++        let seen=sim.spawn_object("MTNK","Americans",12,8,0,&rules).unwrap();
++        sim.spawn_object("GAWEAP","Americans",18,18,0,&rules).unwrap();
++        let loc=if variant==1 {16} else {23};
++        sim.spawn_object("MTNK","Americans",loc,16,0,&rules).unwrap();
++        if variant==2 {
++            for x in 15..21 {sim.spawn_object("MTNK","Americans",x,19,0,&rules).unwrap();}
++        }
++        if variant==3 {
++            let enemy=sim.houses().order()[1];
++            sim.houses_mut_for_test().get_mut(&enemy).unwrap().economy_mut_for_test().set_credits_for_test(9917);
++        }
++        sim.resolve_type_handles(&rules);
++        assert!(sim.ext_modules_mut().claims_mut_for_test().seat_bot_with_policy_for_test(0,0,BotSeatPolicy::StandardPlayer));
++        let source=ModuleSource::Bot(0);
++        sim.install_ext_module(&rules,source,&bytes).unwrap();
++        let own=sim.houses().order()[0];
++        let mut trace:Vec<(Vec<u8>,Vec<PendingOrder>,Vec<String>)>=Vec::new();
++        for tick in [0,2,4,16,76,148,292,1456,1612,1770] {
++            let visible=matches!(tick,4|1612);
++            let mut fog=FogState::new(32,32);
++            fog.mark_visible_for_owner(own,4,4);
++            if visible {
++                fog.mark_visible_for_owner(own,12,8);
++                fog.mark_visible_for_owner(own,18,18);
++            }
++            *sim.fog_mut_for_test()=fog;
++            sim.session_mut_for_test().set_binary_frame_for_test(tick);
++            let view=capture_standard_snapshot(&sim,&rules,0).unwrap().unwrap().encode().to_vec();
++            sim.run_ext_module_phase_impl(&rules, None,&mut FrameEffects::default());
++            assert_eq!(sim.ext_modules().status()[0].1,None);
++            let orders=sim.with_module_host(&rules,source,|host|std::mem::take(host.orders));
++            for o in &orders {
++                assert_eq!(o.house,0);
++                if let OrderCommand::Attack(t)=o.command {
++                    assert!(visible && t==seen,"stale or hidden object order");
++                }
++            }
++            trace.push((view,orders,sim.ext_modules_mut().take_log()));
++        }
++        let sent:Vec<_>=trace.iter().flat_map(|(_,o,_)|o).collect();
++        assert!(sent.iter().any(|o|matches!(o.command,OrderCommand::Move(..))),"no scouting");
++        assert!(sent.iter().any(|o|matches!(o.command,OrderCommand::AttackMove(..))),"no army decisions");
++        assert!(sent.iter().any(|o|matches!(o.command,OrderCommand::Attack(..))),"no close attack");
++        eprintln!("scarlet variant {variant}: {} ordered samples, {} host orders",trace.len(),sent.len());
++        trace
++    };
++    let base=sample(0);
++    for variant in 1..=3 {
++        let other=sample(variant);
++        for (n,(a,b)) in base.iter().zip(other).enumerate() {
++            assert!(a.0==b.0,"different legal snapshots at {n}");
++            assert_eq!(a.1,b.1,"order trace changed at {n}");
++            assert_eq!(a.2,b.2,"event trace changed at {n}");
++        }
++    }
 +}
