@@ -21,6 +21,7 @@ pub struct Roster {
     pub base: Base,
     pub forward_asset: Option<Point>,
     pub wells: i32,
+    pub indoors: i32,
     entries: [Own; MAX_OWN],
     n: usize,
 }
@@ -52,6 +53,7 @@ pub struct View {
     pub side: Faction,
     identified: bool,
     sites_of_interest: [TypeRef; 5],
+    shelters: [TypeRef; super::shelters::TYPES.len()],
 }
 
 pub fn point(c: Cell) -> Point {
@@ -83,6 +85,13 @@ impl View {
             types,
             side: Faction::Allied,
             identified: false,
+            shelters: super::shelters::TYPES.map(|(name, _)| {
+                if crate::tuning::OCCUPY > 0 {
+                    TypeRef::techno_type(name).unwrap_or_default()
+                } else {
+                    TypeRef(0)
+                }
+            }),
             sites_of_interest: ["CAOILD", "CATHOSP", "CAMACH", "CAAIRP", "CAPOWR"]
                 .map(|s| TypeRef::techno_type(s).unwrap_or_default()),
         })
@@ -122,6 +131,7 @@ impl View {
         let mut out = Roster {
             forward_asset: None,
             wells: 0,
+            indoors: 0,
             base: Base {
                 cash: self.own(Prop::Money) as i32,
                 reserve: (self.own(Prop::PowerOutput) - self.own(Prop::PowerDrain)) as i32,
@@ -159,6 +169,15 @@ impl View {
                     continue;
                 }
                 let Some((side, kind)) = self.role(ty) else {
+                    if crate::tuning::OCCUPY > 0
+                        && ty != 0
+                        && get(actor, Prop::Category) == Ok(Category::Building as i64)
+                        && self.shelters.iter().any(|v| v.0 == ty)
+                    {
+                        out.indoors += get(actor, Prop::PassengerCount)
+                            .unwrap_or_default()
+                            .clamp(0, 10) as i32;
+                    }
                     continue;
                 };
                 if !self.identified && matches!(kind, Kind::Mcv | Kind::Yard) {
@@ -314,6 +333,44 @@ impl View {
             }
         }
         (result, nearest)
+    }
+
+    /// Local civilian structures within reach of the vanguard. Position and
+    /// handle are resolved again when an order is to be sent.
+    pub fn cover(&self, at: Point, goal: Point) -> Option<(Techno, Point, usize)> {
+        let mut result = None;
+        let mut best = i32::MAX;
+        let mut raw = [0; 24];
+        let mut q = Find::objects()
+            .seen_by(self.me)
+            .near(cell(at), 10 * 256)
+            .where_prop(Prop::OnMap, Op::Eq, 1)
+            .where_prop(Prop::Visible, Op::Eq, 1)
+            .where_prop(Prop::Relation, Op::Eq, Relation::Neutral as i64)
+            .where_prop(Prop::Category, Op::Eq, Category::Building as i64)
+            .where_prop(Prop::HealthPercent, Op::Gt, 50);
+        let n = q.page(&mut raw, 0).map_or(0, |v| v.0);
+        for &id in &raw[..n] {
+            let t = Techno(id);
+            if self.civilian(t)
+                && let Ok(code) = get(t, Prop::Type)
+                && code != 0
+                && let Some(i) = self.shelters.iter().position(|v| v.0 == code)
+                && let Ok(pos) = get(t, Prop::Cell)
+            {
+                let p = point(Cell(pos));
+                let size = super::shelters::TYPES[i].1;
+                let cost = p.distance2(goal) / 3 + p.distance2(at) * 2 - size as i32 * 4;
+                if cost < best {
+                    best = cost;
+                    result = Some((t, p, size));
+                }
+            }
+        }
+        result
+    }
+    pub fn civilian(&self, t: Techno) -> bool {
+        get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Neutral as i64)
     }
 
     pub fn eligible_well(&self, target: Techno) -> bool {

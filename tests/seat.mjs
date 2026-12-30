@@ -41,7 +41,9 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
         return 0;
       }
       assert.equal(k,0);
-      const idx=names.indexOf(text(p,n));
+      const key=text(p,n);
+      if(/^CA[A-Z0-9]+$/.test(key) && !names.includes(key)) names.push(key);
+      const idx=names.indexOf(key);
       assert(idx>=0);
       view().setInt32(dest,idx+1,true);
       return 0;
@@ -102,7 +104,8 @@ export function replay({ visible=2, covert=0, far=32, balance=0, standard=true, 
         found=army.map(x=>x.handle);
       } else if(scope===0 && clauses.some(x=>x[0]===32&&x[2]===3n)){
         assert.equal(owner,0n);
-        assert.deepEqual(clauses,[[239,0,1n],[156,0,1n],[32,0,3n],[2,0,3n],[5,4,0n]]);
+        assert([0n,50n].includes(clauses[4][2]));
+        assert.deepEqual(clauses,[[239,0,1n],[156,0,1n],[32,0,3n],[2,0,3n],[5,4,clauses[4][2]]]);
         found=neutral.map(x=>x.handle);
       } else if(scope===0){
         assert.equal(owner,0n);

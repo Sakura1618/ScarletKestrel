@@ -151,3 +151,6 @@ pub const PSI_NEAR: usize = 3;
 pub const CONTROL_RADIUS: i32 = 81;
 
 pub const RHINO_RESERVE: i32 = 900;
+
+pub const OCCUPY: usize = 5;
+pub const QUARTER_RANGE: i32 = 26;

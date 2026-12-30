@@ -218,6 +218,9 @@ impl Player {
             .filter(|v| v.kind == Kind::Rifle)
             .take(SHOOTERS)
         {
+            if OCCUPY > 0 && o.mission == Mission::Capture as i64 {
+                continue;
+            }
             if allied && GI_FIRE == 1 && !self.view.deployed(o) {
                 continue;
             }
@@ -550,6 +553,9 @@ impl Player {
             .filter(|e| matches!(e.kind, Kind::Tank | Kind::Support | Kind::Rifle))
             .take(64)
         {
+            if OCCUPY > 0 && o.mission == Mission::Capture as i64 {
+                continue;
+            }
             let in_bay = matches!(o.kind, Kind::Tank | Kind::Support)
                 && roster
                     .iter()
@@ -719,6 +725,7 @@ impl Player {
             self.cover_fire(now, roster, contacts, &visible);
         }
         self.home_guard(now, roster, home, contacts, n);
+        self.occupy(now, roster, goal, contacts, n);
         // Short range fire control. The target token is never kept across frames.
         if now - self.last_focus >= 36 {
             self.last_focus = now;

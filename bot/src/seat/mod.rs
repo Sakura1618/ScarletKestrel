@@ -6,6 +6,8 @@ mod fort;
 mod log;
 mod logistics;
 mod navy;
+mod occupy;
+mod shelters;
 mod support;
 use crate::assault::{Approach, Force, Line, armor_priority, at_exit};
 use crate::tuning::*;
@@ -50,6 +52,7 @@ struct Player {
     engaged: bool,
     fallbacks: i32,
     guard: fort::Defense,
+    quarters: occupy::Quarters,
     phase: Phase,
     line: Line,
     approach: Approach,
@@ -108,6 +111,7 @@ impl Player {
             engaged: false,
             fallbacks: 0,
             guard: fort::Defense::default(),
+            quarters: occupy::Quarters::default(),
             phase: Phase::Normal,
             line: Line::default(),
             approach: Approach::default(),
