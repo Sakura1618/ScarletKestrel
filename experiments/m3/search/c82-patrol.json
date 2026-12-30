@@ -1,0 +1,90 @@
+{
+  "label": "c82-patrol",
+  "groups": "AS",
+  "question": "Respond to visible Soviet infantry with an ordinary airfield and flying infantry. Compare spending before the field is ready, small escorts or an airborne attack on power, miners or infantry. Repeat full fixture pairs using the same guest.",
+  "base": {
+    "ROCKETS": 6,
+    "TRAIN_AFTER": 14,
+    "PATROL": 2,
+    "PARAS": 0,
+    "LIQUIDATE": 0
+  },
+  "variants": [
+    {},
+    {
+      "ROCKETS": 0
+    },
+    {
+      "ROCKETS": 4,
+      "TRAIN_AFTER": 20
+    },
+    {
+      "ROCKETS": 9,
+      "TRAIN_AFTER": 10,
+      "PATROL": 3
+    },
+    {
+      "ROCKETS": 10,
+      "TRAIN_AFTER": 10,
+      "PATROL": 1,
+      "FLIGHT_ROLE": 2
+    },
+    {
+      "ROCKETS": 10,
+      "TRAIN_AFTER": 10,
+      "PATROL": 2,
+      "FLIGHT_ROLE": 3
+    },
+    {
+      "ROCKETS": 10,
+      "TRAIN_AFTER": 10,
+      "PATROL": 3,
+      "FLIGHT_ROLE": 4
+    },
+    {
+      "ROCKETS": 4,
+      "TRAIN_AFTER": 17,
+      "PARAS": 1
+    },
+    {
+      "ROCKETS": 6,
+      "TRAIN_AFTER": 14,
+      "FLIGHT_ROLE": 3,
+      "PARAS": 1
+    },
+    {
+      "ROCKETS": 9,
+      "TRAIN_AFTER": 11,
+      "PATROL": 2,
+      "FLIGHT_ROLE": 1,
+      "PARAS": 1
+    },
+    {
+      "ROCKETS": 7,
+      "TRAIN_AFTER": 21,
+      "PATROL": 1,
+      "FLIGHT_ROLE": 2
+    },
+    {
+      "ROCKETS": 3,
+      "TRAIN_AFTER": 25,
+      "PATROL": 1,
+      "PARAS": 1
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,37,38,49,50",
+      "advance": 4
+    },
+    {
+      "selection": "3,4,5,6,13,14,39,40,41,42,51,52,53,54,85,86",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
