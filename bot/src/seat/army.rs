@@ -33,6 +33,24 @@ impl Player {
             committed: self.engaged,
             found: self.found_base,
         };
+        if MUSTER_GAP > 0 && self.extra_wave() {
+            use crate::route::Turn;
+            match self
+                .muster
+                .step(now, &force, seen, MUSTER_GAP, MUSTER_SHARE)
+            {
+                Turn::Begin(p) => {
+                    event("SK muster", &[p.x, p.y]);
+                    return p;
+                }
+                Turn::Rally(p) => return p,
+                Turn::End(near, age) => {
+                    event("SK release", &[near as i32, age]);
+                    self.last_move = now - REORDER;
+                }
+                Turn::Direct => {}
+            }
+        }
         let method = *self
             .entry
             .get_or_insert_with(|| crate::route::entry(self.view.side.wheel(), BLIND, seen));
@@ -403,6 +421,11 @@ impl Player {
                 }] += 1;
             }
             event("SK sites", &structures);
+            let unknown = contacts
+                .iter()
+                .filter(|v| v.structure && v.kind == Kind::Other)
+                .count();
+            event("SK defenses", &[unknown as i32]);
         }
         if !self.contacted && !contacts.is_empty() {
             self.contacted = true;
@@ -663,7 +686,7 @@ impl Player {
                 home,
                 order,
                 destination,
-                (deployable || WALK > 0 || self.route.active())
+                (deployable || WALK > 0 || self.route.active() || self.muster.active())
                     && self.infantry_pressure
                     && matches!(order, Objective::Push(_)),
             )

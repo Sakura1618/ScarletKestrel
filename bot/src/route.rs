@@ -142,9 +142,113 @@ impl Route {
     }
 }
 
+/// Close gaps behind the lead elements before the last approach. The
+/// rendezvous is computed once from the nearest *observed* line of contact.
+#[derive(Default)]
+pub struct Muster {
+    started: bool,
+    current: Option<Leg>,
+}
+
+impl Muster {
+    pub fn active(&self) -> bool {
+        self.current.is_some()
+    }
+
+    pub fn step(
+        &mut self,
+        now: i32,
+        force: &crate::assault::Force<'_>,
+        seen: &[Contact],
+        setback: i32,
+        share: usize,
+    ) -> Turn {
+        let home = force.home;
+        if !self.started {
+            self.started = true;
+            let objective = force.goal;
+            let d2 = objective.distance2(home);
+            let front = seen
+                .iter()
+                .filter(|c| c.at.distance2(home) < d2 && clearance(c.at, home, objective) <= 196)
+                .min_by_key(|c| (c.at.distance2(home), c.at))
+                .map_or(objective, |c| c.at);
+            let len = home.distance2(front).isqrt().max(1);
+            if len < setback + 12 || force.riflemen.len() < 8 {
+                return Turn::Direct;
+            }
+            let dx = front.x - home.x;
+            let dy = front.y - home.y;
+            let via = front.shift(-dx * setback / len, -dy * setback / len);
+            self.current = Some(Leg {
+                begin: now,
+                via,
+                limit: 600 + 22 * (len - setback),
+            });
+            return Turn::Begin(via);
+        }
+        if let Some(l) = self.current {
+            let near = force
+                .riflemen
+                .iter()
+                .filter(|u| u.distance2(l.via) <= 36)
+                .count();
+            let elapsed = now - l.begin;
+            let hot = seen.iter().any(|v| v.at.distance2(l.via) <= 49);
+            if hot
+                || elapsed >= l.limit
+                || (elapsed >= 300 && force.idle * 2 >= force.live)
+                || near * 100 >= force.riflemen.len().max(1) * share
+            {
+                self.current = None;
+                return Turn::End(near, elapsed);
+            }
+            return Turn::Rally(l.via);
+        }
+        Turn::Direct
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn muster_ends_on_contact_or_concentration() {
+        use crate::assault::Force;
+        let a = Point::new(20, 20);
+        let b = Point::new(90, 20);
+        let line = Contact {
+            at: Point::new(60, 20),
+            kind: Kind::Rifle,
+            ..Contact::default()
+        };
+        let p = Point::new(49, 20);
+        let units = [a; 18];
+        let mut force = Force {
+            home: a,
+            goal: b,
+            live: 18,
+            idle: 0,
+            riflemen: &units,
+            attacks: 0,
+            committed: false,
+            found: true,
+        };
+        let mut wait = Muster::default();
+        assert_eq!(wait.step(0, &force, &[line], 11, 50), Turn::Begin(p));
+        assert_eq!(wait.step(200, &force, &[], 11, 50), Turn::Rally(p));
+        let open = Contact {
+            at: p.shift(5, 2),
+            ..line
+        };
+        assert_eq!(wait.step(220, &force, &[open], 11, 50), Turn::End(0, 220));
+        assert_eq!(wait.step(232, &force, &[], 11, 50), Turn::Direct);
+        let mut regroup = Muster::default();
+        regroup.step(20, &force, &[line], 11, 50);
+        let ready = [p; 18];
+        force.riflemen = &ready;
+        assert_eq!(regroup.step(530, &force, &[], 11, 50), Turn::End(18, 510));
+    }
     #[test]
     fn the_approach_is_selected_from_the_observed_screen() {
         assert_eq!(entry(3, 1, &[]), 0);
