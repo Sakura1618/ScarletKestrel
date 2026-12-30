@@ -163,3 +163,5 @@ pub const WOUNDED: i32 = 0;
 pub const EARLY_WARNING: i32 = 0;
 pub const PIN_FIRE: i32 = 0;
 pub const IGNORE_POST: i32 = 0;
+
+pub const EMERGENCY: i32 = 1;

@@ -48,6 +48,7 @@ pub fn intercept(
     army: usize,
     seen: &[Contact],
     limit: usize,
+    emergency: i32,
 ) -> Option<(Point, usize)> {
     let mut target = None;
     let mut need = 0;
@@ -70,7 +71,17 @@ pub fn intercept(
             target = Some(key);
         }
     }
-    let count = (need + 2).min(limit).min(army / 3);
+    let capacity = if (3..=8).contains(&army) {
+        match emergency {
+            1 if army >= 5 => 3,
+            2 => army.div_ceil(2),
+            3 => army,
+            _ => army / 3,
+        }
+    } else {
+        army / 3
+    };
+    let count = (need + 2).min(limit).min(capacity);
     if count < 3 || need < 3 {
         return None;
     }
@@ -106,8 +117,12 @@ mod tests {
             kind: Kind::Rifle,
             ..Contact::default()
         };
-        assert_eq!(intercept(home, 30, &[c; 3], 14), Some((c.at, 10)));
-        assert_eq!(intercept(home, 6, &[c; 3], 14), None);
-        assert_eq!(intercept(home, 30, &[], 14), None);
+        assert_eq!(intercept(home, 30, &[c; 3], 14, 0), Some((c.at, 10)));
+        assert_eq!(intercept(home, 6, &[c; 3], 14, 0), None);
+        assert_eq!(intercept(home, 30, &[], 14, 3), None);
+        assert_eq!(intercept(home, 8, &[c; 3], 14, 1), Some((c.at, 3)));
+        assert_eq!(intercept(home, 8, &[c; 3], 14, 2), Some((c.at, 4)));
+        assert_eq!(intercept(home, 8, &[c; 3], 14, 3), Some((c.at, 8)));
+        assert_eq!(intercept(home, 18, &[c; 3], 14, 3), Some((c.at, 6)));
     }
 }

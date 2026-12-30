@@ -132,7 +132,8 @@ impl Player {
         {
             return;
         }
-        let Some((p, quota)) = crate::finish::intercept(home, n, contacts, RELIEF) else {
+        let Some((p, quota)) = crate::finish::intercept(home, n, contacts, RELIEF, EMERGENCY)
+        else {
             return;
         };
         let mut team = [Techno(0); 16];
