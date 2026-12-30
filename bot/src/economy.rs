@@ -120,6 +120,9 @@ impl Base {
         if self.factories == 0 {
             return Some(Factory);
         }
+        if self.refineries < 2 {
+            return Some(if self.reserve < 50 { Power } else { Refinery });
+        }
         if self.air == 0 {
             return Some(Air);
         }
@@ -182,6 +185,7 @@ mod tests {
             Kind::Barracks,
             Kind::Refinery,
             Kind::Factory,
+            Kind::Refinery,
             Kind::Air,
         ] {
             assert_eq!(b.building(), Some(item));
