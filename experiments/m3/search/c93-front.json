@@ -1,0 +1,99 @@
+{
+  "label": "c93-front",
+  "groups": "AS",
+  "question": "How many GI should depart after conscript contact when early barracks can be maintained? Vary tempo, pressure, deployment and route relative to C85. Any improvement must be scoped to observed conscripts on integration to protect the GI mirror.",
+  "base": {
+    "FIRST_GROUP": 20,
+    "DEPLOY_RADIUS2": 25,
+    "LIQUIDATE": 8,
+    "REPLACEMENT_CAP": 360
+  },
+  "variants": [
+    {},
+    {
+      "FIRST_GROUP": 12
+    },
+    {
+      "FIRST_GROUP": 15
+    },
+    {
+      "FIRST_GROUP": 18
+    },
+    {
+      "FIRST_GROUP": 22
+    },
+    {
+      "FIRST_GROUP": 24
+    },
+    {
+      "FIRST_GROUP": 26
+    },
+    {
+      "FIRST_GROUP": 29
+    },
+    {
+      "FIRST_GROUP": 32
+    },
+    {
+      "FIRST_GROUP": 35
+    },
+    {
+      "DEPLOY_RADIUS2": 16
+    },
+    {
+      "DEPLOY_RADIUS2": 20
+    },
+    {
+      "DEPLOY_RADIUS2": 23
+    },
+    {
+      "DEPLOY_RADIUS2": 29
+    },
+    {
+      "DEPLOY_RADIUS2": 33
+    },
+    {
+      "WHEEL": 0
+    },
+    {
+      "WHEEL": 2
+    },
+    {
+      "WHEEL": 3
+    },
+    {
+      "DEPLOY_PERIOD": 12
+    },
+    {
+      "DEPLOY_PERIOD": 36
+    },
+    {
+      "OIL_LIMIT": 0
+    },
+    {
+      "LIQUIDATE": 28
+    },
+    {
+      "LIQUIDATE": 36
+    },
+    {
+      "ALLIED_MINES": 2,
+      "GI_RESERVE": 19
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "3,4,37,38,49,50,51,52",
+      "advance": 6
+    },
+    {
+      "selection": "1,2,5,6,13,14,25,26,39,40,41,42,53,54,73,74,85,86",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
