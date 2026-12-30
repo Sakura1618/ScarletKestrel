@@ -119,7 +119,24 @@ fn scarlet_m3_cross_observations() {
                         .unwrap()
                         .install_cloak(Some(Box::new(cloak)));
                 }
+                let disguise = if variant >= 6 {
+                    let actual = if variant == 6 { "E1" } else { "E2" };
+                    Some(
+                        sim.spawn_object(actual, "Americans", 20, 20, 0, &rules)
+                            .unwrap(),
+                    )
+                } else {
+                    None
+                };
                 sim.resolve_type_handles(&rules);
+                if let Some(id) = disguise {
+                    let own = sim.houses().order()[0];
+                    let apparent = sim.interner().get(rifle).unwrap();
+                    sim.entity_mut_for_test(id)
+                        .unwrap()
+                        .disguise_mut_for_test()
+                        .acquire(0, Some(apparent), Some(own));
+                }
                 assert!(
                     sim.ext_modules_mut()
                         .claims_mut_for_test()
@@ -162,6 +179,12 @@ fn scarlet_m3_cross_observations() {
                         sim.with_module_host(&rules, source, |host| std::mem::take(host.orders));
                     for o in &orders {
                         assert_eq!(o.house, 0);
+                        if let Some(id) = disguise {
+                            assert!(
+                                !o.units.contains(&id),
+                                "disguised stranger received a command"
+                            );
+                        }
                         if let OrderCommand::Attack(t) = o.command {
                             assert!(
                                 (t == left && (single || pair))
@@ -194,7 +217,11 @@ fn scarlet_m3_cross_observations() {
                 trace
             };
             let base = sample(0);
-            for variant in 1..=5 {
+            // A friendly-looking visitor can change the legal view. Compare
+            // two true types under the same uniform as their own control pair.
+            let dressed = sample(6);
+            for variant in [1, 2, 3, 4, 5, 7] {
+                let base = if variant == 7 { &dressed } else { &base };
                 let changed = sample(variant);
                 assert_eq!(base.len(), changed.len());
                 for (n, (expected, actual)) in base.iter().zip(changed).enumerate() {

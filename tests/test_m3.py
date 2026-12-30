@@ -212,7 +212,7 @@ class CrossHostTests(unittest.TestCase):
     def test_host_receipt_needs_each_family_pair_and_perturbation(self):
         from tools import m3_cross
         labels=[f"M3 contact {a}/{b} variant {case}: 15 samples" for a in range(3)
-                for b in range(3) for case in range(6)]
+                for b in range(3) for case in range(8)]
         header=f"test {m3_cross.TEST} ok\n1 passed; 0 failed\n"
         complete=header+"\n".join(labels)
         m3_cross.check_log(complete)
@@ -278,13 +278,13 @@ class FrozenDeliveryTests(unittest.TestCase):
 
     def test_existing_harness_detects_tampering_without_starting_an_engine(self):
         from tools import m3_checks
-        source=ROOT/"runs/m3-cross-20261230T211808395569Z"
+        source=ROOT/"runs/m3-cross-20261230T231001431130Z"
         if not source.is_dir():
             self.skipTest("requires local host fixture")
         data=read(source/"verified.json")
         if data["driver"]!=digest(m3_checks.m3_cross.__file__) or data["test"]!=digest(m3_checks.m3_cross.CASE):
             self.skipTest("historical fixture has a different harness")
-        self.assertEqual(m3_checks.cross_result(source,source/CANDIDATE.name)["samples"],810)
+        self.assertEqual(m3_checks.cross_result(source,source/CANDIDATE.name)["samples"],1080)
         with self.assertRaises(ValueError):
             m3_checks.cross_result(source,ROOT/"artifacts/0.2.1"/CANDIDATE.name)
 

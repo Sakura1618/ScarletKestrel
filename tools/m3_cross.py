@@ -46,7 +46,7 @@ def check_log(content):
     require("1 passed; 0 failed" in content and TEST in content,"contact test did not pass")
     for a in range(3):
         for b in range(3):
-            for n in range(6):
+            for n in range(8):
                 code=f"M3 contact {a}/{b} variant {n}: 15 samples"
                 require(content.count(code)==1,"missing or duplicated "+code)
 
@@ -62,7 +62,7 @@ def metadata(dest,module,host):
     require(read(dest/"cmd.json")==command(),"changed host command")
     return dict(module=digest(module),wasm=wasm.inspect(module),engine=SOURCES["engine"]["commit"],
                 test_sha256=host,log_sha256=digest(dest/"host.txt"),test=digest(CASE),driver=digest(Path(__file__)),
-                profiles=9,states=6,scenarios=54,samples=810)
+                profiles=9,states=8,scenarios=72,samples=1080)
 
 
 def run(module):
