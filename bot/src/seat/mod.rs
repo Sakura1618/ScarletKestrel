@@ -497,6 +497,34 @@ impl Player {
                 }
             }
         }
+        // Use ordinary movement through a visible line of crushable infantry.
+        // Never inspect a unit after it has left the current sight page.
+        if now - self.last_focus >= 24 {
+            let mut through = 0;
+            for tank in roster.iter().filter(|o| o.kind == Kind::Tank).take(18) {
+                let victim = visible.live[..visible.n]
+                    .iter()
+                    .filter(|v| {
+                        matches!(v.kind, Kind::Gi | Kind::Seal | Kind::Engineer)
+                            && tank.at.distance2(v.contact.at) <= 64
+                    })
+                    .min_by_key(|v| (tank.at.distance2(v.contact.at), v.contact.at));
+                if let Some(v) = victim {
+                    let p = v.contact.at;
+                    let q = p.shift((p.x - tank.at.x).signum(), (p.y - tank.at.y).signum());
+                    if self.submit(Order::move_to(&[tank.actor], cell(q))) {
+                        through += 1;
+                    }
+                }
+            }
+            if through > 0 {
+                self.last_focus = now;
+                if now % 120 == 4 {
+                    event("SK cross", &[through]);
+                }
+                return;
+            }
+        }
         // Short range fire control. The target token is never kept across frames.
         if now - self.last_focus >= 36 {
             self.last_focus = now;
