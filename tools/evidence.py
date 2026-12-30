@@ -16,7 +16,10 @@ def files(folder):
         if path.is_file():
             require(path.resolve().is_relative_to(folder.resolve()), "evidence link outside run")
             snapshot = path.relative_to(folder).parts[0] == "source" and path.suffix in {".rs",".toml",".lock"}
-            require(path.suffix in ALLOWED or path.name == "ScarletKestrel.wasm" or snapshot, "unexpected file")
+            adapter = path.parent == folder/"runner" and path.suffix == ".py" and (folder/"m3.json").exists()
+            proof = path.parent == folder/"runner" and path.suffix == ".py" and folder.name.startswith("m3-proof-")
+            require(path.suffix in ALLOWED or path.name == "ScarletKestrel.wasm" or snapshot or adapter or proof,
+                    "unexpected file")
             yield path
 
 
