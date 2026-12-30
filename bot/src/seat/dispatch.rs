@@ -34,17 +34,20 @@ impl Player {
             committed: self.engaged,
             found: self.found_base,
         };
-        if MUSTER_GAP > 0
-            && self.rifle_style() != 1
-            && self.extra_wave()
-            && self.view.side == Faction::Yuri
+        let other_initiates = self.response.initiates(self.view.side);
+        let gap = if other_initiates {
+            INITIATE_GAP
+        } else if self.view.side == Faction::Yuri
             && self.response.line == Some(Faction::Soviet)
+            && self.rifle_style() != 1
         {
+            MUSTER_GAP
+        } else {
+            0
+        };
+        if gap > 0 && self.extra_wave() {
             use crate::route::Turn;
-            match self
-                .muster
-                .step(now, &force, seen, MUSTER_GAP, MUSTER_SHARE)
-            {
+            match self.muster.step(now, &force, seen, gap, MUSTER_SHARE) {
                 Turn::Begin(p) => {
                     event("SK muster", &[p.x, p.y]);
                     return p;
@@ -67,7 +70,9 @@ impl Player {
                 } else {
                     BLIND
                 };
-            if self.urban {
+            if other_initiates {
+                INITIATE_ROUTE
+            } else if self.urban {
                 URBAN_ROUTE
             } else if cautious {
                 0

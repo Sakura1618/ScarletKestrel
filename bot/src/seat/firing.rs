@@ -11,6 +11,9 @@ impl Player {
     }
 
     pub(super) fn concentrate(&self) -> bool {
+        if self.response.initiates(self.view.side) {
+            return INITIATE_FIRE > 0 && self.infantry_pressure;
+        }
         PRIORITY > 0
             && self.rifle_style() != 1
             && self.infantry_pressure
@@ -37,7 +40,11 @@ impl Player {
         }
         let mut volley = Volley::default();
         let policy = Policy {
-            style: PRIORITY,
+            style: if self.response.initiates(self.view.side) {
+                INITIATE_FIRE
+            } else {
+                PRIORITY
+            },
             reach: RUN_UP,
             margin: FIRE_MARGIN,
         };

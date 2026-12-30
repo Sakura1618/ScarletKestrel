@@ -154,7 +154,7 @@ pub const URBAN_ROUTE: i32 = 3;
 pub const OPEN_STYLE: i32 = 1;
 pub const TOWN_STYLE: i32 = 0;
 pub const SHELTER_WEIGHT: i32 = 0;
-pub const STALL_DELAY: i32 = 288;
+pub const STALL_DELAY: i32 = 0;
 pub const STALL_MIN: i32 = 600;
 
 pub const ENGINEERS: i32 = 0;
@@ -169,7 +169,11 @@ pub const BRAWL_REPLAN: i32 = 1;
 pub const BRAWL_OIL: i32 = 0;
 pub const CONSCRIPT_OIL: i32 = 0;
 pub const OIL_AFTER: i32 = 0;
-pub const LATE_PRESSURE: i32 = 0;
+pub const LATE_PRESSURE: i32 = 1;
+pub const INITIATE_GROUP: usize = 21;
+pub const INITIATE_ROUTE: i32 = 0;
+pub const INITIATE_FIRE: i32 = 1;
+pub const INITIATE_GAP: i32 = 0;
 
 pub const GUARDIANS: i32 = 0;
 pub const GUARD_AFTER: i32 = 24;

@@ -24,8 +24,14 @@ impl Response {
         own == Faction::Soviet && self.line == Some(Faction::Soviet)
     }
 
+    /// The trigger is a known type of visible fighter, even in mixed armies.
+    pub fn initiates(self, own: Faction) -> bool {
+        own == Faction::Yuri && self.line == Some(Faction::Yuri)
+    }
     pub fn squad(self, own: Faction) -> usize {
-        if own == Faction::Yuri && self.line == Some(Faction::Soviet) {
+        if self.initiates(own) {
+            INITIATE_GROUP
+        } else if own == Faction::Yuri && self.line == Some(Faction::Soviet) {
             REINFORCED_SQUAD
         } else if self.conscripts(own) {
             RUSH_SQUAD
