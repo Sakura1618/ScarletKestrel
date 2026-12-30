@@ -1,0 +1,109 @@
+{
+  "label": "c118-arc",
+  "groups": "AS",
+  "question": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders.",
+  "base": {
+    "SCREEN_RADIUS2": 29,
+    "SCREEN_SQUAD": 20,
+    "WELL_REFINERIES": 2,
+    "WELL_SQUAD": 28,
+    "WELL_RADIUS2": 25,
+    "GI_RESERVE": 19
+  },
+  "variants": [
+    {},
+    {
+      "OFFSET": 12
+    },
+    {
+      "OFFSET": 18
+    },
+    {
+      "OFFSET": 21
+    },
+    {
+      "OFFSET": 22
+    },
+    {
+      "OFFSET": 23
+    },
+    {
+      "OFFSET": 24
+    },
+    {
+      "OFFSET": 26
+    },
+    {
+      "OFFSET": 27
+    },
+    {
+      "OFFSET": 28
+    },
+    {
+      "OFFSET": 31
+    },
+    {
+      "OFFSET": 35
+    },
+    {
+      "SETBACK": 0
+    },
+    {
+      "SETBACK": 6
+    },
+    {
+      "SETBACK": 9
+    },
+    {
+      "SETBACK": 10
+    },
+    {
+      "SETBACK": 11
+    },
+    {
+      "SETBACK": 13
+    },
+    {
+      "SETBACK": 14
+    },
+    {
+      "SETBACK": 16
+    },
+    {
+      "SETBACK": 19
+    },
+    {
+      "FORM_UP": 4
+    },
+    {
+      "FORM_UP": 6
+    },
+    {
+      "FORM_UP": 8
+    },
+    {
+      "FORM_UP": 10
+    },
+    {
+      "FORM_UP": 12
+    },
+    {
+      "FORM_UP": 15
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "37,38,49,50,51,52,53,54",
+      "advance": 6
+    },
+    {
+      "selection": "1,2,5,6,13,14,25,26,39,40,41,42,51,52,61,62,73,74,85,86",
+      "advance": 3
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
