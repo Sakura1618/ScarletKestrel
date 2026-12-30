@@ -86,7 +86,7 @@ impl View {
             side: Faction::Allied,
             identified: false,
             shelters: super::shelters::TYPES.map(|(name, _)| {
-                if crate::tuning::OCCUPY > 0 {
+                if crate::tuning::OCCUPY != 0 {
                     TypeRef::techno_type(name).unwrap_or_default()
                 } else {
                     TypeRef(0)
@@ -169,7 +169,7 @@ impl View {
                     continue;
                 }
                 let Some((side, kind)) = self.role(ty) else {
-                    if crate::tuning::OCCUPY > 0
+                    if crate::tuning::OCCUPY != 0
                         && ty != 0
                         && get(actor, Prop::Category) == Ok(Category::Building as i64)
                         && self.shelters.iter().any(|v| v.0 == ty)
@@ -390,6 +390,16 @@ impl View {
                 get(Techno(id), Prop::Type) == Ok(ty.0) && get(Techno(id), Prop::Ready) == Ok(1)
             })
             .then_some(ty)
+    }
+
+    pub fn fallback_cell(&self, p: Point) -> bool {
+        get(cell(p), Prop::Revealed) == Ok(1)
+            && get(cell(p), Prop::Passable_Foot) == Ok(1)
+            && get(cell(p), Prop::Obstructed) == Ok(0)
+    }
+
+    pub fn hurt(&self, o: &Own, percent: i32) -> bool {
+        get(o.actor, Prop::HealthPercent).is_ok_and(|hp| hp > 0 && hp <= i64::from(percent))
     }
 
     pub fn rearming(&self, o: &Own) -> bool {

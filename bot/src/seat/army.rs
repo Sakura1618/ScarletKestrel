@@ -182,6 +182,14 @@ impl Player {
         }
     }
 
+    fn skirmishing(&self) -> bool {
+        KITE_RADIUS > 0
+            && self.view.side == Faction::Yuri
+            && self.response.line == Some(Faction::Soviet)
+            && self.infantry_pressure
+            && self.engaged
+    }
+
     fn cover_fire(
         &mut self,
         now: i32,
@@ -193,7 +201,7 @@ impl Player {
         let allied = self.view.side == Faction::Allied;
         if (allied && (GI_FIRE == 0 || !self.extra_wave()))
             || !self.infantry_pressure
-            || now % VOLLEY_FRAMES != 4
+            || (!self.skirmishing() && now % VOLLEY_FRAMES != 4)
         {
             return;
         }
@@ -213,15 +221,32 @@ impl Player {
         let mut assigned = [(Techno(0), TARGETS); SHOOTERS];
         let mut used = 0;
         let mut targets = 0u32;
+        let mut moving = 0;
         for o in roster
             .iter()
             .filter(|v| v.kind == Kind::Rifle)
             .take(SHOOTERS)
         {
-            if OCCUPY > 0 && o.mission == Mission::Capture as i64 {
+            if OCCUPY != 0 && o.mission == Mission::Capture as i64 {
                 continue;
             }
             if allied && GI_FIRE == 1 && !self.view.deployed(o) {
+                continue;
+            }
+            if moving < MAX_STEPS
+                && self.skirmishing()
+                && (self.view.rearming(o) || (WOUNDED > 0 && self.view.hurt(o, WOUNDED)))
+                && let Some(p) = crate::skirmish::step(
+                    o.at,
+                    self.home.unwrap_or(o.at),
+                    contacts,
+                    KITE_RADIUS,
+                    KITE_LENGTH,
+                )
+                && self.view.fallback_cell(p)
+                && self.submit(Order::move_to(&[o.actor], cell(p)))
+            {
+                moving += 1;
                 continue;
             }
             let aim = if precision {
@@ -234,6 +259,9 @@ impl Player {
                 assigned[used] = (o.actor, i);
                 used += 1;
             }
+        }
+        if moving > 0 && now % 120 == 4 {
+            event("SK kite", &[moving]);
         }
         if used > 0 && now % 120 == 4 {
             event("SK volley", &[used as i32, targets.count_ones() as i32]);
@@ -553,7 +581,7 @@ impl Player {
             .filter(|e| matches!(e.kind, Kind::Tank | Kind::Support | Kind::Rifle))
             .take(64)
         {
-            if OCCUPY > 0 && o.mission == Mission::Capture as i64 {
+            if OCCUPY != 0 && o.mission == Mission::Capture as i64 {
                 continue;
             }
             let in_bay = matches!(o.kind, Kind::Tank | Kind::Support)

@@ -23,7 +23,7 @@ impl Player {
             event("SK indoors", &[roster.indoors]);
         }
         // Phase away from the normal 24-frame fire allocation.
-        if now % 24 != 16 || n < 10 || self.quarters.orders >= OCCUPY {
+        if now % 24 != 16 || n < 10 || OCCUPY.saturating_sub(self.quarters.orders) == 0 {
             return;
         }
         self.quarters.next = now + 96;

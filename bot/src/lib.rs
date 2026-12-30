@@ -11,6 +11,7 @@ pub mod ore;
 pub mod regroup;
 pub mod response;
 pub mod route;
+pub mod skirmish;
 pub mod strategy;
 pub mod tuning;
 pub mod volley;
