@@ -408,7 +408,7 @@ impl Player {
             army[n] = o.actor;
             n += 1;
         }
-        if now % 36 == 4 && ntoggle > 0 {
+        if ntoggle > 0 {
             self.submit(Order::toggle_infantry_deploy(&toggle[..ntoggle]));
         }
         if now % 300 == 4 && self.infantry_orders > 0 {
