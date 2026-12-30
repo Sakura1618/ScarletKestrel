@@ -249,3 +249,13 @@ class MetadataTests(unittest.TestCase):
         for invalid in ["--all","bad revision","@{0}",""]:
             with self.assertRaises(ValueError):
                 tree(invalid,["bot"])
+
+class EvidenceCoverageTests(unittest.TestCase):
+    def test_report_check_requires_every_link_and_size(self):
+        from tools.m3_checks import interface
+        rows=[dict(width=w,cases=864,links=6916,errors=[]) for w in (1400,1024,740,390,320)]
+        self.assertEqual(interface(rows,True,True),6916)
+        for bad in [rows[1:],rows[:-1]+[rows[0]],[dict(r,links=4324) for r in rows],
+                    [dict(r,errors=["overflow"]) for r in rows]]:
+            with self.assertRaises(ValueError):
+                interface(bad,True,True)
