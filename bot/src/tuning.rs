@@ -184,6 +184,7 @@ pub const TOWN_STYLE: i32 = 2;
 pub const ARMED_LINE: i32 = 4;
 pub const HARD_GROUP: usize = 31;
 pub const HARD_GAP: i32 = 11;
+pub const HARD_DANGER: i32 = 7;
 pub const HARD_SHARE: usize = 42;
 pub const HARD_STYLE: i32 = 0;
 pub const SHELTER_WEIGHT: i32 = 0;

@@ -60,7 +60,12 @@ impl Player {
             } else {
                 MUSTER_SHARE
             };
-            match self.muster.step(now, &force, seen, gap, required) {
+            let danger = if self.response.guarded_mine() {
+                HARD_DANGER
+            } else {
+                7
+            };
+            match self.muster.step(now, &force, seen, gap, required, danger) {
                 Turn::Begin(p) => {
                     event("SK muster", &[p.x, p.y]);
                     return p;

@@ -1,0 +1,57 @@
+{
+  "label": "c150-perimeter",
+  "groups": "YS",
+  "question": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures.",
+  "base": {
+    "HARD_GAP": 11,
+    "HARD_DANGER": 7
+  },
+  "variants": [
+    {},
+    {
+      "HARD_DANGER": 4
+    },
+    {
+      "HARD_DANGER": 5
+    },
+    {
+      "HARD_DANGER": 6
+    },
+    {
+      "HARD_DANGER": 8
+    },
+    {
+      "HARD_DANGER": 9
+    },
+    {
+      "HARD_DANGER": 10
+    },
+    {
+      "HARD_DANGER": 11
+    },
+    {
+      "HARD_DANGER": 3
+    },
+    {
+      "HARD_DANGER": 2
+    },
+    {
+      "HARD_DANGER": 12
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "51,52,53,54",
+      "advance": 4
+    },
+    {
+      "selection": "1,2,39,40,51,52,53,54",
+      "advance": 1
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}

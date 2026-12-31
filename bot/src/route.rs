@@ -180,6 +180,7 @@ impl Muster {
         seen: &[Contact],
         setback: i32,
         share: usize,
+        danger: i32,
     ) -> Turn {
         let home = force.home;
         if !self.started {
@@ -212,7 +213,9 @@ impl Muster {
                 .filter(|u| u.distance2(l.via) <= 36)
                 .count();
             let elapsed = now - l.begin;
-            let hot = seen.iter().any(|v| v.at.distance2(l.via) <= 49);
+            let hot = seen
+                .iter()
+                .any(|v| v.at.distance2(l.via) <= danger * danger);
             if hot
                 || elapsed >= l.limit
                 || (elapsed >= 300 && force.idle * 2 >= force.live)
@@ -273,19 +276,27 @@ mod tests {
             found: true,
         };
         let mut wait = Muster::default();
-        assert_eq!(wait.step(0, &force, &[line], 11, 50), Turn::Begin(p));
-        assert_eq!(wait.step(200, &force, &[], 11, 50), Turn::Rally(p));
+        assert_eq!(wait.step(0, &force, &[line], 11, 50, 7), Turn::Begin(p));
+        assert_eq!(wait.step(200, &force, &[], 11, 50, 7), Turn::Rally(p));
         let open = Contact {
             at: p.shift(5, 2),
             ..line
         };
-        assert_eq!(wait.step(220, &force, &[open], 11, 50), Turn::End(0, 220));
-        assert_eq!(wait.step(232, &force, &[], 11, 50), Turn::Direct);
+        // The same visible contact is outside a close-only rally perimeter.
+        assert_eq!(wait.step(210, &force, &[open], 11, 50, 5), Turn::Rally(p));
+        assert_eq!(
+            wait.step(220, &force, &[open], 11, 50, 7),
+            Turn::End(0, 220)
+        );
+        assert_eq!(wait.step(232, &force, &[], 11, 50, 7), Turn::Direct);
         let mut regroup = Muster::default();
-        regroup.step(20, &force, &[line], 11, 50);
+        regroup.step(20, &force, &[line], 11, 50, 7);
         let ready = [p; 18];
         force.riflemen = &ready;
-        assert_eq!(regroup.step(530, &force, &[], 11, 50), Turn::End(18, 510));
+        assert_eq!(
+            regroup.step(530, &force, &[], 11, 50, 7),
+            Turn::End(18, 510)
+        );
     }
     #[test]
     fn the_approach_is_selected_from_the_observed_screen() {
