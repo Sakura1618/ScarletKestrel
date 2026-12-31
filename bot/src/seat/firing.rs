@@ -6,7 +6,13 @@ impl Player {
         if self.view.side != Faction::Yuri || self.response.line != Some(Faction::Soviet) {
             return 0;
         }
-        if self.urban { TOWN_STYLE } else { OPEN_STYLE }
+        if self.response.guarded_mine() {
+            HARD_STYLE
+        } else if self.urban {
+            TOWN_STYLE
+        } else {
+            OPEN_STYLE
+        }
     }
 
     pub(super) fn reload_policy(&self) -> i32 {

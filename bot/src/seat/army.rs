@@ -185,12 +185,23 @@ impl Player {
                 );
             }
         }
+        if self
+            .response
+            .assess_cover(self.view.side, self.urban, n, contacts)
+        {
+            event(
+                "SK defended_economy",
+                &[n as i32, i32::from(self.response.guarded_mine())],
+            );
+        }
         let launch = if self.allied_screen() {
             if self.oil.committed() {
                 WELL_SQUAD
             } else {
                 SCREEN_SQUAD
             }
+        } else if self.response.guarded_mine() {
+            HARD_GROUP
         } else if self.urban {
             URBAN_SQUAD
         } else {

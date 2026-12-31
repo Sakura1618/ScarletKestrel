@@ -7,6 +7,7 @@ pub struct Response {
     pub line: Option<Faction>,
     production_seen: Option<bool>,
     protected_front: Option<bool>,
+    defended_economy: Option<bool>,
 }
 
 impl Response {
@@ -72,6 +73,47 @@ impl Response {
         self.protected_front = Some(screen && (!power || self.facing_psychic_infantry(own)));
         true
     }
+    /// A screened industrial area can support armored defenders and armed
+    /// miners. Base this choice on the contacts seen when the first group is ready.
+    pub fn assess_cover(
+        &mut self,
+        own: Faction,
+        urban: bool,
+        live: usize,
+        seen: &[crate::strategy::Contact],
+    ) -> bool {
+        use crate::economy::Kind;
+        if own != Faction::Yuri
+            || self.line != Some(Faction::Soviet)
+            || !urban
+            || self.defended_economy.is_some()
+            || live < URBAN_SQUAD
+        {
+            return false;
+        }
+        let sites = seen
+            .iter()
+            .filter(|c| c.kind == Kind::Other && c.structure)
+            .count();
+        let mining = seen
+            .iter()
+            .any(|c| matches!(c.kind, Kind::Miner | Kind::Refinery));
+        let armor = seen
+            .iter()
+            .any(|c| matches!(c.kind, Kind::Tank | Kind::Support | Kind::Factory));
+        self.defended_economy = Some(match ARMED_LINE {
+            1 => mining,
+            2 => mining || armor,
+            3 => (mining || armor) && sites >= 2,
+            4 => mining || (armor && sites >= 2),
+            5 => armor,
+            _ => false,
+        });
+        true
+    }
+    pub fn guarded_mine(self) -> bool {
+        self.defended_economy == Some(true)
+    }
     pub fn squad(self, own: Faction) -> usize {
         if self.initiates(own) {
             if self.production_seen == Some(false) {
@@ -133,6 +175,21 @@ mod tests {
         assert_eq!(prepared.squad(Faction::Yuri), BUILDUP_GROUP);
         assert_eq!(prepared.initiate_fire(), BUILDUP_FIRE);
         assert_eq!(prepared.squad(Faction::Allied), FIRST_GROUP);
+    }
+    #[test]
+    fn a_late_miner_cannot_rewrite_a_committed_route() {
+        use crate::{economy::Kind, strategy::Contact};
+        let mut reply = Response::default();
+        reply.identify([0, 3, 0]);
+        let visible = [Contact {
+            kind: Kind::Miner,
+            ..Contact::default()
+        }];
+        assert!(!reply.assess_cover(Faction::Allied, true, 42, &visible));
+        assert!(!reply.assess_cover(Faction::Yuri, false, 42, &visible));
+        assert!(reply.assess_cover(Faction::Yuri, true, URBAN_SQUAD, &[]));
+        assert!(!reply.assess_cover(Faction::Yuri, true, URBAN_SQUAD + 2, &visible));
+        assert!(!reply.guarded_mine());
     }
     #[test]
     fn different_screens_do_not_affect_other_sides() {
