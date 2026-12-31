@@ -398,3 +398,16 @@ class EvidenceIndexTests(unittest.TestCase):
             record("isolation-c02",trial.replace("cross","c01-matrix"))
             with self.assertRaisesRegex(ValueError,"invalid diagnostic run"):
                 verify_m3.diagnostics()
+
+class SupplyProbeTests(unittest.TestCase):
+    def test_clock_sight_and_capacity_are_checked(self):
+        from tools.m3_supply import TEST,check_log
+        lines=[f"M3 supply {i} samples 97 peak 230000 sales {s} pressure {'true' if i!=5 else 'false'}"
+               for i,s in enumerate(['[66]','[66]','[126]','[]','[]','[]'])]
+        content="\n".join([TEST,*lines,"1 passed; 0 failed"])
+        self.assertEqual(check_log(content)["2"]["sale"],126)
+        for bad in [content.replace("[126]","[68]"),content.replace("samples 97","samples 96",1),
+                    content.replace("230000","500001",1),content.replace("sales []","sales [66]",1),
+                    content.replace(lines[2],""),content+"\n"+lines[-1]]:
+            with self.assertRaises(ValueError):
+                check_log(bad)
