@@ -66,18 +66,10 @@ impl Player {
             margin: FIRE_MARGIN,
         };
         for (i, v) in visible.live[..visible.n].iter().take(TARGETS).enumerate() {
-            let shelter = if SHELTER_WEIGHT > 0 {
-                self.view
-                    .shelter_size(v)
-                    .map(|(w, h)| (w, h, SHELTER_WEIGHT))
-            } else {
-                None
-            };
-            volley.add_shaped(
+            volley.add(
                 &points[..n],
                 (i, v.contact, v.family, self.view.health_in_sight(v.target)),
                 policy,
-                shelter,
             );
         }
         let (mut used, mut targets) = (0, 0);
@@ -114,7 +106,7 @@ impl Player {
         visible: &view::Sight,
     ) {
         use crate::volley::{Assignments, SHOOTERS, TARGETS};
-        let allied = self.view.side == Faction::Allied;
+        debug_assert!(self.view.side != Faction::Allied);
         let interval = if self.concentrate() {
             if self.rifle_style() == 2 {
                 12
@@ -124,10 +116,7 @@ impl Player {
         } else {
             VOLLEY_FRAMES
         };
-        if (allied && (GI_FIRE == 0 || !self.extra_wave()))
-            || !self.infantry_pressure
-            || now % interval != 4
-        {
+        if !self.infantry_pressure || now % interval != 4 {
             return;
         }
         if self.concentrate() {
@@ -155,9 +144,6 @@ impl Player {
             .filter(|v| v.kind == Kind::Rifle)
             .take(SHOOTERS)
         {
-            if allied && GI_FIRE == 1 && !self.view.deployed(o) {
-                continue;
-            }
             let aim = if precision {
                 damage.pick(o.at)
             } else {

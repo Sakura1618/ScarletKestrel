@@ -4,7 +4,7 @@ use super::{
     view::{Sight, cell},
 };
 use crate::faction::Faction;
-use crate::tuning::{FLEET_FIRST, HEAVY_FLEET, NAVY_AFTER, SHIPS};
+use crate::tuning::{HEAVY_FLEET, NAVY_AFTER, SHIPS};
 use vera20k_sdk::prelude::*;
 
 #[derive(Default)]
@@ -19,50 +19,10 @@ pub(super) struct Fleet {
     escorts: usize,
     replacement_after: i32,
     investing: bool,
-    ring: usize,
-    survey_order: i32,
     siege: crate::seaborne::Siege,
 }
 
 impl Player {
-    // Independent self-play opening. A legal scout visits a relative ring
-    // before committing to the public frontier. No scenario input is needed.
-    pub(super) fn inspect_shore(&mut self, now: i32, r: &Roster, home: Point) -> bool {
-        if FLEET_FIRST == 0 || self.navy.berth || now > 7200 || self.intel.imminent {
-            return false;
-        }
-        let Some(u) = r.get(Kind::Scout) else {
-            return false;
-        };
-        if now >= self.navy.survey_order {
-            const RING: [(i32, i32); 8] = [
-                (14, 0),
-                (10, 10),
-                (0, 14),
-                (-10, 10),
-                (-14, 0),
-                (-10, -10),
-                (0, -14),
-                (10, -10),
-            ];
-            let (dx, dy) = RING[self.navy.ring % RING.len()];
-            self.navy.ring += 1;
-            self.navy.survey_order = now + 420;
-            let p = home.shift(dx, dy);
-            if p.x > 0 && p.y > 0 && self.submit(Order::move_to(&[u.actor], cell(p))) {
-                event("SK shore", &[self.navy.ring as i32]);
-            }
-        }
-        true
-    }
-
-    pub(super) fn harbor_first(&self, now: i32) -> bool {
-        FLEET_FIRST > 0
-            && (now < 7200 || self.navy.berth || self.navy.investing)
-            && now < 15500
-            && !self.intel.imminent
-    }
-
     pub(super) fn watch_sea(&mut self, now: i32, sight: &Sight) {
         if sight.live[..sight.n]
             .iter()
@@ -105,7 +65,7 @@ impl Player {
             let stalled = now >= NAVY_AFTER
                 && (self.fallbacks >= 2 || !self.found_base || (self.attacks > 35 && now >= 21600));
             if !self.navy.berth
-                || !(contact || stalled || self.harbor_first(now))
+                || !(contact || stalled)
                 || b.cash < 1250
                 || b.miners < 2
                 || b.factories == 0

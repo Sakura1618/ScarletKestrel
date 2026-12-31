@@ -22,17 +22,9 @@ impl Player {
         let contacts = &observations[..visible.n];
         self.observe_line(now, roster, home, goal, &visible, contacts);
         self.cover_column(now, roster, &visible, goal);
-        self.drones(now, roster, goal, &visible);
         self.infiltrate(now, roster, goal, &visible);
         self.watch_sea(now, &visible);
         self.navigate(now, roster, goal, &visible);
-        if self.harbor_first(now)
-            && roster.base.barracks > 0
-            && !self.engaged
-            && roster.get(Kind::Heavy).is_none()
-        {
-            return;
-        }
         self.check_line(now, roster);
         let deployable = self.view.side == Faction::Allied;
         let radius = if self.allied_screen() {
@@ -76,24 +68,7 @@ impl Player {
             }
             let hold = deployable
                 && o.kind == Kind::Rifle
-                && (!self.route.active()
-                    || IGNORE_POST == 0
-                    || contacts
-                        .iter()
-                        .any(|v| !v.structure && v.at.distance2(o.at) <= 16))
-                && if self.extra_wave() && SIGHT_RANGE > 0 {
-                    visible.live[..visible.n].iter().any(|v| {
-                        self.line.reaches(
-                            now,
-                            o.at,
-                            v.contact,
-                            v.family.and_then(|f| f.foundation(v.contact.kind)),
-                            MARGIN,
-                        )
-                    })
-                } else {
-                    self.line.deploy_with_radius(now, o.at, contacts, radius)
-                };
+                && self.line.deploy_with_radius(now, o.at, contacts, radius);
             if hold != deployed {
                 toggle[ntoggle] = o.actor;
                 ntoggle += 1;
@@ -171,7 +146,7 @@ impl Player {
         {
             let screen = contacts
                 .iter()
-                .any(|c| c.structure && (SCREEN_MODE == 1 || c.kind == Kind::Other));
+                .any(|c| c.structure && c.kind == Kind::Other);
             let power = contacts
                 .iter()
                 .any(|c| c.structure && c.kind == Kind::Power);
@@ -266,10 +241,7 @@ impl Player {
             && self.march(
                 &mobile[..nmobile],
                 destination,
-                ((deployable && (!self.extra_wave() || PIN_FIRE == 0))
-                    || WALK > 0
-                    || self.route.active()
-                    || self.muster.active())
+                (deployable || self.route.active() || self.muster.active())
                     && self.infantry_pressure
                     && matches!(order, Objective::Push(_)),
             )
@@ -290,10 +262,9 @@ impl Player {
                 }
             }
         }
-        if !self.route.active() || FREE_FIRE > 0 || (deployable && GI_FIRE > 0) {
+        if !self.route.active() && !deployable {
             self.cover_fire(now, roster, contacts, &visible);
         }
-        self.avoid_tracks(now, roster, &visible, home, goal);
         self.home_guard(now, roster, home, contacts, n);
         // Short range fire control. The target token is never kept across frames.
         if now - self.last_focus >= 36 {

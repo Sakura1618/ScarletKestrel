@@ -88,7 +88,7 @@ impl Player {
             .iter()
             .filter(|v| v.contact.kind == Kind::Rifle)
             .count();
-        let brutes = if BRAWL > 0 && !self.infantry_pressure && self.view.side != Faction::Allied {
+        let brutes = if !self.infantry_pressure && self.view.side != Faction::Allied {
             visible.live[..visible.n]
                 .iter()
                 .filter(|u| u.family == Some(Faction::Yuri) && u.contact.kind == Kind::Scout)
@@ -99,12 +99,6 @@ impl Player {
         if !self.infantry_pressure
             && self.view.side.rifle_limit(true) > 0
             && (riflemen >= CONTACTS
-                || (BRAWL == 2 && brutes > 0 && brutes + riflemen >= CONTACTS)
-                || (EARLY_WARNING > 0
-                    && self.view.side == Faction::Allied
-                    && visible.live[..visible.n].iter().any(|v| {
-                        v.contact.kind == Kind::Rifle && v.family == Some(Faction::Soviet)
-                    }))
                 || (self.view.side != Faction::Allied
                     && contacts.iter().filter(|v| v.kind == Kind::Scout).count() >= 2))
             && (roster.base.factories == 0 || self.view.side == Faction::Yuri)
@@ -250,9 +244,7 @@ impl Player {
                 &[roster.base.tanks, roster.base.scouts, visible.n as i32],
             );
         }
-        if self.inspect_shore(now, roster, home) {
-            self.dispatched = false;
-        } else if let Some(dog) = roster.get(Kind::Scout) {
+        if let Some(dog) = roster.get(Kind::Scout) {
             let away = dog.at.distance2(home);
             if self.dispatched && away >= 144 {
                 if !self.travelled {

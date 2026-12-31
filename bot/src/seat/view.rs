@@ -343,19 +343,6 @@ impl View {
         totals
     }
 
-    pub fn shelter_size(&self, v: &Live) -> Option<(i32, i32)> {
-        if !v.contact.structure || v.contact.kind != Kind::Other || !self.visible_enemy(v.target) {
-            return None;
-        }
-        let code = get(v.target, Prop::Type).ok()?;
-        if code == 0 {
-            return None;
-        }
-        let index = self.shelters.find(code)?;
-        let (_, width, height) = super::shelters::TYPES[index];
-        Some((width, height))
-    }
-
     pub fn neutral_sites(&self, home: Point) -> ([i32; 6], Option<Techno>) {
         let mut result = [0; 6];
         let mut nearest = None;
@@ -417,12 +404,6 @@ impl View {
 
     pub fn visible_enemy(&self, t: Techno) -> bool {
         get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Enemy as i64)
-    }
-
-    pub fn known_step(&self, p: Point) -> bool {
-        get(cell(p), Prop::Revealed) == Ok(1)
-            && get(cell(p), Prop::Passable_Foot) == Ok(1)
-            && get(cell(p), Prop::Obstructed) == Ok(0)
     }
 
     pub fn rally(&self, home: Point, goal: Point) -> Point {

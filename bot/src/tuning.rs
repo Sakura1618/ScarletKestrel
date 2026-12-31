@@ -41,14 +41,10 @@ pub const VOLLEY_FRAMES: i32 = 24;
 pub const NAVY_AFTER: i32 = 14500;
 pub const SHIPS: usize = 1;
 pub const HEAVY_FLEET: i32 = 1;
-pub const FLEET_FIRST: i32 = 0;
 pub const DOCK_PATIENCE: usize = 8;
 
 pub const EARLY_REFINERIES: i32 = 2;
 
-pub const ORE_FIRST: i32 = 0;
-pub const WAIT_MINES: i32 = 0;
-pub const WALK: i32 = 0;
 pub const SCOUT_DEADLINE: i32 = 6000;
 
 pub const WHEEL: i32 = 1;
@@ -56,7 +52,6 @@ pub const OFFSET: i32 = 25;
 pub const BYPASS_OFFSET: i32 = 28;
 pub const SETBACK: i32 = 12;
 pub const FORM_UP: usize = 9;
-pub const FREE_FIRE: i32 = 0;
 
 pub const RICH_MINES: i32 = 1;
 pub const OVERLAP: i32 = 1000;
@@ -78,10 +73,6 @@ pub const SCREEN_RADIUS2: i32 = 29;
 pub const SCREEN_SQUAD: usize = 20;
 pub const GI_RESERVE: i32 = 12;
 pub const ALLIED_RESUME: i32 = 5200;
-
-pub const GI_FIRE: i32 = 0;
-pub const SIGHT_RANGE: i32 = 0;
-pub const MARGIN: i32 = 2;
 
 pub const MIX_AT: i32 = 3;
 
@@ -107,27 +98,15 @@ pub const REPLACE_BY: i32 = 9400;
 pub const YURI_REPLACE: i32 = 9000;
 pub const RUSH_SQUAD: usize = 22;
 pub const COVERED_GROUP: usize = 28;
-pub const SCREEN_MODE: i32 = 2;
 pub const COLUMN_AIM: i32 = 4;
 pub const RELIEF_FUND: i32 = 0;
 pub const HEAVY_CONTACTS: i32 = 2;
 pub const ARMED_MINERS: i32 = 1;
 pub const ARMOR_CONFIRM: i32 = 84;
 pub const OBJECTIVE_ONLY: i32 = 1;
-pub const MOTOR: i32 = 0;
-pub const MOTOR_AFTER: i32 = 22;
-pub const MOTOR_LIMIT: i32 = 3;
-pub const MOTOR_UNTIL: i32 = 12800;
-pub const MOTOR_RESERVE: i32 = 38;
-pub const TRACKS: i32 = 0;
 pub const PLATOON_GAP: i32 = 0;
 pub const PLATOON_SHARE: usize = 42;
 pub const PLATOON_ENTRY: i32 = 0;
-pub const TRACK_PERIOD: i32 = 24;
-pub const TRACK_FOCUS: i32 = 36;
-pub const TRACK_DISTANCE: i32 = 4;
-pub const TRACK_STEP: i32 = 2;
-pub const INCLUDE_MINERS: i32 = 0;
 pub const MASS_PERCENT: i32 = 140;
 pub const MASS_STYLE: i32 = 2;
 pub const ADVANCE_GROUP: usize = 26;
@@ -160,10 +139,6 @@ pub const HARVEST_MIN: i32 = 300;
 
 pub const RHINO_RESERVE: i32 = 900;
 
-pub const EARLY_WARNING: i32 = 0;
-pub const PIN_FIRE: i32 = 0;
-pub const IGNORE_POST: i32 = 0;
-
 pub const EMERGENCY: i32 = 0;
 
 pub const LIQUIDATE: i32 = 8;
@@ -187,7 +162,6 @@ pub const HARD_GAP: i32 = 11;
 pub const HARD_DANGER: i32 = 7;
 pub const HARD_SHARE: usize = 42;
 pub const HARD_STYLE: i32 = 0;
-pub const SHELTER_WEIGHT: i32 = 0;
 
 pub const ENGINEERS: i32 = 2;
 pub const INFILTRATE: i32 = 48;
@@ -198,7 +172,6 @@ pub const ENGINEER_RESERVE: i32 = 350;
 pub const CAPTURE_D2: i32 = 400;
 pub const FIRST_RAID: i32 = 0;
 
-pub const BRAWL: i32 = 1;
 pub const BRAWL_REPLAN: i32 = 1;
 pub const BRAWL_OIL: i32 = 0;
 pub const CONSCRIPT_OIL: i32 = 1;

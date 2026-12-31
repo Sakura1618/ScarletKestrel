@@ -40,8 +40,6 @@ impl Player {
         } else if self.detach(now, roster) {
             // A specialist already took the infantry queue.
         } else if self.infantry_orders < self.rifles()
-            && self.afford_recruits(now, base)
-            && (!self.harbor_first(now) || self.infantry_orders < 12)
             && base.barracks > 0
             && (self.view.side != Faction::Allied
                 || self.early_mines() <= 1
@@ -50,11 +48,6 @@ impl Player {
                 || self.infantry_orders < GI_RESERVE
                 || now >= ALLIED_RESUME
                 || self.intel.imminent)
-            && (self.view.side != Faction::Yuri
-                || base.refineries >= WAIT_MINES
-                || now >= 5300
-                || self.intel.imminent
-                || self.infantry_orders < 7)
             && (self.infantry_orders < 60
                 || roster.iter().filter(|u| u.kind == Kind::Rifle).count() < 60)
             && self.view.own(Prop::Factory_Infantry_Queued) == 0
@@ -80,25 +73,6 @@ impl Player {
         if self.view.own(Prop::Factory_Vehicle_Ready) != 0 {
             self.submit(Order::take_product(3));
         } else if base.factories > 0 && self.view.own(Prop::Factory_Vehicle_Queued) == 0 {
-            if self.harbor_first(now)
-                && base.miners >= 2
-                && base.cash < 3500
-                && roster.get(Kind::Heavy).is_none()
-            {
-                return;
-            }
-            if LATE_PRESSURE == 2
-                && self.view.side == Faction::Yuri
-                && self.infantry_pressure
-                && self.supply_front(now, base)
-                && base.miners > 0
-                && base.cash < 1300
-            {
-                return;
-            }
-            if self.order_mechanical(now, base) {
-                return;
-            }
             let choice = if self.supply_front(now, base) {
                 Kind::Tank
             } else {

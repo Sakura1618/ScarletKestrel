@@ -91,36 +91,6 @@ impl Player {
 
     fn fund_pressure(&self, roster: &Roster, now: i32) -> Option<Kind> {
         let b = roster.base;
-        if self.harbor_first(now) && b.barracks > 0 && b.power > 0 && b.reserve >= 0 {
-            if b.refineries < 2 {
-                return Some(if b.reserve < 50 && self.view.side != Faction::Yuri {
-                    Kind::Power
-                } else {
-                    Kind::Refinery
-                });
-            }
-            if b.factories == 0 {
-                return Some(if b.reserve < 25 {
-                    Kind::Power
-                } else {
-                    Kind::Factory
-                });
-            }
-            return None;
-        }
-        if self.view.side == Faction::Yuri
-            && ORE_FIRST > 0
-            && b.power > 0
-            && b.reserve >= 0
-            && now < 6000
-        {
-            if b.refineries < ORE_FIRST && self.view.permitted(Kind::Refinery) {
-                return Some(Kind::Refinery);
-            }
-            if b.barracks < YURI_BARRACKS {
-                return Some(Kind::Barracks);
-            }
-        }
         if self.view.side == Faction::Yuri
             && self.infantry_pressure
             && b.power > 0
@@ -178,7 +148,6 @@ impl Player {
             || (BRAWL_REPLAN > 0
                 && self.view.side == Faction::Soviet
                 && self.response.line == Some(Faction::Yuri)))
-            && !self.harbor_first(now)
             && self.infantry_pressure
             && now < REPLAN_UNTIL
             && !self.replanned
@@ -258,7 +227,6 @@ impl Player {
                 .armor_pressure
                 .is_some_and(|t| now - t >= ARMOR_CONFIRM);
         if LIQUIDATE > 0
-            && FLEET_FIRST == 0
             && match self.view.side {
                 Faction::Allied => self.response.line == Some(Faction::Soviet),
                 Faction::Soviet => {
@@ -288,11 +256,6 @@ impl Player {
             return;
         }
         if !self.supply_front(now, roster.base)
-            && !(self.motor(now)
-                && b.factories > 0
-                && b.miners > 0
-                && b.reserve >= 0
-                && b.barracks > 0)
             && self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(k) = self
                 .fund_pressure(roster, now)
@@ -306,14 +269,6 @@ impl Player {
                     )
                 })
             && !(k == Kind::Factory
-                && self.view.side == Faction::Yuri
-                && ORE_FIRST > 0
-                && !self.infantry_pressure
-                && self.industry.is_none_or(|t| now - t < 240)
-                && now < SCOUT_DEADLINE)
-            && !(k == Kind::Factory
-                && !self.harbor_first(now)
-                && !self.motor(now)
                 && self.extra_wave()
                 && now < self.response.deadline(self.view.side)
                 && self.infantry_orders < self.rifles())

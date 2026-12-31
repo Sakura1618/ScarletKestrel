@@ -13,7 +13,6 @@ pub mod regroup;
 pub mod response;
 pub mod route;
 pub mod seaborne;
-pub mod spacing;
 pub mod strategy;
 pub mod tuning;
 pub mod volley;
