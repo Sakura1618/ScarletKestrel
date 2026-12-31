@@ -3,6 +3,9 @@ use super::*;
 
 impl Player {
     pub(super) fn rifle_style(&self) -> i32 {
+        if self.view.side != Faction::Yuri || self.response.line != Some(Faction::Soviet) {
+            return 0;
+        }
         if self.urban { TOWN_STYLE } else { OPEN_STYLE }
     }
 

@@ -142,7 +142,7 @@ pub const EMERGENCY: i32 = 0;
 
 pub const LIQUIDATE: i32 = 8;
 pub const REPLACEMENT_CAP: i32 = 360;
-pub const REINFORCED_SQUAD: usize = 35;
+pub const REINFORCED_SQUAD: usize = 31;
 
 pub const PRIORITY: i32 = 1;
 pub const FOCUS_FRAMES: i32 = 24;
@@ -150,11 +150,11 @@ pub const FIRE_MARGIN: i32 = 75;
 pub const RUN_UP: i32 = 6;
 pub const REST: i32 = 0;
 pub const CLASSIFY: i32 = 1;
-pub const URBAN_SQUAD: usize = 31;
+pub const URBAN_SQUAD: usize = 25;
 pub const URBAN_ROUTE: i32 = 3;
 // 0 coordinated volleys, 1 direct attack, 2 protect units in mid-reload.
-pub const OPEN_STYLE: i32 = 1;
-pub const TOWN_STYLE: i32 = 0;
+pub const OPEN_STYLE: i32 = 2;
+pub const TOWN_STYLE: i32 = 2;
 pub const SHELTER_WEIGHT: i32 = 0;
 
 pub const ENGINEERS: i32 = 2;
