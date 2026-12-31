@@ -101,7 +101,7 @@ pub const COLUMN_AIM: i32 = 4;
 // Recheck vehicle pressure in the same callback as the one-way sale.
 pub const RELIEF_FUND: i32 = 1500;
 pub const HEAVY_CONTACTS: i32 = 2;
-pub const ARMED_MINERS: i32 = 1;
+pub const ARMED_MINERS: i32 = 2;
 pub const ARMOR_CONFIRM: i32 = 48;
 pub const MASS_PERCENT: i32 = 140;
 pub const ADVANCE_GROUP: usize = 26;

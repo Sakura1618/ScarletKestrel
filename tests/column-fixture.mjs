@@ -7,7 +7,7 @@ export function contact(when,extra={},ore=true,{miners=1,barracks=2,front=true,r
       ...slots(1,7,"DOG",12,16),...slots(35,30,"E2",16,18)],
     contacts:[...slots(2,530,"E2",37,28),...slots(+front,540,"NALASR",32,29),
       ...slots(+refinery,545,"NAREFN",38,32),...slots(when(t),550,"HTNK",35,27),
-      ...(ore?slots(1,557,"HARV",34,30):[])]
+      ...slots(Number(ore),557,"HARV",34,30)]
   })});
 }
 export const sales=x=>x.trace.filter(([,cmd])=>cmd===13);
