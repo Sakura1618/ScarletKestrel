@@ -6,7 +6,7 @@ import re
 import shutil
 
 from . import (build, evidence, m3, m3_baseline, m3_checks, m3_ledger, m3_navy,
-               m3_provenance, m3_rebuild, m3_supply, verify_p56, wasm)
+               m3_provenance, m3_quality, m3_rebuild, m3_supply, verify_p56, wasm)
 from .verify import read
 from .workspace import (ROOT, CANDIDATE, LAB, SKY, SIM, DEV, CONFIG, digest, check, require, save,
                         stamp, verify_retail)
@@ -30,13 +30,14 @@ def run(name,kind):
 
 def resolve(spec):
     required={"score","proof","tag","hidden","cross","admission","report","ui"}
-    require(set(spec) in (required,required|{"supply"}),"wrong seal inputs")
+    require(required<=set(spec)<=required|{"supply","quality"},"wrong seal inputs")
     require(re.fullmatch(r"m3-c[0-9]+",spec["tag"]),"expected a local M3 tactic tag")
     require(spec["score"].startswith(spec["tag"]+"-matrix-"),"score label differs from strategy tag")
     return dict(score=run(spec["score"],r"c[0-9]+-matrix"),proof=run(spec["proof"],"proof"),
                 hidden=run(spec["hidden"],"hidden"),cross=run(spec["cross"],"cross"),
                 admission=run(spec["admission"],"admission"),
                 supply=run(spec["supply"],"supply") if "supply" in spec else None,
+                quality=run(spec["quality"],"quality") if "quality" in spec else None,
                 report=child(BASE,spec["report"],r"[a-z][a-z0-9-]+"),
                 ui=child(BASE,spec["ui"],r"[a-z0-9-]+\.json"),tag=spec["tag"])
 
@@ -48,7 +49,7 @@ def diagnostics(*,raw=False):
     for index in sorted(ARCHIVES.glob("*.json")):
         if re.fullmatch(r"c[0-9]+-c[0-9]+|release-c[0-9]+-matrix",index.stem):
             continue
-        require(re.fullmatch(r"(capacity|disguise|fleet|isolation|proof|supply)-c[0-9]+|hidden-early",index.stem),
+        require(re.fullmatch(r"(capacity|disguise|fleet|isolation|proof|supply|quality)-c[0-9]+|hidden-early",index.stem),
                 "unrecognized diagnostic archive")
         inventory=read(index)
         require(inventory["archive"]==index.with_suffix(".zip").name,"wrong diagnostic inventory")
@@ -56,7 +57,7 @@ def diagnostics(*,raw=False):
         for key in inventory["files"]:
             parts=Path(key).parts
             require(len(parts)>2 and parts[0]=="runs" and ".." not in parts and
-                    re.fullmatch(r"m3-(cross|hidden|fleet|proof|supply)-[0-9]{8}T[0-9]{12}Z",parts[1]),
+                    re.fullmatch(r"m3-(cross|hidden|fleet|proof|supply|quality)-[0-9]{8}T[0-9]{12}Z",parts[1]),
                     "invalid diagnostic run")
             names.add(parts[1])
         require(names and covered.isdisjoint(names),"missing or repeated diagnostic run")
@@ -152,6 +153,9 @@ def describe(spec,*,archives=False,seal=False,rebuild=False):
     if paths["supply"] is not None:
         checks["supply"]=m3_supply.validate(paths["supply"],module)
         extra.append(paths["supply"])
+    if paths["quality"] is not None:
+        checks["regression"]=m3_quality.validate(paths["quality"],paths["tag"],module)
+        extra.append(paths["quality"])
     history=archive_coverage(score,extra,raw=archives,seal=seal)
     summary=dict(version=VERSION,stage="M3",scope="development",maps=sorted(DEV),inputs=spec,
                 provenance=record,module=dict(wasm.inspect(module),sha256=digest(module)),

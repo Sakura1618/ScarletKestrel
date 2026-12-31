@@ -411,3 +411,15 @@ class SupplyProbeTests(unittest.TestCase):
                     content.replace(lines[2],""),content+"\n"+lines[-1]]:
             with self.assertRaises(ValueError):
                 check_log(bad)
+
+class QualityTests(unittest.TestCase):
+    def test_callback_list_matches_the_current_and_historical_runners(self):
+        from tools.m3_quality import callback_suites
+        text=(ROOT/"tests/suite.mjs").read_text("utf8")
+        sets=callback_suites(text)
+        self.assertIn("pressure",sets["current"])
+        self.assertIn("reserves",sets["historical"])
+        with self.assertRaises(ValueError):
+            callback_suites(text.replace('"seat"', '"seat","seat"'))
+        with self.assertRaises(ValueError):
+            callback_suites(text.replace("exercise(name);",""))
