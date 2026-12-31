@@ -7,6 +7,7 @@ mod expansion;
 mod firing;
 mod log;
 mod logistics;
+mod motor;
 mod navy;
 mod recon;
 mod shelters;
@@ -41,6 +42,7 @@ struct Player {
     engineers: engineers::Detachment,
     scouts_trained: i32,
     navy: navy::Fleet,
+    support: motor::Support,
     infantry_orders: i32,
     infantry_pressure: bool,
     foreign_line: bool,
@@ -101,6 +103,7 @@ impl Player {
             engineers: engineers::Detachment::default(),
             scouts_trained: 0,
             navy: navy::Fleet::default(),
+            support: motor::Support::default(),
             infantry_orders: 0,
             infantry_pressure: false,
             foreign_line: false,

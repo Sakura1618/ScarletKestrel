@@ -40,6 +40,7 @@ impl Player {
         } else if self.detach(now, roster) {
             // A specialist already took the infantry queue.
         } else if self.infantry_orders < self.rifles()
+            && self.afford_recruits(now, base)
             && (!self.harbor_first(now) || self.infantry_orders < 12)
             && base.barracks > 0
             && (self.view.side != Faction::Allied
@@ -93,6 +94,9 @@ impl Player {
                 && base.miners > 0
                 && base.cash < 1300
             {
+                return;
+            }
+            if self.order_mechanical(now, base) {
                 return;
             }
             let choice = if self.supply_front(now, base) {

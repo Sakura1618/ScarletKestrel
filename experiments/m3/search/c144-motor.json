@@ -1,0 +1,85 @@
+{
+  "label": "c144-motor",
+  "groups": "SS",
+  "question": "If a protected advance is signaled, should the Soviet infantry-only build resume its ordinary vehicle factory before the forward battle? Compare short paid packets of tanks, terror drones, Flak Tracks or a war miner plus drones. Release economic constraints at the time cap. Do not modify opposing armies.",
+  "base": {
+    "MOTOR": 2,
+    "MOTOR_AFTER": 22,
+    "MOTOR_LIMIT": 3,
+    "MOTOR_RESERVE": 38
+  },
+  "variants": [
+    {
+      "MOTOR": 0
+    },
+    {},
+    {
+      "MOTOR": 1
+    },
+    {
+      "MOTOR": 3
+    },
+    {
+      "MOTOR": 4
+    },
+    {
+      "MOTOR_LIMIT": 1
+    },
+    {
+      "MOTOR_LIMIT": 2
+    },
+    {
+      "MOTOR_LIMIT": 5
+    },
+    {
+      "MOTOR": 1,
+      "MOTOR_LIMIT": 1
+    },
+    {
+      "MOTOR": 1,
+      "MOTOR_LIMIT": 2
+    },
+    {
+      "MOTOR": 4,
+      "MOTOR_LIMIT": 2
+    },
+    {
+      "MOTOR_RESERVE": 30
+    },
+    {
+      "MOTOR_RESERVE": 48
+    },
+    {
+      "MOTOR_AFTER": 26
+    },
+    {
+      "MOTOR_AFTER": 30
+    },
+    {
+      "MOTOR_AFTER": 36
+    },
+    {
+      "MOTOR": 1,
+      "MOTOR_AFTER": 30
+    },
+    {
+      "MOTOR": 3,
+      "MOTOR_AFTER": 30
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "37,38,39,40",
+      "advance": 5
+    },
+    {
+      "selection": "37,38,39,40,41,42,49,50,51,52",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}

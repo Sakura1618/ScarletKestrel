@@ -277,6 +277,11 @@ impl Player {
             return;
         }
         if !self.supply_front(now, roster.base)
+            && !(self.motor(now)
+                && b.factories > 0
+                && b.miners > 0
+                && b.reserve >= 0
+                && b.barracks > 0)
             && self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(k) = self
                 .fund_pressure(roster, now)
@@ -297,6 +302,7 @@ impl Player {
                 && now < SCOUT_DEADLINE)
             && !(k == Kind::Factory
                 && !self.harbor_first(now)
+                && !self.motor(now)
                 && self.extra_wave()
                 && now < self.response.deadline(self.view.side)
                 && self.infantry_orders < self.rifles())

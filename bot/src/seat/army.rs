@@ -22,6 +22,7 @@ impl Player {
         let contacts = &observations[..visible.n];
         self.observe_line(now, roster, home, goal, &visible, contacts);
         self.cover_column(now, roster, &visible, goal);
+        self.drones(now, roster, goal, &visible);
         self.infiltrate(now, roster, goal, &visible);
         self.watch_sea(now, &visible);
         self.navigate(now, roster, goal, &visible);
