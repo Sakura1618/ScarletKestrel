@@ -72,6 +72,13 @@ impl Player {
         {
             return;
         }
+        // Without an interrupted factory order, protect the first rifle
+        // allocation. After a cancellation the queue is immediately free.
+        let reserve = if self.view.side == Faction::Yuri && !self.replanned {
+            crate::tuning::WELL_SCREEN
+        } else {
+            OIL_AFTER
+        };
         if let Some(worker) = engineer {
             if worker.mission != Mission::Capture as i64
                 && self.view.eligible_well(site)
@@ -81,7 +88,7 @@ impl Player {
             }
         } else if !self.intel.imminent
             && now < 6200
-            && (!front || (self.infantry_orders >= OIL_AFTER && CONSCRIPT_OIL == 1))
+            && (!front || (self.infantry_orders >= reserve && CONSCRIPT_OIL == 1))
         {
             self.oil.until = now + 90;
         }

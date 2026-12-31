@@ -190,10 +190,12 @@ impl Player {
                 );
             }
         }
-        if self
-            .response
-            .assess_cover(self.view.side, self.urban, n, contacts)
-        {
+        if self.response.assess_cover(
+            self.view.side,
+            self.urban && !self.oil.committed(),
+            n,
+            contacts,
+        ) {
             event(
                 "SK defended_economy",
                 &[
