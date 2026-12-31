@@ -419,6 +419,12 @@ impl View {
         get(t, Prop::Visible) == Ok(1) && get(t, Prop::Relation) == Ok(Relation::Enemy as i64)
     }
 
+    pub fn known_step(&self, p: Point) -> bool {
+        get(cell(p), Prop::Revealed) == Ok(1)
+            && get(cell(p), Prop::Passable_Foot) == Ok(1)
+            && get(cell(p), Prop::Obstructed) == Ok(0)
+    }
+
     pub fn rally(&self, home: Point, goal: Point) -> Point {
         let mut cells = [0; 196];
         let mut q = Find::cells()

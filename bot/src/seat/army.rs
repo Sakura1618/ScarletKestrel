@@ -286,6 +286,7 @@ impl Player {
         if !self.route.active() || FREE_FIRE > 0 || (deployable && GI_FIRE > 0) {
             self.cover_fire(now, roster, contacts, &visible);
         }
+        self.avoid_tracks(now, roster, &visible, home, goal);
         self.home_guard(now, roster, home, contacts, n);
         // Short range fire control. The target token is never kept across frames.
         if now - self.last_focus >= 36 {

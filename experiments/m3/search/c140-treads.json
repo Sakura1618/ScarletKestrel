@@ -1,0 +1,93 @@
+{
+  "label": "c140-treads",
+  "groups": "SS",
+  "question": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions.",
+  "base": {
+    "TRACKS": 1,
+    "TRACK_DISTANCE": 4
+  },
+  "variants": [
+    {
+      "TRACKS": 0
+    },
+    {},
+    {
+      "TRACKS": 2
+    },
+    {
+      "TRACKS": 3
+    },
+    {
+      "TRACKS": 4
+    },
+    {
+      "TRACK_DISTANCE": 2
+    },
+    {
+      "TRACK_DISTANCE": 9
+    },
+    {
+      "TRACK_DISTANCE": 16
+    },
+    {
+      "TRACK_PERIOD": 12
+    },
+    {
+      "TRACK_PERIOD": 48
+    },
+    {
+      "TRACKS": 2,
+      "TRACK_DISTANCE": 9
+    },
+    {
+      "TRACKS": 2,
+      "TRACK_STEP": 3
+    },
+    {
+      "TRACKS": 4,
+      "TRACK_STEP": 3
+    },
+    {
+      "TRACKS": 4,
+      "TRACK_DISTANCE": 9
+    },
+    {
+      "TRACKS": 3,
+      "TRACK_FOCUS": 25
+    },
+    {
+      "TRACKS": 3,
+      "TRACK_FOCUS": 49
+    },
+    {
+      "TRACKS": 3,
+      "TRACK_FOCUS": 64
+    },
+    {
+      "INCLUDE_MINERS": 1
+    },
+    {
+      "TRACKS": 3,
+      "INCLUDE_MINERS": 1
+    },
+    {
+      "TRACKS": 4,
+      "INCLUDE_MINERS": 1
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "37,38,39,40",
+      "advance": 7
+    },
+    {
+      "selection": "37,38,39,40,41,42,49,50,51,52",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
