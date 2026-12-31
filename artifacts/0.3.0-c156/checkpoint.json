@@ -1,0 +1,178 @@
+{
+  "commit": "1a4bbcfce98677dbb935df689a9ad66d2bce19b2",
+  "files": {
+    "experiments/m3/archives/c156-c156.json": "0a9df381096d3d0fd46d2373bb3c577baa22fea74e6b009e7907ddf813c49ef7",
+    "experiments/m3/c156/index.html": "5af5740596796275a74e8df9be4aeda9b7e46a6a0796a2d5c62b6c6c09e13e25",
+    "experiments/m3/c156/matches.csv": "bb539a36a3431663b4d2bff085816e45bf6f4bccc2abdd7d89e94877f7e00852",
+    "experiments/m3/c156/summary.json": "02c259926ceed6bc4ea9cc72680f5846383e471f72f82a5d825951ea0a760fa3",
+    "experiments/m3/checks-c156.json": "50f6c782fd486377c4915e86091c8a612ecb354d7e8d92a8a374ef1e6f890b79",
+    "experiments/m3/provenance-c156.json": "73125b60cb0300ec0bdae46a0b43a8c29779f6c1b49fe262d41362f04ed94dfd",
+    "experiments/m3/records/c156-c156.json": "ffe5f98de58823cb55110d5c7775e8852e9b2c5025d0fcdd8272392abafc5202"
+  },
+  "frames": 8809907,
+  "inputs": {
+    "admission": "m3-admission-20261230T162600674182Z",
+    "cross": "m3-cross-20261231T031044467097Z",
+    "hidden": "m3-hidden-20261231T031029768307Z",
+    "proof": "m3-proof-20261231T034649085270Z",
+    "quality": "m3-quality-20261231T031827251160Z",
+    "report": "c156",
+    "score": "m3-c156-matrix-20261231T032231463274Z",
+    "supply": "m3-supply-20261231T030903008162Z",
+    "tag": "m3-c156",
+    "ui": "checks-c156.json"
+  },
+  "kind": "development checkpoint",
+  "module": {
+    "bytes": 104274,
+    "exports": [
+      "on_frame",
+      "on_scenario_start"
+    ],
+    "host_max_pages": 512,
+    "imports": [
+      "find",
+      "frame",
+      "get",
+      "log",
+      "lookup",
+      "order"
+    ],
+    "initial_pages": 17,
+    "sha256": "6a90eede0c65352b0a83a60f76130a07b18e822012fe3222b55fdbb3b2444978"
+  },
+  "peak_stress": 330017,
+  "receipt_sha256": "0b9165fc4354253db1bff96fc352e0b284853fd1e28b7f4e7131d56920197aa4",
+  "reference": "m3-c156-verified",
+  "replay_certificate": "acf0eef5030f39bc600d5c41221b79f199597ea66ebea9ca9842696a381bde6e",
+  "results": "0f73234090be7752280b35ebd38823d6994589c602dc5967ee29385e5a2bb8e1",
+  "scope": "development",
+  "stage": "M3",
+  "strategy": "d800ecec78ca19c769784f36c64ae30204613c87",
+  "tally": {
+    "counts": {
+      "AA": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "AS": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "AY": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "SA": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "SS": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "SY": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "YA": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "YS": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "YY": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      }
+    },
+    "full": true,
+    "healthy": true,
+    "max_p99": 153915,
+    "mirror_wins": 96,
+    "peak": 207581,
+    "ticks": 8809907,
+    "total": 864,
+    "wins": 864
+  },
+  "tests": {
+    "callbacks": {
+      "current": [
+        "seat",
+        "tactics",
+        "countries",
+        "oil",
+        "retire",
+        "sea",
+        "sappers",
+        "readiness",
+        "funding",
+        "formations",
+        "pressure"
+      ],
+      "historical": [
+        "airborne",
+        "patrol",
+        "engineers",
+        "civic",
+        "guardians",
+        "crew",
+        "spacing",
+        "motor",
+        "reserves"
+      ]
+    },
+    "foundations": 162,
+    "host": {
+      "ignored": 1,
+      "passed": 61
+    },
+    "native": {
+      "ignored": 0,
+      "passed": 43
+    },
+    "python": 52,
+    "seats": {
+      "ignored": 0,
+      "passed": 8
+    }
+  }
+}

@@ -1,46 +1,39 @@
 # 绯隼 AI · Scarlet Kestrel
 
-**M3 的 C156 在八张开发图取得 864/864 胜。** 同一模块对 VERA、SkyLyn 各 432/432。美、苏、尤里全部九种组合每组对每位对手各 48/48。美军镜像保持 96/96。8,809,907 步独立复跑和逐局重放已通过。仅为开发成绩，未使用验收地图。
+**0.3.0 · M3 开发版已封存。** C162 在原版《尤里的复仇》1.001 的八张开发图上，用同一份 Wasm 完成 864 局并全胜。独立复跑和重放的 8,788,056 步全部核验一致。美国、苏俄、尤里九种阵营组合中，对 VERA 和 SkyLyn 分别都是每组 48/48。美军镜像保持 P56 的 96/96。
 
-[C156 交互战报](experiments/m3/c156/index.html) · [对阵和用时](docs/M3.md) · [原始计分](runs/m3-c156-matrix-20261231T032231463274Z/score.json) · [公平性审计](docs/M3公平性审计.md) · [实验记录](experiments/m3/README.md) · [交接](STATUS.md) · [C138 历史战报](experiments/m3/c138/index.html)
+[交付模块](artifacts/0.3.0/ScarletKestrel.wasm) · [交付收据](artifacts/0.3.0/receipt.json) · [交互战报](experiments/m3/c162/index.html) · [逐局 CSV](experiments/m3/c162/matches.csv) · [汇总 JSON](experiments/m3/c162/summary.json)
 
-构建后用 `node tests/suite.mjs --history` 验证当前模块和单独保留的历史试验。用 `python -X utf8 -m tools.m3_provenance runs/m3-c156-matrix-20261231T032231463274Z m3-c156 --unified --proof runs/m3-proof-20261231T034649085270Z` 对照 Git、原始日志、环境和控制权。自我博弈只用于诊断，不混入 VERA 或 SkyLyn 赛程。
+| 对手 | 胜局 | 双起点均胜 | 每张图 | 中位步数 | 最长 |
+|---|---:|---:|---:|---:|---:|
+| VERA AI · Adaptive | 432/432 | 216/216 | 54/54 | 7,243.5 | 27,951 |
+| SkyLyn Experimental 0.1.3 | 432/432 | 216/216 | 54/54 | 10,717.5 | 37,482 |
 
-**0.2.1 · P56 已在开发集取得 96/96 胜。** 在原版《尤里的复仇》1.001 的美军镜像赛程上，VERA AI 与 SkyLyn Experimental 0.1.3 均为 48 胜、0 负、0 超时。8 张图全部双起点全胜。所有 969,383 步均通过独立复跑和重放核验。独立地图和其他阵营尚未验收。
+以上为开发成绩。相同地图、种子和交换起点之间有关联。没有开放留出、复验或预留地图，没有启动 M4 或多人。日常客户端、模组和快捷方式保持原样。
 
-[P56 历史冠军](artifacts/0.2.1/ScarletKestrel.wasm)　·　[交互战报](experiments/m2plus/report/index.html)　·　[强化分析](docs/M2强化.md)　·　[进度交接](STATUS.md)　·　[设计与公平边界](docs/设计.md)
+## 使用与复核
 
-## P56 历史复核
-
-在 PowerShell 进入项目根目录，执行下方命令从原始证据重算判决、对照逐帧状态与回放，无须重新比赛。
+本项目只在隔离的原版 1v1 评测环境中加载。机器人必须占用 `StandardPlayer` 席位。推荐先阅读 [交接状态](STATUS.md)、[M3 对阵与复现](docs/M3.md)、[公平性审计](docs/M3公平性审计.md) 和 [设计](docs/设计.md)。打开交互战报后，选择对手和阵营格，再选场次，即可核对命令、己方事件所在的原始文件、终局、逐步哈希、独立录像和 C156 对照。
 
 ```powershell
 Set-Location -LiteralPath 'I:\Red Alert 2\ScarletKestrel'
-python -X utf8 -m tools.m3_baseline
+python -X utf8 -m tools.verify_m3
 ```
 
-M3 工作树下，以上命令从 Git 的原交付标签核验 P56 文件。若需连同 P56 归档和重编一起验证，在其原工作树中执行 `python -X utf8 -m tools.verify_p56 --archives --rebuild`。如需在修改后的开发树里只读复核历史计分与回放，使用下列命令。
+上面的命令会验证本机 0.3.0、计分原件、重放、当前代码、候选、评测器和归档索引。需要逐个读取所有压缩包及其原始文件并重新编译时，使用以下命令。取证时保留 `runs`、`lab` 与 `experiments/m3/archives`，原始日志和 ZIP 不随 Git 传输。
 
 ```powershell
-python -X utf8 -m tools.m2_verify runs/m2-p56-final-20261230T155750798174Z --proof runs/m2-proof-20261230T160150080884Z
+python -X utf8 -m tools.verify_m3 --archives --rebuild
 ```
 
-用预装的独立工具重新运行完整 96 局时，先构建与当前源码一致的工作副本。每次都会建立带时间戳的新目录。
+C162 的 SHA-256 为 `b6765166e3866305f62b5c2ea2e01d7b6309c690dd01749f70b0086276b50150`。策略与评测器标签为 `m3-c162`。运行识别码和全部证据路径见 [封存输入](experiments/m3/seal-final.json)。这个版本已在项目中交付，没有安装进日常游戏。
 
-```powershell
-python -X utf8 -m tools.build bot
-if ($LASTEXITCODE -ne 0) { throw "构建失败" }
-python -X utf8 -m tools.develop reproduce all "Local development repeat" --jobs 6
-```
+## 实验与历史版本
 
-如需对新一轮再独立复跑和单独重放，可将其输出目录作为 tools.m2_verify 的第一个参数并加上 --reproduce --jobs 6。完整重放入口会先检查该轮通过两个独立门槛。仅核对原始成绩时，请使用本节第一条复核命令，不重复计分。
+[实验索引](experiments/m3/README.md) · [1,424 批台账](experiments/m3/trials.csv) · [用时接近上限的局面](experiments/m3/analysis/delta-c162.csv) · [长局试验](experiments/m3/analysis/late-game.md)
 
-## 查看 P56 历史数据
-
-- [交互战报](experiments/m2plus/report/index.html) 可离线查看。选对手和编号查看日志、命令、帧哈希、复验和回放，带加号的 22 个编号从 E29 的失利或超时转为胜利。
-- [逐局 CSV](experiments/m2plus/report/matches.csv) · [汇总 JSON](experiments/m2plus/report/summary.json) · [211 批实验台账](experiments/m2plus/trials.csv) · [本机归档](experiments/m2plus/README.md)。
-- 先前的 [E29 原始报告](docs/M2.md)、[55 批试验](experiments/m2/trials.csv) 和 [历史战报](experiments/m2/report/index.html) 都保持原样。
-- 点击原始证据需要本机 runs 目录。新增 ZIP 仅留在 experiments/m2plus/archives，不随 Git 传输。复核时还会核验原始绝对路径，迁移时保留目录结构和本机证据原件。
+- [C156 独立备份](artifacts/0.3.0-c156/ScarletKestrel.wasm) 首次在九组取得 864/864，并完成 8,809,907 步复验。[战报](experiments/m3/c156/index.html) 与 [检查记录](artifacts/0.3.0-c156/checkpoint.json) 单独保存。C162 保持全部胜场，减少 21,851 步。SS056 增加 832 步。
+- [P56 · 0.2.1](artifacts/0.2.1/ScarletKestrel.wasm) 保留美军镜像 96/96 的 [原战报](experiments/m2plus/report/index.html) 和 [原有 969,383 步证据](docs/M2强化.md)。C162 的 96 局镜像合计 969,049 步。
 
 ## 运行原则
 
@@ -57,17 +50,19 @@ python -X utf8 -m tools.develop reproduce all "Local development repeat" --jobs 
 | 新工作区拉取依赖及编译 | `python -X utf8 -m tools.build setup` |
 | 验证资源和独立副本 | `python -X utf8 -m tools.workspace` |
 | 重建工作副本 | `python -X utf8 -m tools.build bot` |
+| M3 发布版与台账核对 | `python -X utf8 -m tools.verify_m3` |
 | 当前 Wasm 和历史模块回归 | `node tests/suite.mjs --history` |
 | Rust 策略单测 | `cargo +1.99.1 test --manifest-path bot/Cargo.toml --target x86_64-pc-windows-msvc --lib --locked` |
 | Python 计分、隔离、回归 | `python -X utf8 -m unittest discover -s tests -v` |
 | P56 的权限、改道、清场、部署和集火 | `node tests/tactics.mjs artifacts/0.2.1/ScarletKestrel.wasm` |
-| P56 证据包与重编 | `python -X utf8 -m tools.verify_p56 --archives --rebuild` |
+| 只读复核历史冠军 P56 | `python -X utf8 -m tools.m3_baseline` |
+| P56 证据包与重编，仅在 P56 原代码树运行 | `python -X utf8 -m tools.verify_p56 --archives --rebuild` |
 | E29 真实 Wasm 受控观测 | `node tests/seat.mjs artifacts/0.2.0/ScarletKestrel.wasm` |
 | 标准权限和组局测试 | `python -X utf8 -m tools.build engine-tests` |
 | M0 对照、超时与接管夹具 | `python -X utf8 -m tools.arena m0 --jobs 3` |
 | 再核对 16 种开发布局 | `python -X utf8 -m tools.admit` |
-| 仅筛选 VERA 的 16 场配对 | `python -X utf8 -m tools.develop screen v16 "Recorded comparison" --jobs 6` |
-| 列示每批试验结果 | `python -X utf8 -m tools.ledger` |
+| M2 只选 VERA 的 16 场配对 | `python -X utf8 -m tools.develop screen v16 "Recorded comparison" --jobs 6` |
+| M2 历史索引 | `python -X utf8 -m tools.ledger` |
 
 工作候选写入 lab/Bots/ScarletKestrel.wasm，每个新哈希的源码及字节会另存至 lab/candidates。正式评测时，候选和对手按候选哈希隔离在 lab/match-bots。每局保留原始输出、实际席位、每帧状态和审计，重复局另存。禁止覆盖 artifacts 下的交付文件。编译时要让 bot/.cargo/config.toml 生效，根目录下使用 tools.build 已处理。
 
@@ -77,9 +72,9 @@ python -X utf8 -m tools.develop reproduce all "Local development repeat" --jobs 
 | --- | --- |
 | bot、tools、tests | Rust 机器人、局外评测与测试。 |
 | evaluation、patches | [原始清单](evaluation/绯隼AI-原版评测清单.json)、[开发图准入](evaluation/development.json)、冻结规则与评测补丁。 |
-| docs、experiments | [原始规划](docs/绯隼AI-项目规划书.md)、[M0](docs/M0.md)、[M1](docs/M1.md)、[M2](docs/M2.md)、[M2 强化](docs/M2强化.md) 及各阶段记录。 |
+| docs、experiments | [原始规划](docs/绯隼AI-项目规划书.md)、[M0](docs/M0.md)、[M1](docs/M1.md)、[M2](docs/M2.md)、[M2 强化](docs/M2强化.md)、[M3](docs/M3.md) 及各阶段记录。 |
 | external | 固定版本的引擎副本和 SDK，不进入项目外层 Git。 |
 | lab、runs | 构建目录、独立资源和原始证据。 |
-| artifacts | [M1 基线 A](artifacts/0.1.0-a/ScarletKestrel.wasm)、[M1 对照 B](artifacts/0.1.0-b/ScarletKestrel.wasm)、[M2 版本 E29](artifacts/0.2.0/ScarletKestrel.wasm)、[M2 强化 P56](artifacts/0.2.1/ScarletKestrel.wasm)。 |
+| artifacts | [M1 基线 A](artifacts/0.1.0-a/ScarletKestrel.wasm)、[M1 对照 B](artifacts/0.1.0-b/ScarletKestrel.wasm)、[M2 版本 E29](artifacts/0.2.0/ScarletKestrel.wasm)、[M2 强化 P56](artifacts/0.2.1/ScarletKestrel.wasm)、[M3 C156](artifacts/0.3.0-c156/ScarletKestrel.wasm)、[M3 C162](artifacts/0.3.0/ScarletKestrel.wasm)。 |
 
 M1 的旧版工具仅衡量两张图特定开局，不支持使用步兵提前取胜的 M2 功能判定。复核 M1 原始记录使用 `python -X utf8 -m tools.verify runs/round-m1-a-20261230T090229810429Z runs/proof-m1-a-20261230T090645816674Z --all-replays`。本轮只在本机开发，未执行外部发布。SDK 使用 [MIT](artifacts/LICENSE-wasm-sdk.txt)，引擎及补丁涉及的原有代码遵循 external/vera20k/LICENSE-GPL 和 LEGAL.md。禁止上传游戏资产、机器人和实验日志。
