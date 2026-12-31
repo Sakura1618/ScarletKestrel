@@ -1,0 +1,4982 @@
+[
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10285,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 117089,
+        "peak": 184011,
+        "ticks": 10284
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28194,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 105535,
+        "peak": 181091,
+        "ticks": 28193
+      },
+      {
+        "events": {},
+        "guards": 10576,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 128772,
+        "peak": 165779,
+        "ticks": 10575
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20345,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 117244,
+        "peak": 182870,
+        "ticks": 20344
+      },
+      {
+        "events": {},
+        "guards": 9805,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 127570,
+        "peak": 175943,
+        "ticks": 9804
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13266,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 112135,
+        "peak": 198296,
+        "ticks": 13265
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 102894,
+        "peak": 171290,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 87228,
+        "peak": 189799,
+        "ticks": 14389
+      }
+    ],
+    "label": "c98-packs-s1-01",
+    "results": "a93d76dccd003152047a9abdf109b50311742e90cf183f18711a84ddbfaefa33",
+    "run": "m3-c98-packs-s1-01-20261230T215856075047Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "5228ac7a0aaac39d27ec7756ffcea69f4540ad4fb833eaf9153b31234a0796c9",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 128772,
+      "mirror_wins": 0,
+      "peak": 198296,
+      "ticks": 130959,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10935,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 113251,
+        "peak": 169679,
+        "ticks": 10934
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20416,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 111430,
+        "peak": 205598,
+        "ticks": 20415
+      },
+      {
+        "events": {},
+        "guards": 13558,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 116343,
+        "peak": 160523,
+        "ticks": 13557
+      },
+      {
+        "events": {},
+        "guards": 16306,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 124433,
+        "peak": 172367,
+        "ticks": 16305
+      },
+      {
+        "events": {},
+        "guards": 12459,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 124466,
+        "peak": 170571,
+        "ticks": 12458
+      },
+      {
+        "events": {},
+        "guards": 14062,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 123865,
+        "peak": 176998,
+        "ticks": 14061
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17858,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 104830,
+        "peak": 178935,
+        "ticks": 17857
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17661,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 83189,
+        "peak": 170419,
+        "ticks": 17660
+      }
+    ],
+    "label": "c98-packs-s1-02",
+    "results": "78cf6b19520097d4ccae84b3d698d099595a46ea489baad7996ec673ab788458",
+    "run": "m3-c98-packs-s1-02-20261230T220130062840Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 18,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "fdce4ac7fb1c7b4549ad8d4ace5651a9c511a37ca84d0d1a12603b436a32d5b8",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124466,
+      "mirror_wins": 0,
+      "peak": 205598,
+      "ticks": 123247,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 115945,
+        "peak": 170229,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 125999,
+        "peak": 172145,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 116908,
+        "peak": 164883,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 128927,
+        "peak": 191754,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 103294,
+        "peak": 167476,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 111092,
+        "peak": 177507,
+        "ticks": 17240
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20294,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 97122,
+        "peak": 168446,
+        "ticks": 20293
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19253,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78051,
+        "peak": 185220,
+        "ticks": 19252
+      }
+    ],
+    "label": "c98-packs-s1-03",
+    "results": "680ca19f14a0d9402d4723902a59b1aac96f85482a2f1bf5c1807443bd558570",
+    "run": "m3-c98-packs-s1-03-20261230T220405868583Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 22,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "12698625a3aa7265e69166ecd4c7153246271e0810284ea762fb1cfe775505f5",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 128927,
+      "mirror_wins": 0,
+      "peak": 191754,
+      "ticks": 124285,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11013,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 116103,
+        "peak": 173388,
+        "ticks": 11012
+      },
+      {
+        "events": {},
+        "guards": 12651,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 136149,
+        "peak": 181392,
+        "ticks": 12650
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17962,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 119138,
+        "peak": 165110,
+        "ticks": 17961
+      },
+      {
+        "events": {},
+        "guards": 11169,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 132462,
+        "peak": 198465,
+        "ticks": 11168
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24497,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 105106,
+        "peak": 172546,
+        "ticks": 24496
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17644,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 114550,
+        "peak": 178550,
+        "ticks": 17643
+      },
+      {
+        "events": {},
+        "guards": 21915,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 103755,
+        "peak": 174909,
+        "ticks": 21914
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22389,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 86705,
+        "peak": 182362,
+        "ticks": 22388
+      }
+    ],
+    "label": "c98-packs-s1-04",
+    "results": "a23afd30b26442a7a58cf71d6608f6ad03fc856eb174f5274c00e6624060de51",
+    "run": "m3-c98-packs-s1-04-20261230T220635263868Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 25,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "da512ebde7db9aa321548712f845b864954e39b722fbf8f45a967b5b85b58701",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 136149,
+      "mirror_wins": 0,
+      "peak": 198465,
+      "ticks": 139232,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21763,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 103205,
+        "peak": 177383,
+        "ticks": 21762
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20637,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 119690,
+        "peak": 180651,
+        "ticks": 20636
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 119035,
+        "peak": 169641,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 14686,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 125410,
+        "peak": 186025,
+        "ticks": 14685
+      },
+      {
+        "events": {},
+        "guards": 15741,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 120791,
+        "peak": 165963,
+        "ticks": 15740
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18108,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 117553,
+        "peak": 191270,
+        "ticks": 18107
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30838,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 88100,
+        "peak": 172496,
+        "ticks": 30837
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15931,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 82200,
+        "peak": 196515,
+        "ticks": 15930
+      }
+    ],
+    "label": "c98-packs-s1-05",
+    "results": "45fe7bbde2e1a54ec5baa1bc7c211421cd9298fe79ff4cdb91197710824269d1",
+    "run": "m3-c98-packs-s1-05-20261230T220923158499Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 26,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "c1f85d96524a3311eb94e5e3a9ba52bba1c46135db876ecc38dfd2fefade2482",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 125410,
+      "mirror_wins": 0,
+      "peak": 196515,
+      "ticks": 147398,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 26182,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 115898,
+        "peak": 174700,
+        "ticks": 26181
+      },
+      {
+        "events": {},
+        "guards": 12236,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 137740,
+        "peak": 202519,
+        "ticks": 12235
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22682,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 115460,
+        "peak": 196608,
+        "ticks": 22681
+      },
+      {
+        "events": {},
+        "guards": 12556,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 136020,
+        "peak": 198307,
+        "ticks": 12555
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23227,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 106457,
+        "peak": 185393,
+        "ticks": 23226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12900,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 112278,
+        "peak": 197758,
+        "ticks": 12899
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29012,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 84925,
+        "peak": 194567,
+        "ticks": 29011
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19963,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 84942,
+        "peak": 199092,
+        "ticks": 19962
+      }
+    ],
+    "label": "c98-packs-s1-06",
+    "results": "1db18aae9a00a61690a983c2ece9d6fec635c7f76fa63b4afc3de66075187378",
+    "run": "m3-c98-packs-s1-06-20261230T221206824458Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 30,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "610d74d142381eaeabc8fe82c80fd9d4b0fc92131cb9fad398ffdf7ccaa2a8a5",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 137740,
+      "mirror_wins": 0,
+      "peak": 202519,
+      "ticks": 158750,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11310,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 122112,
+        "peak": 216506,
+        "ticks": 11309
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19629,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 119225,
+        "peak": 201141,
+        "ticks": 19628
+      },
+      {
+        "events": {},
+        "guards": 16590,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 121977,
+        "peak": 166487,
+        "ticks": 16589
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20381,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 98912,
+        "peak": 205229,
+        "ticks": 20380
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14574,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 113062,
+        "peak": 187897,
+        "ticks": 14573
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19997,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 110364,
+        "peak": 202563,
+        "ticks": 19996
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21796,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 101153,
+        "peak": 200632,
+        "ticks": 21795
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23285,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 79806,
+        "peak": 192850,
+        "ticks": 23284
+      }
+    ],
+    "label": "c98-packs-s1-07",
+    "results": "ae09459dd5e10a1bbb7e73791fa68a122417d7f1ef7f7d0269b0fa4b453fd4ba",
+    "run": "m3-c98-packs-s1-07-20261230T221505160572Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 32,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "bcd0eb3ab707c8eb6f0b14ff78345a5e530292a981e5fbd23ca6a92716558981",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 122112,
+      "mirror_wins": 0,
+      "peak": 216506,
+      "ticks": 147554,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10581,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 125359,
+        "peak": 201468,
+        "ticks": 10580
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16191,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 125582,
+        "peak": 198817,
+        "ticks": 16190
+      },
+      {
+        "events": {},
+        "guards": 16273,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 125249,
+        "peak": 182703,
+        "ticks": 16272
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16845,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 125779,
+        "peak": 198748,
+        "ticks": 16844
+      },
+      {
+        "events": {},
+        "guards": 14002,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 120584,
+        "peak": 199068,
+        "ticks": 14001
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16663,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 110605,
+        "peak": 196472,
+        "ticks": 16662
+      },
+      {
+        "events": {},
+        "guards": 11372,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 127429,
+        "peak": 205069,
+        "ticks": 11371
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18090,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 84367,
+        "peak": 201719,
+        "ticks": 18089
+      }
+    ],
+    "label": "c98-packs-s1-08",
+    "results": "5b7c8dbe868596d038bff384fa9ce1211c1b4f775c6763fdf0ee806b3ee21f4d",
+    "run": "m3-c98-packs-s1-08-20261230T221801427898Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 35,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "082e058c40e56eec4d3227f01c88e23b1d1d07460e2a6f07463a5e5aaca7c8ca",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 127429,
+      "mirror_wins": 0,
+      "peak": 205069,
+      "ticks": 120009,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 13472,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 128106,
+        "peak": 192675,
+        "ticks": 13471
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24890,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 109879,
+        "peak": 204069,
+        "ticks": 24889
+      },
+      {
+        "events": {},
+        "guards": 11891,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 138736,
+        "peak": 192236,
+        "ticks": 11890
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20017,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 112020,
+        "peak": 199234,
+        "ticks": 20016
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18392,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 116069,
+        "peak": 189302,
+        "ticks": 18391
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14948,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 112753,
+        "peak": 197655,
+        "ticks": 14947
+      },
+      {
+        "events": {},
+        "guards": 17250,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 113344,
+        "peak": 196858,
+        "ticks": 17249
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17477,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 92220,
+        "peak": 191883,
+        "ticks": 17476
+      }
+    ],
+    "label": "c98-packs-s1-09",
+    "results": "6610bb3b486335df5917a639a0302506f752538fc54b015bc0a38de757c9311e",
+    "run": "m3-c98-packs-s1-09-20261230T222033094844Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 38,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "4e263ce4eeb46e5e9d822389ad33358426cd0c658f729b5a41735ed0de8ed3f9",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138736,
+      "mirror_wins": 0,
+      "peak": 204069,
+      "ticks": 138329,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10362,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 128186,
+        "peak": 181762,
+        "ticks": 10361
+      },
+      {
+        "events": {},
+        "guards": 24959,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 115106,
+        "peak": 204705,
+        "ticks": 24958
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20431,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 108759,
+        "peak": 201388,
+        "ticks": 20430
+      },
+      {
+        "events": {},
+        "guards": 12951,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 134936,
+        "peak": 214183,
+        "ticks": 12950
+      },
+      {
+        "events": {},
+        "guards": 15622,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 126802,
+        "peak": 206451,
+        "ticks": 15621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11906,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 124910,
+        "peak": 209430,
+        "ticks": 11905
+      },
+      {
+        "events": {},
+        "guards": 15506,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 112422,
+        "peak": 195132,
+        "ticks": 15505
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21859,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 86459,
+        "peak": 198738,
+        "ticks": 21858
+      }
+    ],
+    "label": "c98-packs-s1-10",
+    "results": "e90ee56efcf8a958679fd3e1028da349bb9c1339ab8c64ae27b54c97a85e9949",
+    "run": "m3-c98-packs-s1-10-20261230T222315193654Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 42,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "31d1b8eba3bc5b6325474d105f1a33e4866a13a4771261de401d14e0ac2a40b6",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 134936,
+      "mirror_wins": 0,
+      "peak": 214183,
+      "ticks": 133588,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22325,
+        "key": "SS001",
+        "outcome": "loss",
+        "p99": 124690,
+        "peak": 196752,
+        "ticks": 22324
+      },
+      {
+        "events": {},
+        "guards": 15200,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 150229,
+        "peak": 208182,
+        "ticks": 15199
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18229,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 119209,
+        "peak": 186183,
+        "ticks": 18228
+      },
+      {
+        "events": {},
+        "guards": 10548,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 152123,
+        "peak": 201666,
+        "ticks": 10547
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20290,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 110234,
+        "peak": 193379,
+        "ticks": 20289
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14152,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 108646,
+        "peak": 218718,
+        "ticks": 14151
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21600,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 98897,
+        "peak": 197361,
+        "ticks": 21599
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17907,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 99161,
+        "peak": 205864,
+        "ticks": 17906
+      }
+    ],
+    "label": "c98-packs-s1-11",
+    "results": "808a75be47e936b886213b1863597bbcc89bf03181c53b4dbf4a4122c7f72b43",
+    "run": "m3-c98-packs-s1-11-20261230T222554864786Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 48,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "472d029057bcc5fa85e579f97fa71674827e27550874f0d6eca0424a673b263a",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 152123,
+      "mirror_wins": 0,
+      "peak": 218718,
+      "ticks": 140243,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 13299,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 130327,
+        "peak": 190230,
+        "ticks": 13298
+      },
+      {
+        "events": {},
+        "guards": 14570,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 134930,
+        "peak": 226801,
+        "ticks": 14569
+      },
+      {
+        "events": {},
+        "guards": 10315,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 117045,
+        "peak": 186889,
+        "ticks": 10314
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14559,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 113324,
+        "peak": 201361,
+        "ticks": 14558
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21095,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 111141,
+        "peak": 196520,
+        "ticks": 21094
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23091,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 107958,
+        "peak": 192986,
+        "ticks": 23090
+      },
+      {
+        "events": {},
+        "guards": 11061,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 121946,
+        "peak": 185357,
+        "ticks": 11060
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18120,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 96543,
+        "peak": 194235,
+        "ticks": 18119
+      }
+    ],
+    "label": "c98-packs-s1-12",
+    "results": "61f7be730bcb7ad1c4ed8b78c4e9368ddf2efde5dccb86dd3baad50271d78e23",
+    "run": "m3-c98-packs-s1-12-20261230T222835009500Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 0,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "1c7d163e6b2feed997284c796d9c8777ab675b0189c732674ab5ed41f0b57a45",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 134930,
+      "mirror_wins": 0,
+      "peak": 226801,
+      "ticks": 126102,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12485,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 124757,
+        "peak": 191033,
+        "ticks": 12484
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21833,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 125770,
+        "peak": 203677,
+        "ticks": 21832
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20951,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 108764,
+        "peak": 186353,
+        "ticks": 20950
+      },
+      {
+        "events": {},
+        "guards": 14238,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 133605,
+        "peak": 193879,
+        "ticks": 14237
+      },
+      {
+        "events": {},
+        "guards": 14002,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 113767,
+        "peak": 177905,
+        "ticks": 14001
+      },
+      {
+        "events": {},
+        "guards": 14120,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 126934,
+        "peak": 188684,
+        "ticks": 14119
+      },
+      {
+        "events": {},
+        "guards": 11068,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 124892,
+        "peak": 174799,
+        "ticks": 11067
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24764,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 79254,
+        "peak": 196948,
+        "ticks": 24763
+      }
+    ],
+    "label": "c98-packs-s1-13",
+    "results": "57ee79d19a3af14c212ae1a06ca9e1018d504ee173a8feca312acc3c5156e506",
+    "run": "m3-c98-packs-s1-13-20261230T223111048358Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 1,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "802900c092791a6bb6e7242968f53029adc49befaecef284b09df485da3455f9",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 133605,
+      "mirror_wins": 0,
+      "peak": 203677,
+      "ticks": 133453,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8970,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 124587,
+        "peak": 184709,
+        "ticks": 8969
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17360,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 124790,
+        "peak": 186527,
+        "ticks": 17359
+      },
+      {
+        "events": {},
+        "guards": 10275,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 131304,
+        "peak": 183435,
+        "ticks": 10274
+      },
+      {
+        "events": {},
+        "guards": 12466,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 132970,
+        "peak": 217919,
+        "ticks": 12465
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18883,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 109232,
+        "peak": 175288,
+        "ticks": 18882
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18715,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 105892,
+        "peak": 195557,
+        "ticks": 18714
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17812,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 111551,
+        "peak": 177870,
+        "ticks": 17811
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15695,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 89381,
+        "peak": 185383,
+        "ticks": 15694
+      }
+    ],
+    "label": "c98-packs-s1-14",
+    "results": "cccd58aab0532803f3299aa2d858094de435d75e4fcaf2acf9b3228300e6529a",
+    "run": "m3-c98-packs-s1-14-20261230T223408591181Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 2,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "08697c183b65a2cdf3c4eccc52da5d58cc8e4c6eb306cf88cbc35791536fa6e1",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 132970,
+      "mirror_wins": 0,
+      "peak": 217919,
+      "ticks": 120168,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9241,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 121015,
+        "peak": 188093,
+        "ticks": 9240
+      },
+      {
+        "events": {},
+        "guards": 11897,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 133913,
+        "peak": 186726,
+        "ticks": 11896
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24411,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 96015,
+        "peak": 176263,
+        "ticks": 24410
+      },
+      {
+        "events": {},
+        "guards": 12277,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 135497,
+        "peak": 186837,
+        "ticks": 12276
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20694,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 102728,
+        "peak": 181790,
+        "ticks": 20693
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14628,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 110073,
+        "peak": 188223,
+        "ticks": 14627
+      },
+      {
+        "events": {},
+        "guards": 17958,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 119091,
+        "peak": 170884,
+        "ticks": 17957
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21003,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 87971,
+        "peak": 185650,
+        "ticks": 21002
+      }
+    ],
+    "label": "c98-packs-s1-15",
+    "results": "125bbe3fc13992f2e04d91b4da81def24407bef666223e816d662134b8d794c6",
+    "run": "m3-c98-packs-s1-15-20261230T223648334124Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 4,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "cefba4586232d6944fb5717e5736f3a0931078d22570bbff1011e193fbce4ea7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135497,
+      "mirror_wins": 0,
+      "peak": 188223,
+      "ticks": 132101,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 16931,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 121107,
+        "peak": 171008,
+        "ticks": 16930
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19298,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 106101,
+        "peak": 188002,
+        "ticks": 19297
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 126598,
+        "peak": 175916,
+        "ticks": 13221
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15432,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 102531,
+        "peak": 196982,
+        "ticks": 15431
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16592,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 107297,
+        "peak": 178217,
+        "ticks": 16591
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13215,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 106177,
+        "peak": 203781,
+        "ticks": 13214
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18231,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 110230,
+        "peak": 177146,
+        "ticks": 18230
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21644,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 85175,
+        "peak": 180633,
+        "ticks": 21643
+      }
+    ],
+    "label": "c98-packs-s1-16",
+    "results": "9313b477914fa40b4180f7059d6f37b47dcc0cd65c04a30f540e78cdbe4747fe",
+    "run": "m3-c98-packs-s1-16-20261230T223921952468Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 5,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "262d0a8b1f146211222bfb2f5b99775eb6ac10f049f3e890db79665da7c5da26",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 126598,
+      "mirror_wins": 0,
+      "peak": 203781,
+      "ticks": 134557,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9757,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 118533,
+        "peak": 186055,
+        "ticks": 9756
+      },
+      {
+        "events": {},
+        "guards": 12351,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 129630,
+        "peak": 184514,
+        "ticks": 12350
+      },
+      {
+        "events": {},
+        "guards": 13282,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 122118,
+        "peak": 175346,
+        "ticks": 13281
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 12370,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 102076,
+        "peak": 191663,
+        "ticks": 12369
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17352,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 86804,
+        "peak": 175631,
+        "ticks": 17351
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27218,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100947,
+        "peak": 186042,
+        "ticks": 27217
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14496,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90286,
+        "peak": 187952,
+        "ticks": 14495
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15783,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 90477,
+        "peak": 187954,
+        "ticks": 15782
+      }
+    ],
+    "label": "c98-packs-s1-17",
+    "results": "55f57d8e988f43e0805e6f9f13ee8e8a0c9d310a9963ea4207aefd66f4e93bcb",
+    "run": "m3-c98-packs-s1-17-20261230T224207337932Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 6,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "78d1f6a5b29106326b5c07e091ee55e2d903fe793dfd2350ae7b0cdcad3060d8",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 129630,
+      "mirror_wins": 0,
+      "peak": 191663,
+      "ticks": 122601,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11205,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 124586,
+        "peak": 184935,
+        "ticks": 11204
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16302,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 105397,
+        "peak": 200197,
+        "ticks": 16301
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14478,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 105591,
+        "peak": 180143,
+        "ticks": 14477
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23636,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 100877,
+        "peak": 198586,
+        "ticks": 23635
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17812,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 111609,
+        "peak": 199861,
+        "ticks": 17811
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14952,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 101431,
+        "peak": 203973,
+        "ticks": 14951
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15200,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 86538,
+        "peak": 205821,
+        "ticks": 15199
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24113,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 72502,
+        "peak": 209336,
+        "ticks": 24112
+      }
+    ],
+    "label": "c98-packs-s1-18",
+    "results": "b9177fe39463d9820ba109f71f105dcbb69d9b0e3cd0e673cd05e67edc40cdaa",
+    "run": "m3-c98-packs-s1-18-20261230T224444829658Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 8,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "11567ac8fc0d560f543290bd77e880e8e6dc2612aedab8e746b79a468bf9a503",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124586,
+      "mirror_wins": 0,
+      "peak": 209336,
+      "ticks": 137690,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10898,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 130718,
+        "peak": 170820,
+        "ticks": 10897
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21164,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 98956,
+        "peak": 193826,
+        "ticks": 21163
+      },
+      {
+        "events": {},
+        "guards": 9758,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 129062,
+        "peak": 208565,
+        "ticks": 9757
+      },
+      {
+        "events": {},
+        "guards": 13727,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 132244,
+        "peak": 198153,
+        "ticks": 13726
+      },
+      {
+        "events": {},
+        "guards": 15682,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 117209,
+        "peak": 194944,
+        "ticks": 15681
+      },
+      {
+        "events": {},
+        "guards": 12563,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 124619,
+        "peak": 193908,
+        "ticks": 12562
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19559,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90459,
+        "peak": 176517,
+        "ticks": 19558
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17660,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 111036,
+        "peak": 205435,
+        "ticks": 17659
+      }
+    ],
+    "label": "c98-packs-s1-19",
+    "results": "8673cbd87b71c412130cc26761905af8eb439b8457c89d7f11de7f25a90f9ce0",
+    "run": "m3-c98-packs-s1-19-20261230T224740538684Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 16,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "6958b574635be6177377528a4696b9c2b39c488811d2e55a543e5978df801907",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 132244,
+      "mirror_wins": 0,
+      "peak": 208565,
+      "ticks": 121003,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9149,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 132827,
+        "peak": 176340,
+        "ticks": 9148
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17968,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 125772,
+        "peak": 196047,
+        "ticks": 17967
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18293,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 113668,
+        "peak": 176748,
+        "ticks": 18292
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16508,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 124478,
+        "peak": 206010,
+        "ticks": 16507
+      },
+      {
+        "events": {},
+        "guards": 10012,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 129263,
+        "peak": 180765,
+        "ticks": 10011
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17921,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 96700,
+        "peak": 202649,
+        "ticks": 17920
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21218,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 104955,
+        "peak": 172625,
+        "ticks": 21217
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16379,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 96958,
+        "peak": 200739,
+        "ticks": 16378
+      }
+    ],
+    "label": "c98-packs-s1-20",
+    "results": "45cb1a040e80f1512bb6b2907b3dbf97e778ecba05574dd6675b4c28ea9e0c76",
+    "run": "m3-c98-packs-s1-20-20261230T225013066722Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 22,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "f1a26b8c48a9ba663b0b1c2816798d6dcebc2ceb0c8f1dd7cdac8425bc86fbb4",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 132827,
+      "mirror_wins": 0,
+      "peak": 206010,
+      "ticks": 127440,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 14242,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 119148,
+        "peak": 169906,
+        "ticks": 14241
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16000,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 134011,
+        "peak": 202413,
+        "ticks": 15999
+      },
+      {
+        "events": {},
+        "guards": 16942,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 120826,
+        "peak": 179995,
+        "ticks": 16941
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18272,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 115616,
+        "peak": 163913,
+        "ticks": 18271
+      },
+      {
+        "events": {},
+        "guards": 9352,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 126009,
+        "peak": 180518,
+        "ticks": 9351
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12033,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 101616,
+        "peak": 195052,
+        "ticks": 12032
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17427,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 98363,
+        "peak": 172277,
+        "ticks": 17426
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20814,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 89398,
+        "peak": 193320,
+        "ticks": 20813
+      }
+    ],
+    "label": "c98-packs-s1-21",
+    "results": "8d17b7040e1547b2db0b3f90b04bfd59b31c8c15c4df11d96d6ff272571d73f7",
+    "run": "m3-c98-packs-s1-21-20261230T225234054034Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 26,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "0b56b2a8a527329fbcaa3bdd820c85d93ac4acd4940f57dd9619876ba9a398a9",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 134011,
+      "mirror_wins": 0,
+      "peak": 202413,
+      "ticks": 125074,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9302,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 109434,
+        "peak": 153714,
+        "ticks": 9301
+      },
+      {
+        "events": {},
+        "guards": 15860,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 127514,
+        "peak": 200456,
+        "ticks": 15859
+      },
+      {
+        "events": {},
+        "guards": 12050,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 122444,
+        "peak": 172717,
+        "ticks": 12049
+      },
+      {
+        "events": {},
+        "guards": 14286,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 136604,
+        "peak": 177670,
+        "ticks": 14285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19248,
+        "key": "SS005",
+        "outcome": "loss",
+        "p99": 96996,
+        "peak": 166324,
+        "ticks": 19247
+      },
+      {
+        "events": {},
+        "guards": 9622,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 134534,
+        "peak": 200644,
+        "ticks": 9621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20288,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 107637,
+        "peak": 158914,
+        "ticks": 20287
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17168,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 86006,
+        "peak": 190950,
+        "ticks": 17167
+      }
+    ],
+    "label": "c98-packs-s1-22",
+    "results": "c50c048341b166df320078997fab2ad698146adaacd2b90c96fb71331ebf8215",
+    "run": "m3-c98-packs-s1-22-20261230T225512902373Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 0
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "44782b18a0c1fc5ec2f0a5851575c4429c3addf6bc5ee07b057239186fd4fd64",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 136604,
+      "mirror_wins": 0,
+      "peak": 200644,
+      "ticks": 117816,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8878,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 121411,
+        "peak": 188532,
+        "ticks": 8877
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28977,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 110341,
+        "peak": 179050,
+        "ticks": 28976
+      },
+      {
+        "events": {},
+        "guards": 11228,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 128467,
+        "peak": 182045,
+        "ticks": 11227
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19877,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 105082,
+        "peak": 183914,
+        "ticks": 19876
+      },
+      {
+        "events": {},
+        "guards": 17752,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 113262,
+        "peak": 184397,
+        "ticks": 17751
+      },
+      {
+        "events": {},
+        "guards": 14870,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 130840,
+        "peak": 197485,
+        "ticks": 14869
+      },
+      {
+        "events": {},
+        "guards": 20386,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 118915,
+        "peak": 158820,
+        "ticks": 20385
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15856,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 86050,
+        "peak": 197020,
+        "ticks": 15855
+      }
+    ],
+    "label": "c98-packs-s1-23",
+    "results": "123c0701873c296faa3613b993962de7e5fc995c1bdacf12cf25fc745b9adcb9",
+    "run": "m3-c98-packs-s1-23-20261230T225749208875Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 240
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "65e04fbd57b765bdf9179549a54a025352b5845ba3aab567fbf24e3981c883d3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 130840,
+      "mirror_wins": 0,
+      "peak": 197485,
+      "ticks": 137816,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10045,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 116539,
+        "peak": 179226,
+        "ticks": 10044
+      },
+      {
+        "events": {},
+        "guards": 11570,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 139278,
+        "peak": 193636,
+        "ticks": 11569
+      },
+      {
+        "events": {},
+        "guards": 11118,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 132285,
+        "peak": 189224,
+        "ticks": 11117
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18879,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 98258,
+        "peak": 200076,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 9061,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 125214,
+        "peak": 183350,
+        "ticks": 9060
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16857,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 117534,
+        "peak": 199593,
+        "ticks": 16856
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23892,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 94977,
+        "peak": 180328,
+        "ticks": 23891
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19428,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 82022,
+        "peak": 195838,
+        "ticks": 19427
+      }
+    ],
+    "label": "c98-packs-s1-24",
+    "results": "fa61d3082be15b35c59a613defa8c54834052cab1031ca95cefff9f8e8f3fe83",
+    "run": "m3-c98-packs-s1-24-20261230T230018370284Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 840
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "7e7930346f0f25fc7337f5c351e3b0a7111f81f7da9521a460da11cf1f84e74f",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139278,
+      "mirror_wins": 0,
+      "peak": 200076,
+      "ticks": 120842,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8416,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 106632,
+        "peak": 149132,
+        "ticks": 8415
+      },
+      {
+        "events": {},
+        "guards": 7888,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 102873,
+        "peak": 143995,
+        "ticks": 7887
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "SS025",
+        "outcome": "timeout",
+        "p99": 114639,
+        "peak": 170126,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 6797,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 108363,
+        "peak": 165634,
+        "ticks": 6796
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27125,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 103852,
+        "peak": 157952,
+        "ticks": 27124
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27297,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 86171,
+        "peak": 197953,
+        "ticks": 27296
+      },
+      {
+        "events": {},
+        "guards": 15461,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 110055,
+        "peak": 138510,
+        "ticks": 15460
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17857,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 89233,
+        "peak": 175963,
+        "ticks": 17856
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20414,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 98691,
+        "peak": 141944,
+        "ticks": 20413
+      },
+      {
+        "events": {},
+        "guards": 12024,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 121121,
+        "peak": 171079,
+        "ticks": 12023
+      },
+      {
+        "events": {},
+        "guards": 8578,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 115559,
+        "peak": 165456,
+        "ticks": 8577
+      },
+      {
+        "events": {},
+        "guards": 9399,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 116623,
+        "peak": 165077,
+        "ticks": 9398
+      },
+      {
+        "events": {},
+        "guards": 11341,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 109765,
+        "peak": 149815,
+        "ticks": 11340
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20605,
+        "key": "SS074",
+        "outcome": "loss",
+        "p99": 57192,
+        "peak": 177573,
+        "ticks": 20604
+      },
+      {
+        "events": {},
+        "guards": 8579,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 103833,
+        "peak": 145082,
+        "ticks": 8578
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20128,
+        "key": "SS088",
+        "outcome": "loss",
+        "p99": 82663,
+        "peak": 153504,
+        "ticks": 20127
+      }
+    ],
+    "label": "c98-packs-s2-22",
+    "results": "4d1357293aea16015ffbd1a858e460d4e1a6c626250c6914e826c2f24cf596cb",
+    "run": "m3-c98-packs-s2-22-20261230T230253190377Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 0
+      },
+      "stage": 2,
+      "variant": 22
+    },
+    "sha256": "44782b18a0c1fc5ec2f0a5851575c4429c3addf6bc5ee07b057239186fd4fd64",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "timeout": 1,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 121121,
+      "mirror_wins": 0,
+      "peak": 197953,
+      "ticks": 261894,
+      "total": 16,
+      "wins": 9
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7811,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 110210,
+        "peak": 164827,
+        "ticks": 7810
+      },
+      {
+        "events": {},
+        "guards": 8369,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 98256,
+        "peak": 169303,
+        "ticks": 8368
+      },
+      {
+        "events": {},
+        "guards": 6802,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 118975,
+        "peak": 185063,
+        "ticks": 6801
+      },
+      {
+        "events": {},
+        "guards": 6587,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 114092,
+        "peak": 169968,
+        "ticks": 6586
+      },
+      {
+        "events": {},
+        "guards": 12091,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 112872,
+        "peak": 191730,
+        "ticks": 12090
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19336,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 90916,
+        "peak": 186757,
+        "ticks": 19335
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14535,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 96906,
+        "peak": 190477,
+        "ticks": 14534
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16118,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 113990,
+        "peak": 184018,
+        "ticks": 16117
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15894,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 130554,
+        "peak": 175807,
+        "ticks": 15893
+      },
+      {
+        "events": {},
+        "guards": 13430,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 124870,
+        "peak": 185921,
+        "ticks": 13429
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 25191,
+        "key": "SS061",
+        "outcome": "loss",
+        "p99": 77192,
+        "peak": 183289,
+        "ticks": 25190
+      },
+      {
+        "events": {},
+        "guards": 11655,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 107508,
+        "peak": 211553,
+        "ticks": 11654
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24277,
+        "key": "SS073",
+        "outcome": "loss",
+        "p99": 81740,
+        "peak": 193746,
+        "ticks": 24276
+      },
+      {
+        "events": {},
+        "guards": 9731,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 90000,
+        "peak": 168406,
+        "ticks": 9730
+      },
+      {
+        "events": {},
+        "guards": 8103,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 94246,
+        "peak": 176989,
+        "ticks": 8102
+      },
+      {
+        "events": {},
+        "guards": 26604,
+        "key": "SS088",
+        "outcome": "loss",
+        "p99": 83537,
+        "peak": 149676,
+        "ticks": 26603
+      }
+    ],
+    "label": "c98-packs-s2-19",
+    "results": "fb4cff0369567ef0aee3eb022db73e5ef74adc29f67c1b36e239d8179b10f492",
+    "run": "m3-c98-packs-s2-19-20261230T230651760697Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 16,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 2,
+      "variant": 19
+    },
+    "sha256": "6958b574635be6177377528a4696b9c2b39c488811d2e55a543e5978df801907",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 7,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 130554,
+      "mirror_wins": 0,
+      "peak": 211553,
+      "ticks": 226518,
+      "total": 16,
+      "wins": 9
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7902,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 99654,
+        "peak": 166241,
+        "ticks": 7901
+      },
+      {
+        "events": {},
+        "guards": 9592,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75468,
+        "peak": 131234,
+        "ticks": 9591
+      },
+      {
+        "events": {},
+        "guards": 6686,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 103792,
+        "peak": 155247,
+        "ticks": 6685
+      },
+      {
+        "events": {},
+        "guards": 7017,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 97786,
+        "peak": 154429,
+        "ticks": 7016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15362,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 106898,
+        "peak": 158545,
+        "ticks": 15361
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17127,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 85910,
+        "peak": 173575,
+        "ticks": 17126
+      },
+      {
+        "events": {},
+        "guards": 9917,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 102862,
+        "peak": 125635,
+        "ticks": 9916
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20236,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 86553,
+        "peak": 158290,
+        "ticks": 20235
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23908,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 115489,
+        "peak": 151494,
+        "ticks": 23907
+      },
+      {
+        "events": {},
+        "guards": 11254,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 117089,
+        "peak": 156010,
+        "ticks": 11253
+      },
+      {
+        "events": {},
+        "guards": 7591,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 107221,
+        "peak": 146688,
+        "ticks": 7590
+      },
+      {
+        "events": {},
+        "guards": 8893,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 111866,
+        "peak": 164160,
+        "ticks": 8892
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18739,
+        "key": "SS073",
+        "outcome": "loss",
+        "p99": 84421,
+        "peak": 158136,
+        "ticks": 18738
+      },
+      {
+        "events": {},
+        "guards": 6900,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 96878,
+        "peak": 167261,
+        "ticks": 6899
+      },
+      {
+        "events": {},
+        "guards": 7755,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 98914,
+        "peak": 145557,
+        "ticks": 7754
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "SS088",
+        "outcome": "timeout",
+        "p99": 64425,
+        "peak": 131892,
+        "ticks": 40000
+      }
+    ],
+    "label": "c98-packs-s2-02",
+    "results": "20249ef9f64ab026dcec3a78c9de5ef9f800dc33eb1a1aa1e35cfb3d37cbfee7",
+    "run": "m3-c98-packs-s2-02-20261230T231026461665Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 18,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "fdce4ac7fb1c7b4549ad8d4ace5651a9c511a37ca84d0d1a12603b436a32d5b8",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "timeout": 1,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 117089,
+      "mirror_wins": 0,
+      "peak": 173575,
+      "ticks": 218864,
+      "total": 16,
+      "wins": 10
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 101455,
+        "peak": 164654,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 84403,
+        "peak": 161427,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 108203,
+        "peak": 169838,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 103843,
+        "peak": 154244,
+        "ticks": 7153
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 35292,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 108086,
+        "peak": 157108,
+        "ticks": 35291
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17934,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 84120,
+        "peak": 175287,
+        "ticks": 17933
+      },
+      {
+        "events": {},
+        "guards": 14920,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 108204,
+        "peak": 134326,
+        "ticks": 14919
+      },
+      {
+        "events": {},
+        "guards": 10890,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 105279,
+        "peak": 175410,
+        "ticks": 10889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19416,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 116748,
+        "peak": 150444,
+        "ticks": 19415
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 117534,
+        "peak": 150347,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 108014,
+        "peak": 148116,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 127130,
+        "peak": 165480,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 103787,
+        "peak": 157315,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 92283,
+        "peak": 161024,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 114342,
+        "peak": 165742,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 107628,
+        "peak": 151723,
+        "ticks": 7933
+      }
+    ],
+    "label": "c98-packs-s2-03",
+    "results": "fa6464056a178aafb5a883bcd5481242b03424786cd994d190ccfd7781b93eab",
+    "run": "m3-c98-packs-s2-03-20261230T231427553029Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 22,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 2,
+      "variant": 3
+    },
+    "sha256": "12698625a3aa7265e69166ecd4c7153246271e0810284ea762fb1cfe775505f5",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 127130,
+      "mirror_wins": 0,
+      "peak": 175410,
+      "ticks": 188167,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 9435,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 88580,
+        "peak": 163003,
+        "ticks": 9434
+      },
+      {
+        "events": {},
+        "guards": 7648,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 94526,
+        "peak": 153012,
+        "ticks": 7647
+      },
+      {
+        "events": {},
+        "guards": 7602,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 105978,
+        "peak": 171373,
+        "ticks": 7601
+      },
+      {
+        "events": {},
+        "guards": 8617,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 87336,
+        "peak": 168590,
+        "ticks": 8616
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15296,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 105482,
+        "peak": 163031,
+        "ticks": 15295
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24244,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75759,
+        "peak": 199559,
+        "ticks": 24243
+      },
+      {
+        "events": {},
+        "guards": 15103,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 103702,
+        "peak": 137090,
+        "ticks": 15102
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23143,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 83647,
+        "peak": 177038,
+        "ticks": 23142
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23135,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 110254,
+        "peak": 156415,
+        "ticks": 23134
+      },
+      {
+        "events": {},
+        "guards": 9088,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 115583,
+        "peak": 157065,
+        "ticks": 9087
+      },
+      {
+        "events": {},
+        "guards": 8328,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 114895,
+        "peak": 185718,
+        "ticks": 8327
+      },
+      {
+        "events": {},
+        "guards": 9226,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 118545,
+        "peak": 193198,
+        "ticks": 9225
+      },
+      {
+        "events": {},
+        "guards": 10185,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 104457,
+        "peak": 176236,
+        "ticks": 10184
+      },
+      {
+        "events": {},
+        "guards": 6578,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 111431,
+        "peak": 185717,
+        "ticks": 6577
+      },
+      {
+        "events": {},
+        "guards": 7936,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 102044,
+        "peak": 159016,
+        "ticks": 7935
+      },
+      {
+        "events": {},
+        "guards": 11453,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 90904,
+        "peak": 162743,
+        "ticks": 11452
+      }
+    ],
+    "label": "c98-packs-s2-13",
+    "results": "85cceab6fed5be74d2234ee36abc050b41ae9fdc3134b6bbf8ab2d5b50bfe8c0",
+    "run": "m3-c98-packs-s2-13-20261230T231734096407Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 1,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 2,
+      "variant": 13
+    },
+    "sha256": "802900c092791a6bb6e7242968f53029adc49befaecef284b09df485da3455f9",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 12
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 118545,
+      "mirror_wins": 0,
+      "peak": 199559,
+      "ticks": 197001,
+      "total": 16,
+      "wins": 12
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7857,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 104970,
+        "peak": 156876,
+        "ticks": 7856
+      },
+      {
+        "events": {},
+        "guards": 8359,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 80490,
+        "peak": 163884,
+        "ticks": 8358
+      },
+      {
+        "events": {},
+        "guards": 6751,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 117295,
+        "peak": 182021,
+        "ticks": 6750
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 108363,
+        "peak": 177145,
+        "ticks": 7242
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 29223,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 115570,
+        "peak": 168704,
+        "ticks": 29222
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 28995,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 78465,
+        "peak": 185741,
+        "ticks": 28994
+      },
+      {
+        "events": {},
+        "guards": 22528,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 108225,
+        "peak": 150975,
+        "ticks": 22527
+      },
+      {
+        "events": {},
+        "guards": 9800,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 113155,
+        "peak": 163246,
+        "ticks": 9799
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17253,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 101971,
+        "peak": 144307,
+        "ticks": 17252
+      },
+      {
+        "events": {},
+        "guards": 12074,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 122688,
+        "peak": 151784,
+        "ticks": 12073
+      },
+      {
+        "events": {},
+        "guards": 8527,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 116547,
+        "peak": 168203,
+        "ticks": 8526
+      },
+      {
+        "events": {},
+        "guards": 8731,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 124175,
+        "peak": 169836,
+        "ticks": 8730
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20782,
+        "key": "SS073",
+        "outcome": "loss",
+        "p99": 80768,
+        "peak": 163823,
+        "ticks": 20781
+      },
+      {
+        "events": {},
+        "guards": 7445,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 107368,
+        "peak": 162692,
+        "ticks": 7444
+      },
+      {
+        "events": {},
+        "guards": 8170,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 105473,
+        "peak": 143899,
+        "ticks": 8169
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19152,
+        "key": "SS088",
+        "outcome": "loss",
+        "p99": 109716,
+        "peak": 149551,
+        "ticks": 19151
+      }
+    ],
+    "label": "c98-packs-s2-23",
+    "results": "4b403cc198ef64449b90896866bef6712b8bdd63ddce60e1612f8b28456b0344",
+    "run": "m3-c98-packs-s2-23-20261230T232115349668Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 240
+      },
+      "stage": 2,
+      "variant": 23
+    },
+    "sha256": "65e04fbd57b765bdf9179549a54a025352b5845ba3aab567fbf24e3981c883d3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 11
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124175,
+      "mirror_wins": 0,
+      "peak": 185741,
+      "ticks": 222874,
+      "total": 16,
+      "wins": 11
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 115945,
+        "peak": 170229,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 125999,
+        "peak": 172145,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 116908,
+        "peak": 164883,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 128927,
+        "peak": 191754,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 103294,
+        "peak": 167476,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 111092,
+        "peak": 177507,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 101455,
+        "peak": 164654,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 84403,
+        "peak": 161427,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 98439,
+        "peak": 170168,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 97529,
+        "peak": 143818,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 99634,
+        "peak": 166936,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 99471,
+        "peak": 164772,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 108203,
+        "peak": 169838,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 103843,
+        "peak": 154244,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 108203,
+        "peak": 163551,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 89099,
+        "peak": 153462,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 97012,
+        "peak": 165275,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 95352,
+        "peak": 157872,
+        "ticks": 8061
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 35292,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 108086,
+        "peak": 157108,
+        "ticks": 35291
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17934,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 84120,
+        "peak": 175287,
+        "ticks": 17933
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20294,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 97122,
+        "peak": 168446,
+        "ticks": 20293
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19253,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78051,
+        "peak": 185220,
+        "ticks": 19252
+      },
+      {
+        "events": {},
+        "guards": 14920,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 108204,
+        "peak": 134326,
+        "ticks": 14919
+      },
+      {
+        "events": {},
+        "guards": 10890,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 105279,
+        "peak": 175410,
+        "ticks": 10889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19416,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 116748,
+        "peak": 150444,
+        "ticks": 19415
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 117534,
+        "peak": 150347,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 13197,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 110768,
+        "peak": 141900,
+        "ticks": 13196
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 115578,
+        "peak": 161434,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 115924,
+        "peak": 152991,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 119566,
+        "peak": 157400,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 108014,
+        "peak": 148116,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 127130,
+        "peak": 165480,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 110998,
+        "peak": 145217,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 106241,
+        "peak": 172000,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 117755,
+        "peak": 159106,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 115966,
+        "peak": 176047,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 103787,
+        "peak": 157315,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 92283,
+        "peak": 161024,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 97589,
+        "peak": 150487,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 101213,
+        "peak": 164915,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 104817,
+        "peak": 161527,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 113672,
+        "peak": 145862,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 105297,
+        "peak": 174464,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 74178,
+        "peak": 118539,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 114342,
+        "peak": 165742,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 107628,
+        "peak": 151723,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 112177,
+        "peak": 173693,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 107777,
+        "peak": 166563,
+        "ticks": 8020
+      }
+    ],
+    "label": "c98-packs-s3-03",
+    "results": "3672e22297f912d7a9f8888881991220c9edaa134b741942f87a0535311dbadf",
+    "run": "m3-c98-packs-s3-03-20261230T232516657617Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 3,
+        "RUSH_SQUAD": 22,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 3,
+      "variant": 3
+    },
+    "sha256": "12698625a3aa7265e69166ecd4c7153246271e0810284ea762fb1cfe775505f5",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "win": 42
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 128927,
+      "mirror_wins": 0,
+      "peak": 191754,
+      "ticks": 536704,
+      "total": 48,
+      "wins": 42
+    }
+  },
+  {
+    "change": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12485,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 124757,
+        "peak": 191033,
+        "ticks": 12484
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21833,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 125770,
+        "peak": 203677,
+        "ticks": 21832
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20951,
+        "key": "SS003",
+        "outcome": "loss",
+        "p99": 108764,
+        "peak": 186353,
+        "ticks": 20950
+      },
+      {
+        "events": {},
+        "guards": 14238,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 133605,
+        "peak": 193879,
+        "ticks": 14237
+      },
+      {
+        "events": {},
+        "guards": 14002,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 113767,
+        "peak": 177905,
+        "ticks": 14001
+      },
+      {
+        "events": {},
+        "guards": 14120,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 126934,
+        "peak": 188684,
+        "ticks": 14119
+      },
+      {
+        "events": {},
+        "guards": 9435,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 88580,
+        "peak": 163003,
+        "ticks": 9434
+      },
+      {
+        "events": {},
+        "guards": 7648,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 94526,
+        "peak": 153012,
+        "ticks": 7647
+      },
+      {
+        "events": {},
+        "guards": 8900,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 108522,
+        "peak": 161188,
+        "ticks": 8899
+      },
+      {
+        "events": {},
+        "guards": 8330,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 100063,
+        "peak": 166844,
+        "ticks": 8329
+      },
+      {
+        "events": {},
+        "guards": 8725,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88645,
+        "peak": 173692,
+        "ticks": 8724
+      },
+      {
+        "events": {},
+        "guards": 8776,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 94064,
+        "peak": 169616,
+        "ticks": 8775
+      },
+      {
+        "events": {},
+        "guards": 7602,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 105978,
+        "peak": 171373,
+        "ticks": 7601
+      },
+      {
+        "events": {},
+        "guards": 8617,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 87336,
+        "peak": 168590,
+        "ticks": 8616
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 112747,
+        "peak": 171011,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 8636,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 84217,
+        "peak": 179879,
+        "ticks": 8635
+      },
+      {
+        "events": {},
+        "guards": 9212,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 85931,
+        "peak": 168674,
+        "ticks": 9211
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 21419,
+        "key": "SS030",
+        "outcome": "loss",
+        "p99": 58441,
+        "peak": 160936,
+        "ticks": 21418
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15296,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 105482,
+        "peak": 163031,
+        "ticks": 15295
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24244,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75759,
+        "peak": 199559,
+        "ticks": 24243
+      },
+      {
+        "events": {},
+        "guards": 11068,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 124892,
+        "peak": 174799,
+        "ticks": 11067
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24764,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 79254,
+        "peak": 196948,
+        "ticks": 24763
+      },
+      {
+        "events": {},
+        "guards": 15103,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 103702,
+        "peak": 137090,
+        "ticks": 15102
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23143,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 83647,
+        "peak": 177038,
+        "ticks": 23142
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23135,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 110254,
+        "peak": 156415,
+        "ticks": 23134
+      },
+      {
+        "events": {},
+        "guards": 9088,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 115583,
+        "peak": 157065,
+        "ticks": 9087
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19081,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 103182,
+        "peak": 147167,
+        "ticks": 19080
+      },
+      {
+        "events": {},
+        "guards": 9485,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 126259,
+        "peak": 174779,
+        "ticks": 9484
+      },
+      {
+        "events": {},
+        "guards": 15407,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 121320,
+        "peak": 153731,
+        "ticks": 15406
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24292,
+        "key": "SS054",
+        "outcome": "loss",
+        "p99": 110729,
+        "peak": 167617,
+        "ticks": 24291
+      },
+      {
+        "events": {},
+        "guards": 8328,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 114895,
+        "peak": 185718,
+        "ticks": 8327
+      },
+      {
+        "events": {},
+        "guards": 9226,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 118545,
+        "peak": 193198,
+        "ticks": 9225
+      },
+      {
+        "events": {},
+        "guards": 7805,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 116609,
+        "peak": 161122,
+        "ticks": 7804
+      },
+      {
+        "events": {},
+        "guards": 8910,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 123937,
+        "peak": 189091,
+        "ticks": 8909
+      },
+      {
+        "events": {},
+        "guards": 10482,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 117172,
+        "peak": 176355,
+        "ticks": 10481
+      },
+      {
+        "events": {},
+        "guards": 9171,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 122873,
+        "peak": 182955,
+        "ticks": 9170
+      },
+      {
+        "events": {},
+        "guards": 10185,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 104457,
+        "peak": 176236,
+        "ticks": 10184
+      },
+      {
+        "events": {},
+        "guards": 6578,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 111431,
+        "peak": 185717,
+        "ticks": 6577
+      },
+      {
+        "events": {},
+        "guards": 10468,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 101431,
+        "peak": 164704,
+        "ticks": 10467
+      },
+      {
+        "events": {},
+        "guards": 8840,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 104290,
+        "peak": 172282,
+        "ticks": 8839
+      },
+      {
+        "events": {},
+        "guards": 11317,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 108235,
+        "peak": 176202,
+        "ticks": 11316
+      },
+      {
+        "events": {},
+        "guards": 7084,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 119871,
+        "peak": 193237,
+        "ticks": 7083
+      },
+      {
+        "events": {},
+        "guards": 10271,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 99891,
+        "peak": 162977,
+        "ticks": 10270
+      },
+      {
+        "events": {},
+        "guards": 8731,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 105545,
+        "peak": 154259,
+        "ticks": 8730
+      },
+      {
+        "events": {},
+        "guards": 7936,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 102044,
+        "peak": 159016,
+        "ticks": 7935
+      },
+      {
+        "events": {},
+        "guards": 11453,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 90904,
+        "peak": 162743,
+        "ticks": 11452
+      },
+      {
+        "events": {},
+        "guards": 7644,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 122619,
+        "peak": 198652,
+        "ticks": 7643
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23108,
+        "key": "SS090",
+        "outcome": "loss",
+        "p99": 73622,
+        "peak": 169646,
+        "ticks": 23107
+      }
+    ],
+    "label": "c98-packs-s3-13",
+    "results": "65a54f10e1fb3e1e8dc1a17844e4366acc9a8db77985dd0fed79486cf2e56c26",
+    "run": "m3-c98-packs-s3-13-20261230T233358674782Z",
+    "settings": {
+      "design": "9276d0f53efc702d88c5ee81bc2db2ca93741dc6328af614e2e62d4c70322df6",
+      "settings": {
+        "FAST_AFTER": 10,
+        "FAST_SCREEN": 1,
+        "RUSH_SQUAD": 28,
+        "SCREEN_DELAY": 540
+      },
+      "stage": 3,
+      "variant": 13
+    },
+    "sha256": "802900c092791a6bb6e7242968f53029adc49befaecef284b09df485da3455f9",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 11,
+            "win": 37
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 133605,
+      "mirror_wins": 0,
+      "peak": 203677,
+      "ticks": 603596,
+      "total": 48,
+      "wins": 37
+    }
+  }
+]

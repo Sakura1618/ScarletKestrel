@@ -1,0 +1,3792 @@
+[
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8225,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98483,
+        "peak": 131015,
+        "ticks": 8224
+      },
+      {
+        "events": {},
+        "guards": 12886,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 85571,
+        "peak": 119729,
+        "ticks": 12885
+      },
+      {
+        "events": {},
+        "guards": 8405,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 94408,
+        "peak": 130335,
+        "ticks": 8404
+      },
+      {
+        "events": {},
+        "guards": 12196,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 86359,
+        "peak": 119129,
+        "ticks": 12195
+      },
+      {
+        "events": {},
+        "guards": 10282,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 90099,
+        "peak": 131944,
+        "ticks": 10281
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17570,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 81504,
+        "peak": 110485,
+        "ticks": 17569
+      }
+    ],
+    "label": "c108-wells-s1-01",
+    "results": "a3457f85746bd583f57ba95c501d9363b00e7ebcda953082077b1bfd48d1f2d8",
+    "run": "m3-c108-wells-s1-01-20261230T224203107436Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "255a4e6b41da63e952d0ce83db355f1a57a240890c931ad4a2f5ce4a4f6f7ebc",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98483,
+      "mirror_wins": 0,
+      "peak": 131944,
+      "ticks": 69558,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7070,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 69340,
+        "peak": 89518,
+        "ticks": 7069
+      },
+      {
+        "events": {},
+        "guards": 20303,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 82555,
+        "peak": 103048,
+        "ticks": 20302
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12554,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 70530,
+        "peak": 100572,
+        "ticks": 12553
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20767,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 75828,
+        "peak": 104552,
+        "ticks": 20766
+      },
+      {
+        "events": {},
+        "guards": 9352,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 71311,
+        "peak": 99631,
+        "ticks": 9351
+      },
+      {
+        "events": {},
+        "guards": 23998,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 84098,
+        "peak": 108384,
+        "ticks": 23997
+      }
+    ],
+    "label": "c108-wells-s1-02",
+    "results": "b44b6bd1bc72ac3524d7a3d3e9b3f7b0324f9c609756d3a38d934f1bbb0372dc",
+    "run": "m3-c108-wells-s1-02-20261230T224320629214Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 12
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "c5236e57b2a9f1a38cccf83e14ebf2f299c6ede556a7bddb0978a6a5ef7f2bf2",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 84098,
+      "mirror_wins": 0,
+      "peak": 108384,
+      "ticks": 94038,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8249,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 71510,
+        "peak": 88971,
+        "ticks": 8248
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20315,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 75363,
+        "peak": 95643,
+        "ticks": 20314
+      },
+      {
+        "events": {},
+        "guards": 35752,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 87642,
+        "peak": 146837,
+        "ticks": 35751
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17903,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 78572,
+        "peak": 100611,
+        "ticks": 17902
+      },
+      {
+        "events": {},
+        "guards": 12262,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 71110,
+        "peak": 100182,
+        "ticks": 12261
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19823,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 86746,
+        "peak": 107306,
+        "ticks": 19822
+      }
+    ],
+    "label": "c108-wells-s1-03",
+    "results": "da892bc9aaddc1325a1f2b7f22c514159b39b17e128e3e351597b80458a0a7f2",
+    "run": "m3-c108-wells-s1-03-20261230T224501923098Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 15
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "d90a2070e1f0d22411d2e967e49e7ba639af3bc6230c04f3aac7021c93a58798",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87642,
+      "mirror_wins": 0,
+      "peak": 146837,
+      "ticks": 114298,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12136,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 72698,
+        "peak": 93351,
+        "ticks": 12135
+      },
+      {
+        "events": {},
+        "guards": 21207,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 89899,
+        "peak": 120552,
+        "ticks": 21206
+      },
+      {
+        "events": {},
+        "guards": 39922,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 70517,
+        "peak": 110447,
+        "ticks": 39921
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18391,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 71169,
+        "peak": 89633,
+        "ticks": 18390
+      },
+      {
+        "events": {},
+        "guards": 14572,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 69513,
+        "peak": 98127,
+        "ticks": 14571
+      },
+      {
+        "events": {},
+        "guards": 11306,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 79707,
+        "peak": 99173,
+        "ticks": 11305
+      }
+    ],
+    "label": "c108-wells-s1-04",
+    "results": "b1f6778d32abc0097efcebd7b94280c895f537e64f1205bb331f0992eee772dd",
+    "run": "m3-c108-wells-s1-04-20261230T224645232925Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "b271cf3632e7f86fd0ffe63cab0535e43e30a840bd785ed81757dc696a096add",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 89899,
+      "mirror_wins": 0,
+      "peak": 120552,
+      "ticks": 117528,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8225,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98491,
+        "peak": 131023,
+        "ticks": 8224
+      },
+      {
+        "events": {},
+        "guards": 12886,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 85579,
+        "peak": 119737,
+        "ticks": 12885
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 62929,
+        "peak": 131739,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 12196,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 86367,
+        "peak": 119137,
+        "ticks": 12195
+      },
+      {
+        "events": {},
+        "guards": 10012,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 91421,
+        "peak": 132475,
+        "ticks": 10011
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20562,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 88548,
+        "peak": 128219,
+        "ticks": 20561
+      }
+    ],
+    "label": "c108-wells-s1-05",
+    "results": "f97fdb793a72f201d808cd7d2e04e8f94a0a8a17b4d9cb03eadf73e8d101397a",
+    "run": "m3-c108-wells-s1-05-20261230T224820685915Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 22
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "35026a52f38905d428a43c0094ab80d4911b20d7d1f718fda829a470bcf6313f",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98491,
+      "mirror_wins": 0,
+      "peak": 132475,
+      "ticks": 103876,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9226,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 100105,
+        "peak": 136537,
+        "ticks": 9225
+      },
+      {
+        "events": {},
+        "guards": 16430,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 87701,
+        "peak": 123316,
+        "ticks": 16429
+      },
+      {
+        "events": {},
+        "guards": 33502,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 101337,
+        "peak": 151021,
+        "ticks": 33501
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16306,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 82496,
+        "peak": 121012,
+        "ticks": 16305
+      },
+      {
+        "events": {},
+        "guards": 14662,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 86227,
+        "peak": 144383,
+        "ticks": 14661
+      },
+      {
+        "events": {},
+        "guards": 19702,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 73051,
+        "peak": 113473,
+        "ticks": 19701
+      }
+    ],
+    "label": "c108-wells-s1-06",
+    "results": "dd68083a00df94c9388c80f1e29445adae00b6d70afd6ccd7735c5edbe16fc4e",
+    "run": "m3-c108-wells-s1-06-20261230T225010355506Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "a73cf616f8a1a46493f9bfdf0dda513abf2fb775eb100cfcf69dd2171baae843",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101337,
+      "mirror_wins": 0,
+      "peak": 151021,
+      "ticks": 109822,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 8265,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 104117,
+        "peak": 144689,
+        "ticks": 8264
+      },
+      {
+        "events": {},
+        "guards": 11566,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 92885,
+        "peak": 139335,
+        "ticks": 11565
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      }
+    ],
+    "label": "c108-wells-s1-07",
+    "results": "f14de8dca72959c88732dceaeb36a286fa476a8362090a5bb3806b46b9a85371",
+    "run": "m3-c108-wells-s1-07-20261230T225137851043Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 65808,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22397,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 70533,
+        "peak": 119339,
+        "ticks": 22396
+      },
+      {
+        "events": {},
+        "guards": 19249,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 76759,
+        "peak": 101278,
+        "ticks": 19248
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19950,
+        "key": "AS003",
+        "outcome": "loss",
+        "p99": 67875,
+        "peak": 122104,
+        "ticks": 19949
+      },
+      {
+        "events": {},
+        "guards": 9002,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 85005,
+        "peak": 115533,
+        "ticks": 9001
+      },
+      {
+        "events": {},
+        "guards": 12052,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 74368,
+        "peak": 120581,
+        "ticks": 12051
+      },
+      {
+        "events": {},
+        "guards": 7597,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 77890,
+        "peak": 100059,
+        "ticks": 7596
+      }
+    ],
+    "label": "c108-wells-s1-08",
+    "results": "ab815a7d2a57ba77dd94c69fe6e8a68849f87e30fcffbee7f27d3b16c05e9282",
+    "run": "m3-c108-wells-s1-08-20261230T225237361503Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 12
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "c9bdf753f7922883a18704ac9d27d6734978ff45fc9920a7fd3243242cc3bd4f",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 85005,
+      "mirror_wins": 0,
+      "peak": 122104,
+      "ticks": 90241,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14041,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 73889,
+        "peak": 118514,
+        "ticks": 14040
+      },
+      {
+        "events": {},
+        "guards": 9578,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 77566,
+        "peak": 107315,
+        "ticks": 9577
+      },
+      {
+        "events": {},
+        "guards": 6781,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 90235,
+        "peak": 119748,
+        "ticks": 6780
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27775,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 79485,
+        "peak": 109366,
+        "ticks": 27774
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS005",
+        "outcome": "timeout",
+        "p99": 42431,
+        "peak": 119722,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15739,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 67425,
+        "peak": 114807,
+        "ticks": 15738
+      }
+    ],
+    "label": "c108-wells-s1-09",
+    "results": "c8e71b29fdc346df7dbe534962925188b7cd740d6699431183e17e2aa5a129da",
+    "run": "m3-c108-wells-s1-09-20261230T225353538853Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 15
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "c3418005cbc1a3bd56c49156bc8612d6524915ca4eeca5f07283c0fcd43849c9",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90235,
+      "mirror_wins": 0,
+      "peak": 119748,
+      "ticks": 113909,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22021,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 76003,
+        "peak": 125984,
+        "ticks": 22020
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22581,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 82169,
+        "peak": 110868,
+        "ticks": 22580
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 45184,
+        "peak": 125024,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20243,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 83948,
+        "peak": 111290,
+        "ticks": 20242
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18824,
+        "key": "AS005",
+        "outcome": "loss",
+        "p99": 64484,
+        "peak": 127283,
+        "ticks": 18823
+      },
+      {
+        "events": {},
+        "guards": 21613,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 78654,
+        "peak": 110584,
+        "ticks": 21612
+      }
+    ],
+    "label": "c108-wells-s1-10",
+    "results": "a46dc2bac67e0d17fa67d6c224657f319c64daddbcab763016ec44cd8f318774",
+    "run": "m3-c108-wells-s1-10-20261230T225510916048Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "6f915bd8666e9905a0d169c34891929f250039fbe46453d0957a38f7ef056d99",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "timeout": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 83948,
+      "mirror_wins": 0,
+      "peak": 127283,
+      "ticks": 145277,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7187,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98881,
+        "peak": 132116,
+        "ticks": 7186
+      },
+      {
+        "events": {},
+        "guards": 11300,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 78255,
+        "peak": 124605,
+        "ticks": 11299
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 48059,
+        "peak": 128115,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20243,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 83940,
+        "peak": 111282,
+        "ticks": 20242
+      },
+      {
+        "events": {},
+        "guards": 12562,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 83352,
+        "peak": 128091,
+        "ticks": 12561
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21013,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 73645,
+        "peak": 109613,
+        "ticks": 21012
+      }
+    ],
+    "label": "c108-wells-s1-11",
+    "results": "adad4dc3906c1492675eb3c5de5c8bca0dba03fdff13aab969d38196d3491043",
+    "run": "m3-c108-wells-s1-11-20261230T225655712114Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "02e8f11fe95f44fbe1f56c97b8284e4302e9766af9d60795066589ae66cdca18",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98881,
+      "mirror_wins": 0,
+      "peak": 132116,
+      "ticks": 112300,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13585,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 79693,
+        "peak": 126787,
+        "ticks": 13584
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19019,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 73546,
+        "peak": 108626,
+        "ticks": 19018
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 48067,
+        "peak": 128123,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18723,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 77384,
+        "peak": 112029,
+        "ticks": 18722
+      },
+      {
+        "events": {},
+        "guards": 12562,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 83360,
+        "peak": 128099,
+        "ticks": 12561
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20336,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 76689,
+        "peak": 116726,
+        "ticks": 20335
+      }
+    ],
+    "label": "c108-wells-s1-12",
+    "results": "5d4535de9b7325a9a47992d957c05ee20fab351a765cfbdd6102f06f114427b1",
+    "run": "m3-c108-wells-s1-12-20261230T225834027135Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 22
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "6540fc97a0724ab7334e50ecb06334c8eff9ff90bedda09e32410d7fb3e0606b",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 1,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 83360,
+      "mirror_wins": 0,
+      "peak": 128123,
+      "ticks": 124220,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7370,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 100080,
+        "peak": 135003,
+        "ticks": 7369
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18682,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 84418,
+        "peak": 129652,
+        "ticks": 18681
+      },
+      {
+        "events": {},
+        "guards": 36052,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 71719,
+        "peak": 136113,
+        "ticks": 36051
+      },
+      {
+        "events": {},
+        "guards": 13624,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 80941,
+        "peak": 104915,
+        "ticks": 13623
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19560,
+        "key": "AS005",
+        "outcome": "loss",
+        "p99": 70799,
+        "peak": 135764,
+        "ticks": 19559
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17198,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 75870,
+        "peak": 108222,
+        "ticks": 17197
+      }
+    ],
+    "label": "c108-wells-s1-13",
+    "results": "e4cd7c245c9792c03c5aa1e9d37f5ad481f25520ccca724e1a0b85a7793bfd7b",
+    "run": "m3-c108-wells-s1-13-20261230T230020798882Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "0b9eb2feaf4aa80faa7e9fad819139fb5977280782b72840075e7e7c291bda27",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100080,
+      "mirror_wins": 0,
+      "peak": 136113,
+      "ticks": 112480,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11386,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 91922,
+        "peak": 135539,
+        "ticks": 11385
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19339,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 77550,
+        "peak": 120602,
+        "ticks": 19338
+      },
+      {
+        "events": {},
+        "guards": 6687,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 104457,
+        "peak": 136705,
+        "ticks": 6686
+      },
+      {
+        "events": {},
+        "guards": 12136,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 82943,
+        "peak": 107913,
+        "ticks": 12135
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19049,
+        "key": "AS005",
+        "outcome": "loss",
+        "p99": 76560,
+        "peak": 136720,
+        "ticks": 19048
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21183,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 75667,
+        "peak": 120894,
+        "ticks": 21182
+      }
+    ],
+    "label": "c108-wells-s1-14",
+    "results": "5695ba31f268689c37dfc8706178f118dee37464d96fd6c82ac79b9b8932295a",
+    "run": "m3-c108-wells-s1-14-20261230T230159064393Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "193a8af4eb0b6814f8a46966319285fb42dd2660db412a0e329de7437cc3f1dd",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104457,
+      "mirror_wins": 0,
+      "peak": 136720,
+      "ticks": 89774,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {},
+        "guards": 10944,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 95749,
+        "peak": 121333,
+        "ticks": 10943
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 12111,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 94003,
+        "peak": 126203,
+        "ticks": 12110
+      },
+      {
+        "events": {},
+        "guards": 14242,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 91533,
+        "peak": 132852,
+        "ticks": 14241
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 91243,
+        "peak": 134292,
+        "ticks": 9471
+      }
+    ],
+    "label": "c108-wells-s1-15",
+    "results": "98fa27c8cb1818915399f9ed206af66e59229cdbd429c3ae7da2411e63358a50",
+    "run": "m3-c108-wells-s1-15-20261230T230310338231Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 12,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95768,
+      "mirror_wins": 0,
+      "peak": 134292,
+      "ticks": 65277,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8145,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 96079,
+        "peak": 128794,
+        "ticks": 8144
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20526,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 82577,
+        "peak": 116575,
+        "ticks": 20525
+      },
+      {
+        "events": {},
+        "guards": 8331,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 93598,
+        "peak": 133063,
+        "ticks": 8330
+      },
+      {
+        "events": {},
+        "guards": 20840,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 73814,
+        "peak": 110257,
+        "ticks": 20839
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20226,
+        "key": "AS005",
+        "outcome": "loss",
+        "p99": 76624,
+        "peak": 122722,
+        "ticks": 20225
+      },
+      {
+        "events": {},
+        "guards": 9562,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 89516,
+        "peak": 129633,
+        "ticks": 9561
+      }
+    ],
+    "label": "c108-wells-s1-16",
+    "results": "f7fa12750fdd5a2e45f75fde25b9010511387dbacdb9c9362101e825d2079d08",
+    "run": "m3-c108-wells-s1-16-20261230T230407994925Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 16,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "93c0b0b00df75bf51b6d6bf46260fc7f03b61883a12b05f8984f60732a5ebb54",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96079,
+      "mirror_wins": 0,
+      "peak": 133063,
+      "ticks": 87624,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10132,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 80270,
+        "peak": 107728,
+        "ticks": 10131
+      },
+      {
+        "events": {},
+        "guards": 29359,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 89905,
+        "peak": 114821,
+        "ticks": 29358
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 97030,
+        "peak": 152576,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 11018,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 77549,
+        "peak": 106141,
+        "ticks": 11017
+      },
+      {
+        "events": {},
+        "guards": 11842,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 77425,
+        "peak": 104281,
+        "ticks": 11841
+      },
+      {
+        "events": {},
+        "guards": 16552,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 76182,
+        "peak": 101765,
+        "ticks": 16551
+      }
+    ],
+    "label": "c108-wells-s1-17",
+    "results": "24ac599a228d42669bc45d4d916e197b2787a84b1ec1ee37dc24869299c789db",
+    "run": "m3-c108-wells-s1-17-20261230T230524912120Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 24,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "1f30cb9c91dcb57ab55069a3f0bcae5acd81d86c4d1d2d2ad524a0c94610cd24",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97030,
+      "mirror_wins": 0,
+      "peak": 152576,
+      "ticks": 118898,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10156,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 94172,
+        "peak": 131007,
+        "ticks": 10155
+      },
+      {
+        "events": {},
+        "guards": 11467,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 89608,
+        "peak": 127103,
+        "ticks": 11466
+      },
+      {
+        "events": {},
+        "guards": 7839,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 97245,
+        "peak": 130327,
+        "ticks": 7838
+      },
+      {
+        "events": {},
+        "guards": 11982,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 87988,
+        "peak": 115379,
+        "ticks": 11981
+      },
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 86490,
+        "peak": 131936,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 19492,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 75996,
+        "peak": 116514,
+        "ticks": 19491
+      }
+    ],
+    "label": "c108-wells-s1-18",
+    "results": "ef92fc54721ddb13f11b558354b54a48ad32638cdb381991b7be16216ad40430",
+    "run": "m3-c108-wells-s1-18-20261230T230659743261Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 29,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "03e0885bb5aa0e776cf9142d58c13fcc901447b5759e2b7161199a4cddade8fa",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97245,
+      "mirror_wins": 0,
+      "peak": 131936,
+      "ticks": 73282,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8186,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 97775,
+        "peak": 131015,
+        "ticks": 8185
+      },
+      {
+        "events": {},
+        "guards": 21988,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 92299,
+        "peak": 124983,
+        "ticks": 21987
+      },
+      {
+        "events": {},
+        "guards": 8054,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95285,
+        "peak": 130335,
+        "ticks": 8053
+      },
+      {
+        "events": {},
+        "guards": 20919,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 82954,
+        "peak": 111610,
+        "ticks": 20918
+      },
+      {
+        "events": {},
+        "guards": 7672,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96363,
+        "peak": 131944,
+        "ticks": 7671
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20886,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 82414,
+        "peak": 118805,
+        "ticks": 20885
+      }
+    ],
+    "label": "c108-wells-s1-19",
+    "results": "003625c15263958b4c9bd89f38e83492bc6b84556dfbf43f4562b576a5a98d4b",
+    "run": "m3-c108-wells-s1-19-20261230T230759108681Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 21,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "4a562ba0fe7f40ac396c29193a9ad24023bc343a975bd4e7ee67d80e502f2651",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97775,
+      "mirror_wins": 0,
+      "peak": 131944,
+      "ticks": 87699,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7019,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98092,
+        "peak": 132560,
+        "ticks": 7018
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17048,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 76263,
+        "peak": 124553,
+        "ticks": 17047
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS003",
+        "outcome": "timeout",
+        "p99": 60265,
+        "peak": 128107,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20730,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 79642,
+        "peak": 111274,
+        "ticks": 20729
+      },
+      {
+        "events": {},
+        "guards": 8992,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 90049,
+        "peak": 128083,
+        "ticks": 8991
+      },
+      {
+        "events": {},
+        "guards": 13792,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 76762,
+        "peak": 110715,
+        "ticks": 13791
+      }
+    ],
+    "label": "c108-wells-s1-20",
+    "results": "ad7fd2d575c80834133b2287a44d36fd452e7fcb607f2d2e944d5a81bea32500",
+    "run": "m3-c108-wells-s1-20-20261230T230922989727Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 29,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "171e3f38cf57f2d342f71fb6832aad3d27376d94f9e28564b7e2b2327f8b3698",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98092,
+      "mirror_wins": 0,
+      "peak": 132560,
+      "ticks": 107576,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21685,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 76692,
+        "peak": 118506,
+        "ticks": 21684
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22171,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 77004,
+        "peak": 107276,
+        "ticks": 22170
+      },
+      {
+        "events": {},
+        "guards": 29152,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 83190,
+        "peak": 123119,
+        "ticks": 29151
+      },
+      {
+        "events": {},
+        "guards": 10237,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 78448,
+        "peak": 108970,
+        "ticks": 10236
+      },
+      {
+        "events": {},
+        "guards": 8031,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 84536,
+        "peak": 119714,
+        "ticks": 8030
+      },
+      {
+        "events": {},
+        "guards": 21070,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 71083,
+        "peak": 114900,
+        "ticks": 21069
+      }
+    ],
+    "label": "c108-wells-s1-21",
+    "results": "385c80c858c128446af6bac5b84900cbc3d1f74b289f47ebef43b977f4777c0a",
+    "run": "m3-c108-wells-s1-21-20261230T231043967489Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 29,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 15
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "69bbed468062f2f271f96061eb23724527e91d7352fd490f36622384558168e3",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 84536,
+      "mirror_wins": 0,
+      "peak": 123119,
+      "ticks": 112340,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19258,
+        "key": "AS001",
+        "outcome": "loss",
+        "p99": 71800,
+        "peak": 134600,
+        "ticks": 19257
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17563,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 76801,
+        "peak": 120861,
+        "ticks": 17562
+      },
+      {
+        "events": {},
+        "guards": 36022,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 78997,
+        "peak": 135852,
+        "ticks": 36021
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19801,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 83159,
+        "peak": 109582,
+        "ticks": 19800
+      },
+      {
+        "events": {},
+        "guards": 13522,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 81814,
+        "peak": 132337,
+        "ticks": 13521
+      },
+      {
+        "events": {},
+        "guards": 11422,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 80503,
+        "peak": 112804,
+        "ticks": 11421
+      }
+    ],
+    "label": "c108-wells-s1-22",
+    "results": "684fa8c64c6ac3bda84ce478ad08ee17c9d13e024d2a6d3d1135dbb92717b42e",
+    "run": "m3-c108-wells-s1-22-20261230T231235346744Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 29,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 24
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "116f39886a6463fb0f8ae29ac80cf0b269031624d585d14c620b96a82f991643",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 83159,
+      "mirror_wins": 0,
+      "peak": 135852,
+      "ticks": 117582,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {},
+        "guards": 10944,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 95749,
+        "peak": 121333,
+        "ticks": 10943
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 12111,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 94003,
+        "peak": 126203,
+        "ticks": 12110
+      },
+      {
+        "events": {},
+        "guards": 14242,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 91533,
+        "peak": 132852,
+        "ticks": 14241
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 91243,
+        "peak": 134292,
+        "ticks": 9471
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 112797,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73827,
+        "peak": 98518,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95636,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96068,
+        "peak": 121338,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81100,
+        "peak": 107241,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86536,
+        "peak": 105330,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89676,
+        "peak": 109578,
+        "ticks": 6239
+      }
+    ],
+    "label": "c108-wells-s2-15",
+    "results": "1d083555cf75f754394ebd357579f020f9d9a0ceb29261bfa9c312a363de0cb2",
+    "run": "m3-c108-wells-s2-15-20261230T231352434540Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 12,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 20
+      },
+      "stage": 2,
+      "variant": 15
+    },
+    "sha256": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 134292,
+      "ticks": 135104,
+      "total": 16,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 8265,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 104117,
+        "peak": 144689,
+        "ticks": 8264
+      },
+      {
+        "events": {},
+        "guards": 11566,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 92885,
+        "peak": 139335,
+        "ticks": 11565
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 112805,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73835,
+        "peak": 98526,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95644,
+        "peak": 125232,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103346,
+        "peak": 131852,
+        "ticks": 9016
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96076,
+        "peak": 121346,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81108,
+        "peak": 107249,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86544,
+        "peak": 105338,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89684,
+        "peak": 109586,
+        "ticks": 6239
+      }
+    ],
+    "label": "c108-wells-s2-07",
+    "results": "c82d659a9944cdab33a67950e36a2a4dba6cf31bb8907e824cc0fda27d75274f",
+    "run": "m3-c108-wells-s2-07-20261230T231527481455Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 7
+    },
+    "sha256": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 135635,
+      "total": 16,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10156,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 94172,
+        "peak": 131007,
+        "ticks": 10155
+      },
+      {
+        "events": {},
+        "guards": 11467,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 89608,
+        "peak": 127103,
+        "ticks": 11466
+      },
+      {
+        "events": {},
+        "guards": 7839,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 97245,
+        "peak": 130327,
+        "ticks": 7838
+      },
+      {
+        "events": {},
+        "guards": 11982,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 87988,
+        "peak": 115379,
+        "ticks": 11981
+      },
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 86490,
+        "peak": 131936,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 19492,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 75996,
+        "peak": 116514,
+        "ticks": 19491
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91885,
+        "peak": 112789,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73819,
+        "peak": 98510,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82248,
+        "peak": 111607,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79729,
+        "peak": 123193,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95628,
+        "peak": 125216,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103330,
+        "peak": 131836,
+        "ticks": 9016
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96060,
+        "peak": 121330,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81092,
+        "peak": 107233,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86528,
+        "peak": 105322,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89668,
+        "peak": 109570,
+        "ticks": 6239
+      }
+    ],
+    "label": "c108-wells-s2-18",
+    "results": "29011e673b49c73269df83e38e9fec3969aebbda75aecd7a1218cf19b431b94c",
+    "run": "m3-c108-wells-s2-18-20261230T231716066530Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 29,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 20
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "03e0885bb5aa0e776cf9142d58c13fcc901447b5759e2b7161199a4cddade8fa",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103330,
+      "mirror_wins": 0,
+      "peak": 131936,
+      "ticks": 143109,
+      "total": 16,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 9226,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 100105,
+        "peak": 136537,
+        "ticks": 9225
+      },
+      {
+        "events": {},
+        "guards": 16430,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 87701,
+        "peak": 123316,
+        "ticks": 16429
+      },
+      {
+        "events": {},
+        "guards": 33502,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 101337,
+        "peak": 151021,
+        "ticks": 33501
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16306,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 82496,
+        "peak": 121012,
+        "ticks": 16305
+      },
+      {
+        "events": {},
+        "guards": 14662,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 86227,
+        "peak": 144383,
+        "ticks": 14661
+      },
+      {
+        "events": {},
+        "guards": 19702,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 73051,
+        "peak": 113473,
+        "ticks": 19701
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 112805,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73835,
+        "peak": 98526,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95644,
+        "peak": 125232,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103346,
+        "peak": 131852,
+        "ticks": 9016
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96076,
+        "peak": 121346,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81108,
+        "peak": 107249,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86544,
+        "peak": 105338,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89684,
+        "peak": 109586,
+        "ticks": 6239
+      }
+    ],
+    "label": "c108-wells-s2-06",
+    "results": "c7dae6238fcfa2ac8f4d08dd5fda39bf29f710e55df94ef6939887946ac32684",
+    "run": "m3-c108-wells-s2-06-20261230T231848149219Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 25
+      },
+      "stage": 2,
+      "variant": 6
+    },
+    "sha256": "a73cf616f8a1a46493f9bfdf0dda513abf2fb775eb100cfcf69dd2171baae843",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103346,
+      "mirror_wins": 0,
+      "peak": 151021,
+      "ticks": 179649,
+      "total": 16,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {},
+        "guards": 10944,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 95749,
+        "peak": 121333,
+        "ticks": 10943
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 12111,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 94003,
+        "peak": 126203,
+        "ticks": 12110
+      },
+      {
+        "events": {},
+        "guards": 14242,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 91533,
+        "peak": 132852,
+        "ticks": 14241
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 91243,
+        "peak": 134292,
+        "ticks": 9471
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 112797,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73827,
+        "peak": 98518,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6442,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 92806,
+        "peak": 116023,
+        "ticks": 6441
+      },
+      {
+        "events": {},
+        "guards": 6235,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 88047,
+        "peak": 104657,
+        "ticks": 6234
+      },
+      {
+        "events": {},
+        "guards": 6427,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 114195,
+        "ticks": 6426
+      },
+      {
+        "events": {},
+        "guards": 6140,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 81089,
+        "peak": 103871,
+        "ticks": 6139
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76984,
+        "peak": 111835,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94516,
+        "peak": 112121,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 5547,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 100202,
+        "peak": 118129,
+        "ticks": 5546
+      },
+      {
+        "events": {},
+        "guards": 8646,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 93015,
+        "peak": 108858,
+        "ticks": 8645
+      },
+      {
+        "events": {},
+        "guards": 7372,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 98607,
+        "peak": 115262,
+        "ticks": 7371
+      },
+      {
+        "events": {},
+        "guards": 6080,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 95038,
+        "peak": 113158,
+        "ticks": 6079
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85456,
+        "peak": 116976,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78233,
+        "peak": 100771,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91786,
+        "peak": 115517,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77556,
+        "peak": 118233,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95636,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81044,
+        "peak": 131069,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93141,
+        "peak": 128646,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96068,
+        "peak": 121338,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81100,
+        "peak": 107241,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 7580,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 97148,
+        "peak": 121990,
+        "ticks": 7579
+      },
+      {
+        "events": {},
+        "guards": 6539,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 99474,
+        "peak": 117074,
+        "ticks": 6538
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96841,
+        "peak": 119218,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 6676,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95664,
+        "peak": 118953,
+        "ticks": 6675
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86536,
+        "peak": 105330,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89676,
+        "peak": 109578,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6029,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 85180,
+        "peak": 104894,
+        "ticks": 6028
+      },
+      {
+        "events": {},
+        "guards": 5808,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 87670,
+        "peak": 107179,
+        "ticks": 5807
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91805,
+        "peak": 113840,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6168,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 83056,
+        "peak": 107263,
+        "ticks": 6167
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82302,
+        "peak": 105971,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87880,
+        "peak": 131010,
+        "ticks": 7658
+      },
+      {
+        "events": {},
+        "guards": 6076,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81804,
+        "peak": 105315,
+        "ticks": 6075
+      },
+      {
+        "events": {},
+        "guards": 6407,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60535,
+        "peak": 96709,
+        "ticks": 6406
+      },
+      {
+        "events": {},
+        "guards": 6541,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 84483,
+        "peak": 107059,
+        "ticks": 6540
+      },
+      {
+        "events": {},
+        "guards": 6090,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 68909,
+        "peak": 102915,
+        "ticks": 6089
+      }
+    ],
+    "label": "c108-wells-s3-15",
+    "results": "7d9448f72253293f9e63add905481672552182a49b6a0350532c5e2c1b89add6",
+    "run": "m3-c108-wells-s3-15-20261230T232052838269Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 12,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 20
+      },
+      "stage": 3,
+      "variant": 15
+    },
+    "sha256": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 47
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 134292,
+      "ticks": 374123,
+      "total": 48,
+      "wins": 47
+    }
+  },
+  {
+    "change": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 8265,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 104117,
+        "peak": 144689,
+        "ticks": 8264
+      },
+      {
+        "events": {},
+        "guards": 11566,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 92885,
+        "peak": 139335,
+        "ticks": 11565
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 112805,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73835,
+        "peak": 98526,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6442,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 92814,
+        "peak": 116031,
+        "ticks": 6441
+      },
+      {
+        "events": {},
+        "guards": 6235,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 88055,
+        "peak": 104665,
+        "ticks": 6234
+      },
+      {
+        "events": {},
+        "guards": 6427,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 114203,
+        "ticks": 6426
+      },
+      {
+        "events": {},
+        "guards": 6140,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 81097,
+        "peak": 103879,
+        "ticks": 6139
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76992,
+        "peak": 111843,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94524,
+        "peak": 112129,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 5547,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 100210,
+        "peak": 118137,
+        "ticks": 5546
+      },
+      {
+        "events": {},
+        "guards": 8646,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 93023,
+        "peak": 108866,
+        "ticks": 8645
+      },
+      {
+        "events": {},
+        "guards": 7372,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 98615,
+        "peak": 115270,
+        "ticks": 7371
+      },
+      {
+        "events": {},
+        "guards": 6080,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 95046,
+        "peak": 113166,
+        "ticks": 6079
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85464,
+        "peak": 116984,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78241,
+        "peak": 100779,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91794,
+        "peak": 115525,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77564,
+        "peak": 118241,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95644,
+        "peak": 125232,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103346,
+        "peak": 131852,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81052,
+        "peak": 131077,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94038,
+        "peak": 122172,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93149,
+        "peak": 128654,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94651,
+        "peak": 125434,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96076,
+        "peak": 121346,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81108,
+        "peak": 107249,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 7580,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 97156,
+        "peak": 121998,
+        "ticks": 7579
+      },
+      {
+        "events": {},
+        "guards": 6539,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 99482,
+        "peak": 117082,
+        "ticks": 6538
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96849,
+        "peak": 119226,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 6676,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95672,
+        "peak": 118961,
+        "ticks": 6675
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86544,
+        "peak": 105338,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89684,
+        "peak": 109586,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6029,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 85188,
+        "peak": 104902,
+        "ticks": 6028
+      },
+      {
+        "events": {},
+        "guards": 5808,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 87678,
+        "peak": 107187,
+        "ticks": 5807
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91813,
+        "peak": 113848,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6168,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 83064,
+        "peak": 107271,
+        "ticks": 6167
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82310,
+        "peak": 105979,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87888,
+        "peak": 131018,
+        "ticks": 7658
+      },
+      {
+        "events": {},
+        "guards": 6076,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81812,
+        "peak": 105323,
+        "ticks": 6075
+      },
+      {
+        "events": {},
+        "guards": 6407,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60543,
+        "peak": 96717,
+        "ticks": 6406
+      },
+      {
+        "events": {},
+        "guards": 6541,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 84491,
+        "peak": 107067,
+        "ticks": 6540
+      },
+      {
+        "events": {},
+        "guards": 6090,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 68917,
+        "peak": 102923,
+        "ticks": 6089
+      }
+    ],
+    "label": "c108-wells-s3-07",
+    "results": "f29a05cdd37e56ad86a199cf172d75c74a99438f4dab8f279d7da65092d937f8",
+    "run": "m3-c108-wells-s3-07-20261230T232451225989Z",
+    "settings": {
+      "design": "3456586449af6178e5c5dacb438795bd6aa97d05be15075364afdd61dba7c41c",
+      "settings": {
+        "GI_RESERVE": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 3,
+      "variant": 7
+    },
+    "sha256": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 47
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 374654,
+      "total": 48,
+      "wins": 47
+    }
+  }
+]

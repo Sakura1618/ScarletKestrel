@@ -1,0 +1,709 @@
+{
+  "design": {
+    "base": {
+      "FAST_AFTER": 10,
+      "FAST_SCREEN": 3,
+      "RUSH_SQUAD": 28,
+      "SCREEN_DELAY": 540
+    },
+    "groups": "SS",
+    "label": "c98-packs",
+    "perfect_tiebreak": true,
+    "question": "With the C72 visible ore policy held fixed, compare infantry mass and the timing and size of an ordinary attack-dog screen in Soviet mirrors. No yard sale and no engineers. Retain both starts and retest each finalist across the full matrix cell.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "1,2,3,4,5,6,39,40"
+      },
+      {
+        "advance": 2,
+        "selection": "13,14,25,26,37,38,41,42,49,50,61,62,73,74,87,88"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "RUSH_SQUAD": 18
+      },
+      {
+        "RUSH_SQUAD": 22
+      },
+      {
+        "RUSH_SQUAD": 25
+      },
+      {
+        "RUSH_SQUAD": 26
+      },
+      {
+        "RUSH_SQUAD": 30
+      },
+      {
+        "RUSH_SQUAD": 32
+      },
+      {
+        "RUSH_SQUAD": 35
+      },
+      {
+        "RUSH_SQUAD": 38
+      },
+      {
+        "RUSH_SQUAD": 42
+      },
+      {
+        "RUSH_SQUAD": 48
+      },
+      {
+        "FAST_SCREEN": 0
+      },
+      {
+        "FAST_SCREEN": 1
+      },
+      {
+        "FAST_SCREEN": 2
+      },
+      {
+        "FAST_SCREEN": 4
+      },
+      {
+        "FAST_SCREEN": 5
+      },
+      {
+        "FAST_SCREEN": 6
+      },
+      {
+        "FAST_SCREEN": 8
+      },
+      {
+        "FAST_AFTER": 16
+      },
+      {
+        "FAST_AFTER": 22
+      },
+      {
+        "FAST_AFTER": 26
+      },
+      {
+        "SCREEN_DELAY": 0
+      },
+      {
+        "SCREEN_DELAY": 240
+      },
+      {
+        "SCREEN_DELAY": 840
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        21,
+        18,
+        1,
+        2,
+        12,
+        22
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 21,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-22-20261230T225512902373Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            61115
+          ],
+          "sha": "44782b18a0c1fc5ec2f0a5851575c4429c3addf6bc5ee07b057239186fd4fd64"
+        },
+        {
+          "index": 18,
+          "params": {
+            "FAST_AFTER": 16,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-19-20261230T224740538684Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            62623
+          ],
+          "sha": "6958b574635be6177377528a4696b9c2b39c488811d2e55a543e5978df801907"
+        },
+        {
+          "index": 1,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 18,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-02-20261230T220130062840Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67315
+          ],
+          "sha": "fdce4ac7fb1c7b4549ad8d4ace5651a9c511a37ca84d0d1a12603b436a32d5b8"
+        },
+        {
+          "index": 2,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 22,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-03-20261230T220405868583Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "12698625a3aa7265e69166ecd4c7153246271e0810284ea762fb1cfe775505f5"
+        },
+        {
+          "index": 12,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 1,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-13-20261230T223111048358Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            65908
+          ],
+          "sha": "802900c092791a6bb6e7242968f53029adc49befaecef284b09df485da3455f9"
+        },
+        {
+          "index": 22,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 240
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-23-20261230T225749208875Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            73109
+          ],
+          "sha": "65e04fbd57b765bdf9179549a54a025352b5845ba3aab567fbf24e3981c883d3"
+        },
+        {
+          "index": 13,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 2,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-14-20261230T223408591181Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            49067
+          ],
+          "sha": "08697c183b65a2cdf3c4eccc52da5d58cc8e4c6eb306cf88cbc35791536fa6e1"
+        },
+        {
+          "index": 23,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 840
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-24-20261230T230018370284Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            41790
+          ],
+          "sha": "7e7930346f0f25fc7337f5c351e3b0a7111f81f7da9521a460da11cf1f84e74f"
+        },
+        {
+          "index": 11,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 0,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-12-20261230T222835009500Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            49241
+          ],
+          "sha": "1c7d163e6b2feed997284c796d9c8777ab675b0189c732674ab5ed41f0b57a45"
+        },
+        {
+          "index": 14,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 4,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-15-20261230T223648334124Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            51369
+          ],
+          "sha": "cefba4586232d6944fb5717e5736f3a0931078d22570bbff1011e193fbce4ea7"
+        },
+        {
+          "index": 3,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 25,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-04-20261230T220635263868Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            56744
+          ],
+          "sha": "da512ebde7db9aa321548712f845b864954e39b722fbf8f45a967b5b85b58701"
+        },
+        {
+          "index": 8,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 38,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-09-20261230T222033094844Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            67499
+          ],
+          "sha": "4e263ce4eeb46e5e9d822389ad33358426cd0c658f729b5a41735ed0de8ed3f9"
+        },
+        {
+          "index": 7,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 35,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-08-20261230T221801427898Z",
+          "score": [
+            0,
+            -4,
+            0,
+            52224
+          ],
+          "sha": "082e058c40e56eec4d3227f01c88e23b1d1d07460e2a6f07463a5e5aaca7c8ca"
+        },
+        {
+          "index": 9,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 42,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-10-20261230T222315193654Z",
+          "score": [
+            0,
+            -4,
+            0,
+            54437
+          ],
+          "sha": "31d1b8eba3bc5b6325474d105f1a33e4866a13a4771261de401d14e0ac2a40b6"
+        },
+        {
+          "index": 16,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 6,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-17-20261230T224207337932Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            35387
+          ],
+          "sha": "78d1f6a5b29106326b5c07e091ee55e2d903fe793dfd2350ae7b0cdcad3060d8"
+        },
+        {
+          "index": 4,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 26,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-05-20261230T220923158499Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            40126
+          ],
+          "sha": "c1f85d96524a3311eb94e5e3a9ba52bba1c46135db876ecc38dfd2fefade2482"
+        },
+        {
+          "index": 5,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 30,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-06-20261230T221206824458Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            50971
+          ],
+          "sha": "610d74d142381eaeabc8fe82c80fd9d4b0fc92131cb9fad398ffdf7ccaa2a8a5"
+        },
+        {
+          "index": 0,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-01-20261230T215856075047Z",
+          "score": [
+            0,
+            -3,
+            0,
+            30663
+          ],
+          "sha": "5228ac7a0aaac39d27ec7756ffcea69f4540ad4fb833eaf9153b31234a0796c9"
+        },
+        {
+          "index": 20,
+          "params": {
+            "FAST_AFTER": 26,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-21-20261230T225234054034Z",
+          "score": [
+            0,
+            -3,
+            0,
+            40533
+          ],
+          "sha": "0b56b2a8a527329fbcaa3bdd820c85d93ac4acd4940f57dd9619876ba9a398a9"
+        },
+        {
+          "index": 19,
+          "params": {
+            "FAST_AFTER": 22,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-20-20261230T225013066722Z",
+          "score": [
+            0,
+            -2,
+            0,
+            19159
+          ],
+          "sha": "f1a26b8c48a9ba663b0b1c2816798d6dcebc2ceb0c8f1dd7cdac8425bc86fbb4"
+        },
+        {
+          "index": 10,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 48,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-11-20261230T222554864786Z",
+          "score": [
+            0,
+            -2,
+            0,
+            25746
+          ],
+          "sha": "472d029057bcc5fa85e579f97fa71674827e27550874f0d6eca0424a673b263a"
+        },
+        {
+          "index": 6,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 32,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-07-20261230T221505160572Z",
+          "score": [
+            0,
+            -2,
+            0,
+            27898
+          ],
+          "sha": "bcd0eb3ab707c8eb6f0b14ff78345a5e530292a981e5fbd23ca6a92716558981"
+        },
+        {
+          "index": 15,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 5,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-16-20261230T223921952468Z",
+          "score": [
+            0,
+            -2,
+            0,
+            30151
+          ],
+          "sha": "262d0a8b1f146211222bfb2f5b99775eb6ac10f049f3e890db79665da7c5da26"
+        },
+        {
+          "index": 17,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 8,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": true,
+          "run": "m3-c98-packs-s1-18-20261230T224444829658Z",
+          "score": [
+            0,
+            -1,
+            0,
+            11204
+          ],
+          "sha": "11567ac8fc0d560f543290bd77e880e8e6dc2612aedab8e746b79a468bf9a503"
+        }
+      ]
+    },
+    {
+      "advance": [
+        2,
+        12
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 2,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 22,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": false,
+          "run": "m3-c98-packs-s2-03-20261230T231427553029Z",
+          "score": [
+            0,
+            -13,
+            -6,
+            115528
+          ],
+          "sha": "12698625a3aa7265e69166ecd4c7153246271e0810284ea762fb1cfe775505f5"
+        },
+        {
+          "index": 12,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 1,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": false,
+          "run": "m3-c98-packs-s2-13-20261230T231734096407Z",
+          "score": [
+            0,
+            -12,
+            -5,
+            111187
+          ],
+          "sha": "802900c092791a6bb6e7242968f53029adc49befaecef284b09df485da3455f9"
+        },
+        {
+          "index": 22,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 240
+          },
+          "prior_perfect": false,
+          "run": "m3-c98-packs-s2-23-20261230T232115349668Z",
+          "score": [
+            0,
+            -11,
+            -4,
+            107474
+          ],
+          "sha": "65e04fbd57b765bdf9179549a54a025352b5845ba3aab567fbf24e3981c883d3"
+        },
+        {
+          "index": 1,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 18,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": false,
+          "run": "m3-c98-packs-s2-02-20261230T231026461665Z",
+          "score": [
+            0,
+            -10,
+            -3,
+            83497
+          ],
+          "sha": "fdce4ac7fb1c7b4549ad8d4ace5651a9c511a37ca84d0d1a12603b436a32d5b8"
+        },
+        {
+          "index": 18,
+          "params": {
+            "FAST_AFTER": 16,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": false,
+          "run": "m3-c98-packs-s2-19-20261230T230651760697Z",
+          "score": [
+            0,
+            -9,
+            -2,
+            84570
+          ],
+          "sha": "6958b574635be6177377528a4696b9c2b39c488811d2e55a543e5978df801907"
+        },
+        {
+          "index": 21,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c98-packs-s2-22-20261230T230253190377Z",
+          "score": [
+            0,
+            -9,
+            -2,
+            88474
+          ],
+          "sha": "44782b18a0c1fc5ec2f0a5851575c4429c3addf6bc5ee07b057239186fd4fd64"
+        }
+      ]
+    },
+    {
+      "advance": [
+        2
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 2,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 3,
+            "RUSH_SQUAD": 22,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": false,
+          "run": "m3-c98-packs-s3-03-20261230T232516657617Z",
+          "score": [
+            0,
+            -42,
+            -20,
+            407280
+          ],
+          "sha": "12698625a3aa7265e69166ecd4c7153246271e0810284ea762fb1cfe775505f5"
+        },
+        {
+          "index": 12,
+          "params": {
+            "FAST_AFTER": 10,
+            "FAST_SCREEN": 1,
+            "RUSH_SQUAD": 28,
+            "SCREEN_DELAY": 540
+          },
+          "prior_perfect": false,
+          "run": "m3-c98-packs-s3-13-20261230T233358674782Z",
+          "score": [
+            0,
+            -37,
+            -14,
+            362341
+          ],
+          "sha": "802900c092791a6bb6e7242968f53029adc49befaecef284b09df485da3455f9"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c98-packs-20261230T215848558814Z"
+}

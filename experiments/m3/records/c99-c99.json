@@ -1,0 +1,4809 @@
+[
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6067,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 111311,
+        "peak": 143961,
+        "ticks": 6066
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13119,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 79359,
+        "peak": 148633,
+        "ticks": 13118
+      },
+      {
+        "events": {},
+        "guards": 5775,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102942,
+        "peak": 130651,
+        "ticks": 5774
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13858,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 79495,
+        "peak": 145749,
+        "ticks": 13857
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 22778,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 66765,
+        "peak": 94143,
+        "ticks": 22777
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 79904,
+        "peak": 112896,
+        "ticks": 6340
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 23546,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 59305,
+        "peak": 102246,
+        "ticks": 23545
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 23964,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 69265,
+        "peak": 99161,
+        "ticks": 23963
+      }
+    ],
+    "label": "c99-initiate-s1-01",
+    "results": "5b41d64b4c9f7a96c92f17737017a3c63fe29a9c9d3fc89a39fc737528f9f28b",
+    "run": "m3-c99-initiate-s1-01-20261230T220943036922Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "dbb77ab0c561444229eb5e27354c8f34f39562f27c18aca5c3d46ebc440a9b2b",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 111311,
+      "mirror_wins": 0,
+      "peak": 148633,
+      "ticks": 115440,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6067,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 111311,
+        "peak": 143961,
+        "ticks": 6066
+      },
+      {
+        "events": {},
+        "guards": 10077,
+        "key": "YY002",
+        "outcome": "win",
+        "p99": 90300,
+        "peak": 145153,
+        "ticks": 10076
+      },
+      {
+        "events": {},
+        "guards": 5775,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102942,
+        "peak": 130651,
+        "ticks": 5774
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17074,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 90573,
+        "peak": 147041,
+        "ticks": 17073
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 22778,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 66765,
+        "peak": 94143,
+        "ticks": 22777
+      },
+      {
+        "events": {},
+        "guards": 6314,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 77064,
+        "peak": 106393,
+        "ticks": 6313
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23883,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 71219,
+        "peak": 101418,
+        "ticks": 23882
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 23964,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 69265,
+        "peak": 99161,
+        "ticks": 23963
+      }
+    ],
+    "label": "c99-initiate-s1-02",
+    "results": "bb6b4c2786299a94ca0938304cb2072b49f2ab2813f1361308f3d91dcd6311df",
+    "run": "m3-c99-initiate-s1-02-20261230T221112041186Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 2,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "470600a0d4573f5eb85e40a819f3dfd64e461524b2cda962349596a6a9121872",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 111311,
+      "mirror_wins": 0,
+      "peak": 147041,
+      "ticks": 115924,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6014,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 107734,
+        "peak": 146617,
+        "ticks": 6013
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14263,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 95397,
+        "peak": 134522,
+        "ticks": 14262
+      },
+      {
+        "events": {},
+        "guards": 5951,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 105510,
+        "peak": 138178,
+        "ticks": 5950
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16497,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 98639,
+        "peak": 140508,
+        "ticks": 16496
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 22778,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 66765,
+        "peak": 94143,
+        "ticks": 22777
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 79904,
+        "peak": 112896,
+        "ticks": 6340
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 23546,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 59305,
+        "peak": 102246,
+        "ticks": 23545
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 23964,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 69265,
+        "peak": 99161,
+        "ticks": 23963
+      }
+    ],
+    "label": "c99-initiate-s1-03",
+    "results": "5ab08ffad30923085170085d99e8799991bac25a832cf6b7ae90a2d66acce4a0",
+    "run": "m3-c99-initiate-s1-03-20261230T221247765109Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 1,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "f53fb9cc3bb88d2e1aa5536d43fcc3ebed7be4ae36430cce3e375a28283e9d0c",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107734,
+      "mirror_wins": 0,
+      "peak": 146617,
+      "ticks": 119346,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6014,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 107734,
+        "peak": 146617,
+        "ticks": 6013
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16014,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 103317,
+        "peak": 135439,
+        "ticks": 16013
+      },
+      {
+        "events": {},
+        "guards": 5951,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 105510,
+        "peak": 138178,
+        "ticks": 5950
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 121488,
+        "peak": 202597,
+        "ticks": 8020
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 22778,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 66765,
+        "peak": 94143,
+        "ticks": 22777
+      },
+      {
+        "events": {},
+        "guards": 6314,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 77064,
+        "peak": 106393,
+        "ticks": 6313
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23883,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 71219,
+        "peak": 101418,
+        "ticks": 23882
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 23964,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 69265,
+        "peak": 99161,
+        "ticks": 23963
+      }
+    ],
+    "label": "c99-initiate-s1-04",
+    "results": "4d5b14e69d8fe64e36bac37cd386ccadab5fe1f867aa9e769a0b6bef53b07e3a",
+    "run": "m3-c99-initiate-s1-04-20261230T221427508410Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 2,
+        "BRAWL_OIL": 1,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "6acd9bb050c67d46845f37b3a3878a3fe067ef782650bbb428afff7277383d49",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 121488,
+      "mirror_wins": 0,
+      "peak": 202597,
+      "ticks": 112931,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 5698,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 100118,
+        "peak": 123449,
+        "ticks": 5697
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14054,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 76888,
+        "peak": 132827,
+        "ticks": 14053
+      },
+      {
+        "events": {},
+        "guards": 5439,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 97437,
+        "peak": 121424,
+        "ticks": 5438
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12998,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 76279,
+        "peak": 124617,
+        "ticks": 12997
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 29684,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 71865,
+        "peak": 137607,
+        "ticks": 29683
+      },
+      {
+        "events": {
+          "regroup": 9
+        },
+        "guards": 29529,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 63896,
+        "peak": 100706,
+        "ticks": 29528
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 20196,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 51045,
+        "peak": 76403,
+        "ticks": 20195
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 23041,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 67975,
+        "peak": 94906,
+        "ticks": 23040
+      }
+    ],
+    "label": "c99-initiate-s1-05",
+    "results": "6fa41699b4554daf26fd4d917309cb4ccadcf65bf7e51bd30364bf96626b6ff8",
+    "run": "m3-c99-initiate-s1-05-20261230T221549258459Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 12
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "f3dc7af8a46d427b9b6f8dba1ee1bee6fcce419f9f35d59738f255f47ca7a3f5",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100118,
+      "mirror_wins": 0,
+      "peak": 137607,
+      "ticks": 140631,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6436,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 108998,
+        "peak": 146578,
+        "ticks": 6435
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13386,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 81726,
+        "peak": 141688,
+        "ticks": 13385
+      },
+      {
+        "events": {},
+        "guards": 5725,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 99520,
+        "peak": 133894,
+        "ticks": 5724
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15460,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 82007,
+        "peak": 136341,
+        "ticks": 15459
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 16676,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 55727,
+        "peak": 81750,
+        "ticks": 16675
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23210,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 64926,
+        "peak": 109820,
+        "ticks": 23209
+      },
+      {
+        "events": {},
+        "guards": 5619,
+        "key": "YY087",
+        "outcome": "win",
+        "p99": 73585,
+        "peak": 98927,
+        "ticks": 5618
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22024,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 63744,
+        "peak": 96026,
+        "ticks": 22023
+      }
+    ],
+    "label": "c99-initiate-s1-06",
+    "results": "7c0cc79891548993bb935ba15217d021855bc4e587f840a068f8c805edae69c8",
+    "run": "m3-c99-initiate-s1-06-20261230T221732679729Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 15
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "25744a8964cd47b2b8be6506a9548bc26d67a8398237e7af587a4d14ec4cc925",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108998,
+      "mirror_wins": 0,
+      "peak": 146578,
+      "ticks": 108528,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 5916,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 106620,
+        "peak": 149697,
+        "ticks": 5915
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16200,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 83609,
+        "peak": 137705,
+        "ticks": 16199
+      },
+      {
+        "events": {},
+        "guards": 5829,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 99390,
+        "peak": 128237,
+        "ticks": 5828
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13238,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 80625,
+        "peak": 131300,
+        "ticks": 13237
+      },
+      {
+        "events": {
+          "regroup": 10
+        },
+        "guards": 28173,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 77299,
+        "peak": 114683,
+        "ticks": 28172
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 22506,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 60465,
+        "peak": 112169,
+        "ticks": 22505
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 20145,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 56638,
+        "peak": 90640,
+        "ticks": 20144
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22376,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 68163,
+        "peak": 92654,
+        "ticks": 22375
+      }
+    ],
+    "label": "c99-initiate-s1-07",
+    "results": "767d4e64de9cf5826062e35c45fea8275ee87732014565a3dd6526d6b4a1c24d",
+    "run": "m3-c99-initiate-s1-07-20261230T221857396392Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 17
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "cf9d860dfb770ff99f3b058addfdccae5089fe716763ab7b42441cf206cc42ad",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106620,
+      "mirror_wins": 0,
+      "peak": 149697,
+      "ticks": 134375,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6134,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 105473,
+        "peak": 133698,
+        "ticks": 6133
+      },
+      {
+        "events": {},
+        "guards": 8317,
+        "key": "YY002",
+        "outcome": "win",
+        "p99": 109261,
+        "peak": 152571,
+        "ticks": 8316
+      },
+      {
+        "events": {},
+        "guards": 5900,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102191,
+        "peak": 138375,
+        "ticks": 5899
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13599,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 79696,
+        "peak": 152462,
+        "ticks": 13598
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 25219,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 77771,
+        "peak": 114838,
+        "ticks": 25218
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21081,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 60537,
+        "peak": 109296,
+        "ticks": 21080
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 22716,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 66152,
+        "peak": 107077,
+        "ticks": 22715
+      },
+      {
+        "events": {},
+        "guards": 6903,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 73121,
+        "peak": 97000,
+        "ticks": 6902
+      }
+    ],
+    "label": "c99-initiate-s1-08",
+    "results": "e2e9267f569e7930628714ebec98f29d3035cf4f0256ba1d9e16bf02d917da55",
+    "run": "m3-c99-initiate-s1-08-20261230T222034350306Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "1fca3f813e8fa5fb6191c5ff1bb2679a241236456b157b9ede163d59d634eb7a",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 109261,
+      "mirror_wins": 0,
+      "peak": 152571,
+      "ticks": 109861,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6193,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 110712,
+        "peak": 141909,
+        "ticks": 6192
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15062,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 79443,
+        "peak": 142688,
+        "ticks": 15061
+      },
+      {
+        "events": {},
+        "guards": 5988,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 109526,
+        "peak": 133470,
+        "ticks": 5987
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13036,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 80146,
+        "peak": 139223,
+        "ticks": 13035
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 29388,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 86798,
+        "peak": 122899,
+        "ticks": 29387
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22125,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 64751,
+        "peak": 111714,
+        "ticks": 22124
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23970,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 55686,
+        "peak": 92357,
+        "ticks": 23969
+      },
+      {
+        "events": {},
+        "guards": 7531,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 71175,
+        "peak": 111162,
+        "ticks": 7530
+      }
+    ],
+    "label": "c99-initiate-s1-09",
+    "results": "09453169e160fa89a1a27b88a29be6237f38547f3678c4e777083cae1c201a53",
+    "run": "m3-c99-initiate-s1-09-20261230T222210874380Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 22
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "f592a492102b5b52019a00360176875516596d7373c6abd40120015fe28a7fe6",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110712,
+      "mirror_wins": 0,
+      "peak": 142688,
+      "ticks": 123285,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6354,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 110211,
+        "peak": 154982,
+        "ticks": 6353
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12834,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 79898,
+        "peak": 139957,
+        "ticks": 12833
+      },
+      {
+        "events": {},
+        "guards": 6687,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 114931,
+        "peak": 151854,
+        "ticks": 6686
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18562,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 102323,
+        "peak": 141127,
+        "ticks": 18561
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24213,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 89457,
+        "peak": 123595,
+        "ticks": 24212
+      },
+      {
+        "events": {},
+        "guards": 9312,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 75538,
+        "peak": 131540,
+        "ticks": 9311
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23939,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 82182,
+        "peak": 104841,
+        "ticks": 23938
+      },
+      {
+        "events": {},
+        "guards": 6892,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 85870,
+        "peak": 119522,
+        "ticks": 6891
+      }
+    ],
+    "label": "c99-initiate-s1-10",
+    "results": "a20a6638f9fce4077a5774a740d313f7c9a90be99ebb29b958e595babe7d07ac",
+    "run": "m3-c99-initiate-s1-10-20261230T222332351598Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "c10de4492c1eb9f9a812d96006d36e4d0ee4704f0d7d36d7d92226396a30b791",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114931,
+      "mirror_wins": 0,
+      "peak": 154982,
+      "ticks": 108785,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6516,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 115267,
+        "peak": 173983,
+        "ticks": 6515
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13919,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 88254,
+        "peak": 143237,
+        "ticks": 13918
+      },
+      {
+        "events": {},
+        "guards": 6355,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 114325,
+        "peak": 150723,
+        "ticks": 6354
+      },
+      {
+        "events": {},
+        "guards": 8285,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 107006,
+        "peak": 147927,
+        "ticks": 8284
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 29795,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 79620,
+        "peak": 121840,
+        "ticks": 29794
+      },
+      {
+        "events": {},
+        "guards": 7587,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 80420,
+        "peak": 134677,
+        "ticks": 7586
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20020,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 62535,
+        "peak": 112044,
+        "ticks": 20019
+      },
+      {
+        "events": {},
+        "guards": 6972,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 87880,
+        "peak": 128159,
+        "ticks": 6971
+      }
+    ],
+    "label": "c99-initiate-s1-11",
+    "results": "6e04a67d83f587ae7f66436c6801eac70b357e6cefb00960fe15c8778368a94c",
+    "run": "m3-c99-initiate-s1-11-20261230T222511831300Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "8a81d64d127629bc3828c9afaf367ffcf0c7a18d5ad6a4d942a8488c2ca5556e",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115267,
+      "mirror_wins": 0,
+      "peak": 173983,
+      "ticks": 99441,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6879,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 123919,
+        "peak": 171836,
+        "ticks": 6878
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15927,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 101038,
+        "peak": 147089,
+        "ticks": 15926
+      },
+      {
+        "events": {},
+        "guards": 6600,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 119355,
+        "peak": 188094,
+        "ticks": 6599
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16183,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 93090,
+        "peak": 162072,
+        "ticks": 16182
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 26996,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 77510,
+        "peak": 105327,
+        "ticks": 26995
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 81099,
+        "peak": 133435,
+        "ticks": 8078
+      },
+      {
+        "events": {
+          "regroup": 9
+        },
+        "guards": 26742,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 69724,
+        "peak": 108243,
+        "ticks": 26741
+      },
+      {
+        "events": {},
+        "guards": 6450,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 86784,
+        "peak": 123991,
+        "ticks": 6449
+      }
+    ],
+    "label": "c99-initiate-s1-12",
+    "results": "b3d2ecac172aa657d274f17587df3b0365920ac48f1654f6c32ce4e5ed77e6d2",
+    "run": "m3-c99-initiate-s1-12-20261230T222622321215Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "9e6b893b6a53e1b624a514c3d934b893991d58b29ba2aee5f22d6d14d33627bd",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 123919,
+      "mirror_wins": 0,
+      "peak": 188094,
+      "ticks": 113848,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7097,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 124594,
+        "peak": 174446,
+        "ticks": 7096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14559,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 90075,
+        "peak": 158216,
+        "ticks": 14558
+      },
+      {
+        "events": {},
+        "guards": 6776,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 120553,
+        "peak": 203002,
+        "ticks": 6775
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19007,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 101630,
+        "peak": 160990,
+        "ticks": 19006
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24741,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 82985,
+        "peak": 114761,
+        "ticks": 24740
+      },
+      {
+        "events": {},
+        "guards": 8730,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 81552,
+        "peak": 145031,
+        "ticks": 8729
+      },
+      {
+        "events": {
+          "regroup": 9
+        },
+        "guards": 25244,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 57879,
+        "peak": 111951,
+        "ticks": 25243
+      },
+      {
+        "events": {},
+        "guards": 6869,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 88699,
+        "peak": 119426,
+        "ticks": 6868
+      }
+    ],
+    "label": "c99-initiate-s1-13",
+    "results": "d421a3c561375143376e88eb160720ccb350a19a0a2592b1aa76fcb20dd600d7",
+    "run": "m3-c99-initiate-s1-13-20261230T222805940152Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 34
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "87ee9cbff3d44bd6a76ef846814b78abb2a10d28daf060021b6c60136122de4d",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124594,
+      "mirror_wins": 0,
+      "peak": 203002,
+      "ticks": 113015,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6067,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 111236,
+        "peak": 143886,
+        "ticks": 6066
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15891,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 103025,
+        "peak": 169859,
+        "ticks": 15890
+      },
+      {
+        "events": {},
+        "guards": 5775,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102867,
+        "peak": 130576,
+        "ticks": 5774
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17105,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 104640,
+        "peak": 160469,
+        "ticks": 17104
+      },
+      {
+        "events": {},
+        "guards": 6231,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 72862,
+        "peak": 102988,
+        "ticks": 6230
+      },
+      {
+        "events": {},
+        "guards": 6107,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 95837,
+        "peak": 120660,
+        "ticks": 6106
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22640,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 69915,
+        "peak": 101255,
+        "ticks": 22639
+      },
+      {
+        "events": {},
+        "guards": 6027,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 83977,
+        "peak": 112770,
+        "ticks": 6026
+      }
+    ],
+    "label": "c99-initiate-s1-14",
+    "results": "f5f5e19143e5badc11356590a5b9fb009196e57eba29a74bfcad62bc81b6c667",
+    "run": "m3-c99-initiate-s1-14-20261230T222945143027Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18,
+        "YURI_WHEEL": 0
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "9d3fc167b2d6bc20f56911bcc124f033a6970d6378297d00d38928ba509d9ad5",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 111236,
+      "mirror_wins": 0,
+      "peak": 169859,
+      "ticks": 85835,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16341,
+        "key": "YY001",
+        "outcome": "loss",
+        "p99": 103135,
+        "peak": 135565,
+        "ticks": 16340
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16031,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 108710,
+        "peak": 147648,
+        "ticks": 16030
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17697,
+        "key": "YY003",
+        "outcome": "loss",
+        "p99": 91380,
+        "peak": 138745,
+        "ticks": 17696
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20037,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 106509,
+        "peak": 159806,
+        "ticks": 20036
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19878,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 72914,
+        "peak": 100273,
+        "ticks": 19877
+      },
+      {
+        "events": {},
+        "guards": 6432,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 79475,
+        "peak": 128548,
+        "ticks": 6431
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22421,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 78476,
+        "peak": 106825,
+        "ticks": 22420
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24718,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 80623,
+        "peak": 116654,
+        "ticks": 24717
+      }
+    ],
+    "label": "c99-initiate-s1-15",
+    "results": "91fd88de87c34462148d5e6b2f03516cf5d936c4edf1d9223099ca5f7e988a31",
+    "run": "m3-c99-initiate-s1-15-20261230T223104774344Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18,
+        "YURI_WHEEL": 1
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "61ffbd96aa18c525cac9099c5b5b299cf9af5d24589e9078b9ae95831dce859a",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 7,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108710,
+      "mirror_wins": 0,
+      "peak": 159806,
+      "ticks": 143547,
+      "total": 8,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7205,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 111352,
+        "peak": 141230,
+        "ticks": 7204
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12034,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 74241,
+        "peak": 138508,
+        "ticks": 12033
+      },
+      {
+        "events": {},
+        "guards": 6037,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 108569,
+        "peak": 136471,
+        "ticks": 6036
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16519,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 95660,
+        "peak": 122466,
+        "ticks": 16518
+      },
+      {
+        "events": {},
+        "guards": 5576,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 69248,
+        "peak": 105560,
+        "ticks": 5575
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 19911,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 67955,
+        "peak": 92588,
+        "ticks": 19910
+      },
+      {
+        "events": {},
+        "guards": 5683,
+        "key": "YY087",
+        "outcome": "win",
+        "p99": 66761,
+        "peak": 117162,
+        "ticks": 5682
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21085,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 73504,
+        "peak": 101624,
+        "ticks": 21084
+      }
+    ],
+    "label": "c99-initiate-s1-16",
+    "results": "ed1e3e143701188be88eeaacbdb5ddb2596341c84a723f3c2e51608455c7577e",
+    "run": "m3-c99-initiate-s1-16-20261230T223300299192Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18,
+        "YURI_WHEEL": 2
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "1a758bfd9acfef74c3a349c604b71a4303003ed995b1a72d623a716fc6fa3a4e",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 111352,
+      "mirror_wins": 0,
+      "peak": 141230,
+      "ticks": 94042,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6353,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 110807,
+        "peak": 144538,
+        "ticks": 6352
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18995,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 101251,
+        "peak": 137457,
+        "ticks": 18994
+      },
+      {
+        "events": {},
+        "guards": 6466,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 115491,
+        "peak": 153997,
+        "ticks": 6465
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16042,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 99736,
+        "peak": 144522,
+        "ticks": 16041
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 29388,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 86798,
+        "peak": 122899,
+        "ticks": 29387
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22125,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 64751,
+        "peak": 111714,
+        "ticks": 22124
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23970,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 55686,
+        "peak": 92357,
+        "ticks": 23969
+      },
+      {
+        "events": {},
+        "guards": 7531,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 71175,
+        "peak": 111162,
+        "ticks": 7530
+      }
+    ],
+    "label": "c99-initiate-s1-17",
+    "results": "0d5a11adbc978bb140e4af4bcf2099ffe85b197012b7fa38fcde938fc3fd8379",
+    "run": "m3-c99-initiate-s1-17-20261230T223416314792Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 1,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 22
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "59f8712edea2bec94a627a8437bc1ed612a13ced541556a065259508cef63da5",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115491,
+      "mirror_wins": 0,
+      "peak": 153997,
+      "ticks": 130862,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6684,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 119543,
+        "peak": 162429,
+        "ticks": 6683
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14354,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 97534,
+        "peak": 161124,
+        "ticks": 14353
+      },
+      {
+        "events": {},
+        "guards": 6680,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 119266,
+        "peak": 182973,
+        "ticks": 6679
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17483,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 108091,
+        "peak": 161895,
+        "ticks": 17482
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 26677,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 79756,
+        "peak": 111156,
+        "ticks": 26676
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18574,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 57049,
+        "peak": 129609,
+        "ticks": 18573
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23429,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 73670,
+        "peak": 107236,
+        "ticks": 23428
+      },
+      {
+        "events": {},
+        "guards": 6942,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 85660,
+        "peak": 127573,
+        "ticks": 6941
+      }
+    ],
+    "label": "c99-initiate-s1-18",
+    "results": "868cdbcb594d80ac5bc12ec5ff7c3d15a19d32713686809c0c92467df8c93f3a",
+    "run": "m3-c99-initiate-s1-18-20261230T223605561736Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 1,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 26
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "cfe19e000bacb9607092d7b0d1b73f6815c9d789a7433b1520875faacd3087f5",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 119543,
+      "mirror_wins": 0,
+      "peak": 182973,
+      "ticks": 120815,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6269,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 112854,
+        "peak": 154227,
+        "ticks": 6268
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16063,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 98359,
+        "peak": 133507,
+        "ticks": 16062
+      },
+      {
+        "events": {},
+        "guards": 5858,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 106409,
+        "peak": 138429,
+        "ticks": 5857
+      },
+      {
+        "events": {},
+        "guards": 8497,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 115009,
+        "peak": 159151,
+        "ticks": 8496
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 16676,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 55727,
+        "peak": 81750,
+        "ticks": 16675
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23210,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 64926,
+        "peak": 109820,
+        "ticks": 23209
+      },
+      {
+        "events": {},
+        "guards": 5619,
+        "key": "YY087",
+        "outcome": "win",
+        "p99": 73585,
+        "peak": 98927,
+        "ticks": 5618
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22024,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 63744,
+        "peak": 96026,
+        "ticks": 22023
+      }
+    ],
+    "label": "c99-initiate-s1-19",
+    "results": "1251c4952892d4b5ed3eee3a0ab674e2ffb61fad6fb8817c04e2cfccafb65f39",
+    "run": "m3-c99-initiate-s1-19-20261230T223746509812Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 1,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 15
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "6932aef7144975b4e1341228ed69c5ab88d9353d03222abdc3dad188afed7f67",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115009,
+      "mirror_wins": 0,
+      "peak": 159151,
+      "ticks": 104208,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6099,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 109044,
+        "peak": 137865,
+        "ticks": 6098
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15798,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 103776,
+        "peak": 168345,
+        "ticks": 15797
+      },
+      {
+        "events": {},
+        "guards": 5992,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 105238,
+        "peak": 146707,
+        "ticks": 5991
+      },
+      {
+        "events": {},
+        "guards": 8893,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 100811,
+        "peak": 176900,
+        "ticks": 8892
+      },
+      {
+        "events": {},
+        "guards": 7028,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 70324,
+        "peak": 96392,
+        "ticks": 7027
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15930,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 58222,
+        "peak": 114587,
+        "ticks": 15929
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 20417,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 53987,
+        "peak": 87853,
+        "ticks": 20416
+      },
+      {
+        "events": {},
+        "guards": 6053,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 87200,
+        "peak": 112942,
+        "ticks": 6052
+      }
+    ],
+    "label": "c99-initiate-s1-20",
+    "results": "b2dd2f4705b459f9fdf33ff87e4dc77bf76d8f65dce57310bd6f556ac18bdf1e",
+    "run": "m3-c99-initiate-s1-20-20261230T223916069150Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 21,
+        "YURI_WHEEL": 0
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "314e655664cf0253d6c5c2b9ef72d6f448a736a0f26dad1caaf0856993d56601",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 109044,
+      "mirror_wins": 0,
+      "peak": 176900,
+      "ticks": 86202,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6193,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 110712,
+        "peak": 141909,
+        "ticks": 6192
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13511,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 79920,
+        "peak": 150971,
+        "ticks": 13510
+      },
+      {
+        "events": {},
+        "guards": 5988,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 109526,
+        "peak": 133470,
+        "ticks": 5987
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18352,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 91460,
+        "peak": 160688,
+        "ticks": 18351
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 29388,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 86798,
+        "peak": 122899,
+        "ticks": 29387
+      },
+      {
+        "events": {},
+        "guards": 6282,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 80872,
+        "peak": 125759,
+        "ticks": 6281
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 25268,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 83928,
+        "peak": 116902,
+        "ticks": 25267
+      },
+      {
+        "events": {},
+        "guards": 7531,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 71175,
+        "peak": 111162,
+        "ticks": 7530
+      }
+    ],
+    "label": "c99-initiate-s1-21",
+    "results": "04da28cdacb5f25b2fd3d3c313e6c535810d17fbf0892edf8655d7f0315fb5cd",
+    "run": "m3-c99-initiate-s1-21-20261230T224039881248Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 2,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 22
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "2fdc28a7df5969f2f7b5687b4d4166d2d7f9da240d771b8046ae6389856e40fe",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110712,
+      "mirror_wins": 0,
+      "peak": 160688,
+      "ticks": 112505,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 119670,
+        "peak": 160526,
+        "ticks": 7680
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13547,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 79743,
+        "peak": 149787,
+        "ticks": 13546
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 109346,
+        "peak": 140131,
+        "ticks": 8418
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12679,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 78552,
+        "peak": 143107,
+        "ticks": 12678
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22823,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 65816,
+        "peak": 93453,
+        "ticks": 22822
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 21022,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 59190,
+        "peak": 114114,
+        "ticks": 21021
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 23005,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 56547,
+        "peak": 96563,
+        "ticks": 23004
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20472,
+        "key": "YY088",
+        "outcome": "loss",
+        "p99": 55546,
+        "peak": 97245,
+        "ticks": 20471
+      }
+    ],
+    "label": "c99-initiate-s1-22",
+    "results": "654e964cb0ff17245430987404f0a1bc6c72fbe5a5c3740af1c2fae6decb9063",
+    "run": "m3-c99-initiate-s1-22-20261230T224206841005Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "AIM_STYLE": 0,
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "aa320ad13dd42a7ba4eea0661630023e10bce469cffc8517e816ef8c27485a74",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 119670,
+      "mirror_wins": 0,
+      "peak": 160526,
+      "ticks": 129640,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6231,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 111265,
+        "peak": 143346,
+        "ticks": 6230
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21381,
+        "key": "YY006",
+        "outcome": "loss",
+        "p99": 115052,
+        "peak": 168817,
+        "ticks": 21380
+      },
+      {
+        "events": {},
+        "guards": 4736,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 75956,
+        "peak": 100731,
+        "ticks": 4735
+      },
+      {
+        "events": {},
+        "guards": 5062,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 76756,
+        "peak": 100508,
+        "ticks": 5061
+      },
+      {
+        "events": {},
+        "guards": 5125,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 82332,
+        "peak": 109554,
+        "ticks": 5124
+      },
+      {
+        "events": {},
+        "guards": 5256,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 79609,
+        "peak": 105109,
+        "ticks": 5255
+      },
+      {
+        "events": {},
+        "guards": 8086,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 86375,
+        "peak": 148065,
+        "ticks": 8085
+      },
+      {
+        "events": {},
+        "guards": 6846,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 107087,
+        "peak": 152941,
+        "ticks": 6845
+      },
+      {
+        "events": {},
+        "guards": 6098,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 136416,
+        "peak": 159630,
+        "ticks": 6097
+      },
+      {
+        "events": {},
+        "guards": 6413,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 127720,
+        "peak": 176960,
+        "ticks": 6412
+      },
+      {
+        "events": {},
+        "guards": 6067,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 94416,
+        "peak": 135292,
+        "ticks": 6066
+      },
+      {
+        "events": {},
+        "guards": 5662,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 90443,
+        "peak": 142020,
+        "ticks": 5661
+      },
+      {
+        "events": {},
+        "guards": 5990,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 90671,
+        "peak": 120864,
+        "ticks": 5989
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 35635,
+        "key": "YY066",
+        "outcome": "loss",
+        "p99": 86840,
+        "peak": 127258,
+        "ticks": 35634
+      },
+      {
+        "events": {},
+        "guards": 5079,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 91469,
+        "peak": 123619,
+        "ticks": 5078
+      },
+      {
+        "events": {},
+        "guards": 5241,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 85945,
+        "peak": 139813,
+        "ticks": 5240
+      },
+      {
+        "events": {},
+        "guards": 5551,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 72980,
+        "peak": 101562,
+        "ticks": 5550
+      },
+      {
+        "events": {},
+        "guards": 5661,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 80556,
+        "peak": 114500,
+        "ticks": 5660
+      }
+    ],
+    "label": "c99-initiate-s2-14",
+    "results": "afe3ee622a1b1508ff2929691e59e2a1918efa1e1606f3142b70358e9ffe6de2",
+    "run": "m3-c99-initiate-s2-14-20261230T224414600737Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18,
+        "YURI_WHEEL": 0
+      },
+      "stage": 2,
+      "variant": 14
+    },
+    "sha256": "9d3fc167b2d6bc20f56911bcc124f033a6970d6378297d00d38928ba509d9ad5",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 136416,
+      "mirror_wins": 0,
+      "peak": 176960,
+      "ticks": 150102,
+      "total": 18,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6757,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 116212,
+        "peak": 161864,
+        "ticks": 6756
+      },
+      {
+        "events": {},
+        "guards": 7856,
+        "key": "YY006",
+        "outcome": "win",
+        "p99": 117717,
+        "peak": 159056,
+        "ticks": 7855
+      },
+      {
+        "events": {},
+        "guards": 4951,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 78155,
+        "peak": 122797,
+        "ticks": 4950
+      },
+      {
+        "events": {},
+        "guards": 5151,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84361,
+        "peak": 124437,
+        "ticks": 5150
+      },
+      {
+        "events": {},
+        "guards": 5248,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 82203,
+        "peak": 110975,
+        "ticks": 5247
+      },
+      {
+        "events": {},
+        "guards": 5462,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 80450,
+        "peak": 101509,
+        "ticks": 5461
+      },
+      {
+        "events": {},
+        "guards": 7244,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 92246,
+        "peak": 159274,
+        "ticks": 7243
+      },
+      {
+        "events": {},
+        "guards": 7394,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 94993,
+        "peak": 153207,
+        "ticks": 7393
+      },
+      {
+        "events": {},
+        "guards": 6534,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 139023,
+        "peak": 158254,
+        "ticks": 6533
+      },
+      {
+        "events": {},
+        "guards": 6490,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 124380,
+        "peak": 170320,
+        "ticks": 6489
+      },
+      {
+        "events": {},
+        "guards": 6190,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 96687,
+        "peak": 130724,
+        "ticks": 6189
+      },
+      {
+        "events": {},
+        "guards": 5909,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 99340,
+        "peak": 134388,
+        "ticks": 5908
+      },
+      {
+        "events": {},
+        "guards": 5922,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 96096,
+        "peak": 128387,
+        "ticks": 5921
+      },
+      {
+        "events": {},
+        "guards": 8247,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 72046,
+        "peak": 91213,
+        "ticks": 8246
+      },
+      {
+        "events": {},
+        "guards": 5303,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 93537,
+        "peak": 132812,
+        "ticks": 5302
+      },
+      {
+        "events": {},
+        "guards": 5414,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 88378,
+        "peak": 142330,
+        "ticks": 5413
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21833,
+        "key": "YY089",
+        "outcome": "loss",
+        "p99": 84338,
+        "peak": 126151,
+        "ticks": 21832
+      },
+      {
+        "events": {},
+        "guards": 5874,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 83395,
+        "peak": 118922,
+        "ticks": 5873
+      }
+    ],
+    "label": "c99-initiate-s2-20",
+    "results": "7c3e2e5b0135e8d9030bfc2d1dce7dd2923157d641a565cec5c34fcfa2aee069",
+    "run": "m3-c99-initiate-s2-20-20261230T224629350427Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 21,
+        "YURI_WHEEL": 0
+      },
+      "stage": 2,
+      "variant": 20
+    },
+    "sha256": "314e655664cf0253d6c5c2b9ef72d6f448a736a0f26dad1caaf0856993d56601",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139023,
+      "mirror_wins": 0,
+      "peak": 170320,
+      "ticks": 127761,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6909,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 120402,
+        "peak": 174258,
+        "ticks": 6908
+      },
+      {
+        "events": {},
+        "guards": 9030,
+        "key": "YY006",
+        "outcome": "win",
+        "p99": 106792,
+        "peak": 152915,
+        "ticks": 9029
+      },
+      {
+        "events": {},
+        "guards": 5484,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 83371,
+        "peak": 138151,
+        "ticks": 5483
+      },
+      {
+        "events": {},
+        "guards": 5738,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84431,
+        "peak": 106026,
+        "ticks": 5737
+      },
+      {
+        "events": {},
+        "guards": 5548,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 85727,
+        "peak": 118371,
+        "ticks": 5547
+      },
+      {
+        "events": {},
+        "guards": 5868,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 82618,
+        "peak": 103108,
+        "ticks": 5867
+      },
+      {
+        "events": {},
+        "guards": 8063,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 101294,
+        "peak": 194139,
+        "ticks": 8062
+      },
+      {
+        "events": {},
+        "guards": 7945,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 96880,
+        "peak": 170978,
+        "ticks": 7944
+      },
+      {
+        "events": {},
+        "guards": 6658,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 137729,
+        "peak": 174237,
+        "ticks": 6657
+      },
+      {
+        "events": {},
+        "guards": 7113,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 126922,
+        "peak": 175294,
+        "ticks": 7112
+      },
+      {
+        "events": {},
+        "guards": 6843,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 106122,
+        "peak": 155092,
+        "ticks": 6842
+      },
+      {
+        "events": {},
+        "guards": 6468,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 111826,
+        "peak": 136293,
+        "ticks": 6467
+      },
+      {
+        "events": {},
+        "guards": 6423,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 101145,
+        "peak": 129887,
+        "ticks": 6422
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YY066",
+        "outcome": "timeout",
+        "p99": 95738,
+        "peak": 134567,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 5679,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 102505,
+        "peak": 128554,
+        "ticks": 5678
+      },
+      {
+        "events": {},
+        "guards": 6136,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 100414,
+        "peak": 144209,
+        "ticks": 6135
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18983,
+        "key": "YY089",
+        "outcome": "loss",
+        "p99": 75598,
+        "peak": 103977,
+        "ticks": 18982
+      },
+      {
+        "events": {},
+        "guards": 6409,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 82455,
+        "peak": 112310,
+        "ticks": 6408
+      }
+    ],
+    "label": "c99-initiate-s2-11",
+    "results": "7158cd17c51b78f8125db571557a58f408222bf29fddb56717150e9af8f5f1fa",
+    "run": "m3-c99-initiate-s2-11-20261230T224812972371Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 11
+    },
+    "sha256": "8a81d64d127629bc3828c9afaf367ffcf0c7a18d5ad6a4d942a8488c2ca5556e",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 1,
+            "timeout": 1,
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 137729,
+      "mirror_wins": 0,
+      "peak": 194139,
+      "ticks": 165280,
+      "total": 18,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6004,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 113128,
+        "peak": 150533,
+        "ticks": 6003
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16312,
+        "key": "YY006",
+        "outcome": "loss",
+        "p99": 93409,
+        "peak": 140545,
+        "ticks": 16311
+      },
+      {
+        "events": {},
+        "guards": 4619,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 74119,
+        "peak": 107590,
+        "ticks": 4618
+      },
+      {
+        "events": {},
+        "guards": 4910,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84492,
+        "peak": 112344,
+        "ticks": 4909
+      },
+      {
+        "events": {},
+        "guards": 4769,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 78334,
+        "peak": 96577,
+        "ticks": 4768
+      },
+      {
+        "events": {},
+        "guards": 4963,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 80435,
+        "peak": 110677,
+        "ticks": 4962
+      },
+      {
+        "events": {},
+        "guards": 6386,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 91105,
+        "peak": 175545,
+        "ticks": 6385
+      },
+      {
+        "events": {},
+        "guards": 6655,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 100832,
+        "peak": 155178,
+        "ticks": 6654
+      },
+      {
+        "events": {},
+        "guards": 7462,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 108184,
+        "peak": 145343,
+        "ticks": 7461
+      },
+      {
+        "events": {},
+        "guards": 6319,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 125961,
+        "peak": 166098,
+        "ticks": 6318
+      },
+      {
+        "events": {},
+        "guards": 5825,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 89535,
+        "peak": 132754,
+        "ticks": 5824
+      },
+      {
+        "events": {},
+        "guards": 5524,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 93342,
+        "peak": 131903,
+        "ticks": 5523
+      },
+      {
+        "events": {},
+        "guards": 5857,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 87171,
+        "peak": 124687,
+        "ticks": 5856
+      },
+      {
+        "events": {},
+        "guards": 8382,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 67787,
+        "peak": 89317,
+        "ticks": 8381
+      },
+      {
+        "events": {},
+        "guards": 5006,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 90798,
+        "peak": 140588,
+        "ticks": 5005
+      },
+      {
+        "events": {},
+        "guards": 5101,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 83231,
+        "peak": 142889,
+        "ticks": 5100
+      },
+      {
+        "events": {},
+        "guards": 5528,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 69053,
+        "peak": 93402,
+        "ticks": 5527
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 25464,
+        "key": "YY090",
+        "outcome": "loss",
+        "p99": 81603,
+        "peak": 107146,
+        "ticks": 25463
+      }
+    ],
+    "label": "c99-initiate-s2-19",
+    "results": "5e3fd6cc478d9b8f4cbe3ab48709a7f3b96499f50236efb80a166ff05282524e",
+    "run": "m3-c99-initiate-s2-19-20261230T225045800729Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 1,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 15
+      },
+      "stage": 2,
+      "variant": 19
+    },
+    "sha256": "6932aef7144975b4e1341228ed69c5ab88d9353d03222abdc3dad188afed7f67",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 125961,
+      "mirror_wins": 0,
+      "peak": 175545,
+      "ticks": 135068,
+      "total": 18,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6662,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 110848,
+        "peak": 138738,
+        "ticks": 6661
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14991,
+        "key": "YY006",
+        "outcome": "loss",
+        "p99": 88062,
+        "peak": 147292,
+        "ticks": 14990
+      },
+      {
+        "events": {},
+        "guards": 4629,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 76357,
+        "peak": 105973,
+        "ticks": 4628
+      },
+      {
+        "events": {},
+        "guards": 4881,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 81990,
+        "peak": 108785,
+        "ticks": 4880
+      },
+      {
+        "events": {},
+        "guards": 4829,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 82539,
+        "peak": 103611,
+        "ticks": 4828
+      },
+      {
+        "events": {},
+        "guards": 5175,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 81880,
+        "peak": 104044,
+        "ticks": 5174
+      },
+      {
+        "events": {},
+        "guards": 6692,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 92406,
+        "peak": 151323,
+        "ticks": 6691
+      },
+      {
+        "events": {},
+        "guards": 7098,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 104931,
+        "peak": 153300,
+        "ticks": 7097
+      },
+      {
+        "events": {},
+        "guards": 6114,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 139280,
+        "peak": 156977,
+        "ticks": 6113
+      },
+      {
+        "events": {},
+        "guards": 6408,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 126261,
+        "peak": 177035,
+        "ticks": 6407
+      },
+      {
+        "events": {},
+        "guards": 6067,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 94491,
+        "peak": 135367,
+        "ticks": 6066
+      },
+      {
+        "events": {},
+        "guards": 5669,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 97482,
+        "peak": 138589,
+        "ticks": 5668
+      },
+      {
+        "events": {},
+        "guards": 5971,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 90746,
+        "peak": 122903,
+        "ticks": 5970
+      },
+      {
+        "events": {},
+        "guards": 5705,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 95760,
+        "peak": 124844,
+        "ticks": 5704
+      },
+      {
+        "events": {},
+        "guards": 5079,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 91544,
+        "peak": 123694,
+        "ticks": 5078
+      },
+      {
+        "events": {},
+        "guards": 5304,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 85278,
+        "peak": 140841,
+        "ticks": 5303
+      },
+      {
+        "events": {},
+        "guards": 5782,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 69716,
+        "peak": 94978,
+        "ticks": 5781
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22252,
+        "key": "YY090",
+        "outcome": "loss",
+        "p99": 63700,
+        "peak": 94151,
+        "ticks": 22251
+      }
+    ],
+    "label": "c99-initiate-s2-04",
+    "results": "59e66b288795366ce5d8a2248ff0420a1edcc45450acc526a779574aec2078f2",
+    "run": "m3-c99-initiate-s2-04-20261230T225228454130Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 2,
+        "BRAWL_OIL": 1,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 18
+      },
+      "stage": 2,
+      "variant": 4
+    },
+    "sha256": "6acd9bb050c67d46845f37b3a3878a3fe067ef782650bbb428afff7277383d49",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139280,
+      "mirror_wins": 0,
+      "peak": 177035,
+      "ticks": 129290,
+      "total": 18,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7261,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 106869,
+        "peak": 145055,
+        "ticks": 7260
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16301,
+        "key": "YY006",
+        "outcome": "loss",
+        "p99": 95636,
+        "peak": 145841,
+        "ticks": 16300
+      },
+      {
+        "events": {},
+        "guards": 4924,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 77492,
+        "peak": 122592,
+        "ticks": 4923
+      },
+      {
+        "events": {},
+        "guards": 4942,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84455,
+        "peak": 128264,
+        "ticks": 4941
+      },
+      {
+        "events": {},
+        "guards": 5084,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 81353,
+        "peak": 107484,
+        "ticks": 5083
+      },
+      {
+        "events": {},
+        "guards": 5359,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 81529,
+        "peak": 105961,
+        "ticks": 5358
+      },
+      {
+        "events": {},
+        "guards": 7024,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 96627,
+        "peak": 185378,
+        "ticks": 7023
+      },
+      {
+        "events": {},
+        "guards": 6813,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 101312,
+        "peak": 146900,
+        "ticks": 6812
+      },
+      {
+        "events": {},
+        "guards": 6431,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 136725,
+        "peak": 157541,
+        "ticks": 6430
+      },
+      {
+        "events": {},
+        "guards": 6574,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 126602,
+        "peak": 177018,
+        "ticks": 6573
+      },
+      {
+        "events": {},
+        "guards": 6172,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 98194,
+        "peak": 139291,
+        "ticks": 6171
+      },
+      {
+        "events": {},
+        "guards": 5869,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 99224,
+        "peak": 135962,
+        "ticks": 5868
+      },
+      {
+        "events": {},
+        "guards": 6182,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 99510,
+        "peak": 132988,
+        "ticks": 6181
+      },
+      {
+        "events": {},
+        "guards": 8161,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 74205,
+        "peak": 97077,
+        "ticks": 8160
+      },
+      {
+        "events": {},
+        "guards": 5132,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 93170,
+        "peak": 123542,
+        "ticks": 5131
+      },
+      {
+        "events": {},
+        "guards": 5334,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 85289,
+        "peak": 138750,
+        "ticks": 5333
+      },
+      {
+        "events": {},
+        "guards": 5927,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 66298,
+        "peak": 90341,
+        "ticks": 5926
+      },
+      {
+        "events": {},
+        "guards": 7023,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 67445,
+        "peak": 95022,
+        "ticks": 7022
+      }
+    ],
+    "label": "c99-initiate-s2-08",
+    "results": "56054dce65d27eda5b680f7270f2b5fcd3f537d878464ae4e2c35ba15152ba3a",
+    "run": "m3-c99-initiate-s2-08-20261230T225408460948Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 20
+      },
+      "stage": 2,
+      "variant": 8
+    },
+    "sha256": "1fca3f813e8fa5fb6191c5ff1bb2679a241236456b157b9ede163d59d634eb7a",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 136725,
+      "mirror_wins": 0,
+      "peak": 185378,
+      "ticks": 120495,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 6134,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 105473,
+        "peak": 133698,
+        "ticks": 6133
+      },
+      {
+        "events": {},
+        "guards": 8317,
+        "key": "YY002",
+        "outcome": "win",
+        "p99": 109261,
+        "peak": 152571,
+        "ticks": 8316
+      },
+      {
+        "events": {},
+        "guards": 5900,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102191,
+        "peak": 138375,
+        "ticks": 5899
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13599,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 79696,
+        "peak": 152462,
+        "ticks": 13598
+      },
+      {
+        "events": {},
+        "guards": 7261,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 106869,
+        "peak": 145055,
+        "ticks": 7260
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16301,
+        "key": "YY006",
+        "outcome": "loss",
+        "p99": 95636,
+        "peak": 145841,
+        "ticks": 16300
+      },
+      {
+        "events": {},
+        "guards": 4924,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 77492,
+        "peak": 122592,
+        "ticks": 4923
+      },
+      {
+        "events": {},
+        "guards": 4942,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84455,
+        "peak": 128264,
+        "ticks": 4941
+      },
+      {
+        "events": {},
+        "guards": 4974,
+        "key": "YY015",
+        "outcome": "win",
+        "p99": 78999,
+        "peak": 121889,
+        "ticks": 4973
+      },
+      {
+        "events": {},
+        "guards": 4937,
+        "key": "YY016",
+        "outcome": "win",
+        "p99": 82544,
+        "peak": 116327,
+        "ticks": 4936
+      },
+      {
+        "events": {},
+        "guards": 4959,
+        "key": "YY017",
+        "outcome": "win",
+        "p99": 74248,
+        "peak": 106227,
+        "ticks": 4958
+      },
+      {
+        "events": {},
+        "guards": 5233,
+        "key": "YY018",
+        "outcome": "win",
+        "p99": 78718,
+        "peak": 107074,
+        "ticks": 5232
+      },
+      {
+        "events": {},
+        "guards": 5084,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 81353,
+        "peak": 107484,
+        "ticks": 5083
+      },
+      {
+        "events": {},
+        "guards": 5359,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 81529,
+        "peak": 105961,
+        "ticks": 5358
+      },
+      {
+        "events": {},
+        "guards": 5047,
+        "key": "YY027",
+        "outcome": "win",
+        "p99": 85155,
+        "peak": 103400,
+        "ticks": 5046
+      },
+      {
+        "events": {},
+        "guards": 5268,
+        "key": "YY028",
+        "outcome": "win",
+        "p99": 82737,
+        "peak": 103381,
+        "ticks": 5267
+      },
+      {
+        "events": {},
+        "guards": 5122,
+        "key": "YY029",
+        "outcome": "win",
+        "p99": 85318,
+        "peak": 115068,
+        "ticks": 5121
+      },
+      {
+        "events": {},
+        "guards": 5382,
+        "key": "YY030",
+        "outcome": "win",
+        "p99": 87203,
+        "peak": 107556,
+        "ticks": 5381
+      },
+      {
+        "events": {},
+        "guards": 7024,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 96627,
+        "peak": 185378,
+        "ticks": 7023
+      },
+      {
+        "events": {},
+        "guards": 6813,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 101312,
+        "peak": 146900,
+        "ticks": 6812
+      },
+      {
+        "events": {},
+        "guards": 6468,
+        "key": "YY039",
+        "outcome": "win",
+        "p99": 94509,
+        "peak": 157562,
+        "ticks": 6467
+      },
+      {
+        "events": {},
+        "guards": 7325,
+        "key": "YY040",
+        "outcome": "win",
+        "p99": 112827,
+        "peak": 173098,
+        "ticks": 7324
+      },
+      {
+        "events": {},
+        "guards": 6620,
+        "key": "YY041",
+        "outcome": "win",
+        "p99": 108944,
+        "peak": 176122,
+        "ticks": 6619
+      },
+      {
+        "events": {},
+        "guards": 7290,
+        "key": "YY042",
+        "outcome": "win",
+        "p99": 110994,
+        "peak": 168390,
+        "ticks": 7289
+      },
+      {
+        "events": {},
+        "guards": 6431,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 136725,
+        "peak": 157541,
+        "ticks": 6430
+      },
+      {
+        "events": {},
+        "guards": 6574,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 126602,
+        "peak": 177018,
+        "ticks": 6573
+      },
+      {
+        "events": {},
+        "guards": 6306,
+        "key": "YY051",
+        "outcome": "win",
+        "p99": 126047,
+        "peak": 174485,
+        "ticks": 6305
+      },
+      {
+        "events": {},
+        "guards": 6597,
+        "key": "YY052",
+        "outcome": "win",
+        "p99": 134919,
+        "peak": 181700,
+        "ticks": 6596
+      },
+      {
+        "events": {},
+        "guards": 6103,
+        "key": "YY053",
+        "outcome": "win",
+        "p99": 113654,
+        "peak": 154180,
+        "ticks": 6102
+      },
+      {
+        "events": {},
+        "guards": 6727,
+        "key": "YY054",
+        "outcome": "win",
+        "p99": 129207,
+        "peak": 158973,
+        "ticks": 6726
+      },
+      {
+        "events": {},
+        "guards": 6172,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 98194,
+        "peak": 139291,
+        "ticks": 6171
+      },
+      {
+        "events": {},
+        "guards": 5869,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 99224,
+        "peak": 135962,
+        "ticks": 5868
+      },
+      {
+        "events": {},
+        "guards": 6386,
+        "key": "YY063",
+        "outcome": "win",
+        "p99": 101291,
+        "peak": 140702,
+        "ticks": 6385
+      },
+      {
+        "events": {},
+        "guards": 5928,
+        "key": "YY064",
+        "outcome": "win",
+        "p99": 87802,
+        "peak": 118593,
+        "ticks": 5927
+      },
+      {
+        "events": {},
+        "guards": 6182,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 99510,
+        "peak": 132988,
+        "ticks": 6181
+      },
+      {
+        "events": {},
+        "guards": 8161,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 74205,
+        "peak": 97077,
+        "ticks": 8160
+      },
+      {
+        "events": {},
+        "guards": 5132,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 93170,
+        "peak": 123542,
+        "ticks": 5131
+      },
+      {
+        "events": {},
+        "guards": 5334,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 85289,
+        "peak": 138750,
+        "ticks": 5333
+      },
+      {
+        "events": {},
+        "guards": 5221,
+        "key": "YY075",
+        "outcome": "win",
+        "p99": 91011,
+        "peak": 133794,
+        "ticks": 5220
+      },
+      {
+        "events": {},
+        "guards": 5287,
+        "key": "YY076",
+        "outcome": "win",
+        "p99": 84021,
+        "peak": 141115,
+        "ticks": 5286
+      },
+      {
+        "events": {},
+        "guards": 5474,
+        "key": "YY077",
+        "outcome": "win",
+        "p99": 86953,
+        "peak": 135904,
+        "ticks": 5473
+      },
+      {
+        "events": {},
+        "guards": 5332,
+        "key": "YY078",
+        "outcome": "win",
+        "p99": 91066,
+        "peak": 152888,
+        "ticks": 5331
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 25219,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 77771,
+        "peak": 114838,
+        "ticks": 25218
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21081,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 60537,
+        "peak": 109296,
+        "ticks": 21080
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 22716,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 66152,
+        "peak": 107077,
+        "ticks": 22715
+      },
+      {
+        "events": {},
+        "guards": 6903,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 73121,
+        "peak": 97000,
+        "ticks": 6902
+      },
+      {
+        "events": {},
+        "guards": 5927,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 66298,
+        "peak": 90341,
+        "ticks": 5926
+      },
+      {
+        "events": {},
+        "guards": 7023,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 67445,
+        "peak": 95022,
+        "ticks": 7022
+      }
+    ],
+    "label": "c99-initiate-s3-08",
+    "results": "129aae5207edeb5933b6a16023bd53e6791e1a9125eaee206361b6491538c4fd",
+    "run": "m3-c99-initiate-s3-08-20261230T225531037434Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 20
+      },
+      "stage": 3,
+      "variant": 8
+    },
+    "sha256": "1fca3f813e8fa5fb6191c5ff1bb2679a241236456b157b9ede163d59d634eb7a",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 43
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 136725,
+      "mirror_wins": 0,
+      "peak": 185378,
+      "ticks": 358320,
+      "total": 48,
+      "wins": 43
+    }
+  },
+  {
+    "change": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 6099,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 109044,
+        "peak": 137865,
+        "ticks": 6098
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15798,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 103776,
+        "peak": 168345,
+        "ticks": 15797
+      },
+      {
+        "events": {},
+        "guards": 5992,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 105238,
+        "peak": 146707,
+        "ticks": 5991
+      },
+      {
+        "events": {},
+        "guards": 8893,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 100811,
+        "peak": 176900,
+        "ticks": 8892
+      },
+      {
+        "events": {},
+        "guards": 6757,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 116212,
+        "peak": 161864,
+        "ticks": 6756
+      },
+      {
+        "events": {},
+        "guards": 7856,
+        "key": "YY006",
+        "outcome": "win",
+        "p99": 117717,
+        "peak": 159056,
+        "ticks": 7855
+      },
+      {
+        "events": {},
+        "guards": 4951,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 78155,
+        "peak": 122797,
+        "ticks": 4950
+      },
+      {
+        "events": {},
+        "guards": 5151,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84361,
+        "peak": 124437,
+        "ticks": 5150
+      },
+      {
+        "events": {},
+        "guards": 5008,
+        "key": "YY015",
+        "outcome": "win",
+        "p99": 78635,
+        "peak": 123126,
+        "ticks": 5007
+      },
+      {
+        "events": {},
+        "guards": 5179,
+        "key": "YY016",
+        "outcome": "win",
+        "p99": 78210,
+        "peak": 101717,
+        "ticks": 5178
+      },
+      {
+        "events": {},
+        "guards": 5080,
+        "key": "YY017",
+        "outcome": "win",
+        "p99": 77155,
+        "peak": 114669,
+        "ticks": 5079
+      },
+      {
+        "events": {},
+        "guards": 5286,
+        "key": "YY018",
+        "outcome": "win",
+        "p99": 78189,
+        "peak": 104060,
+        "ticks": 5285
+      },
+      {
+        "events": {},
+        "guards": 5248,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 82203,
+        "peak": 110975,
+        "ticks": 5247
+      },
+      {
+        "events": {},
+        "guards": 5462,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 80450,
+        "peak": 101509,
+        "ticks": 5461
+      },
+      {
+        "events": {},
+        "guards": 5254,
+        "key": "YY027",
+        "outcome": "win",
+        "p99": 82816,
+        "peak": 104914,
+        "ticks": 5253
+      },
+      {
+        "events": {},
+        "guards": 5274,
+        "key": "YY028",
+        "outcome": "win",
+        "p99": 82008,
+        "peak": 103060,
+        "ticks": 5273
+      },
+      {
+        "events": {},
+        "guards": 5051,
+        "key": "YY029",
+        "outcome": "win",
+        "p99": 85221,
+        "peak": 105076,
+        "ticks": 5050
+      },
+      {
+        "events": {},
+        "guards": 5525,
+        "key": "YY030",
+        "outcome": "win",
+        "p99": 88192,
+        "peak": 106674,
+        "ticks": 5524
+      },
+      {
+        "events": {},
+        "guards": 7244,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 92246,
+        "peak": 159274,
+        "ticks": 7243
+      },
+      {
+        "events": {},
+        "guards": 7394,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 94993,
+        "peak": 153207,
+        "ticks": 7393
+      },
+      {
+        "events": {},
+        "guards": 6996,
+        "key": "YY039",
+        "outcome": "win",
+        "p99": 100731,
+        "peak": 147475,
+        "ticks": 6995
+      },
+      {
+        "events": {},
+        "guards": 7950,
+        "key": "YY040",
+        "outcome": "win",
+        "p99": 110294,
+        "peak": 180223,
+        "ticks": 7949
+      },
+      {
+        "events": {},
+        "guards": 6837,
+        "key": "YY041",
+        "outcome": "win",
+        "p99": 102770,
+        "peak": 166455,
+        "ticks": 6836
+      },
+      {
+        "events": {},
+        "guards": 7293,
+        "key": "YY042",
+        "outcome": "win",
+        "p99": 120000,
+        "peak": 164430,
+        "ticks": 7292
+      },
+      {
+        "events": {},
+        "guards": 6534,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 139023,
+        "peak": 158254,
+        "ticks": 6533
+      },
+      {
+        "events": {},
+        "guards": 6490,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 124380,
+        "peak": 170320,
+        "ticks": 6489
+      },
+      {
+        "events": {},
+        "guards": 6310,
+        "key": "YY051",
+        "outcome": "win",
+        "p99": 126901,
+        "peak": 169018,
+        "ticks": 6309
+      },
+      {
+        "events": {},
+        "guards": 6433,
+        "key": "YY052",
+        "outcome": "win",
+        "p99": 131755,
+        "peak": 179212,
+        "ticks": 6432
+      },
+      {
+        "events": {},
+        "guards": 6138,
+        "key": "YY053",
+        "outcome": "win",
+        "p99": 115546,
+        "peak": 171776,
+        "ticks": 6137
+      },
+      {
+        "events": {},
+        "guards": 6910,
+        "key": "YY054",
+        "outcome": "win",
+        "p99": 131226,
+        "peak": 184301,
+        "ticks": 6909
+      },
+      {
+        "events": {},
+        "guards": 6190,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 96687,
+        "peak": 130724,
+        "ticks": 6189
+      },
+      {
+        "events": {},
+        "guards": 5909,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 99340,
+        "peak": 134388,
+        "ticks": 5908
+      },
+      {
+        "events": {},
+        "guards": 6352,
+        "key": "YY063",
+        "outcome": "win",
+        "p99": 101402,
+        "peak": 156975,
+        "ticks": 6351
+      },
+      {
+        "events": {},
+        "guards": 5882,
+        "key": "YY064",
+        "outcome": "win",
+        "p99": 93874,
+        "peak": 126046,
+        "ticks": 5881
+      },
+      {
+        "events": {},
+        "guards": 5922,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 96096,
+        "peak": 128387,
+        "ticks": 5921
+      },
+      {
+        "events": {},
+        "guards": 8247,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 72046,
+        "peak": 91213,
+        "ticks": 8246
+      },
+      {
+        "events": {},
+        "guards": 5303,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 93537,
+        "peak": 132812,
+        "ticks": 5302
+      },
+      {
+        "events": {},
+        "guards": 5414,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 88378,
+        "peak": 142330,
+        "ticks": 5413
+      },
+      {
+        "events": {},
+        "guards": 5354,
+        "key": "YY075",
+        "outcome": "win",
+        "p99": 91261,
+        "peak": 118139,
+        "ticks": 5353
+      },
+      {
+        "events": {},
+        "guards": 5546,
+        "key": "YY076",
+        "outcome": "win",
+        "p99": 86845,
+        "peak": 147778,
+        "ticks": 5545
+      },
+      {
+        "events": {},
+        "guards": 5452,
+        "key": "YY077",
+        "outcome": "win",
+        "p99": 88807,
+        "peak": 137603,
+        "ticks": 5451
+      },
+      {
+        "events": {},
+        "guards": 5534,
+        "key": "YY078",
+        "outcome": "win",
+        "p99": 91430,
+        "peak": 149625,
+        "ticks": 5533
+      },
+      {
+        "events": {},
+        "guards": 7028,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 70324,
+        "peak": 96392,
+        "ticks": 7027
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15930,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 58222,
+        "peak": 114587,
+        "ticks": 15929
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 20417,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 53987,
+        "peak": 87853,
+        "ticks": 20416
+      },
+      {
+        "events": {},
+        "guards": 6053,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 87200,
+        "peak": 112942,
+        "ticks": 6052
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21833,
+        "key": "YY089",
+        "outcome": "loss",
+        "p99": 84338,
+        "peak": 126151,
+        "ticks": 21832
+      },
+      {
+        "events": {},
+        "guards": 5874,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 83395,
+        "peak": 118922,
+        "ticks": 5873
+      }
+    ],
+    "label": "c99-initiate-s3-20",
+    "results": "42adcc31e3d9fcc0d78e544f8b25f23c79152920c2cde3de90aa33d25623ce66",
+    "run": "m3-c99-initiate-s3-20-20261230T225915777828Z",
+    "settings": {
+      "design": "816fab25738a29aeafd786845cffcab1ab681b27e4f7ef022711aa75f750486e",
+      "settings": {
+        "BRAWL": 1,
+        "BRAWL_OIL": 0,
+        "LATE_PRESSURE": 0,
+        "YURI_SQUAD": 21,
+        "YURI_WHEEL": 0
+      },
+      "stage": 3,
+      "variant": 20
+    },
+    "sha256": "314e655664cf0253d6c5c2b9ef72d6f448a736a0f26dad1caaf0856993d56601",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 44
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139023,
+      "mirror_wins": 0,
+      "peak": 184301,
+      "ticks": 344585,
+      "total": 48,
+      "wins": 44
+    }
+  }
+]

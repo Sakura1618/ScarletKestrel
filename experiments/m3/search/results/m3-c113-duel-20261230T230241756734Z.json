@@ -1,0 +1,717 @@
+{
+  "design": {
+    "base": {
+      "INITIATE_FIRE": 1,
+      "INITIATE_GAP": 0,
+      "INITIATE_GROUP": 21,
+      "INITIATE_ROUTE": 0,
+      "LATE_PRESSURE": 1
+    },
+    "groups": "YY",
+    "label": "c113-duel",
+    "perfect_tiebreak": true,
+    "question": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "1,2,3,4,85,86,87,88"
+      },
+      {
+        "advance": 2,
+        "selection": "5,6,13,14,25,26,37,38,49,50,61,62,65,66,73,74,89,90"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "INITIATE_FIRE": 0
+      },
+      {
+        "INITIATE_FIRE": 2
+      },
+      {
+        "INITIATE_FIRE": 4
+      },
+      {
+        "INITIATE_FIRE": 6
+      },
+      {
+        "INITIATE_FIRE": 7
+      },
+      {
+        "INITIATE_ROUTE": 3
+      },
+      {
+        "INITIATE_GROUP": 18,
+        "INITIATE_ROUTE": 3
+      },
+      {
+        "INITIATE_GROUP": 27,
+        "INITIATE_ROUTE": 3
+      },
+      {
+        "INITIATE_GROUP": 15
+      },
+      {
+        "INITIATE_GROUP": 24
+      },
+      {
+        "INITIATE_GROUP": 28
+      },
+      {
+        "INITIATE_GAP": 9
+      },
+      {
+        "INITIATE_GAP": 13
+      },
+      {
+        "INITIATE_FIRE": 0,
+        "INITIATE_GAP": 11
+      },
+      {
+        "INITIATE_GAP": 11,
+        "INITIATE_GROUP": 27,
+        "INITIATE_ROUTE": 3
+      },
+      {
+        "BRAWL": 2
+      },
+      {
+        "BRAWL": 2,
+        "INITIATE_FIRE": 0
+      },
+      {
+        "BRAWL": 2,
+        "INITIATE_ROUTE": 3
+      },
+      {
+        "BRAWL": 2,
+        "INITIATE_GROUP": 24
+      },
+      {
+        "FOCUS_FRAMES": 12,
+        "REST": 2
+      },
+      {
+        "REST": 1
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        17,
+        20,
+        11,
+        10,
+        4,
+        12
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 17,
+          "params": {
+            "BRAWL": 2,
+            "INITIATE_FIRE": 0,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-18-20261230T232457763444Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            46359
+          ],
+          "sha": "562abcbbb58dba3f7b4c680d6ac2654eb33aa8cbdcc0c3a8a1b01c8733919f8c"
+        },
+        {
+          "index": 20,
+          "params": {
+            "FOCUS_FRAMES": 12,
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1,
+            "REST": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-21-20261230T232910536457Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            49734
+          ],
+          "sha": "e67e2be54d2dcca4a851a9d1186d435b5b9c428e3fdf2f73530f3a34221bbe7f"
+        },
+        {
+          "index": 11,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 28,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-12-20261230T231717253591Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            39769
+          ],
+          "sha": "f8bbb29eaf777f1bb3876a1b66783a84b904d32edee87939f1ba079eca5658fe"
+        },
+        {
+          "index": 10,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 24,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-11-20261230T231542114976Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            39891
+          ],
+          "sha": "24b212370599001ba0599d55825740eed0f2f6f5876cc84abe6d2ca7e4b0b710"
+        },
+        {
+          "index": 4,
+          "params": {
+            "INITIATE_FIRE": 6,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-05-20261230T230737106896Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            42240
+          ],
+          "sha": "48bc1410aa7221b928d19766104b291569aa8f84e856689b687c745dfb39b523"
+        },
+        {
+          "index": 12,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 9,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-13-20261230T231819201358Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            47928
+          ],
+          "sha": "b20dbf18348058fc233cc1662fe03fd1be4de62a58676cb70a267c109133850f"
+        },
+        {
+          "index": 19,
+          "params": {
+            "BRAWL": 2,
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 24,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-20-20261230T232747756316Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            30985
+          ],
+          "sha": "b615a0247992917860bbb140003c8ca39faf09869e2e9adb1f1363a8a4766f2b"
+        },
+        {
+          "index": 3,
+          "params": {
+            "INITIATE_FIRE": 4,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-04-20261230T230639726703Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            33760
+          ],
+          "sha": "33e46dac73ddd9591c5fd77c95448e2a3d3820f7462e3043da504b224695668b"
+        },
+        {
+          "index": 1,
+          "params": {
+            "INITIATE_FIRE": 0,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-02-20261230T230407687617Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            34060
+          ],
+          "sha": "992bd19739b3a66800d9b53e0678ea0b950f287b8d970465a79cc3e95d0ee079"
+        },
+        {
+          "index": 5,
+          "params": {
+            "INITIATE_FIRE": 7,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-06-20261230T230850596214Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            34243
+          ],
+          "sha": "d5a7a642fd901c42b3c550a5bb8e48b494d38951bee767d6490f369b7247ec7e"
+        },
+        {
+          "index": 0,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-01-20261230T230248476273Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            34410
+          ],
+          "sha": "8e016208899c24c6f1ab3e63e7bdf7739123d51f9961aafccfe49758e2e624e8"
+        },
+        {
+          "index": 2,
+          "params": {
+            "INITIATE_FIRE": 2,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-03-20261230T230518098899Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            34410
+          ],
+          "sha": "40eeeb5bf3a370cf7f12238edb54df49d595aaf36437fdb235aa412b09218361"
+        },
+        {
+          "index": 8,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 27,
+            "INITIATE_ROUTE": 3,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-09-20261230T231312884053Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            35200
+          ],
+          "sha": "27d19c2824f9db326987107aa1bb2c8138cf7f0035d2474ed9d10e9fc6fb6546"
+        },
+        {
+          "index": 13,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 13,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-14-20261230T231925237740Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            26221
+          ],
+          "sha": "337ebae69f8a1a6c37ca42456a86e98daaf9edd5ac4dd0f30e2f11868f88cd4b"
+        },
+        {
+          "index": 9,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 15,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-10-20261230T231418854814Z",
+          "score": [
+            0,
+            -4,
+            0,
+            24000
+          ],
+          "sha": "fcda7a837e5f0e9cf041962a34d7d84881fe2e21f9daf792a9b9c3e6779b837e"
+        },
+        {
+          "index": 16,
+          "params": {
+            "BRAWL": 2,
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-17-20261230T232333871980Z",
+          "score": [
+            0,
+            -4,
+            0,
+            24085
+          ],
+          "sha": "d07cef06bc4e1163b201a422cce362ea25b1094a86a2c608c80c97ee4e18e938"
+        },
+        {
+          "index": 21,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1,
+            "REST": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-22-20261230T233004084066Z",
+          "score": [
+            0,
+            -4,
+            0,
+            25167
+          ],
+          "sha": "e63869f89afb24f979dfba30973d48a7e3f13300f418c1ce5722b5aa7b8f1b62"
+        },
+        {
+          "index": 14,
+          "params": {
+            "INITIATE_FIRE": 0,
+            "INITIATE_GAP": 11,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-15-20261230T232037256378Z",
+          "score": [
+            0,
+            -4,
+            0,
+            26195
+          ],
+          "sha": "1ce40f5605815046761613f4976373d7bfc9f8dc1b2d6b7696fd4adee41c5d90"
+        },
+        {
+          "index": 15,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 11,
+            "INITIATE_GROUP": 27,
+            "INITIATE_ROUTE": 3,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-16-20261230T232157390252Z",
+          "score": [
+            0,
+            -4,
+            0,
+            27174
+          ],
+          "sha": "0df4493851dbc0ca1e224858adfe96a2b1674f201ebb5dd56126cac27a936f87"
+        },
+        {
+          "index": 6,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 3,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-07-20261230T231006257492Z",
+          "score": [
+            0,
+            -3,
+            0,
+            19141
+          ],
+          "sha": "7c986ffe6df215c4fae54702f25db8c9cf5f8cd208dcb21d29249cf372500aa4"
+        },
+        {
+          "index": 18,
+          "params": {
+            "BRAWL": 2,
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 3,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-19-20261230T232558790606Z",
+          "score": [
+            0,
+            -3,
+            0,
+            19141
+          ],
+          "sha": "3b4e0d95ea602ed6317e9a2d7e7f7e7b936c534817952b86e588971c2a281604"
+        },
+        {
+          "index": 7,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 18,
+            "INITIATE_ROUTE": 3,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c113-duel-s1-08-20261230T231146211256Z",
+          "score": [
+            0,
+            -3,
+            0,
+            22772
+          ],
+          "sha": "b199ede2371dab83dfd6185f6211d1a79a5ebb12d468cbd101c14c0de858be91"
+        }
+      ]
+    },
+    {
+      "advance": [
+        4,
+        11
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 4,
+          "params": {
+            "INITIATE_FIRE": 6,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c113-duel-s2-05-20261230T233817129314Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            107498
+          ],
+          "sha": "48bc1410aa7221b928d19766104b291569aa8f84e856689b687c745dfb39b523"
+        },
+        {
+          "index": 11,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 28,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c113-duel-s2-12-20261230T233457790595Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            112125
+          ],
+          "sha": "f8bbb29eaf777f1bb3876a1b66783a84b904d32edee87939f1ba079eca5658fe"
+        },
+        {
+          "index": 10,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 24,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c113-duel-s2-11-20261230T233701084053Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            114656
+          ],
+          "sha": "24b212370599001ba0599d55825740eed0f2f6f5876cc84abe6d2ca7e4b0b710"
+        },
+        {
+          "index": 17,
+          "params": {
+            "BRAWL": 2,
+            "INITIATE_FIRE": 0,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c113-duel-s2-18-20261230T233132516694Z",
+          "score": [
+            0,
+            -16,
+            -7,
+            95741
+          ],
+          "sha": "562abcbbb58dba3f7b4c680d6ac2654eb33aa8cbdcc0c3a8a1b01c8733919f8c"
+        },
+        {
+          "index": 20,
+          "params": {
+            "FOCUS_FRAMES": 12,
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1,
+            "REST": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c113-duel-s2-21-20261230T233314941008Z",
+          "score": [
+            0,
+            -16,
+            -7,
+            101468
+          ],
+          "sha": "e67e2be54d2dcca4a851a9d1186d435b5b9c428e3fdf2f73530f3a34221bbe7f"
+        },
+        {
+          "index": 12,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 9,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c113-duel-s2-13-20261230T233940236309Z",
+          "score": [
+            0,
+            -15,
+            -6,
+            102197
+          ],
+          "sha": "b20dbf18348058fc233cc1662fe03fd1be4de62a58676cb70a267c109133850f"
+        }
+      ]
+    },
+    {
+      "advance": [
+        4
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 4,
+          "params": {
+            "INITIATE_FIRE": 6,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 21,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c113-duel-s3-05-20261230T234116648396Z",
+          "score": [
+            0,
+            -45,
+            -21,
+            279266
+          ],
+          "sha": "48bc1410aa7221b928d19766104b291569aa8f84e856689b687c745dfb39b523"
+        },
+        {
+          "index": 11,
+          "params": {
+            "INITIATE_FIRE": 1,
+            "INITIATE_GAP": 0,
+            "INITIATE_GROUP": 28,
+            "INITIATE_ROUTE": 0,
+            "LATE_PRESSURE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c113-duel-s3-12-20261230T234422361064Z",
+          "score": [
+            0,
+            -45,
+            -21,
+            290717
+          ],
+          "sha": "f8bbb29eaf777f1bb3876a1b66783a84b904d32edee87939f1ba079eca5658fe"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c113-duel-20261230T230241756734Z"
+}

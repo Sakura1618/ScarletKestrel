@@ -1,0 +1,568 @@
+{
+  "design": {
+    "base": {
+      "ENGINEERS": 2,
+      "ENGINEER_GAP": 2,
+      "ENGINEER_RESERVE": 350,
+      "INFILTRATE": 38
+    },
+    "groups": "SY",
+    "label": "c101-bridgehead",
+    "perfect_tiebreak": true,
+    "question": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "1,2,3,4,37,38,39,40,49,50,87,88"
+      },
+      {
+        "advance": 2,
+        "selection": "13,14,25,26,41,42,51,52,53,54,61,62,73,74,85,86,89,90"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "ENGINEERS": 0
+      },
+      {
+        "ENGINEERS": 1
+      },
+      {
+        "ENGINEERS": 3
+      },
+      {
+        "ENGINEER_RESERVE": 1000
+      },
+      {
+        "ENGINEER_RESERVE": 1400
+      },
+      {
+        "ENGINEER_RESERVE": 1700
+      },
+      {
+        "INFILTRATE": 30
+      },
+      {
+        "INFILTRATE": 35
+      },
+      {
+        "INFILTRATE": 40
+      },
+      {
+        "INFILTRATE": 43
+      },
+      {
+        "INFILTRATE": 48
+      },
+      {
+        "INFILTRATE": 55
+      },
+      {
+        "FIRST_RAID": 1
+      },
+      {
+        "ENGINEER_GAP": 0
+      },
+      {
+        "ENGINEER_GAP": 8
+      },
+      {
+        "CAPTURE_D2": 100
+      },
+      {
+        "CAPTURE_D2": 900
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        11,
+        0,
+        3,
+        4,
+        16
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 11,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-12-20261230T225053756543Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            82169
+          ],
+          "sha": "b97fa3d291242ac16e38a2edf04343d0545d073bb09722ff5008b0f43d46917b"
+        },
+        {
+          "index": 0,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-01-20261230T222009687586Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            93300
+          ],
+          "sha": "cee61bdfdb1b8a813c98999922f27d5b6d343a0e78160b246e37e2441449afb4"
+        },
+        {
+          "index": 3,
+          "params": {
+            "ENGINEERS": 3,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-04-20261230T222813622734Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            95833
+          ],
+          "sha": "60be76bca83902df3cba5335c9e67883491219c580840ab35c0514b8add368b1"
+        },
+        {
+          "index": 4,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 1000,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-05-20261230T223051729740Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            97866
+          ],
+          "sha": "49c9cbfcfb59b041beb1154c14104d9ba10994ea425f5b003fbc883958e91494"
+        },
+        {
+          "index": 16,
+          "params": {
+            "CAPTURE_D2": 100,
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-17-20261230T230243685751Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            98369
+          ],
+          "sha": "1d69cee6911cdf30fa2b3ea91e247dfabd8908d866123bf3fd99283cf6122340"
+        },
+        {
+          "index": 17,
+          "params": {
+            "CAPTURE_D2": 900,
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-18-20261230T230451904398Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            99081
+          ],
+          "sha": "9935c96fdb7501bb7537a3e368a0feb68b5abb1c49680e7ee190a0b17c618251"
+        },
+        {
+          "index": 12,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 55
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-13-20261230T225246461862Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            73694
+          ],
+          "sha": "f065c33ca21662debed1f266ba54c22afec101add3388797b8b0cac9ab9fe35d"
+        },
+        {
+          "index": 15,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 8,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-16-20261230T230013144330Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            77556
+          ],
+          "sha": "fcc36f77db562e875c81dba351ffe50464183c67d7a5ddf8523184efd5a16381"
+        },
+        {
+          "index": 13,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "FIRST_RAID": 1,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-14-20261230T225516237072Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            79233
+          ],
+          "sha": "f4cb6cc1dc8743528dedfbf77be9bc3b7ccdf9490bcffc3f69c76797136c6bdd"
+        },
+        {
+          "index": 10,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 43
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-11-20261230T224802487468Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            79649
+          ],
+          "sha": "f8370bd3fc520fb87c91ad8160329e5ce0654c33431abf85b1ffe60ee9f3a46f"
+        },
+        {
+          "index": 6,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 1700,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-07-20261230T223629555773Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            61331
+          ],
+          "sha": "c2d75da51553ea417e756164a958d449256d0bdf32580db23db767657221e326"
+        },
+        {
+          "index": 5,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 1400,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-06-20261230T223328358062Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            62607
+          ],
+          "sha": "b5a1590850e3c2943dc8f38def18c66dda45f246f311887dd1facb75f1705600"
+        },
+        {
+          "index": 9,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 40
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-10-20261230T224506585060Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            63697
+          ],
+          "sha": "ee8643826d53277f3b921716660bcfdc15575d2f3a6d5f3871acd857c72acf56"
+        },
+        {
+          "index": 2,
+          "params": {
+            "ENGINEERS": 1,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-03-20261230T222528416939Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            65416
+          ],
+          "sha": "3e4632b5ac4987ef08df0254275519a4cdc0670d7ab349d5b3a612811d728ef7"
+        },
+        {
+          "index": 8,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 35
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-09-20261230T224210298524Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            67566
+          ],
+          "sha": "afaa8547a048ad4bcb3b555350753bad8de78866ac3c57d576badec98bb1e024"
+        },
+        {
+          "index": 14,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 0,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-15-20261230T225726761486Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            71639
+          ],
+          "sha": "bb945f887eb09beea06d34e58898c3b0149cbf88bd8ca58999638de76393d78e"
+        },
+        {
+          "index": 1,
+          "params": {
+            "ENGINEERS": 0,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-02-20261230T222229483336Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            88456
+          ],
+          "sha": "dbb77ab0c561444229eb5e27354c8f34f39562f27c18aca5c3d46ebc440a9b2b"
+        },
+        {
+          "index": 7,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 30
+          },
+          "prior_perfect": true,
+          "run": "m3-c101-bridgehead-s1-08-20261230T223912057858Z",
+          "score": [
+            0,
+            -6,
+            0,
+            71872
+          ],
+          "sha": "645b6f83ba1eaa51855fee2b8485b221472aa48bd6fb20866c1c03fae1ee8d4e"
+        }
+      ]
+    },
+    {
+      "advance": [
+        11,
+        3
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 11,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": false,
+          "run": "m3-c101-bridgehead-s2-12-20261230T230656946696Z",
+          "score": [
+            0,
+            -18,
+            -9,
+            163069
+          ],
+          "sha": "b97fa3d291242ac16e38a2edf04343d0545d073bb09722ff5008b0f43d46917b"
+        },
+        {
+          "index": 3,
+          "params": {
+            "ENGINEERS": 3,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c101-bridgehead-s2-04-20261230T231128148737Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            133170
+          ],
+          "sha": "60be76bca83902df3cba5335c9e67883491219c580840ab35c0514b8add368b1"
+        },
+        {
+          "index": 4,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 1000,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c101-bridgehead-s2-05-20261230T231322211684Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            135654
+          ],
+          "sha": "49c9cbfcfb59b041beb1154c14104d9ba10994ea425f5b003fbc883958e91494"
+        },
+        {
+          "index": 16,
+          "params": {
+            "CAPTURE_D2": 100,
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c101-bridgehead-s2-17-20261230T231526959342Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            144527
+          ],
+          "sha": "1d69cee6911cdf30fa2b3ea91e247dfabd8908d866123bf3fd99283cf6122340"
+        },
+        {
+          "index": 0,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c101-bridgehead-s2-01-20261230T230915875809Z",
+          "score": [
+            0,
+            -16,
+            -7,
+            138004
+          ],
+          "sha": "cee61bdfdb1b8a813c98999922f27d5b6d343a0e78160b246e37e2441449afb4"
+        }
+      ]
+    },
+    {
+      "advance": [
+        3
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 3,
+          "params": {
+            "ENGINEERS": 3,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c101-bridgehead-s3-04-20261230T232251949504Z",
+          "score": [
+            0,
+            -44,
+            -20,
+            360596
+          ],
+          "sha": "60be76bca83902df3cba5335c9e67883491219c580840ab35c0514b8add368b1"
+        },
+        {
+          "index": 11,
+          "params": {
+            "ENGINEERS": 2,
+            "ENGINEER_GAP": 2,
+            "ENGINEER_RESERVE": 350,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": false,
+          "run": "m3-c101-bridgehead-s3-12-20261230T231733523121Z",
+          "score": [
+            0,
+            -44,
+            -20,
+            370674
+          ],
+          "sha": "b97fa3d291242ac16e38a2edf04343d0545d073bb09722ff5008b0f43d46917b"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c101-bridgehead-20261230T222002246737Z"
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "bytes": 100639,
+    "cold": true,
+    "command": [
+      "cargo",
+      "+1.99.1",
+      "build",
+      "--locked",
+      "--offline",
+      "--release",
+      "--target-dir",
+      "I:\\Red Alert 2\\ScarletKestrel\\lab\\scratch\\m3-rebuild-20261231T000950146366Z\\target"
+    ],
+    "files": 33,
+    "log": "2214d16d37fa906cc7e7afbb27dc67986175fe32584662b7815e671aa509fec2",
+    "offline": true,
+    "round": "m3-c123-readiness-20261230T235409645852Z",
+    "rust": "rustc 1.99.1 (58cf8f9c3 2026-10-13)\nbinary: rustc\ncommit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67\ncommit-date: 2026-10-13\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.1\nLLVM version: 23.1.1",
+    "sdk": "faa7dfea0f65b671e7c84937b679f0c3d0accdfb",
+    "sha256": "f246cf21c3c4f0fd4455346e4e3b9475946a9cf1e579d839e634d7f250c27954"
+  }
+]

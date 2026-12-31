@@ -1,0 +1,144 @@
+{
+  "admission": "ec87af3ca043a44ff919ec456338944c0f742a51854ee4a4f9e3f4afb5944f91",
+  "capacity": {
+    "fixture": "eebddedcb0308be1e81f346a6f3f3c294bc2da16178a775924c553fa2062f1c4",
+    "host": "1ebc53b1a7bad5f46c19577e611f12b13ff0e1c4",
+    "module": "006e1bc6ff32239bc89ee850fde65e0b54934ecd41115ac2a13b2b7b5cd50d11",
+    "peak": 322923,
+    "profiles": {
+      "AA-open": {
+        "orders": 22,
+        "peak": 255511
+      },
+      "AA-urban": {
+        "orders": 21,
+        "peak": 260643
+      },
+      "AS-open": {
+        "orders": 22,
+        "peak": 250449
+      },
+      "AS-urban": {
+        "orders": 21,
+        "peak": 292905
+      },
+      "AY-open": {
+        "orders": 22,
+        "peak": 254849
+      },
+      "AY-urban": {
+        "orders": 21,
+        "peak": 297391
+      },
+      "SA-open": {
+        "orders": 40,
+        "peak": 279568
+      },
+      "SA-urban": {
+        "orders": 33,
+        "peak": 322863
+      },
+      "SS-open": {
+        "orders": 40,
+        "peak": 280199
+      },
+      "SS-urban": {
+        "orders": 33,
+        "peak": 322923
+      },
+      "SY-open": {
+        "orders": 40,
+        "peak": 280080
+      },
+      "SY-urban": {
+        "orders": 33,
+        "peak": 322895
+      },
+      "YA-open": {
+        "orders": 46,
+        "peak": 270511
+      },
+      "YA-urban": {
+        "orders": 39,
+        "peak": 314662
+      },
+      "YS-open": {
+        "orders": 34,
+        "peak": 269443
+      },
+      "YS-urban": {
+        "orders": 39,
+        "peak": 319844
+      },
+      "YY-open": {
+        "orders": 52,
+        "peak": 273060
+      },
+      "YY-urban": {
+        "orders": 39,
+        "peak": 317502
+      }
+    },
+    "root": "m3-cross-20261230T234123238685Z",
+    "samples": 216,
+    "scenarios": 18,
+    "verified": "e959472b56640e01a6744857a3659b4e8f148d1b119488faf9ccd23f6fe8c6b4"
+  },
+  "contacts": {
+    "driver": "ba4325d87a064df6b24434641bac5d4ec6e44dc6a8a937dfb71db7488f97a35a",
+    "engine": "1ebc53b1a7bad5f46c19577e611f12b13ff0e1c4",
+    "log_sha256": "a8df03379b23195b32dbd3dd70e4342de84c723a74fcca34fe3bf52ef65a4b91",
+    "module": "006e1bc6ff32239bc89ee850fde65e0b54934ecd41115ac2a13b2b7b5cd50d11",
+    "profiles": 9,
+    "samples": 1080,
+    "scenarios": 72,
+    "states": 8,
+    "test": "662c6c767f67fec700ee161a6e1a4d53d26b671004acace408f9cc1f0b04306f",
+    "test_sha256": "eebddedcb0308be1e81f346a6f3f3c294bc2da16178a775924c553fa2062f1c4",
+    "wasm": {
+      "bytes": 100314,
+      "exports": [
+        "on_frame",
+        "on_scenario_start"
+      ],
+      "host_max_pages": 512,
+      "imports": [
+        "find",
+        "frame",
+        "get",
+        "log",
+        "lookup",
+        "order"
+      ],
+      "initial_pages": 17
+    }
+  },
+  "families": {
+    "driver": "2d958f192a8748fe4fe24a8e6cd7164fa9c529f08d682f5caf2eeada377a9d66",
+    "engine": "1ebc53b1a7bad5f46c19577e611f12b13ff0e1c4",
+    "families": 3,
+    "log_sha256": "55a4987a35d515b6fed3e6cf08c2159edd2b1e5f308ac0bacb7e1645d0da3d9e",
+    "module": "006e1bc6ff32239bc89ee850fde65e0b54934ecd41115ac2a13b2b7b5cd50d11",
+    "samples": 150,
+    "scenarios": 15,
+    "test_sha256": "af9637e0ca911540824bccd6153b86a9025664eef7738150699697d2c2a281e4",
+    "wasm": {
+      "bytes": 100314,
+      "exports": [
+        "on_frame",
+        "on_scenario_start"
+      ],
+      "host_max_pages": 512,
+      "imports": [
+        "find",
+        "frame",
+        "get",
+        "log",
+        "lookup",
+        "order"
+      ],
+      "initial_pages": 17
+    }
+  },
+  "permissions": 36
+}

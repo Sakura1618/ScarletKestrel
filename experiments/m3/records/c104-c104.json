@@ -1,0 +1,6684 @@
+[
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 84088,
+        "peak": 180863,
+        "ticks": 18663
+      },
+      {
+        "events": {},
+        "guards": 9968,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 83246,
+        "peak": 144773,
+        "ticks": 9967
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 65224,
+        "peak": 160964,
+        "ticks": 27561
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19407,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 71548,
+        "peak": 181128,
+        "ticks": 19406
+      },
+      {
+        "events": {},
+        "guards": 7914,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 101895,
+        "peak": 164679,
+        "ticks": 7913
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21200,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 80156,
+        "peak": 169675,
+        "ticks": 21199
+      },
+      {
+        "events": {},
+        "guards": 8695,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 110408,
+        "peak": 168850,
+        "ticks": 8694
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19037,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 92558,
+        "peak": 151253,
+        "ticks": 19036
+      }
+    ],
+    "label": "c104-shelter-s1-01",
+    "results": "51c6bf4037e4e05af6b351373a6430b8296b261eda660afb071c4eca79ca7c3a",
+    "run": "m3-c104-shelter-s1-01-20261230T222947525947Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "7b9053abc488abd2176bc518216cc8287dead2a80b354cb02f626428b04836bc",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110408,
+      "mirror_wins": 0,
+      "peak": 181128,
+      "ticks": 132439,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14510,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 78901,
+        "peak": 166365,
+        "ticks": 14509
+      },
+      {
+        "events": {},
+        "guards": 8623,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 84896,
+        "peak": 146270,
+        "ticks": 8622
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15857,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 74853,
+        "peak": 149466,
+        "ticks": 15856
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15591,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 70656,
+        "peak": 159120,
+        "ticks": 15590
+      },
+      {
+        "events": {},
+        "guards": 6997,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 83371,
+        "peak": 151058,
+        "ticks": 6996
+      },
+      {
+        "events": {},
+        "guards": 14080,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 68190,
+        "peak": 152932,
+        "ticks": 14079
+      },
+      {
+        "events": {},
+        "guards": 7899,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 92195,
+        "peak": 174567,
+        "ticks": 7898
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15325,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 72277,
+        "peak": 145493,
+        "ticks": 15324
+      }
+    ],
+    "label": "c104-shelter-s1-02",
+    "results": "68c627bda071813440e6a8e8eda83450a9a1166892acd89cf8231c463eabeab3",
+    "run": "m3-c104-shelter-s1-02-20261230T223148079186Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 16
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "a7b6ba0bbc14f44e7f0bc49bbe137b17c68f6be6792cf25ac6456252da908016",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 92195,
+      "mirror_wins": 0,
+      "peak": 174567,
+      "ticks": 98874,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14510,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 78901,
+        "peak": 166365,
+        "ticks": 14509
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 12679,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 76490,
+        "peak": 141661,
+        "ticks": 12678
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15857,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 74853,
+        "peak": 149466,
+        "ticks": 15856
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17851,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 73526,
+        "peak": 143306,
+        "ticks": 17850
+      },
+      {
+        "events": {},
+        "guards": 7174,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 79683,
+        "peak": 148854,
+        "ticks": 7173
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14393,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 59076,
+        "peak": 150495,
+        "ticks": 14392
+      },
+      {
+        "events": {},
+        "guards": 7852,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 96495,
+        "peak": 179405,
+        "ticks": 7851
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13817,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 95785,
+        "peak": 155188,
+        "ticks": 13816
+      }
+    ],
+    "label": "c104-shelter-s1-03",
+    "results": "4aaf58f467144a1dba6780813988df57040111c17ce4359551ebdc0d9a366854",
+    "run": "m3-c104-shelter-s1-03-20261230T223324515609Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "fbc54dbf4d3fff62c6710200d9b74157f2d4753c532980fba6e531d06bb1899f",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96495,
+      "mirror_wins": 0,
+      "peak": 179405,
+      "ticks": 104125,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16134,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 84708,
+        "peak": 155686,
+        "ticks": 16133
+      },
+      {
+        "events": {},
+        "guards": 9838,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 82369,
+        "peak": 150942,
+        "ticks": 9837
+      },
+      {
+        "events": {},
+        "guards": 9562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 99221,
+        "peak": 146777,
+        "ticks": 9561
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17433,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74103,
+        "peak": 149101,
+        "ticks": 17432
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19489,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 81678,
+        "peak": 151696,
+        "ticks": 19488
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18236,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 74039,
+        "peak": 174129,
+        "ticks": 18235
+      },
+      {
+        "events": {},
+        "guards": 7983,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 95934,
+        "peak": 165699,
+        "ticks": 7982
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18616,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 78640,
+        "peak": 150554,
+        "ticks": 18615
+      }
+    ],
+    "label": "c104-shelter-s1-04",
+    "results": "d551af6c4441a3b09f92612c65c841cb588affb99d3bb01d5ac7fa2e5610f8d5",
+    "run": "m3-c104-shelter-s1-04-20261230T223513149609Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 21
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "374197f62945d6cc38e3cba8f95f2e6cc7966421d19dfeca788ca94f6c191f8e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99221,
+      "mirror_wins": 0,
+      "peak": 174129,
+      "ticks": 117283,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8583,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 95791,
+        "peak": 162889,
+        "ticks": 8582
+      },
+      {
+        "events": {},
+        "guards": 8634,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 86935,
+        "peak": 151538,
+        "ticks": 8633
+      },
+      {
+        "events": {},
+        "guards": 10972,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 92721,
+        "peak": 143150,
+        "ticks": 10971
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15528,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 73779,
+        "peak": 169625,
+        "ticks": 15527
+      },
+      {
+        "events": {},
+        "guards": 8303,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 83144,
+        "peak": 146651,
+        "ticks": 8302
+      },
+      {
+        "events": {},
+        "guards": 8976,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 84730,
+        "peak": 151676,
+        "ticks": 8975
+      },
+      {
+        "events": {},
+        "guards": 8550,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 94247,
+        "peak": 156440,
+        "ticks": 8549
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16142,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 75989,
+        "peak": 149637,
+        "ticks": 16141
+      }
+    ],
+    "label": "c104-shelter-s1-05",
+    "results": "ebdca3e76b96a775f522f3cdd8056646ca972cd20c5dcf756c4bb4303840953d",
+    "run": "m3-c104-shelter-s1-05-20261230T223710775370Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 23
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "465c0a03dc0b161013910068a520b696cec1f7f59f42d5ca6ee2549328f37b7a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95791,
+      "mirror_wins": 0,
+      "peak": 169625,
+      "ticks": 85680,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83277,
+        "peak": 162727,
+        "ticks": 15663
+      },
+      {
+        "events": {},
+        "guards": 8873,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 82899,
+        "peak": 148574,
+        "ticks": 8872
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18631,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 78395,
+        "peak": 144156,
+        "ticks": 18630
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17582,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78635,
+        "peak": 190209,
+        "ticks": 17581
+      },
+      {
+        "events": {},
+        "guards": 7377,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 90048,
+        "peak": 154787,
+        "ticks": 7376
+      },
+      {
+        "events": {},
+        "guards": 8816,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 81954,
+        "peak": 164443,
+        "ticks": 8815
+      },
+      {
+        "events": {},
+        "guards": 7911,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 100711,
+        "peak": 149294,
+        "ticks": 7910
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15545,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 74852,
+        "peak": 151153,
+        "ticks": 15544
+      }
+    ],
+    "label": "c104-shelter-s1-06",
+    "results": "66ca6ed18def7901961c83ec9b7a38382406435792b83a8a3d8e7f2571fd7ba5",
+    "run": "m3-c104-shelter-s1-06-20261230T223841347684Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "2471526bb19ddc7cb7923dc9d3c5144784f0acbc8126191ef68f687ff4e108b6",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100711,
+      "mirror_wins": 0,
+      "peak": 190209,
+      "ticks": 100391,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13793,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 76760,
+        "peak": 161681,
+        "ticks": 13792
+      },
+      {
+        "events": {},
+        "guards": 9300,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 84534,
+        "peak": 146464,
+        "ticks": 9299
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS005",
+        "outcome": "timeout",
+        "p99": 53133,
+        "peak": 144115,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17775,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75330,
+        "peak": 179418,
+        "ticks": 17774
+      },
+      {
+        "events": {},
+        "guards": 8411,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 90275,
+        "peak": 164278,
+        "ticks": 8410
+      },
+      {
+        "events": {},
+        "guards": 8618,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 83885,
+        "peak": 164613,
+        "ticks": 8617
+      },
+      {
+        "events": {},
+        "guards": 8499,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 103769,
+        "peak": 150219,
+        "ticks": 8498
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18332,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 87026,
+        "peak": 151639,
+        "ticks": 18331
+      }
+    ],
+    "label": "c104-shelter-s1-07",
+    "results": "af942411f53d271ae6f1bab93da0346dc1c7aa92dce4f627fea4f8995ac89114",
+    "run": "m3-c104-shelter-s1-07-20261230T224020208937Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 27
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "28ee9704f78e038620443d10efb8306bf5105724be5524723da2a7a461de799b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103769,
+      "mirror_wins": 0,
+      "peak": 179418,
+      "ticks": 124721,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16242,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 78427,
+        "peak": 185899,
+        "ticks": 16241
+      },
+      {
+        "events": {},
+        "guards": 8924,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 86153,
+        "peak": 154291,
+        "ticks": 8923
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15780,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 78518,
+        "peak": 164228,
+        "ticks": 15779
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18504,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 82869,
+        "peak": 180312,
+        "ticks": 18503
+      },
+      {
+        "events": {},
+        "guards": 7844,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 94236,
+        "peak": 170611,
+        "ticks": 7843
+      },
+      {
+        "events": {},
+        "guards": 9208,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 92161,
+        "peak": 170977,
+        "ticks": 9207
+      },
+      {
+        "events": {},
+        "guards": 8316,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 107195,
+        "peak": 168608,
+        "ticks": 8315
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18871,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 97278,
+        "peak": 150606,
+        "ticks": 18870
+      }
+    ],
+    "label": "c104-shelter-s1-08",
+    "results": "aa735cd41b7b84ee0f4b0025c038dcab6e086c095f7bdc13300c943592cb4755",
+    "run": "m3-c104-shelter-s1-08-20261230T224216328016Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 29
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "db8799eced98c4a4722b9ecd676311b47529cde81040713f55a6aac0edef730c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107195,
+      "mirror_wins": 0,
+      "peak": 185899,
+      "ticks": 103681,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19585,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 72916,
+        "peak": 186181,
+        "ticks": 19584
+      },
+      {
+        "events": {},
+        "guards": 9409,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 82588,
+        "peak": 160791,
+        "ticks": 9408
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14580,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 83415,
+        "peak": 166351,
+        "ticks": 14579
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17986,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 73308,
+        "peak": 181172,
+        "ticks": 17985
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16098,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 76232,
+        "peak": 170039,
+        "ticks": 16097
+      },
+      {
+        "events": {},
+        "guards": 8800,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 85318,
+        "peak": 164388,
+        "ticks": 8799
+      },
+      {
+        "events": {},
+        "guards": 9319,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 101976,
+        "peak": 177172,
+        "ticks": 9318
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20442,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 89142,
+        "peak": 150940,
+        "ticks": 20441
+      }
+    ],
+    "label": "c104-shelter-s1-09",
+    "results": "bc0d678b52a145deb06498cb0ba02b10be992eb8f3ed87df12d4dcb4b71fa1db",
+    "run": "m3-c104-shelter-s1-09-20261230T224408285410Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 30
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "6ed1750947354d783722526e160fc10f5e2482228f83ee0655ff38963b0157ff",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101976,
+      "mirror_wins": 0,
+      "peak": 186181,
+      "ticks": 116211,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19136,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 86347,
+        "peak": 168677,
+        "ticks": 19135
+      },
+      {
+        "events": {},
+        "guards": 9856,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 88419,
+        "peak": 152956,
+        "ticks": 9855
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12363,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 88933,
+        "peak": 157401,
+        "ticks": 12362
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14373,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75923,
+        "peak": 176476,
+        "ticks": 14372
+      },
+      {
+        "events": {},
+        "guards": 7873,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 107679,
+        "peak": 162763,
+        "ticks": 7872
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26456,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 66676,
+        "peak": 165035,
+        "ticks": 26455
+      },
+      {
+        "events": {},
+        "guards": 9018,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 96048,
+        "peak": 170549,
+        "ticks": 9017
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19833,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 90060,
+        "peak": 144433,
+        "ticks": 19832
+      }
+    ],
+    "label": "c104-shelter-s1-10",
+    "results": "bcb8814e110928e3015ed92064384026f23dca6ee9b73c11df2c7e48020cb7e1",
+    "run": "m3-c104-shelter-s1-10-20261230T224601396688Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 32
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "740b461ecb4bc96058954813da45fa7df48c9940335cca93f5564fb60e805203",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107679,
+      "mirror_wins": 0,
+      "peak": 176476,
+      "ticks": 118900,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17711,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 75565,
+        "peak": 164767,
+        "ticks": 17710
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14164,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 76634,
+        "peak": 167603,
+        "ticks": 14163
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17285,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 82387,
+        "peak": 153151,
+        "ticks": 17284
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15157,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75829,
+        "peak": 179478,
+        "ticks": 15156
+      },
+      {
+        "events": {},
+        "guards": 8912,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 97775,
+        "peak": 162000,
+        "ticks": 8911
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22915,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 65623,
+        "peak": 166504,
+        "ticks": 22914
+      },
+      {
+        "events": {},
+        "guards": 8905,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 113175,
+        "peak": 159870,
+        "ticks": 8904
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18810,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 85955,
+        "peak": 152353,
+        "ticks": 18809
+      }
+    ],
+    "label": "c104-shelter-s1-11",
+    "results": "99dea574f3430e4ea9a7edf6a29b55f2fa78da3174cda4a0a4e6ab52b002b5c4",
+    "run": "m3-c104-shelter-s1-11-20261230T224757822140Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 33
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "35c5eb494ec999bf4991512e6d74e5368b88ca156db5b4d5ce98b16f54976543",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113175,
+      "mirror_wins": 0,
+      "peak": 179478,
+      "ticks": 123851,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13811,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 87317,
+        "peak": 164277,
+        "ticks": 13810
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 88353,
+        "peak": 164586,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14990,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 83625,
+        "peak": 152130,
+        "ticks": 14989
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16350,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74738,
+        "peak": 182652,
+        "ticks": 16349
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17064,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 95787,
+        "peak": 162797,
+        "ticks": 17063
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20393,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 76533,
+        "peak": 167960,
+        "ticks": 20392
+      },
+      {
+        "events": {},
+        "guards": 9217,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 105012,
+        "peak": 178652,
+        "ticks": 9216
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17359,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 97205,
+        "peak": 144533,
+        "ticks": 17358
+      }
+    ],
+    "label": "c104-shelter-s1-12",
+    "results": "b306f6476ebcdf6eb63068747b42b46f9ee555714989ec14ebb648f63e7f501a",
+    "run": "m3-c104-shelter-s1-12-20261230T224955213681Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 34
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "b331d3a99566a2f7448bae2736ca3ab177dd16bef10d5942f59c572749bba236",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105012,
+      "mirror_wins": 0,
+      "peak": 182652,
+      "ticks": 118400,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13739,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 84217,
+        "peak": 165573,
+        "ticks": 13738
+      },
+      {
+        "events": {},
+        "guards": 9239,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 88582,
+        "peak": 155070,
+        "ticks": 9238
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19552,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 81952,
+        "peak": 153855,
+        "ticks": 19551
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19418,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78390,
+        "peak": 188138,
+        "ticks": 19417
+      },
+      {
+        "events": {},
+        "guards": 8744,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 96660,
+        "peak": 163732,
+        "ticks": 8743
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20123,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 80754,
+        "peak": 166649,
+        "ticks": 20122
+      },
+      {
+        "events": {},
+        "guards": 9574,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 100919,
+        "peak": 155992,
+        "ticks": 9573
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19545,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 85237,
+        "peak": 146360,
+        "ticks": 19544
+      }
+    ],
+    "label": "c104-shelter-s1-13",
+    "results": "3a9b3ff92b83364911745f35f8f12afe442937e19ecdbc7fcf512fbde5a17b8e",
+    "run": "m3-c104-shelter-s1-13-20261230T225135321445Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 36
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "841ed9c1e79d34758e8741ba8cdb72e403377b45964ad84ee4b19d55db77d691",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100919,
+      "mirror_wins": 0,
+      "peak": 188138,
+      "ticks": 119926,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16010,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 86956,
+        "peak": 173709,
+        "ticks": 16009
+      },
+      {
+        "events": {},
+        "guards": 9139,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 97705,
+        "peak": 163469,
+        "ticks": 9138
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17662,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 83860,
+        "peak": 163342,
+        "ticks": 17661
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17645,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 73157,
+        "peak": 179915,
+        "ticks": 17644
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15126,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 87065,
+        "peak": 173942,
+        "ticks": 15125
+      },
+      {
+        "events": {},
+        "guards": 15184,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 85578,
+        "peak": 181445,
+        "ticks": 15183
+      },
+      {
+        "events": {},
+        "guards": 8873,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 102626,
+        "peak": 173014,
+        "ticks": 8872
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19246,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 86092,
+        "peak": 161955,
+        "ticks": 19245
+      }
+    ],
+    "label": "c104-shelter-s1-14",
+    "results": "b8c012d6e2bff5ba4b57c4ce0709f6b7071ba5746751238684b86a73e96079d6",
+    "run": "m3-c104-shelter-s1-14-20261230T225300681073Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 38
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "e7fab117f84a00cde863b82e30c473482d4e5bfe6a2136c9ac63af16e80e4b1e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102626,
+      "mirror_wins": 0,
+      "peak": 181445,
+      "ticks": 118877,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14033,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 79462,
+        "peak": 180401,
+        "ticks": 14032
+      },
+      {
+        "events": {},
+        "guards": 9451,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 86828,
+        "peak": 142183,
+        "ticks": 9450
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21948,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 87243,
+        "peak": 164582,
+        "ticks": 21947
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18489,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74453,
+        "peak": 166385,
+        "ticks": 18488
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16634,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 85761,
+        "peak": 164166,
+        "ticks": 16633
+      },
+      {
+        "events": {},
+        "guards": 12742,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 87163,
+        "peak": 172214,
+        "ticks": 12741
+      },
+      {
+        "events": {},
+        "guards": 8331,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 102802,
+        "peak": 179449,
+        "ticks": 8330
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18059,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 82505,
+        "peak": 151643,
+        "ticks": 18058
+      }
+    ],
+    "label": "c104-shelter-s1-15",
+    "results": "dada69f00e26287caf6cbc97c1a450c474cb4410d5a8cc2b168a63c6c1647cbb",
+    "run": "m3-c104-shelter-s1-15-20261230T225452679109Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 0,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "c51e9feda9a27a64ae15697dcc79be40514181888e3c3608baaa454cd4252467",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102802,
+      "mirror_wins": 0,
+      "peak": 180401,
+      "ticks": 119679,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16404,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 85336,
+        "peak": 181558,
+        "ticks": 16403
+      },
+      {
+        "events": {},
+        "guards": 9308,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 86561,
+        "peak": 144066,
+        "ticks": 9307
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19877,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 82060,
+        "peak": 163682,
+        "ticks": 19876
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15226,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 73168,
+        "peak": 176076,
+        "ticks": 15225
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15562,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 85556,
+        "peak": 165108,
+        "ticks": 15561
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19548,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 74937,
+        "peak": 169870,
+        "ticks": 19547
+      },
+      {
+        "events": {},
+        "guards": 8993,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99862,
+        "peak": 174734,
+        "ticks": 8992
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21876,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 84759,
+        "peak": 149683,
+        "ticks": 21875
+      }
+    ],
+    "label": "c104-shelter-s1-16",
+    "results": "0238379216623a6def17c07258d66ba59db85d168aa72f6786de0c35bbbea829",
+    "run": "m3-c104-shelter-s1-16-20261230T225629257526Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 6,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "d7de541982d8361923af30b5088dccc5536ea6c8bb8fb91bd54db942b1d38b05",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99862,
+      "mirror_wins": 0,
+      "peak": 181558,
+      "ticks": 126786,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17857,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83970,
+        "peak": 171532,
+        "ticks": 17856
+      },
+      {
+        "events": {},
+        "guards": 9311,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 85009,
+        "peak": 151615,
+        "ticks": 9310
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 65224,
+        "peak": 160964,
+        "ticks": 27561
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18579,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78082,
+        "peak": 170879,
+        "ticks": 18578
+      },
+      {
+        "events": {},
+        "guards": 8717,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 91729,
+        "peak": 163298,
+        "ticks": 8716
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14590,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 81872,
+        "peak": 165463,
+        "ticks": 14589
+      },
+      {
+        "events": {},
+        "guards": 8409,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 106830,
+        "peak": 187277,
+        "ticks": 8408
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20892,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 78976,
+        "peak": 156984,
+        "ticks": 20891
+      }
+    ],
+    "label": "c104-shelter-s1-17",
+    "results": "bd96f845b0f856583597148a83b8fe1e080e64fb68c1016624a4415cdbab309d",
+    "run": "m3-c104-shelter-s1-17-20261230T225827805820Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 8,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "2d4fc580e8cef359e17fc71a633370d1687bbb02e0c488d80f362a97cf74dfef",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106830,
+      "mirror_wins": 0,
+      "peak": 187277,
+      "ticks": 125909,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15470,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 87847,
+        "peak": 173051,
+        "ticks": 15469
+      },
+      {
+        "events": {},
+        "guards": 8921,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 92633,
+        "peak": 149722,
+        "ticks": 8920
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 65224,
+        "peak": 160964,
+        "ticks": 27561
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17863,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72733,
+        "peak": 177942,
+        "ticks": 17862
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15445,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 90073,
+        "peak": 164711,
+        "ticks": 15444
+      },
+      {
+        "events": {},
+        "guards": 10161,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 85843,
+        "peak": 162706,
+        "ticks": 10160
+      },
+      {
+        "events": {},
+        "guards": 8689,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 100691,
+        "peak": 181588,
+        "ticks": 8688
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18732,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 78676,
+        "peak": 156945,
+        "ticks": 18731
+      }
+    ],
+    "label": "c104-shelter-s1-18",
+    "results": "93b1908775d7382b24def561132e08ee8a85b60c3d82c49d59ed5627ccbbbb28",
+    "run": "m3-c104-shelter-s1-18-20261230T230014485649Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 14,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "dca10ede2c1dfa17e6245088bdffe979fd6188371f858089b7ea5ff0444a7833",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100691,
+      "mirror_wins": 0,
+      "peak": 181588,
+      "ticks": 122835,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21044,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 91690,
+        "peak": 168597,
+        "ticks": 21043
+      },
+      {
+        "events": {},
+        "guards": 9189,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 85837,
+        "peak": 153722,
+        "ticks": 9188
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 65224,
+        "peak": 160964,
+        "ticks": 27561
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15531,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 77004,
+        "peak": 168782,
+        "ticks": 15530
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16559,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 76540,
+        "peak": 163332,
+        "ticks": 16558
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18195,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 76317,
+        "peak": 168811,
+        "ticks": 18194
+      },
+      {
+        "events": {},
+        "guards": 8695,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 110408,
+        "peak": 168850,
+        "ticks": 8694
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17715,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 85858,
+        "peak": 152229,
+        "ticks": 17714
+      }
+    ],
+    "label": "c104-shelter-s1-19",
+    "results": "fbdb148d381ca2b37f7f56b79cb046445d6d06820f59c31cc3532829997a4fce",
+    "run": "m3-c104-shelter-s1-19-20261230T230215695301Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 18,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "a743b859d9fd4ac4956aa37969f0813ada8252e8939c6f135a74745652464a5c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110408,
+      "mirror_wins": 0,
+      "peak": 168850,
+      "ticks": 134482,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18292,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 87214,
+        "peak": 180863,
+        "ticks": 18291
+      },
+      {
+        "events": {},
+        "guards": 11089,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 83255,
+        "peak": 144773,
+        "ticks": 11088
+      },
+      {
+        "events": {},
+        "guards": 8767,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 95684,
+        "peak": 160964,
+        "ticks": 8766
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19407,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 71548,
+        "peak": 181128,
+        "ticks": 19406
+      },
+      {
+        "events": {},
+        "guards": 7880,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102274,
+        "peak": 164679,
+        "ticks": 7879
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22609,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 71413,
+        "peak": 169675,
+        "ticks": 22608
+      },
+      {
+        "events": {},
+        "guards": 8803,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 110408,
+        "peak": 168850,
+        "ticks": 8802
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17966,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 109145,
+        "peak": 151253,
+        "ticks": 17965
+      }
+    ],
+    "label": "c104-shelter-s1-20",
+    "results": "54524f7b4bccc87ecff0ac47007c93de4da6aef84fc2dcaea5c1042f99ffd9cc",
+    "run": "m3-c104-shelter-s1-20-20261230T230404571432Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 3,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "c9ccac031a274a613cc2bd1ea08a4fceec1662d1752345f2070f0815a3b7caa6",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110408,
+      "mirror_wins": 0,
+      "peak": 181128,
+      "ticks": 114805,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14974,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 82706,
+        "peak": 181885,
+        "ticks": 14973
+      },
+      {
+        "events": {},
+        "guards": 9506,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 84129,
+        "peak": 147624,
+        "ticks": 9505
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12949,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 86238,
+        "peak": 160055,
+        "ticks": 12948
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14905,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75731,
+        "peak": 181350,
+        "ticks": 14904
+      },
+      {
+        "events": {},
+        "guards": 7021,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102020,
+        "peak": 164679,
+        "ticks": 7020
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20767,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 76434,
+        "peak": 167570,
+        "ticks": 20766
+      },
+      {
+        "events": {},
+        "guards": 8912,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 107974,
+        "peak": 168988,
+        "ticks": 8911
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14917,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 89484,
+        "peak": 151947,
+        "ticks": 14916
+      }
+    ],
+    "label": "c104-shelter-s1-21",
+    "results": "d22705d4b15d3c4893ec1ac13ef358e841ab52c201470973afa1965505df7105",
+    "run": "m3-c104-shelter-s1-21-20261230T230537719963Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 4,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "aebcdfaaa79c86315300f6e1996d8840905fd46355ef47638098be650aacc98b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107974,
+      "mirror_wins": 0,
+      "peak": 181885,
+      "ticks": 103943,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14817,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 82638,
+        "peak": 179772,
+        "ticks": 14816
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17226,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 85528,
+        "peak": 145206,
+        "ticks": 17225
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17607,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 82982,
+        "peak": 160964,
+        "ticks": 17606
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17094,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75186,
+        "peak": 181365,
+        "ticks": 17093
+      },
+      {
+        "events": {},
+        "guards": 8310,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 101639,
+        "peak": 164679,
+        "ticks": 8309
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22854,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 74020,
+        "peak": 169675,
+        "ticks": 22853
+      },
+      {
+        "events": {},
+        "guards": 9087,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 108715,
+        "peak": 168850,
+        "ticks": 9086
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17508,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 91072,
+        "peak": 151010,
+        "ticks": 17507
+      }
+    ],
+    "label": "c104-shelter-s1-22",
+    "results": "2e6f7ebdd63b3643ae2eb347a258c75692cb499d969ce76db21a2bf1605e75c2",
+    "run": "m3-c104-shelter-s1-22-20261230T230700070672Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 6,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "4c913ae0f47995e9683ac6eb723007e8c3c724cef6a13e8f8640c070238a0dff",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108715,
+      "mirror_wins": 0,
+      "peak": 181365,
+      "ticks": 124495,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17535,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 79493,
+        "peak": 180863,
+        "ticks": 17534
+      },
+      {
+        "events": {},
+        "guards": 10309,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 82695,
+        "peak": 144773,
+        "ticks": 10308
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15993,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 83219,
+        "peak": 160964,
+        "ticks": 15992
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19386,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74068,
+        "peak": 181128,
+        "ticks": 19385
+      },
+      {
+        "events": {},
+        "guards": 7829,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102241,
+        "peak": 164679,
+        "ticks": 7828
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19039,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 77594,
+        "peak": 169712,
+        "ticks": 19038
+      },
+      {
+        "events": {},
+        "guards": 8680,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 110879,
+        "peak": 168850,
+        "ticks": 8679
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19345,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 90095,
+        "peak": 151253,
+        "ticks": 19344
+      }
+    ],
+    "label": "c104-shelter-s1-23",
+    "results": "8888bdb393380d03293e207899a001b813096bd5990cc830206748e1180b5789",
+    "run": "m3-c104-shelter-s1-23-20261230T230856375703Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 7,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "ff289873d1dab4961a8a4a97aaae1b9ef8252e0192dee9c8554dd409d56e3e66",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110879,
+      "mirror_wins": 0,
+      "peak": 181128,
+      "ticks": 118108,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15434,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 92868,
+        "peak": 188209,
+        "ticks": 15433
+      },
+      {
+        "events": {},
+        "guards": 9018,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 105447,
+        "peak": 143861,
+        "ticks": 9017
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16739,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 94503,
+        "peak": 173887,
+        "ticks": 16738
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19538,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 87933,
+        "peak": 192548,
+        "ticks": 19537
+      },
+      {
+        "events": {},
+        "guards": 9154,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 122992,
+        "peak": 172025,
+        "ticks": 9153
+      },
+      {
+        "events": {},
+        "guards": 8737,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 100811,
+        "peak": 162065,
+        "ticks": 8736
+      },
+      {
+        "events": {},
+        "guards": 8699,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 121601,
+        "peak": 166180,
+        "ticks": 8698
+      },
+      {
+        "events": {},
+        "guards": 9290,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 121693,
+        "peak": 155483,
+        "ticks": 9289
+      }
+    ],
+    "label": "c104-shelter-s1-24",
+    "results": "0e8d444fd1117498baffb46fd3d27e039a8cdf9288e31fb0baf899ccc2d1cf73",
+    "run": "m3-c104-shelter-s1-24-20261230T231036073850Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "b24ba6442b28debfa1a9454b202b582b1cb61070581835e3bcd738decb900b93",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 122992,
+      "mirror_wins": 0,
+      "peak": 192548,
+      "ticks": 96601,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17944,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 90248,
+        "peak": 155169,
+        "ticks": 17943
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16297,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 91598,
+        "peak": 159826,
+        "ticks": 16296
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17219,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 91202,
+        "peak": 138734,
+        "ticks": 17218
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20070,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78852,
+        "peak": 145998,
+        "ticks": 20069
+      },
+      {
+        "events": {},
+        "guards": 6901,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99426,
+        "peak": 154931,
+        "ticks": 6900
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20601,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 77782,
+        "peak": 150213,
+        "ticks": 20600
+      },
+      {
+        "events": {},
+        "guards": 7802,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 107879,
+        "peak": 179570,
+        "ticks": 7801
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12243,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 100280,
+        "peak": 162534,
+        "ticks": 12242
+      }
+    ],
+    "label": "c104-shelter-s1-25",
+    "results": "75085cd41a112e35d75f1175873caf1654ca32c399e547231d5879c314122376",
+    "run": "m3-c104-shelter-s1-25-20261230T231156478758Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 25
+    },
+    "sha256": "0250e87e4b2c25b8e1c0c0903e8a53e9bb86232a1d9b4481616d5c92bfa3ebdd",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107879,
+      "mirror_wins": 0,
+      "peak": 179570,
+      "ticks": 119069,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14773,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 87845,
+        "peak": 180676,
+        "ticks": 14772
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 11302,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 153330,
+        "ticks": 11301
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 117269,
+        "peak": 168471,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 91934,
+        "peak": 170951,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 118790,
+        "peak": 154948,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 109934,
+        "peak": 158499,
+        "ticks": 10123
+      }
+    ],
+    "label": "c104-shelter-s1-26",
+    "results": "569abc4f3a676c9ce2d5a2b91c2e2df9fd6940379037a68d231865cb407dcd27",
+    "run": "m3-c104-shelter-s1-26-20261230T231335651461Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 26
+    },
+    "sha256": "d38c954a37141f200a7eea8430e16b6f002638c65a21999c8886ebbf1c40693b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 118790,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 89620,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16888,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83870,
+        "peak": 173474,
+        "ticks": 16887
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11675,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 83855,
+        "peak": 141809,
+        "ticks": 11674
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13700,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 85611,
+        "peak": 158012,
+        "ticks": 13699
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15604,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75857,
+        "peak": 171718,
+        "ticks": 15603
+      },
+      {
+        "events": {},
+        "guards": 8197,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 95675,
+        "peak": 164679,
+        "ticks": 8196
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 29045,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 72041,
+        "peak": 161769,
+        "ticks": 29044
+      },
+      {
+        "events": {},
+        "guards": 8444,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 101545,
+        "peak": 167277,
+        "ticks": 8443
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18495,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 85790,
+        "peak": 145568,
+        "ticks": 18494
+      }
+    ],
+    "label": "c104-shelter-s1-27",
+    "results": "434e342591169ea15a2c528b91a3f4bddfb5ce820704c1c94b6ed8b5722c4985",
+    "run": "m3-c104-shelter-s1-27-20261230T231507101186Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 2,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 27
+    },
+    "sha256": "73d91d5b195e187a691d33bdce6d29526b2ae06f70767d2bf66e615146828993",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101545,
+      "mirror_wins": 0,
+      "peak": 173474,
+      "ticks": 122040,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14559,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83909,
+        "peak": 186854,
+        "ticks": 14558
+      },
+      {
+        "events": {},
+        "guards": 9849,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 85009,
+        "peak": 159238,
+        "ticks": 9848
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18463,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 81615,
+        "peak": 169110,
+        "ticks": 18462
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22225,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75208,
+        "peak": 181740,
+        "ticks": 22224
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17221,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 87242,
+        "peak": 166428,
+        "ticks": 17220
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17961,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 78929,
+        "peak": 169854,
+        "ticks": 17960
+      },
+      {
+        "events": {},
+        "guards": 8663,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 101215,
+        "peak": 174856,
+        "ticks": 8662
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20811,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 78631,
+        "peak": 153571,
+        "ticks": 20810
+      }
+    ],
+    "label": "c104-shelter-s1-28",
+    "results": "061131bd4ae24c1235e4728fde1b4e431fbf909543c4b0c1b5303e74a3ed9b88",
+    "run": "m3-c104-shelter-s1-28-20261230T231641984474Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 10,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 28
+    },
+    "sha256": "503641dfe56224d7c9fc231ce6618ae4518971edea7699c2c83f5a4267d2c271",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101215,
+      "mirror_wins": 0,
+      "peak": 186854,
+      "ticks": 129744,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14108,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 82602,
+        "peak": 180863,
+        "ticks": 14107
+      },
+      {
+        "events": {},
+        "guards": 10594,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80104,
+        "peak": 150247,
+        "ticks": 10593
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14997,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 82753,
+        "peak": 160964,
+        "ticks": 14996
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19335,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75081,
+        "peak": 181128,
+        "ticks": 19334
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14685,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 85526,
+        "peak": 164679,
+        "ticks": 14684
+      },
+      {
+        "events": {},
+        "guards": 9648,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 85489,
+        "peak": 169038,
+        "ticks": 9647
+      },
+      {
+        "events": {},
+        "guards": 8731,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 111390,
+        "peak": 168852,
+        "ticks": 8730
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16472,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 78573,
+        "peak": 151747,
+        "ticks": 16471
+      }
+    ],
+    "label": "c104-shelter-s1-29",
+    "results": "d2383ef785ecd3ce48def26fb2c83d5b49c9b6aa92ac387140ef349c3c63c542",
+    "run": "m3-c104-shelter-s1-29-20261230T231835789457Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "FIRE_MARGIN": 110,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 29
+    },
+    "sha256": "d588499f96a25baa958eb4b5aa8581bd5092cc63db2d1784a867f16f8f8ace3a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 111390,
+      "mirror_wins": 0,
+      "peak": 181128,
+      "ticks": 108562,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9704,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 82447,
+        "peak": 167648,
+        "ticks": 9703
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16189,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 76212,
+        "peak": 142231,
+        "ticks": 16188
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12414,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 86631,
+        "peak": 145326,
+        "ticks": 12413
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15240,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74112,
+        "peak": 176184,
+        "ticks": 15239
+      },
+      {
+        "events": {},
+        "guards": 7301,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 85781,
+        "peak": 142915,
+        "ticks": 7300
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19250,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 73526,
+        "peak": 172841,
+        "ticks": 19249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18807,
+        "key": "YS049",
+        "outcome": "loss",
+        "p99": 82307,
+        "peak": 166570,
+        "ticks": 18806
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14142,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 101920,
+        "peak": 138775,
+        "ticks": 14141
+      }
+    ],
+    "label": "c104-shelter-s1-30",
+    "results": "367fa0043910045f8a8cbc72983f7ac60561759259dfcf0ef16838b110f96cc0",
+    "run": "m3-c104-shelter-s1-30-20261230T232024227156Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 1,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 18,
+        "VOLLEYS": 2
+      },
+      "stage": 1,
+      "variant": 30
+    },
+    "sha256": "0d2bda52ae911461b99d5eb77f1e16b308029187640f07d93ca9cb2f7a7dc966",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101920,
+      "mirror_wins": 0,
+      "peak": 176184,
+      "ticks": 113039,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9035,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 93016,
+        "peak": 169428,
+        "ticks": 9034
+      },
+      {
+        "events": {},
+        "guards": 8955,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 91040,
+        "peak": 152301,
+        "ticks": 8954
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16162,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87232,
+        "peak": 157091,
+        "ticks": 16161
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14592,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74610,
+        "peak": 180753,
+        "ticks": 14591
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17098,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 80618,
+        "peak": 169131,
+        "ticks": 17097
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24310,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 73924,
+        "peak": 177441,
+        "ticks": 24309
+      },
+      {
+        "events": {},
+        "guards": 9173,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 102904,
+        "peak": 172340,
+        "ticks": 9172
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15414,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 84988,
+        "peak": 147316,
+        "ticks": 15413
+      }
+    ],
+    "label": "c104-shelter-s1-31",
+    "results": "c628bb5992d436a75a513746a4be31694a88f74950b8183c010a50a43efd8be7",
+    "run": "m3-c104-shelter-s1-31-20261230T232203164762Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 1,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 36
+      },
+      "stage": 1,
+      "variant": 31
+    },
+    "sha256": "c7844d1712d4f321f455d82a50014ab25f0e2d28f798afff0e790718e961b633",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102904,
+      "mirror_wins": 0,
+      "peak": 180753,
+      "ticks": 114731,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10702,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 98675,
+        "peak": 155165,
+        "ticks": 10701
+      },
+      {
+        "events": {},
+        "guards": 8146,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 80689,
+        "peak": 144440,
+        "ticks": 8145
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15946,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 60535,
+        "peak": 153139,
+        "ticks": 15945
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17149,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 73659,
+        "peak": 175356,
+        "ticks": 17148
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15436,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 67326,
+        "peak": 159027,
+        "ticks": 15435
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21767,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 63632,
+        "peak": 164210,
+        "ticks": 21766
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17132,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 73153,
+        "peak": 166545,
+        "ticks": 17131
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15160,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 76037,
+        "peak": 163015,
+        "ticks": 15159
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16506,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 80404,
+        "peak": 148710,
+        "ticks": 16505
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15890,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 74465,
+        "peak": 154096,
+        "ticks": 15889
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16897,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 61769,
+        "peak": 156936,
+        "ticks": 16896
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23339,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 69414,
+        "peak": 137422,
+        "ticks": 23338
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 24276,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 71371,
+        "peak": 154611,
+        "ticks": 24275
+      },
+      {
+        "events": {},
+        "guards": 6597,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 99672,
+        "peak": 134483,
+        "ticks": 6596
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24421,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 62201,
+        "peak": 152622,
+        "ticks": 24420
+      },
+      {
+        "events": {},
+        "guards": 8988,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 88573,
+        "peak": 175540,
+        "ticks": 8987
+      }
+    ],
+    "label": "c104-shelter-s2-05",
+    "results": "ceffc37f22db668f18301846bc8d6487b83661e4b15a21863d2600ccd1ec7986",
+    "run": "m3-c104-shelter-s2-05-20261230T232351964140Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 23
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "465c0a03dc0b161013910068a520b696cec1f7f59f42d5ca6ee2549328f37b7a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 12,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99672,
+      "mirror_wins": 0,
+      "peak": 175540,
+      "ticks": 258336,
+      "total": 16,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 110418,
+        "peak": 170360,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 102060,
+        "peak": 157685,
+        "ticks": 8226
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21102,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76328,
+        "peak": 176581,
+        "ticks": 21101
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 124673,
+        "peak": 168113,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 116579,
+        "peak": 159944,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108072,
+        "peak": 164595,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94584,
+        "peak": 146912,
+        "ticks": 19770
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 128679,
+        "peak": 170968,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 106581,
+        "peak": 138772,
+        "ticks": 7295
+      },
+      {
+        "events": {},
+        "guards": 7297,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 122088,
+        "peak": 160473,
+        "ticks": 7296
+      },
+      {
+        "events": {},
+        "guards": 6701,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 126938,
+        "peak": 153570,
+        "ticks": 6700
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 62918,
+        "peak": 166780,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139042,
+        "peak": 173065,
+        "ticks": 7389
+      }
+    ],
+    "label": "c104-shelter-s2-26",
+    "results": "a60a4bf43283f1feaecf0e7c62cc48feef265267a73e0385ae75bb30828c58e6",
+    "run": "m3-c104-shelter-s2-26-20261230T232655227974Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 2,
+      "variant": 26
+    },
+    "sha256": "d38c954a37141f200a7eea8430e16b6f002638c65a21999c8886ebbf1c40693b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 12
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139042,
+      "mirror_wins": 0,
+      "peak": 176581,
+      "ticks": 181357,
+      "total": 16,
+      "wins": 12
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS001",
+        "outcome": "timeout",
+        "p99": 72063,
+        "peak": 187453,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 8621,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 92450,
+        "peak": 146352,
+        "ticks": 8620
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15422,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 97152,
+        "peak": 167168,
+        "ticks": 15421
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23100,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 84651,
+        "peak": 174032,
+        "ticks": 23099
+      },
+      {
+        "events": {},
+        "guards": 9797,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 131098,
+        "peak": 161728,
+        "ticks": 9796
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15540,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 94866,
+        "peak": 167389,
+        "ticks": 15539
+      },
+      {
+        "events": {},
+        "guards": 8681,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 143678,
+        "peak": 171281,
+        "ticks": 8680
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16640,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 107558,
+        "peak": 160194,
+        "ticks": 16639
+      },
+      {
+        "events": {},
+        "guards": 9161,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 114578,
+        "peak": 171650,
+        "ticks": 9160
+      },
+      {
+        "events": {},
+        "guards": 8891,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 118303,
+        "peak": 149948,
+        "ticks": 8890
+      },
+      {
+        "events": {},
+        "guards": 8348,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 127963,
+        "peak": 158476,
+        "ticks": 8347
+      },
+      {
+        "events": {},
+        "guards": 8154,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 109747,
+        "peak": 158877,
+        "ticks": 8153
+      },
+      {
+        "events": {},
+        "guards": 9082,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 118066,
+        "peak": 146855,
+        "ticks": 9081
+      },
+      {
+        "events": {},
+        "guards": 8359,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 114128,
+        "peak": 151481,
+        "ticks": 8358
+      },
+      {
+        "events": {},
+        "guards": 8376,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 102166,
+        "peak": 167149,
+        "ticks": 8375
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 40001,
+        "key": "YS090",
+        "outcome": "timeout",
+        "p99": 46711,
+        "peak": 179139,
+        "ticks": 40000
+      }
+    ],
+    "label": "c104-shelter-s2-24",
+    "results": "169f838212022184e1a247acadaafa9ef2aea129f0b215c8a664932450e12c95",
+    "run": "m3-c104-shelter-s2-24-20261230T232910727047Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 2,
+      "variant": 24
+    },
+    "sha256": "b24ba6442b28debfa1a9454b202b582b1cb61070581835e3bcd738decb900b93",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 2,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 143678,
+      "mirror_wins": 0,
+      "peak": 187453,
+      "ticks": 238158,
+      "total": 16,
+      "wins": 10
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19332,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 87159,
+        "peak": 156354,
+        "ticks": 19331
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14309,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 75228,
+        "peak": 142816,
+        "ticks": 14308
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 34439,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 61980,
+        "peak": 171596,
+        "ticks": 34438
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17694,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 72467,
+        "peak": 176467,
+        "ticks": 17693
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16334,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 83562,
+        "peak": 160951,
+        "ticks": 16333
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17799,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 68633,
+        "peak": 153474,
+        "ticks": 17798
+      },
+      {
+        "events": {},
+        "guards": 8949,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 93069,
+        "peak": 163160,
+        "ticks": 8948
+      },
+      {
+        "events": {},
+        "guards": 9639,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 97989,
+        "peak": 165814,
+        "ticks": 9638
+      },
+      {
+        "events": {},
+        "guards": 8794,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90764,
+        "peak": 167218,
+        "ticks": 8793
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19250,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 83950,
+        "peak": 145936,
+        "ticks": 19249
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 22669,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 57928,
+        "peak": 163613,
+        "ticks": 22668
+      },
+      {
+        "events": {},
+        "guards": 7436,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 90963,
+        "peak": 132998,
+        "ticks": 7435
+      },
+      {
+        "events": {},
+        "guards": 7527,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 86698,
+        "peak": 160658,
+        "ticks": 7526
+      },
+      {
+        "events": {},
+        "guards": 9070,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 83470,
+        "peak": 147626,
+        "ticks": 9069
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22119,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 56559,
+        "peak": 162136,
+        "ticks": 22118
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 25229,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 76229,
+        "peak": 170253,
+        "ticks": 25228
+      }
+    ],
+    "label": "c104-shelter-s2-06",
+    "results": "975340a5b87ec23ab7c27271020d6814923266584bd9c8ec2d69137cc22d57ef",
+    "run": "m3-c104-shelter-s2-06-20261230T233210478142Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 2,
+      "variant": 6
+    },
+    "sha256": "2471526bb19ddc7cb7923dc9d3c5144784f0acbc8126191ef68f687ff4e108b6",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 10,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97989,
+      "mirror_wins": 0,
+      "peak": 176467,
+      "ticks": 260573,
+      "total": 16,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27403,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 87269,
+        "peak": 185836,
+        "ticks": 27402
+      },
+      {
+        "events": {},
+        "guards": 9560,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 78779,
+        "peak": 157589,
+        "ticks": 9559
+      },
+      {
+        "events": {},
+        "guards": 8668,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 94282,
+        "peak": 160227,
+        "ticks": 8667
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22576,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 69325,
+        "peak": 166608,
+        "ticks": 22575
+      },
+      {
+        "events": {},
+        "guards": 10854,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 92814,
+        "peak": 153182,
+        "ticks": 10853
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15856,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 77512,
+        "peak": 150712,
+        "ticks": 15855
+      },
+      {
+        "events": {},
+        "guards": 8713,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 91688,
+        "peak": 159920,
+        "ticks": 8712
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17119,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 88022,
+        "peak": 159392,
+        "ticks": 17118
+      },
+      {
+        "events": {},
+        "guards": 8715,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 96079,
+        "peak": 153624,
+        "ticks": 8714
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16661,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 87764,
+        "peak": 150490,
+        "ticks": 16660
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20784,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 59988,
+        "peak": 164128,
+        "ticks": 20783
+      },
+      {
+        "events": {},
+        "guards": 8225,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 90998,
+        "peak": 176830,
+        "ticks": 8224
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22005,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 61770,
+        "peak": 141496,
+        "ticks": 22004
+      },
+      {
+        "events": {},
+        "guards": 7282,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 86864,
+        "peak": 155070,
+        "ticks": 7281
+      },
+      {
+        "events": {},
+        "guards": 8095,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 80684,
+        "peak": 170041,
+        "ticks": 8094
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26160,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 72385,
+        "peak": 175346,
+        "ticks": 26159
+      }
+    ],
+    "label": "c104-shelter-s2-08",
+    "results": "e9fde8747362ad986cf893bc651d3fa1085c11d4fac9b5b3fe76c3da96bd7298",
+    "run": "m3-c104-shelter-s2-08-20261230T233500960831Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 29
+      },
+      "stage": 2,
+      "variant": 8
+    },
+    "sha256": "db8799eced98c4a4722b9ecd676311b47529cde81040713f55a6aac0edef730c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96079,
+      "mirror_wins": 0,
+      "peak": 185836,
+      "ticks": 238660,
+      "total": 16,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21496,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 93418,
+        "peak": 166246,
+        "ticks": 21495
+      },
+      {
+        "events": {},
+        "guards": 8744,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 77657,
+        "peak": 156979,
+        "ticks": 8743
+      },
+      {
+        "events": {},
+        "guards": 8047,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 89796,
+        "peak": 155061,
+        "ticks": 8046
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18107,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 71498,
+        "peak": 169210,
+        "ticks": 18106
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17208,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 74107,
+        "peak": 147696,
+        "ticks": 17207
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18326,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 79907,
+        "peak": 152736,
+        "ticks": 18325
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20628,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 96108,
+        "peak": 172201,
+        "ticks": 20627
+      },
+      {
+        "events": {},
+        "guards": 10861,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 91723,
+        "peak": 150997,
+        "ticks": 10860
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18023,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 78371,
+        "peak": 168939,
+        "ticks": 18022
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17099,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 100992,
+        "peak": 149421,
+        "ticks": 17098
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 25116,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 63593,
+        "peak": 163895,
+        "ticks": 25115
+      },
+      {
+        "events": {},
+        "guards": 7201,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 94433,
+        "peak": 162279,
+        "ticks": 7200
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24604,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 58882,
+        "peak": 140741,
+        "ticks": 24603
+      },
+      {
+        "events": {},
+        "guards": 7211,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 109794,
+        "peak": 153825,
+        "ticks": 7210
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18997,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 60454,
+        "peak": 158652,
+        "ticks": 18996
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 24028,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 62857,
+        "peak": 164951,
+        "ticks": 24027
+      }
+    ],
+    "label": "c104-shelter-s2-07",
+    "results": "75649a056db6475c59a063b5c11daf60b02e40dffea5ef212515450e8365738a",
+    "run": "m3-c104-shelter-s2-07-20261230T233734201998Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 27
+      },
+      "stage": 2,
+      "variant": 7
+    },
+    "sha256": "28ee9704f78e038620443d10efb8306bf5105724be5524723da2a7a461de799b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 11,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 109794,
+      "mirror_wins": 0,
+      "peak": 172201,
+      "ticks": 265680,
+      "total": 16,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10792,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 102071,
+        "peak": 159246,
+        "ticks": 10791
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12438,
+        "key": "YS002",
+        "outcome": "loss",
+        "p99": 65448,
+        "peak": 143552,
+        "ticks": 12437
+      },
+      {
+        "events": {},
+        "guards": 7363,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 82683,
+        "peak": 141144,
+        "ticks": 7362
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14451,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 65211,
+        "peak": 151155,
+        "ticks": 14450
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14939,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 62937,
+        "peak": 141571,
+        "ticks": 14938
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15931,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 75673,
+        "peak": 143557,
+        "ticks": 15930
+      },
+      {
+        "events": {},
+        "guards": 9056,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 82512,
+        "peak": 147267,
+        "ticks": 9055
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22619,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 83619,
+        "peak": 150855,
+        "ticks": 22618
+      },
+      {
+        "events": {},
+        "guards": 8630,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 83868,
+        "peak": 150577,
+        "ticks": 8629
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 11112,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 82941,
+        "peak": 146691,
+        "ticks": 11111
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 29764,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 60117,
+        "peak": 157806,
+        "ticks": 29763
+      },
+      {
+        "events": {},
+        "guards": 7550,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 91902,
+        "peak": 142806,
+        "ticks": 7549
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS087",
+        "outcome": "timeout",
+        "p99": 42358,
+        "peak": 153159,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 6597,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 99672,
+        "peak": 134480,
+        "ticks": 6596
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17621,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 47037,
+        "peak": 156976,
+        "ticks": 17620
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 33219,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 59194,
+        "peak": 156646,
+        "ticks": 33218
+      }
+    ],
+    "label": "c104-shelter-s2-02",
+    "results": "be05e6e58e852000104f4043e4db505255518707c3cabb5d14a0e6b7d0567cc1",
+    "run": "m3-c104-shelter-s2-02-20261230T234006029854Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 16
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "a7b6ba0bbc14f44e7f0bc49bbe137b17c68f6be6792cf25ac6456252da908016",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "timeout": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102071,
+      "mirror_wins": 0,
+      "peak": 159246,
+      "ticks": 262067,
+      "total": 16,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 110418,
+        "peak": 170360,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 102060,
+        "peak": 157685,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14773,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 87845,
+        "peak": 180676,
+        "ticks": 14772
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 11302,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 153330,
+        "ticks": 11301
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 9213,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 78062,
+        "peak": 156375,
+        "ticks": 9212
+      },
+      {
+        "events": {},
+        "guards": 7727,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 86026,
+        "peak": 162298,
+        "ticks": 7726
+      },
+      {
+        "events": {},
+        "guards": 7204,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 91113,
+        "peak": 164469,
+        "ticks": 7203
+      },
+      {
+        "events": {},
+        "guards": 7201,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 86190,
+        "peak": 156268,
+        "ticks": 7200
+      },
+      {
+        "events": {},
+        "guards": 7779,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 79547,
+        "peak": 160110,
+        "ticks": 7778
+      },
+      {
+        "events": {},
+        "guards": 6869,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 88015,
+        "peak": 151038,
+        "ticks": 6868
+      },
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 85399,
+        "peak": 171143,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 108107,
+        "peak": 172987,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 61838,
+        "peak": 161381,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90523,
+        "peak": 182813,
+        "ticks": 9348
+      },
+      {
+        "events": {},
+        "guards": 6756,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94337,
+        "peak": 170749,
+        "ticks": 6755
+      },
+      {
+        "events": {},
+        "guards": 6740,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 96292,
+        "peak": 172827,
+        "ticks": 6739
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 117269,
+        "peak": 168471,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 91934,
+        "peak": 170951,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21102,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76328,
+        "peak": 176581,
+        "ticks": 21101
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 124673,
+        "peak": 168113,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 116579,
+        "peak": 159944,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 118790,
+        "peak": 154948,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 109934,
+        "peak": 158499,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108072,
+        "peak": 164595,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94584,
+        "peak": 146912,
+        "ticks": 19770
+      },
+      {
+        "events": {},
+        "guards": 7306,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 130853,
+        "peak": 177065,
+        "ticks": 7305
+      },
+      {
+        "events": {},
+        "guards": 10406,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 76049,
+        "peak": 155790,
+        "ticks": 10405
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 123431,
+        "peak": 159484,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 105427,
+        "peak": 146717,
+        "ticks": 7334
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 125186,
+        "peak": 177550,
+        "ticks": 7565
+      },
+      {
+        "events": {},
+        "guards": 8076,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 91953,
+        "peak": 148533,
+        "ticks": 8075
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75247,
+        "peak": 182464,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 117154,
+        "peak": 171751,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 11674,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 90544,
+        "peak": 178917,
+        "ticks": 11673
+      },
+      {
+        "events": {},
+        "guards": 7177,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 119283,
+        "peak": 169696,
+        "ticks": 7176
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 82267,
+        "peak": 169679,
+        "ticks": 7249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19864,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 68966,
+        "peak": 171328,
+        "ticks": 19863
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 128679,
+        "peak": 170968,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 106581,
+        "peak": 138772,
+        "ticks": 7295
+      },
+      {
+        "events": {},
+        "guards": 7297,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 122088,
+        "peak": 160473,
+        "ticks": 7296
+      },
+      {
+        "events": {},
+        "guards": 6701,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 126938,
+        "peak": 153570,
+        "ticks": 6700
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 62918,
+        "peak": 166780,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139042,
+        "peak": 173065,
+        "ticks": 7389
+      }
+    ],
+    "label": "c104-shelter-s3-26",
+    "results": "d29242781436db29cf90d084e7b108a7a39c30da1cfc39c2aea25e8622f198d7",
+    "run": "m3-c104-shelter-s3-26-20261230T234249632439Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 3,
+      "variant": 26
+    },
+    "sha256": "d38c954a37141f200a7eea8430e16b6f002638c65a21999c8886ebbf1c40693b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 39
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139042,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 504946,
+      "total": 48,
+      "wins": 39
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 3",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS001",
+        "outcome": "timeout",
+        "p99": 72063,
+        "peak": 187453,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 8621,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 92450,
+        "peak": 146352,
+        "ticks": 8620
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15434,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 92868,
+        "peak": 188209,
+        "ticks": 15433
+      },
+      {
+        "events": {},
+        "guards": 9018,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 105447,
+        "peak": 143861,
+        "ticks": 9017
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16739,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 94503,
+        "peak": 173887,
+        "ticks": 16738
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19538,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 87933,
+        "peak": 192548,
+        "ticks": 19537
+      },
+      {
+        "events": {},
+        "guards": 9213,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 78062,
+        "peak": 156375,
+        "ticks": 9212
+      },
+      {
+        "events": {},
+        "guards": 7727,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 86026,
+        "peak": 162298,
+        "ticks": 7726
+      },
+      {
+        "events": {},
+        "guards": 7204,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 91113,
+        "peak": 164469,
+        "ticks": 7203
+      },
+      {
+        "events": {},
+        "guards": 7201,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 86190,
+        "peak": 156268,
+        "ticks": 7200
+      },
+      {
+        "events": {},
+        "guards": 7779,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 79547,
+        "peak": 160110,
+        "ticks": 7778
+      },
+      {
+        "events": {},
+        "guards": 6869,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 88015,
+        "peak": 151038,
+        "ticks": 6868
+      },
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 85399,
+        "peak": 171143,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 108107,
+        "peak": 172987,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 61838,
+        "peak": 161381,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90523,
+        "peak": 182813,
+        "ticks": 9348
+      },
+      {
+        "events": {},
+        "guards": 6756,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94337,
+        "peak": 170749,
+        "ticks": 6755
+      },
+      {
+        "events": {},
+        "guards": 6740,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 96292,
+        "peak": 172827,
+        "ticks": 6739
+      },
+      {
+        "events": {},
+        "guards": 9154,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 122992,
+        "peak": 172025,
+        "ticks": 9153
+      },
+      {
+        "events": {},
+        "guards": 8737,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 100811,
+        "peak": 162065,
+        "ticks": 8736
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15422,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 97152,
+        "peak": 167168,
+        "ticks": 15421
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23100,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 84651,
+        "peak": 174032,
+        "ticks": 23099
+      },
+      {
+        "events": {},
+        "guards": 9797,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 131098,
+        "peak": 161728,
+        "ticks": 9796
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15540,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 94866,
+        "peak": 167389,
+        "ticks": 15539
+      },
+      {
+        "events": {},
+        "guards": 8699,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 121601,
+        "peak": 166180,
+        "ticks": 8698
+      },
+      {
+        "events": {},
+        "guards": 9290,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 121693,
+        "peak": 155483,
+        "ticks": 9289
+      },
+      {
+        "events": {},
+        "guards": 8681,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 143678,
+        "peak": 171281,
+        "ticks": 8680
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16640,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 107558,
+        "peak": 160194,
+        "ticks": 16639
+      },
+      {
+        "events": {},
+        "guards": 9161,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 114578,
+        "peak": 171650,
+        "ticks": 9160
+      },
+      {
+        "events": {},
+        "guards": 8891,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 118303,
+        "peak": 149948,
+        "ticks": 8890
+      },
+      {
+        "events": {},
+        "guards": 7306,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 130853,
+        "peak": 177065,
+        "ticks": 7305
+      },
+      {
+        "events": {},
+        "guards": 10406,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 76049,
+        "peak": 155790,
+        "ticks": 10405
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 123431,
+        "peak": 159484,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 105427,
+        "peak": 146717,
+        "ticks": 7334
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 125186,
+        "peak": 177550,
+        "ticks": 7565
+      },
+      {
+        "events": {},
+        "guards": 8076,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 91953,
+        "peak": 148533,
+        "ticks": 8075
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75247,
+        "peak": 182464,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 117154,
+        "peak": 171751,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 11674,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 90544,
+        "peak": 178917,
+        "ticks": 11673
+      },
+      {
+        "events": {},
+        "guards": 7177,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 119283,
+        "peak": 169696,
+        "ticks": 7176
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 82267,
+        "peak": 169679,
+        "ticks": 7249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19864,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 68966,
+        "peak": 171328,
+        "ticks": 19863
+      },
+      {
+        "events": {},
+        "guards": 8348,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 127963,
+        "peak": 158476,
+        "ticks": 8347
+      },
+      {
+        "events": {},
+        "guards": 8154,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 109747,
+        "peak": 158877,
+        "ticks": 8153
+      },
+      {
+        "events": {},
+        "guards": 9082,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 118066,
+        "peak": 146855,
+        "ticks": 9081
+      },
+      {
+        "events": {},
+        "guards": 8359,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 114128,
+        "peak": 151481,
+        "ticks": 8358
+      },
+      {
+        "events": {},
+        "guards": 8376,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 102166,
+        "peak": 167149,
+        "ticks": 8375
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 40001,
+        "key": "YS090",
+        "outcome": "timeout",
+        "p99": 46711,
+        "peak": 179139,
+        "ticks": 40000
+      }
+    ],
+    "label": "c104-shelter-s3-24",
+    "results": "154b4c323b952b249b2e8e405508d04784757986f8d76801298250ae74437cbb",
+    "run": "m3-c104-shelter-s3-24-20261230T234723554561Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 31
+      },
+      "stage": 3,
+      "variant": 24
+    },
+    "sha256": "b24ba6442b28debfa1a9454b202b582b1cb61070581835e3bcd738decb900b93",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 10,
+            "timeout": 2,
+            "win": 36
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 143678,
+      "mirror_wins": 0,
+      "peak": 192548,
+      "ticks": 568728,
+      "total": 48,
+      "wins": 36
+    }
+  },
+  {
+    "change": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor. Stage 3",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27403,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 87269,
+        "peak": 185836,
+        "ticks": 27402
+      },
+      {
+        "events": {},
+        "guards": 9560,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 78779,
+        "peak": 157589,
+        "ticks": 9559
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16242,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 78427,
+        "peak": 185899,
+        "ticks": 16241
+      },
+      {
+        "events": {},
+        "guards": 8924,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 86153,
+        "peak": 154291,
+        "ticks": 8923
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15780,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 78518,
+        "peak": 164228,
+        "ticks": 15779
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18504,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 82869,
+        "peak": 180312,
+        "ticks": 18503
+      },
+      {
+        "events": {},
+        "guards": 9213,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 77836,
+        "peak": 156164,
+        "ticks": 9212
+      },
+      {
+        "events": {},
+        "guards": 7727,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 85790,
+        "peak": 162097,
+        "ticks": 7726
+      },
+      {
+        "events": {},
+        "guards": 7204,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 90976,
+        "peak": 164253,
+        "ticks": 7203
+      },
+      {
+        "events": {},
+        "guards": 7201,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 85959,
+        "peak": 156067,
+        "ticks": 7200
+      },
+      {
+        "events": {},
+        "guards": 7779,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 79301,
+        "peak": 159889,
+        "ticks": 7778
+      },
+      {
+        "events": {},
+        "guards": 6869,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 87874,
+        "peak": 150832,
+        "ticks": 6868
+      },
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 85198,
+        "peak": 170957,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 107851,
+        "peak": 172791,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 61838,
+        "peak": 161160,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90324,
+        "peak": 182602,
+        "ticks": 9348
+      },
+      {
+        "events": {},
+        "guards": 6756,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94131,
+        "peak": 170533,
+        "ticks": 6755
+      },
+      {
+        "events": {},
+        "guards": 6740,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 96036,
+        "peak": 172616,
+        "ticks": 6739
+      },
+      {
+        "events": {},
+        "guards": 7844,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 94236,
+        "peak": 170611,
+        "ticks": 7843
+      },
+      {
+        "events": {},
+        "guards": 9208,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 92161,
+        "peak": 170977,
+        "ticks": 9207
+      },
+      {
+        "events": {},
+        "guards": 8668,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 94282,
+        "peak": 160227,
+        "ticks": 8667
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22576,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 69325,
+        "peak": 166608,
+        "ticks": 22575
+      },
+      {
+        "events": {},
+        "guards": 10854,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 92814,
+        "peak": 153182,
+        "ticks": 10853
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15856,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 77512,
+        "peak": 150712,
+        "ticks": 15855
+      },
+      {
+        "events": {},
+        "guards": 8316,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 107195,
+        "peak": 168608,
+        "ticks": 8315
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18871,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 97278,
+        "peak": 150606,
+        "ticks": 18870
+      },
+      {
+        "events": {},
+        "guards": 8713,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 91688,
+        "peak": 159920,
+        "ticks": 8712
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17119,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 88022,
+        "peak": 159392,
+        "ticks": 17118
+      },
+      {
+        "events": {},
+        "guards": 8715,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 96079,
+        "peak": 153624,
+        "ticks": 8714
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16661,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 87764,
+        "peak": 150490,
+        "ticks": 16660
+      },
+      {
+        "events": {},
+        "guards": 7306,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 130617,
+        "peak": 176799,
+        "ticks": 7305
+      },
+      {
+        "events": {},
+        "guards": 10406,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 75858,
+        "peak": 155599,
+        "ticks": 10405
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 123250,
+        "peak": 159213,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 105236,
+        "peak": 146506,
+        "ticks": 7334
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 125010,
+        "peak": 177299,
+        "ticks": 7565
+      },
+      {
+        "events": {},
+        "guards": 8076,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 91762,
+        "peak": 148332,
+        "ticks": 8075
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75078,
+        "peak": 182253,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 116993,
+        "peak": 171530,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 11674,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 90387,
+        "peak": 178706,
+        "ticks": 11673
+      },
+      {
+        "events": {},
+        "guards": 7177,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 119097,
+        "peak": 169480,
+        "ticks": 7176
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 82136,
+        "peak": 169488,
+        "ticks": 7249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19864,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 68827,
+        "peak": 171107,
+        "ticks": 19863
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20784,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 59988,
+        "peak": 164128,
+        "ticks": 20783
+      },
+      {
+        "events": {},
+        "guards": 8225,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 90998,
+        "peak": 176830,
+        "ticks": 8224
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22005,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 61770,
+        "peak": 141496,
+        "ticks": 22004
+      },
+      {
+        "events": {},
+        "guards": 7282,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 86864,
+        "peak": 155070,
+        "ticks": 7281
+      },
+      {
+        "events": {},
+        "guards": 8095,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 80684,
+        "peak": 170041,
+        "ticks": 8094
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26160,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 72385,
+        "peak": 175346,
+        "ticks": 26159
+      }
+    ],
+    "label": "c104-shelter-s3-08",
+    "results": "b5c366997be4481ae17d8e1af36bc12ba17334967a74c67303c3c4aad062e9fa",
+    "run": "m3-c104-shelter-s3-08-20261230T235330273510Z",
+    "settings": {
+      "design": "7ba79cdd299c8cf1bc22cfabad1cea31c2a0d6c578597e1deeee80845efe545d",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 0,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 29
+      },
+      "stage": 3,
+      "variant": 8
+    },
+    "sha256": "db8799eced98c4a4722b9ecd676311b47529cde81040713f55a6aac0edef730c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 15,
+            "win": 33
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 130617,
+      "mirror_wins": 0,
+      "peak": 185899,
+      "ticks": 576310,
+      "total": 48,
+      "wins": 33
+    }
+  }
+]

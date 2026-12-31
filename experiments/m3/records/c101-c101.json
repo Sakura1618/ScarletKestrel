@@ -1,0 +1,5218 @@
+[
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9271,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 165120,
+        "peak": 235215,
+        "ticks": 9270
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22084,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 165134,
+        "peak": 217284,
+        "ticks": 22083
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7974,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 160182,
+        "peak": 222656,
+        "ticks": 7973
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30155,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 162285,
+        "peak": 203496,
+        "ticks": 30154
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8451,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 123626,
+        "peak": 169731,
+        "ticks": 8450
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8732,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125207,
+        "peak": 193356,
+        "ticks": 8731
+      },
+      {
+        "events": {},
+        "guards": 9808,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 115166,
+        "peak": 186775,
+        "ticks": 9807
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 18084,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 137334,
+        "peak": 210885,
+        "ticks": 18083
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 27720,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 150400,
+        "peak": 217828,
+        "ticks": 27719
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8303,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 126507,
+        "peak": 184647,
+        "ticks": 8302
+      },
+      {
+        "events": {},
+        "guards": 7460,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 110479,
+        "peak": 153881,
+        "ticks": 7459
+      },
+      {
+        "events": {},
+        "guards": 15226,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 107959,
+        "peak": 192421,
+        "ticks": 15225
+      }
+    ],
+    "label": "c101-bridgehead-s1-01",
+    "results": "772e80fec280afaecfafb258b11c134fc279857066bce76db114f6ac63b4f02f",
+    "run": "m3-c101-bridgehead-s1-01-20261230T222009687586Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "cee61bdfdb1b8a813c98999922f27d5b6d343a0e78160b246e37e2441449afb4",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 165134,
+      "mirror_wins": 0,
+      "peak": 235215,
+      "ticks": 173256,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9005,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 161494,
+        "peak": 223501,
+        "ticks": 9004
+      },
+      {
+        "events": {},
+        "guards": 25633,
+        "key": "SY002",
+        "outcome": "win",
+        "p99": 145327,
+        "peak": 215411,
+        "ticks": 25632
+      },
+      {
+        "events": {},
+        "guards": 11167,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 171546,
+        "peak": 228732,
+        "ticks": 11166
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30308,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 160847,
+        "peak": 204691,
+        "ticks": 30307
+      },
+      {
+        "events": {},
+        "guards": 14911,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 147240,
+        "peak": 212983,
+        "ticks": 14910
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27630,
+        "key": "SY038",
+        "outcome": "loss",
+        "p99": 101290,
+        "peak": 199603,
+        "ticks": 27629
+      },
+      {
+        "events": {},
+        "guards": 11103,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 119616,
+        "peak": 182732,
+        "ticks": 11102
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21999,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 123580,
+        "peak": 199655,
+        "ticks": 21998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23821,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 161725,
+        "peak": 207227,
+        "ticks": 23820
+      },
+      {
+        "events": {},
+        "guards": 9101,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 129414,
+        "peak": 183036,
+        "ticks": 9100
+      },
+      {
+        "events": {},
+        "guards": 7543,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 112198,
+        "peak": 149225,
+        "ticks": 7542
+      },
+      {
+        "events": {},
+        "guards": 18922,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 75174,
+        "peak": 117692,
+        "ticks": 18921
+      }
+    ],
+    "label": "c101-bridgehead-s1-02",
+    "results": "7690faca72bfb21bfe7ec096303473950d86f06bb493b251fac2da57f5611081",
+    "run": "m3-c101-bridgehead-s1-02-20261230T222229483336Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 0,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "dbb77ab0c561444229eb5e27354c8f34f39562f27c18aca5c3d46ebc440a9b2b",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 171546,
+      "mirror_wins": 0,
+      "peak": 228732,
+      "ticks": 211131,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10103,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 159532,
+        "peak": 199138,
+        "ticks": 10102
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26297,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 158393,
+        "peak": 213801,
+        "ticks": 26296
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9619,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 162716,
+        "peak": 223256,
+        "ticks": 9618
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31453,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 164498,
+        "peak": 201848,
+        "ticks": 31452
+      },
+      {
+        "events": {},
+        "guards": 10003,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 154307,
+        "peak": 193795,
+        "ticks": 10002
+      },
+      {
+        "events": {},
+        "guards": 8842,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 127857,
+        "peak": 197383,
+        "ticks": 8841
+      },
+      {
+        "events": {},
+        "guards": 9766,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 118350,
+        "peak": 185935,
+        "ticks": 9765
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20112,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 116544,
+        "peak": 208516,
+        "ticks": 20111
+      },
+      {
+        "events": {},
+        "guards": 22638,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 172649,
+        "peak": 205497,
+        "ticks": 22637
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9646,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 121974,
+        "peak": 165961,
+        "ticks": 9645
+      },
+      {
+        "events": {},
+        "guards": 7444,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 113460,
+        "peak": 159659,
+        "ticks": 7443
+      },
+      {
+        "events": {},
+        "guards": 26337,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 98639,
+        "peak": 140504,
+        "ticks": 26336
+      }
+    ],
+    "label": "c101-bridgehead-s1-03",
+    "results": "2beb0b1c2933fcd06a22a678b30714a0e38b9ad33dfbea538f42df94c68713b4",
+    "run": "m3-c101-bridgehead-s1-03-20261230T222528416939Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 1,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "3e4632b5ac4987ef08df0254275519a4cdc0670d7ab349d5b3a612811d728ef7",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 172649,
+      "mirror_wins": 0,
+      "peak": 223256,
+      "ticks": 192248,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8197,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 139825,
+        "peak": 179855,
+        "ticks": 8196
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 33241,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 155656,
+        "peak": 218796,
+        "ticks": 33240
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7449,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 138890,
+        "peak": 209397,
+        "ticks": 7448
+      },
+      {
+        "events": {},
+        "guards": 17447,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 172425,
+        "peak": 220714,
+        "ticks": 17446
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10886,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 162986,
+        "peak": 189892,
+        "ticks": 10885
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8233,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125362,
+        "peak": 192498,
+        "ticks": 8232
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8635,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 114172,
+        "peak": 185452,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 14178,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 111724,
+        "peak": 215982,
+        "ticks": 14177
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 19797,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 161119,
+        "peak": 219866,
+        "ticks": 19796
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8344,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 119027,
+        "peak": 148523,
+        "ticks": 8343
+      },
+      {
+        "events": {},
+        "guards": 12473,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 89260,
+        "peak": 158229,
+        "ticks": 12472
+      },
+      {
+        "events": {},
+        "guards": 26618,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 97214,
+        "peak": 140852,
+        "ticks": 26617
+      }
+    ],
+    "label": "c101-bridgehead-s1-04",
+    "results": "767871dd487144c7a77f7cfbb856650e180fa46700d9773ae4b1508861708833",
+    "run": "m3-c101-bridgehead-s1-04-20261230T222813622734Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 3,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "60be76bca83902df3cba5335c9e67883491219c580840ab35c0514b8add368b1",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 172425,
+      "mirror_wins": 0,
+      "peak": 220714,
+      "ticks": 175486,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9271,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 165120,
+        "peak": 235215,
+        "ticks": 9270
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22084,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 165134,
+        "peak": 217284,
+        "ticks": 22083
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7974,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 160182,
+        "peak": 222656,
+        "ticks": 7973
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30155,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 162285,
+        "peak": 203496,
+        "ticks": 30154
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8482,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 129707,
+        "peak": 181225,
+        "ticks": 8481
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8732,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125207,
+        "peak": 193356,
+        "ticks": 8731
+      },
+      {
+        "events": {},
+        "guards": 11621,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 128226,
+        "peak": 181683,
+        "ticks": 11620
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 18084,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 137334,
+        "peak": 210885,
+        "ticks": 18083
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 27720,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 150400,
+        "peak": 217828,
+        "ticks": 27719
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8303,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 126507,
+        "peak": 184647,
+        "ticks": 8302
+      },
+      {
+        "events": {},
+        "guards": 10182,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 98841,
+        "peak": 153266,
+        "ticks": 10181
+      },
+      {
+        "events": {},
+        "guards": 15226,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 107959,
+        "peak": 192421,
+        "ticks": 15225
+      }
+    ],
+    "label": "c101-bridgehead-s1-05",
+    "results": "2d37c55e33b41d30d38c8768150d2479d9f1ae76b47f4f978efccc312cb4e6d1",
+    "run": "m3-c101-bridgehead-s1-05-20261230T223051729740Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 1000,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "49c9cbfcfb59b041beb1154c14104d9ba10994ea425f5b003fbc883958e91494",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 165134,
+      "mirror_wins": 0,
+      "peak": 235215,
+      "ticks": 177822,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9271,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 165120,
+        "peak": 235215,
+        "ticks": 9270
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22084,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 165134,
+        "peak": 217284,
+        "ticks": 22083
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7974,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 160182,
+        "peak": 222656,
+        "ticks": 7973
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30155,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 162285,
+        "peak": 203496,
+        "ticks": 30154
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8482,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 129707,
+        "peak": 181225,
+        "ticks": 8481
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8144,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131643,
+        "peak": 193084,
+        "ticks": 8143
+      },
+      {
+        "events": {},
+        "guards": 11621,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 128226,
+        "peak": 181683,
+        "ticks": 11620
+      },
+      {
+        "events": {},
+        "guards": 19822,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 113234,
+        "peak": 210729,
+        "ticks": 19821
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 27720,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 150400,
+        "peak": 217828,
+        "ticks": 27719
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8303,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 126507,
+        "peak": 184647,
+        "ticks": 8302
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8819,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 109842,
+        "peak": 159700,
+        "ticks": 8818
+      },
+      {
+        "events": {},
+        "guards": 28116,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 103242,
+        "peak": 151556,
+        "ticks": 28115
+      }
+    ],
+    "label": "c101-bridgehead-s1-06",
+    "results": "c1f9766acbe8707eaef857943bbcb0d500dac184de056444f0fa00e89afc5b45",
+    "run": "m3-c101-bridgehead-s1-06-20261230T223328358062Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 1400,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "b5a1590850e3c2943dc8f38def18c66dda45f246f311887dd1facb75f1705600",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 165134,
+      "mirror_wins": 0,
+      "peak": 235215,
+      "ticks": 190499,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9271,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 165120,
+        "peak": 235215,
+        "ticks": 9270
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22084,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 165134,
+        "peak": 217284,
+        "ticks": 22083
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7974,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 160182,
+        "peak": 222656,
+        "ticks": 7973
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30155,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 162285,
+        "peak": 203496,
+        "ticks": 30154
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8482,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 129707,
+        "peak": 181225,
+        "ticks": 8481
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8144,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131643,
+        "peak": 193084,
+        "ticks": 8143
+      },
+      {
+        "events": {},
+        "guards": 11621,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 128226,
+        "peak": 181683,
+        "ticks": 11620
+      },
+      {
+        "events": {},
+        "guards": 19822,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 113234,
+        "peak": 210729,
+        "ticks": 19821
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 27720,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 150400,
+        "peak": 217828,
+        "ticks": 27719
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8303,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 126507,
+        "peak": 184647,
+        "ticks": 8302
+      },
+      {
+        "events": {},
+        "guards": 7543,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 112198,
+        "peak": 149225,
+        "ticks": 7542
+      },
+      {
+        "events": {},
+        "guards": 28116,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 103242,
+        "peak": 151556,
+        "ticks": 28115
+      }
+    ],
+    "label": "c101-bridgehead-s1-07",
+    "results": "1bd33b8a67abc9e7654c933c54f9320404fc6489d8b0a55f9d88db351dc483e0",
+    "run": "m3-c101-bridgehead-s1-07-20261230T223629555773Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 1700,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "c2d75da51553ea417e756164a958d449256d0bdf32580db23db767657221e326",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 165134,
+      "mirror_wins": 0,
+      "peak": 235215,
+      "ticks": 189223,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9841,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 165612,
+        "peak": 217491,
+        "ticks": 9840
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26411,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 137885,
+        "peak": 230999,
+        "ticks": 26410
+      },
+      {
+        "events": {},
+        "guards": 18376,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 152206,
+        "peak": 222619,
+        "ticks": 18375
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19098,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 141271,
+        "peak": 206337,
+        "ticks": 19097
+      },
+      {
+        "events": {},
+        "guards": 11323,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 164256,
+        "peak": 209871,
+        "ticks": 11322
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 35954,
+        "key": "SY038",
+        "outcome": "loss",
+        "p99": 111984,
+        "peak": 221132,
+        "ticks": 35953
+      },
+      {
+        "events": {},
+        "guards": 11211,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 116974,
+        "peak": 186262,
+        "ticks": 11210
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19517,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 111202,
+        "peak": 219433,
+        "ticks": 19516
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16009,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 172784,
+        "peak": 230433,
+        "ticks": 16008
+      },
+      {
+        "events": {},
+        "guards": 11172,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 135930,
+        "peak": 191525,
+        "ticks": 11171
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 28036,
+        "key": "SY087",
+        "outcome": "loss",
+        "p99": 99528,
+        "peak": 162718,
+        "ticks": 28035
+      },
+      {
+        "events": {},
+        "guards": 9955,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 100043,
+        "peak": 161491,
+        "ticks": 9954
+      }
+    ],
+    "label": "c101-bridgehead-s1-08",
+    "results": "96f4ce692bf18181a4b77097ee9b53380d2e741bc00974af13bb18fe2f4dfffc",
+    "run": "m3-c101-bridgehead-s1-08-20261230T223912057858Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 30
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "645b6f83ba1eaa51855fee2b8485b221472aa48bd6fb20866c1c03fae1ee8d4e",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 172784,
+      "mirror_wins": 0,
+      "peak": 230999,
+      "ticks": 216891,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9840,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 158929,
+        "peak": 214228,
+        "ticks": 9839
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19135,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 139707,
+        "peak": 215670,
+        "ticks": 19134
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8049,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 141115,
+        "peak": 208049,
+        "ticks": 8048
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20071,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 135139,
+        "peak": 199923,
+        "ticks": 20070
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11684,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 176263,
+        "peak": 207410,
+        "ticks": 11683
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10367,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125145,
+        "peak": 212308,
+        "ticks": 10366
+      },
+      {
+        "events": {},
+        "guards": 9403,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 124242,
+        "peak": 184253,
+        "ticks": 9402
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20642,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 119757,
+        "peak": 194812,
+        "ticks": 20641
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 23107,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 156431,
+        "peak": 204383,
+        "ticks": 23106
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8690,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 128282,
+        "peak": 186127,
+        "ticks": 8689
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9540,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 154454,
+        "ticks": 9539
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24389,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 61061,
+        "peak": 113826,
+        "ticks": 24388
+      }
+    ],
+    "label": "c101-bridgehead-s1-09",
+    "results": "62828792ea973c990fd3a1c706ebf841ffa9150527728d58e95098ac24cf8d91",
+    "run": "m3-c101-bridgehead-s1-09-20261230T224210298524Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 35
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "afaa8547a048ad4bcb3b555350753bad8de78866ac3c57d576badec98bb1e024",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 176263,
+      "mirror_wins": 0,
+      "peak": 215670,
+      "ticks": 174905,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8530,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 151285,
+        "peak": 205140,
+        "ticks": 8529
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22084,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 165134,
+        "peak": 217284,
+        "ticks": 22083
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8875,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 148804,
+        "peak": 204656,
+        "ticks": 8874
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30155,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 162285,
+        "peak": 203496,
+        "ticks": 30154
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8499,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 132116,
+        "peak": 190256,
+        "ticks": 8498
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9398,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 129061,
+        "peak": 213897,
+        "ticks": 9397
+      },
+      {
+        "events": {},
+        "guards": 10285,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 120027,
+        "peak": 185108,
+        "ticks": 10284
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22760,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 120210,
+        "peak": 195196,
+        "ticks": 22759
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 24479,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 157215,
+        "peak": 206361,
+        "ticks": 24478
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8979,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 126097,
+        "peak": 165260,
+        "ticks": 8978
+      },
+      {
+        "events": {},
+        "guards": 9138,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 103951,
+        "peak": 158720,
+        "ticks": 9137
+      },
+      {
+        "events": {},
+        "guards": 25423,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 94829,
+        "peak": 131287,
+        "ticks": 25422
+      }
+    ],
+    "label": "c101-bridgehead-s1-10",
+    "results": "949e6291cc2979f87693d4c57a5aec98b9f4ae8d202180fb04216c5d9fed9fce",
+    "run": "m3-c101-bridgehead-s1-10-20261230T224506585060Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 40
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "ee8643826d53277f3b921716660bcfdc15575d2f3a6d5f3871acd857c72acf56",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 165134,
+      "mirror_wins": 0,
+      "peak": 217284,
+      "ticks": 188593,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10625,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 161565,
+        "peak": 215030,
+        "ticks": 10624
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19732,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 158845,
+        "peak": 207335,
+        "ticks": 19731
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7841,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 139573,
+        "peak": 186142,
+        "ticks": 7840
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30106,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 162430,
+        "peak": 200455,
+        "ticks": 30105
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7473,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 128479,
+        "peak": 176515,
+        "ticks": 7472
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10672,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 126860,
+        "peak": 214887,
+        "ticks": 10671
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9422,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 136585,
+        "peak": 185354,
+        "ticks": 9421
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28704,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 130595,
+        "peak": 199373,
+        "ticks": 28703
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 14548,
+        "key": "SY049",
+        "outcome": "win",
+        "p99": 154254,
+        "peak": 206598,
+        "ticks": 14547
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8556,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125905,
+        "peak": 190753,
+        "ticks": 8555
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10520,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 102124,
+        "peak": 148659,
+        "ticks": 10519
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29807,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 97065,
+        "peak": 165814,
+        "ticks": 29806
+      }
+    ],
+    "label": "c101-bridgehead-s1-11",
+    "results": "9939d99c3e47bbebef0384cab7a7a0a67134ae757349b57401b814f714f103cc",
+    "run": "m3-c101-bridgehead-s1-11-20261230T224802487468Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 43
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "f8370bd3fc520fb87c91ad8160329e5ce0654c33431abf85b1ffe60ee9f3a46f",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 162430,
+      "mirror_wins": 0,
+      "peak": 215030,
+      "ticks": 187994,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7951,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 139453,
+        "peak": 206401,
+        "ticks": 7950
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10421,
+        "key": "SY002",
+        "outcome": "win",
+        "p99": 158205,
+        "peak": 216918,
+        "ticks": 10420
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9254,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 149386,
+        "peak": 222813,
+        "ticks": 9253
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29932,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 154698,
+        "peak": 204176,
+        "ticks": 29931
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9014,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 143567,
+        "peak": 209157,
+        "ticks": 9013
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8896,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131860,
+        "peak": 217319,
+        "ticks": 8895
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8500,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 118954,
+        "peak": 202567,
+        "ticks": 8499
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10128,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 123218,
+        "peak": 197594,
+        "ticks": 10127
+      },
+      {
+        "events": {},
+        "guards": 18509,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 162161,
+        "peak": 211515,
+        "ticks": 18508
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8122,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125173,
+        "peak": 183887,
+        "ticks": 8121
+      },
+      {
+        "events": {},
+        "guards": 9892,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 101283,
+        "peak": 146178,
+        "ticks": 9891
+      },
+      {
+        "events": {},
+        "guards": 19835,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 72894,
+        "peak": 110588,
+        "ticks": 19834
+      }
+    ],
+    "label": "c101-bridgehead-s1-12",
+    "results": "2b6bc192ab8f8961a82bb67eb5d87de3b12f54a0bad8fd4612ffe66503645853",
+    "run": "m3-c101-bridgehead-s1-12-20261230T225053756543Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "b97fa3d291242ac16e38a2edf04343d0545d073bb09722ff5008b0f43d46917b",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 162161,
+      "mirror_wins": 0,
+      "peak": 222813,
+      "ticks": 150442,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8798,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 149426,
+        "peak": 205391,
+        "ticks": 8797
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 32326,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 161538,
+        "peak": 211522,
+        "ticks": 32325
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8564,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 148451,
+        "peak": 200933,
+        "ticks": 8563
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10230,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 147141,
+        "peak": 204691,
+        "ticks": 10229
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7528,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 129066,
+        "peak": 178524,
+        "ticks": 7527
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8594,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 128771,
+        "peak": 209251,
+        "ticks": 8593
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 13201,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 149052,
+        "peak": 194936,
+        "ticks": 13200
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 23668,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 105287,
+        "peak": 199282,
+        "ticks": 23667
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 23981,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 158404,
+        "peak": 203545,
+        "ticks": 23980
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8588,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 130159,
+        "peak": 172275,
+        "ticks": 8587
+      },
+      {
+        "events": {},
+        "guards": 8199,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 106188,
+        "peak": 152433,
+        "ticks": 8198
+      },
+      {
+        "events": {},
+        "guards": 26099,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 91571,
+        "peak": 127550,
+        "ticks": 26098
+      }
+    ],
+    "label": "c101-bridgehead-s1-13",
+    "results": "72b7e1c2c127be9439340097fed75c6e23f30b432d6dde57ce97de51e27abbcc",
+    "run": "m3-c101-bridgehead-s1-13-20261230T225246461862Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 55
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "f065c33ca21662debed1f266ba54c22afec101add3388797b8b0cac9ab9fe35d",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 161538,
+      "mirror_wins": 0,
+      "peak": 211522,
+      "ticks": 179764,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9476,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 156056,
+        "peak": 224317,
+        "ticks": 9475
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10091,
+        "key": "SY002",
+        "outcome": "win",
+        "p99": 179888,
+        "peak": 215411,
+        "ticks": 10090
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10200,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 172246,
+        "peak": 213364,
+        "ticks": 10199
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22757,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 155249,
+        "peak": 204691,
+        "ticks": 22756
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8712,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 146296,
+        "peak": 209270,
+        "ticks": 8711
+      },
+      {
+        "events": {},
+        "guards": 9764,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 127494,
+        "peak": 199603,
+        "ticks": 9763
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8996,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 122696,
+        "peak": 182732,
+        "ticks": 8995
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21869,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 129429,
+        "peak": 199655,
+        "ticks": 21868
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 24219,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 163097,
+        "peak": 207227,
+        "ticks": 24218
+      },
+      {
+        "events": {},
+        "guards": 8339,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125542,
+        "peak": 173547,
+        "ticks": 8338
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13663,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 94576,
+        "peak": 149225,
+        "ticks": 13662
+      },
+      {
+        "events": {},
+        "guards": 18922,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 75174,
+        "peak": 117692,
+        "ticks": 18921
+      }
+    ],
+    "label": "c101-bridgehead-s1-14",
+    "results": "12f7937b4e536ed63bd32d92d9908d0f2886b9291de90dae08c4c9212ffe609c",
+    "run": "m3-c101-bridgehead-s1-14-20261230T225516237072Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "FIRST_RAID": 1,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "f4cb6cc1dc8743528dedfbf77be9bc3b7ccdf9490bcffc3f69c76797136c6bdd",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 179888,
+      "mirror_wins": 0,
+      "peak": 224317,
+      "ticks": 166996,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10165,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 153640,
+        "peak": 204159,
+        "ticks": 10164
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22084,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 165134,
+        "peak": 217284,
+        "ticks": 22083
+      },
+      {
+        "events": {},
+        "guards": 13101,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 157482,
+        "peak": 238296,
+        "ticks": 13100
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30155,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 162285,
+        "peak": 203496,
+        "ticks": 30154
+      },
+      {
+        "events": {},
+        "guards": 9388,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 152516,
+        "peak": 208313,
+        "ticks": 9387
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8828,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 126161,
+        "peak": 203271,
+        "ticks": 8827
+      },
+      {
+        "events": {},
+        "guards": 10419,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 122752,
+        "peak": 180174,
+        "ticks": 10418
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24215,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 111501,
+        "peak": 212894,
+        "ticks": 24214
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 33455,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 168754,
+        "peak": 211961,
+        "ticks": 33454
+      },
+      {
+        "events": {},
+        "guards": 8643,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 118778,
+        "peak": 156386,
+        "ticks": 8642
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11102,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 99767,
+        "peak": 153881,
+        "ticks": 11101
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25039,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 80456,
+        "peak": 138145,
+        "ticks": 25038
+      }
+    ],
+    "label": "c101-bridgehead-s1-15",
+    "results": "f4b4d4fe41c748bcbf7bbb99a523578d575c5c4454cb96a46ede3355478c7415",
+    "run": "m3-c101-bridgehead-s1-15-20261230T225726761486Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 0,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "bb945f887eb09beea06d34e58898c3b0149cbf88bd8ca58999638de76393d78e",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 168754,
+      "mirror_wins": 0,
+      "peak": 238296,
+      "ticks": 206582,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7685,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 133389,
+        "peak": 185456,
+        "ticks": 7684
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22908,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 159135,
+        "peak": 217280,
+        "ticks": 22907
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9426,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 159622,
+        "peak": 212293,
+        "ticks": 9425
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 29629,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 157175,
+        "peak": 207649,
+        "ticks": 29628
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12602,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 183252,
+        "peak": 215460,
+        "ticks": 12601
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8773,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 127465,
+        "peak": 193356,
+        "ticks": 8772
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9456,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 119849,
+        "peak": 180790,
+        "ticks": 9455
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12188,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 117032,
+        "peak": 212896,
+        "ticks": 12187
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 23053,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 156759,
+        "peak": 212252,
+        "ticks": 23052
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8637,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 123103,
+        "peak": 142671,
+        "ticks": 8636
+      },
+      {
+        "events": {},
+        "guards": 8797,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 103556,
+        "peak": 162113,
+        "ticks": 8796
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29037,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 97693,
+        "peak": 155182,
+        "ticks": 29036
+      }
+    ],
+    "label": "c101-bridgehead-s1-16",
+    "results": "b20293fbfb1025b22ec9f54c0e7d86bd4c1099e21e6d5032f6edaf60f175dc63",
+    "run": "m3-c101-bridgehead-s1-16-20261230T230013144330Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 8,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "fcc36f77db562e875c81dba351ffe50464183c67d7a5ddf8523184efd5a16381",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 183252,
+      "mirror_wins": 0,
+      "peak": 217280,
+      "ticks": 182179,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 13002,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 134921,
+        "peak": 214859,
+        "ticks": 13001
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21846,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 157480,
+        "peak": 217284,
+        "ticks": 21845
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8520,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 143563,
+        "peak": 207173,
+        "ticks": 8519
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30155,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 162285,
+        "peak": 203496,
+        "ticks": 30154
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8230,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 128775,
+        "peak": 188700,
+        "ticks": 8229
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8632,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125717,
+        "peak": 193356,
+        "ticks": 8631
+      },
+      {
+        "events": {},
+        "guards": 8884,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 116749,
+        "peak": 186775,
+        "ticks": 8883
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 18200,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 116493,
+        "peak": 210885,
+        "ticks": 18199
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19386,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 170057,
+        "peak": 217828,
+        "ticks": 19385
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9443,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 122203,
+        "peak": 186408,
+        "ticks": 9442
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8241,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 108601,
+        "peak": 153881,
+        "ticks": 8240
+      },
+      {
+        "events": {},
+        "guards": 15226,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 107959,
+        "peak": 192421,
+        "ticks": 15225
+      }
+    ],
+    "label": "c101-bridgehead-s1-17",
+    "results": "514f07a53dffbebc26f547be0a288cd3a39380a9e4864a1e3b74cc783cc632af",
+    "run": "m3-c101-bridgehead-s1-17-20261230T230243685751Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "CAPTURE_D2": 100,
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "1d69cee6911cdf30fa2b3ea91e247dfabd8908d866123bf3fd99283cf6122340",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 170057,
+      "mirror_wins": 0,
+      "peak": 217828,
+      "ticks": 169753,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8748,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 145980,
+        "peak": 226106,
+        "ticks": 8747
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23282,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 157011,
+        "peak": 217284,
+        "ticks": 23281
+      },
+      {
+        "events": {},
+        "guards": 9316,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 168983,
+        "peak": 222656,
+        "ticks": 9315
+      },
+      {
+        "events": {},
+        "guards": 16924,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 180618,
+        "peak": 220730,
+        "ticks": 16923
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12655,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 169028,
+        "peak": 197517,
+        "ticks": 12654
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8211,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125717,
+        "peak": 193356,
+        "ticks": 8210
+      },
+      {
+        "events": {},
+        "guards": 10295,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 121868,
+        "peak": 183798,
+        "ticks": 10294
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20639,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 121768,
+        "peak": 203762,
+        "ticks": 20638
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 19368,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 163027,
+        "peak": 217828,
+        "ticks": 19367
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10409,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 132068,
+        "peak": 178932,
+        "ticks": 10408
+      },
+      {
+        "events": {},
+        "guards": 7306,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 110330,
+        "peak": 153881,
+        "ticks": 7305
+      },
+      {
+        "events": {},
+        "guards": 15226,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 107959,
+        "peak": 192421,
+        "ticks": 15225
+      }
+    ],
+    "label": "c101-bridgehead-s1-18",
+    "results": "12b1086f4042364374b8e7eb0a2ef0ee7b066def77c6ed4337d1a3717ad3bb17",
+    "run": "m3-c101-bridgehead-s1-18-20261230T230451904398Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "CAPTURE_D2": 900,
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "9935c96fdb7501bb7537a3e368a0feb68b5abb1c49680e7ee190a0b17c618251",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 180618,
+      "mirror_wins": 0,
+      "peak": 226106,
+      "ticks": 162367,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6381,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 94583,
+        "peak": 131081,
+        "ticks": 6380
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6715,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 108569,
+        "peak": 144543,
+        "ticks": 6714
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6768,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 106734,
+        "peak": 152571,
+        "ticks": 6767
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6871,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 107368,
+        "peak": 149446,
+        "ticks": 6870
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 15939,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 145055,
+        "peak": 192491,
+        "ticks": 15938
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9759,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 134443,
+        "peak": 204661,
+        "ticks": 9758
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6935,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 157570,
+        "peak": 194074,
+        "ticks": 6934
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9311,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 133094,
+        "peak": 168973,
+        "ticks": 9310
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9263,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 145315,
+        "peak": 204157,
+        "ticks": 9262
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8716,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 154516,
+        "peak": 187422,
+        "ticks": 8715
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8037,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 114012,
+        "peak": 143423,
+        "ticks": 8036
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9820,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 115088,
+        "peak": 174760,
+        "ticks": 9819
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6941,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 139062,
+        "peak": 197718,
+        "ticks": 6940
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6756,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 149231,
+        "peak": 201155,
+        "ticks": 6755
+      },
+      {
+        "events": {},
+        "guards": 9533,
+        "key": "SY085",
+        "outcome": "win",
+        "p99": 101518,
+        "peak": 154146,
+        "ticks": 9532
+      },
+      {
+        "events": {},
+        "guards": 7347,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 108703,
+        "peak": 143810,
+        "ticks": 7346
+      },
+      {
+        "events": {},
+        "guards": 20006,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 89059,
+        "peak": 168771,
+        "ticks": 20005
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7989,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 95816,
+        "peak": 131541,
+        "ticks": 7988
+      }
+    ],
+    "label": "c101-bridgehead-s2-12",
+    "results": "9bce88fd83a5e38f886e358e0577ccc36a945fcd09a85979308fb61e2c1a6a90",
+    "run": "m3-c101-bridgehead-s2-12-20261230T230656946696Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 48
+      },
+      "stage": 2,
+      "variant": 12
+    },
+    "sha256": "b97fa3d291242ac16e38a2edf04343d0545d073bb09722ff5008b0f43d46917b",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "win": 18
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 157570,
+      "mirror_wins": 0,
+      "peak": 204661,
+      "ticks": 163069,
+      "total": 18,
+      "wins": 18
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7092,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 99935,
+        "peak": 138868,
+        "ticks": 7091
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6703,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 101872,
+        "peak": 140315,
+        "ticks": 6702
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6868,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 108001,
+        "peak": 137831,
+        "ticks": 6867
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6694,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 107152,
+        "peak": 135667,
+        "ticks": 6693
+      },
+      {
+        "events": {},
+        "guards": 26961,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 153440,
+        "peak": 186352,
+        "ticks": 26960
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9284,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 134727,
+        "peak": 196004,
+        "ticks": 9283
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7749,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 163268,
+        "peak": 201378,
+        "ticks": 7748
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8728,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 142498,
+        "peak": 187952,
+        "ticks": 8727
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 33489,
+        "key": "SY053",
+        "outcome": "loss",
+        "p99": 140234,
+        "peak": 201523,
+        "ticks": 33488
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7995,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 139087,
+        "peak": 177314,
+        "ticks": 7994
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7507,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 113965,
+        "peak": 148470,
+        "ticks": 7506
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6512,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 135876,
+        "peak": 174246,
+        "ticks": 6511
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6964,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 134316,
+        "peak": 179571,
+        "ticks": 6963
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6897,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 139256,
+        "peak": 183814,
+        "ticks": 6896
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22120,
+        "key": "SY085",
+        "outcome": "loss",
+        "p99": 87578,
+        "peak": 165385,
+        "ticks": 22119
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6956,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 101251,
+        "peak": 154411,
+        "ticks": 6955
+      },
+      {
+        "events": {},
+        "guards": 7401,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 112749,
+        "peak": 160612,
+        "ticks": 7400
+      },
+      {
+        "events": {},
+        "guards": 7709,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 98286,
+        "peak": 153171,
+        "ticks": 7708
+      }
+    ],
+    "label": "c101-bridgehead-s2-01",
+    "results": "607aae3627e6b25fe5ef6e1779a1c37262b0ecd89fbb5171a65df73723af5204",
+    "run": "m3-c101-bridgehead-s2-01-20261230T230915875809Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "cee61bdfdb1b8a813c98999922f27d5b6d343a0e78160b246e37e2441449afb4",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 163268,
+      "mirror_wins": 0,
+      "peak": 201523,
+      "ticks": 193611,
+      "total": 18,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6231,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 91516,
+        "peak": 125558,
+        "ticks": 6230
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6202,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 101577,
+        "peak": 136662,
+        "ticks": 6201
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6672,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 103016,
+        "peak": 135284,
+        "ticks": 6671
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6317,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 107177,
+        "peak": 135956,
+        "ticks": 6316
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8425,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 116201,
+        "peak": 183605,
+        "ticks": 8424
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10935,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 127904,
+        "peak": 193094,
+        "ticks": 10934
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7164,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 163571,
+        "peak": 207743,
+        "ticks": 7163
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8789,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 130875,
+        "peak": 156267,
+        "ticks": 8788
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9771,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 145766,
+        "peak": 194981,
+        "ticks": 9770
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9790,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 134598,
+        "peak": 172771,
+        "ticks": 9789
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7527,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 112683,
+        "peak": 150055,
+        "ticks": 7526
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6697,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 135633,
+        "peak": 176752,
+        "ticks": 6696
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6445,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 143328,
+        "peak": 187845,
+        "ticks": 6444
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6706,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 140173,
+        "peak": 182657,
+        "ticks": 6705
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23960,
+        "key": "SY085",
+        "outcome": "loss",
+        "p99": 98780,
+        "peak": 155683,
+        "ticks": 23959
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7292,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 93953,
+        "peak": 149121,
+        "ticks": 7291
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7151,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 111506,
+        "peak": 151341,
+        "ticks": 7150
+      },
+      {
+        "events": {},
+        "guards": 11073,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 99436,
+        "peak": 132879,
+        "ticks": 11072
+      }
+    ],
+    "label": "c101-bridgehead-s2-04",
+    "results": "583c5d8dccc8cd5ff8057a993e675c5b6f1c087da44e1b8eb2e432c087e521da",
+    "run": "m3-c101-bridgehead-s2-04-20261230T231128148737Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 3,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 2,
+      "variant": 4
+    },
+    "sha256": "60be76bca83902df3cba5335c9e67883491219c580840ab35c0514b8add368b1",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 163571,
+      "mirror_wins": 0,
+      "peak": 207743,
+      "ticks": 157129,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6365,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 97534,
+        "peak": 160158,
+        "ticks": 6364
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6650,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 108171,
+        "peak": 141055,
+        "ticks": 6649
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6555,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 107109,
+        "peak": 146740,
+        "ticks": 6554
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6535,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 107314,
+        "peak": 140614,
+        "ticks": 6534
+      },
+      {
+        "events": {},
+        "guards": 10478,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 117521,
+        "peak": 169091,
+        "ticks": 10477
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9284,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 134727,
+        "peak": 196004,
+        "ticks": 9283
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9233,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 148671,
+        "peak": 193971,
+        "ticks": 9232
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8728,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 142498,
+        "peak": 187952,
+        "ticks": 8727
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10777,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 143339,
+        "peak": 209689,
+        "ticks": 10776
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7995,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 139087,
+        "peak": 177314,
+        "ticks": 7994
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7879,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 116972,
+        "peak": 151148,
+        "ticks": 7878
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9310,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 122458,
+        "peak": 188690,
+        "ticks": 9309
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6999,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 136068,
+        "peak": 175327,
+        "ticks": 6998
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6349,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 149293,
+        "peak": 184815,
+        "ticks": 6348
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 27691,
+        "key": "SY085",
+        "outcome": "loss",
+        "p99": 107850,
+        "peak": 158482,
+        "ticks": 27690
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6956,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 101251,
+        "peak": 154411,
+        "ticks": 6955
+      },
+      {
+        "events": {},
+        "guards": 7869,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 113592,
+        "peak": 171239,
+        "ticks": 7868
+      },
+      {
+        "events": {},
+        "guards": 7709,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 98286,
+        "peak": 153171,
+        "ticks": 7708
+      }
+    ],
+    "label": "c101-bridgehead-s2-05",
+    "results": "dd0325317045350a26ecb187fa38f29ec18461bda69fc1065a1108f483c25f82",
+    "run": "m3-c101-bridgehead-s2-05-20261230T231322211684Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 1000,
+        "INFILTRATE": 38
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "49c9cbfcfb59b041beb1154c14104d9ba10994ea425f5b003fbc883958e91494",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 149293,
+      "mirror_wins": 0,
+      "peak": 209689,
+      "ticks": 163344,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7086,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 100988,
+        "peak": 145355,
+        "ticks": 7085
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7457,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 102896,
+        "peak": 140315,
+        "ticks": 7456
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6489,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 107462,
+        "peak": 137831,
+        "ticks": 6488
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6339,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 107956,
+        "peak": 135667,
+        "ticks": 6338
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 18072,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 101191,
+        "peak": 184839,
+        "ticks": 18071
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9656,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 135168,
+        "peak": 196004,
+        "ticks": 9655
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9263,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 154273,
+        "peak": 202811,
+        "ticks": 9262
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8832,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 137902,
+        "peak": 179266,
+        "ticks": 8831
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10421,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 147194,
+        "peak": 198488,
+        "ticks": 10420
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8007,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 137679,
+        "peak": 167419,
+        "ticks": 8006
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9612,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 110377,
+        "peak": 148470,
+        "ticks": 9611
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7102,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 133982,
+        "peak": 174246,
+        "ticks": 7101
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6511,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 134054,
+        "peak": 177254,
+        "ticks": 6510
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6981,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 140284,
+        "peak": 184940,
+        "ticks": 6980
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27382,
+        "key": "SY085",
+        "outcome": "loss",
+        "p99": 93145,
+        "peak": 169878,
+        "ticks": 27381
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6852,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 105150,
+        "peak": 154411,
+        "ticks": 6851
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8155,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 112765,
+        "peak": 160612,
+        "ticks": 8154
+      },
+      {
+        "events": {},
+        "guards": 7709,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 98286,
+        "peak": 153171,
+        "ticks": 7708
+      }
+    ],
+    "label": "c101-bridgehead-s2-17",
+    "results": "e13e71523fb066b0aeea77dda75273e459c80016d1e2b5328991bb4863e6a7ef",
+    "run": "m3-c101-bridgehead-s2-17-20261230T231526959342Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "CAPTURE_D2": 100,
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 2,
+      "variant": 17
+    },
+    "sha256": "1d69cee6911cdf30fa2b3ea91e247dfabd8908d866123bf3fd99283cf6122340",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 154273,
+      "mirror_wins": 0,
+      "peak": 202811,
+      "ticks": 171908,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 3",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7951,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 139453,
+        "peak": 206401,
+        "ticks": 7950
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10421,
+        "key": "SY002",
+        "outcome": "win",
+        "p99": 158205,
+        "peak": 216918,
+        "ticks": 10420
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9254,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 149386,
+        "peak": 222813,
+        "ticks": 9253
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29932,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 154698,
+        "peak": 204176,
+        "ticks": 29931
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12224,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 131014,
+        "peak": 192207,
+        "ticks": 12223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31216,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 169131,
+        "peak": 240180,
+        "ticks": 31215
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6381,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 94583,
+        "peak": 131081,
+        "ticks": 6380
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6715,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 108569,
+        "peak": 144543,
+        "ticks": 6714
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6369,
+        "key": "SY015",
+        "outcome": "win",
+        "p99": 106064,
+        "peak": 131196,
+        "ticks": 6368
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5994,
+        "key": "SY016",
+        "outcome": "win",
+        "p99": 104251,
+        "peak": 139189,
+        "ticks": 5993
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6415,
+        "key": "SY017",
+        "outcome": "win",
+        "p99": 93633,
+        "peak": 130593,
+        "ticks": 6414
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6329,
+        "key": "SY018",
+        "outcome": "win",
+        "p99": 108277,
+        "peak": 143416,
+        "ticks": 6328
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6768,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 106734,
+        "peak": 152571,
+        "ticks": 6767
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6871,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 107368,
+        "peak": 149446,
+        "ticks": 6870
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6603,
+        "key": "SY027",
+        "outcome": "win",
+        "p99": 109269,
+        "peak": 144409,
+        "ticks": 6602
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6854,
+        "key": "SY028",
+        "outcome": "win",
+        "p99": 106118,
+        "peak": 149212,
+        "ticks": 6853
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6349,
+        "key": "SY029",
+        "outcome": "win",
+        "p99": 104246,
+        "peak": 130443,
+        "ticks": 6348
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7517,
+        "key": "SY030",
+        "outcome": "win",
+        "p99": 111846,
+        "peak": 147024,
+        "ticks": 7516
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9014,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 143567,
+        "peak": 209157,
+        "ticks": 9013
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8896,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131860,
+        "peak": 217319,
+        "ticks": 8895
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8500,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 118954,
+        "peak": 202567,
+        "ticks": 8499
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10128,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 123218,
+        "peak": 197594,
+        "ticks": 10127
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 15939,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 145055,
+        "peak": 192491,
+        "ticks": 15938
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9759,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 134443,
+        "peak": 204661,
+        "ticks": 9758
+      },
+      {
+        "events": {},
+        "guards": 18509,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 162161,
+        "peak": 211515,
+        "ticks": 18508
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8122,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125173,
+        "peak": 183887,
+        "ticks": 8121
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6935,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 157570,
+        "peak": 194074,
+        "ticks": 6934
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9311,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 133094,
+        "peak": 168973,
+        "ticks": 9310
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9263,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 145315,
+        "peak": 204157,
+        "ticks": 9262
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8716,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 154516,
+        "peak": 187422,
+        "ticks": 8715
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8037,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 114012,
+        "peak": 143423,
+        "ticks": 8036
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9820,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 115088,
+        "peak": 174760,
+        "ticks": 9819
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7712,
+        "key": "SY063",
+        "outcome": "win",
+        "p99": 114387,
+        "peak": 142678,
+        "ticks": 7711
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7758,
+        "key": "SY064",
+        "outcome": "win",
+        "p99": 140927,
+        "peak": 203680,
+        "ticks": 7757
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7407,
+        "key": "SY065",
+        "outcome": "win",
+        "p99": 107429,
+        "peak": 136036,
+        "ticks": 7406
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7332,
+        "key": "SY066",
+        "outcome": "win",
+        "p99": 138008,
+        "peak": 182507,
+        "ticks": 7331
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6941,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 139062,
+        "peak": 197718,
+        "ticks": 6940
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6756,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 149231,
+        "peak": 201155,
+        "ticks": 6755
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7093,
+        "key": "SY075",
+        "outcome": "win",
+        "p99": 140512,
+        "peak": 191696,
+        "ticks": 7092
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8803,
+        "key": "SY076",
+        "outcome": "win",
+        "p99": 138314,
+        "peak": 210217,
+        "ticks": 8802
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6946,
+        "key": "SY077",
+        "outcome": "win",
+        "p99": 141083,
+        "peak": 176340,
+        "ticks": 6945
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7748,
+        "key": "SY078",
+        "outcome": "win",
+        "p99": 140964,
+        "peak": 192847,
+        "ticks": 7747
+      },
+      {
+        "events": {},
+        "guards": 9533,
+        "key": "SY085",
+        "outcome": "win",
+        "p99": 101518,
+        "peak": 154146,
+        "ticks": 9532
+      },
+      {
+        "events": {},
+        "guards": 7347,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 108703,
+        "peak": 143810,
+        "ticks": 7346
+      },
+      {
+        "events": {},
+        "guards": 9892,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 101283,
+        "peak": 146178,
+        "ticks": 9891
+      },
+      {
+        "events": {},
+        "guards": 19835,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 72894,
+        "peak": 110588,
+        "ticks": 19834
+      },
+      {
+        "events": {},
+        "guards": 20006,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 89059,
+        "peak": 168771,
+        "ticks": 20005
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7989,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 95816,
+        "peak": 131541,
+        "ticks": 7988
+      }
+    ],
+    "label": "c101-bridgehead-s3-12",
+    "results": "0dacef72dfa5be907b02a19cbcceb4484d529592a1d761b7797bbf6b1dbc03c6",
+    "run": "m3-c101-bridgehead-s3-12-20261230T231733523121Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 2,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 48
+      },
+      "stage": 3,
+      "variant": 12
+    },
+    "sha256": "b97fa3d291242ac16e38a2edf04343d0545d073bb09722ff5008b0f43d46917b",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 44
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 169131,
+      "mirror_wins": 0,
+      "peak": 240180,
+      "ticks": 470162,
+      "total": 48,
+      "wins": 44
+    }
+  },
+  {
+    "change": "Against confirmed Initiates or Brutes, does Soviet infantry benefit from engineers after the C96 replan? Vary cash, dispatch time and squad size. The restricted cases are held constant within each stage and only final verdicts select winners. Stage 3",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8197,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 139825,
+        "peak": 179855,
+        "ticks": 8196
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 33241,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 155656,
+        "peak": 218796,
+        "ticks": 33240
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7449,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 138890,
+        "peak": 209397,
+        "ticks": 7448
+      },
+      {
+        "events": {},
+        "guards": 17447,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 172425,
+        "peak": 220714,
+        "ticks": 17446
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7869,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 155171,
+        "peak": 207224,
+        "ticks": 7868
+      },
+      {
+        "events": {},
+        "guards": 13114,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 154512,
+        "peak": 222298,
+        "ticks": 13113
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6231,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 91516,
+        "peak": 125558,
+        "ticks": 6230
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6202,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 101577,
+        "peak": 136662,
+        "ticks": 6201
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6352,
+        "key": "SY015",
+        "outcome": "win",
+        "p99": 99725,
+        "peak": 143622,
+        "ticks": 6351
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6248,
+        "key": "SY016",
+        "outcome": "win",
+        "p99": 102071,
+        "peak": 129593,
+        "ticks": 6247
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6950,
+        "key": "SY017",
+        "outcome": "win",
+        "p99": 100150,
+        "peak": 151941,
+        "ticks": 6949
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6432,
+        "key": "SY018",
+        "outcome": "win",
+        "p99": 100148,
+        "peak": 138025,
+        "ticks": 6431
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6672,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 103016,
+        "peak": 135284,
+        "ticks": 6671
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6317,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 107177,
+        "peak": 135956,
+        "ticks": 6316
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7019,
+        "key": "SY027",
+        "outcome": "win",
+        "p99": 99281,
+        "peak": 126205,
+        "ticks": 7018
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6434,
+        "key": "SY028",
+        "outcome": "win",
+        "p99": 100113,
+        "peak": 130491,
+        "ticks": 6433
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6502,
+        "key": "SY029",
+        "outcome": "win",
+        "p99": 99711,
+        "peak": 122917,
+        "ticks": 6501
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6436,
+        "key": "SY030",
+        "outcome": "win",
+        "p99": 107142,
+        "peak": 137824,
+        "ticks": 6435
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10886,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 162986,
+        "peak": 189892,
+        "ticks": 10885
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8233,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125362,
+        "peak": 192498,
+        "ticks": 8232
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8635,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 114172,
+        "peak": 185452,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 14178,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 111724,
+        "peak": 215982,
+        "ticks": 14177
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8425,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 116201,
+        "peak": 183605,
+        "ticks": 8424
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10935,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 127904,
+        "peak": 193094,
+        "ticks": 10934
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 19797,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 161119,
+        "peak": 219866,
+        "ticks": 19796
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8344,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 119027,
+        "peak": 148523,
+        "ticks": 8343
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7164,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 163571,
+        "peak": 207743,
+        "ticks": 7163
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8789,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 130875,
+        "peak": 156267,
+        "ticks": 8788
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9771,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 145766,
+        "peak": 194981,
+        "ticks": 9770
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9790,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 134598,
+        "peak": 172771,
+        "ticks": 9789
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7527,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 112683,
+        "peak": 150055,
+        "ticks": 7526
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6697,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 135633,
+        "peak": 176752,
+        "ticks": 6696
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7765,
+        "key": "SY063",
+        "outcome": "win",
+        "p99": 113420,
+        "peak": 155374,
+        "ticks": 7764
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6801,
+        "key": "SY064",
+        "outcome": "win",
+        "p99": 142043,
+        "peak": 184073,
+        "ticks": 6800
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7221,
+        "key": "SY065",
+        "outcome": "win",
+        "p99": 106305,
+        "peak": 150694,
+        "ticks": 7220
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6882,
+        "key": "SY066",
+        "outcome": "win",
+        "p99": 130394,
+        "peak": 164117,
+        "ticks": 6881
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6445,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 143328,
+        "peak": 187845,
+        "ticks": 6444
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6706,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 140173,
+        "peak": 182657,
+        "ticks": 6705
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8102,
+        "key": "SY075",
+        "outcome": "win",
+        "p99": 135415,
+        "peak": 191315,
+        "ticks": 8101
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6309,
+        "key": "SY076",
+        "outcome": "win",
+        "p99": 142535,
+        "peak": 202802,
+        "ticks": 6308
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6342,
+        "key": "SY077",
+        "outcome": "win",
+        "p99": 127228,
+        "peak": 152761,
+        "ticks": 6341
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8833,
+        "key": "SY078",
+        "outcome": "win",
+        "p99": 132742,
+        "peak": 190059,
+        "ticks": 8832
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23960,
+        "key": "SY085",
+        "outcome": "loss",
+        "p99": 98780,
+        "peak": 155683,
+        "ticks": 23959
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7292,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 93953,
+        "peak": 149121,
+        "ticks": 7291
+      },
+      {
+        "events": {},
+        "guards": 12473,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 89260,
+        "peak": 158229,
+        "ticks": 12472
+      },
+      {
+        "events": {},
+        "guards": 26618,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 97214,
+        "peak": 140852,
+        "ticks": 26617
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7151,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 111506,
+        "peak": 151341,
+        "ticks": 7150
+      },
+      {
+        "events": {},
+        "guards": 11073,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 99436,
+        "peak": 132879,
+        "ticks": 11072
+      }
+    ],
+    "label": "c101-bridgehead-s3-04",
+    "results": "56c15f9b05c91bf820b54274d38ac8915f914dfb0cc270b7fba7c1563e846a7a",
+    "run": "m3-c101-bridgehead-s3-04-20261230T232251949504Z",
+    "settings": {
+      "design": "25f251ba44af5e1177b858b160e007aba4c9e942668cbba940a826c7e55e27cd",
+      "settings": {
+        "ENGINEERS": 3,
+        "ENGINEER_GAP": 2,
+        "ENGINEER_RESERVE": 350,
+        "INFILTRATE": 38
+      },
+      "stage": 3,
+      "variant": 4
+    },
+    "sha256": "60be76bca83902df3cba5335c9e67883491219c580840ab35c0514b8add368b1",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 44
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 172425,
+      "mirror_wins": 0,
+      "peak": 222298,
+      "ticks": 464208,
+      "total": 48,
+      "wins": 44
+    }
+  }
+]

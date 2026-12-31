@@ -1,0 +1,101 @@
+{
+  "label": "c122-guards",
+  "groups": "SY",
+  "question": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions.",
+  "base": {
+    "BRAWL": 1,
+    "ENGINEERS": 2,
+    "INFILTRATE": 48,
+    "FIRST_SQUAD": 38
+  },
+  "variants": [
+    {},
+    {
+      "FIRST_SQUAD": 18
+    },
+    {
+      "FIRST_SQUAD": 22
+    },
+    {
+      "FIRST_SQUAD": 24
+    },
+    {
+      "FIRST_SQUAD": 26
+    },
+    {
+      "FIRST_SQUAD": 28
+    },
+    {
+      "FIRST_SQUAD": 30
+    },
+    {
+      "FIRST_SQUAD": 32
+    },
+    {
+      "FIRST_SQUAD": 34
+    },
+    {
+      "FIRST_SQUAD": 36
+    },
+    {
+      "FIRST_SQUAD": 37
+    },
+    {
+      "FIRST_SQUAD": 39
+    },
+    {
+      "FIRST_SQUAD": 40
+    },
+    {
+      "FIRST_SQUAD": 41
+    },
+    {
+      "FIRST_SQUAD": 42
+    },
+    {
+      "FIRST_SQUAD": 44
+    },
+    {
+      "FIRST_SQUAD": 46
+    },
+    {
+      "FIRST_SQUAD": 50
+    },
+    {
+      "BRAWL": 2
+    },
+    {
+      "EARLY_REFINERIES": 1
+    },
+    {
+      "EARLY_REFINERIES": 3
+    },
+    {
+      "SUPPRESSION": 25
+    },
+    {
+      "SUPPRESSION": 49
+    },
+    {
+      "FIRE_TEAM": 4
+    },
+    {
+      "FIRE_TEAM": 10
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "3,4,5,6,37,38,39,40,49,50,87,88",
+      "advance": 6
+    },
+    {
+      "selection": "1,2,13,14,25,26,41,42,51,52,53,54,61,62,73,74,85,86,89,90",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}

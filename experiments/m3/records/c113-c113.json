@@ -1,0 +1,4775 @@
+[
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6286,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 105268,
+        "peak": 146527,
+        "ticks": 6285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16740,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 103653,
+        "peak": 153860,
+        "ticks": 16739
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102485,
+        "peak": 148983,
+        "ticks": 6050
+      },
+      {
+        "events": {},
+        "guards": 8181,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 107974,
+        "peak": 162210,
+        "ticks": 8180
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24184,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 89611,
+        "peak": 126166,
+        "ticks": 24183
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 70970,
+        "peak": 111753,
+        "ticks": 8020
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24157,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 74022,
+        "peak": 103248,
+        "ticks": 24156
+      },
+      {
+        "events": {},
+        "guards": 5876,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 84854,
+        "peak": 110916,
+        "ticks": 5875
+      }
+    ],
+    "label": "c113-duel-s1-01",
+    "results": "293fc3ab5cfe69a41e8c5cde3dd2dd5835774dc69866ed399f6f4c7108894320",
+    "run": "m3-c113-duel-s1-01-20261230T230248476273Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "8e016208899c24c6f1ab3e63e7bdf7739123d51f9961aafccfe49758e2e624e8",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107974,
+      "mirror_wins": 0,
+      "peak": 162210,
+      "ticks": 99488,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6099,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 108952,
+        "peak": 139900,
+        "ticks": 6098
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15798,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 103788,
+        "peak": 168264,
+        "ticks": 15797
+      },
+      {
+        "events": {},
+        "guards": 5992,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 105138,
+        "peak": 151710,
+        "ticks": 5991
+      },
+      {
+        "events": {},
+        "guards": 8893,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 100795,
+        "peak": 181508,
+        "ticks": 8892
+      },
+      {
+        "events": {},
+        "guards": 7028,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 70344,
+        "peak": 99896,
+        "ticks": 7027
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15930,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 58512,
+        "peak": 114510,
+        "ticks": 15929
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 20417,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 54292,
+        "peak": 90114,
+        "ticks": 20416
+      },
+      {
+        "events": {},
+        "guards": 6053,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 87111,
+        "peak": 113143,
+        "ticks": 6052
+      }
+    ],
+    "label": "c113-duel-s1-02",
+    "results": "f5cd2bdfff1a78f2777c018e7fc7a137d35e31652d6979de427df3314bd71be7",
+    "run": "m3-c113-duel-s1-02-20261230T230407687617Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 0,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "992bd19739b3a66800d9b53e0678ea0b950f287b8d970465a79cc3e95d0ee079",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108952,
+      "mirror_wins": 0,
+      "peak": 181508,
+      "ticks": 86202,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6286,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 105275,
+        "peak": 146534,
+        "ticks": 6285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16740,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 103660,
+        "peak": 153867,
+        "ticks": 16739
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102492,
+        "peak": 148990,
+        "ticks": 6050
+      },
+      {
+        "events": {},
+        "guards": 8181,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 107981,
+        "peak": 162217,
+        "ticks": 8180
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24184,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 89611,
+        "peak": 126173,
+        "ticks": 24183
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 70977,
+        "peak": 111760,
+        "ticks": 8020
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24157,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 74022,
+        "peak": 103255,
+        "ticks": 24156
+      },
+      {
+        "events": {},
+        "guards": 5876,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 84861,
+        "peak": 110923,
+        "ticks": 5875
+      }
+    ],
+    "label": "c113-duel-s1-03",
+    "results": "e1e68516d23151660a95905e0e200c1e7d76c689ecebc954e74379312de34f50",
+    "run": "m3-c113-duel-s1-03-20261230T230518098899Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 2,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "40eeeb5bf3a370cf7f12238edb54df49d595aaf36437fdb235aa412b09218361",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107981,
+      "mirror_wins": 0,
+      "peak": 162217,
+      "ticks": 99488,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6238,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 106544,
+        "peak": 145386,
+        "ticks": 6237
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15832,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 104436,
+        "peak": 159238,
+        "ticks": 15831
+      },
+      {
+        "events": {},
+        "guards": 5930,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 98418,
+        "peak": 148082,
+        "ticks": 5929
+      },
+      {
+        "events": {},
+        "guards": 8425,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 110125,
+        "peak": 161741,
+        "ticks": 8424
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 68986,
+        "peak": 101294,
+        "ticks": 7295
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21077,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 89803,
+        "peak": 122334,
+        "ticks": 21076
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 25228,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 82675,
+        "peak": 109723,
+        "ticks": 25227
+      },
+      {
+        "events": {},
+        "guards": 5876,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 84861,
+        "peak": 110923,
+        "ticks": 5875
+      }
+    ],
+    "label": "c113-duel-s1-04",
+    "results": "0af5518010ee54fb2f1ba16880a06416018603e428413b8b14c0ff8a3522c64a",
+    "run": "m3-c113-duel-s1-04-20261230T230639726703Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 4,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "33e46dac73ddd9591c5fd77c95448e2a3d3820f7462e3043da504b224695668b",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110125,
+      "mirror_wins": 0,
+      "peak": 161741,
+      "ticks": 95894,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6372,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 104569,
+        "peak": 146534,
+        "ticks": 6371
+      },
+      {
+        "events": {},
+        "guards": 8694,
+        "key": "YY002",
+        "outcome": "win",
+        "p99": 99462,
+        "peak": 153867,
+        "ticks": 8693
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102492,
+        "peak": 148990,
+        "ticks": 6050
+      },
+      {
+        "events": {},
+        "guards": 7889,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 109387,
+        "peak": 162217,
+        "ticks": 7888
+      },
+      {
+        "events": {},
+        "guards": 7364,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 68336,
+        "peak": 96324,
+        "ticks": 7363
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19165,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 53141,
+        "peak": 111760,
+        "ticks": 19164
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10873,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 59805,
+        "peak": 88363,
+        "ticks": 10872
+      },
+      {
+        "events": {},
+        "guards": 5876,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 84861,
+        "peak": 110923,
+        "ticks": 5875
+      }
+    ],
+    "label": "c113-duel-s1-05",
+    "results": "6effe528955b57fd5f4c271437b1c7fa1fb8d9bf2253aa4c233d0ea2cd604315",
+    "run": "m3-c113-duel-s1-05-20261230T230737106896Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 6,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "48bc1410aa7221b928d19766104b291569aa8f84e856689b687c745dfb39b523",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 109387,
+      "mirror_wins": 0,
+      "peak": 162217,
+      "ticks": 72276,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6168,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 106723,
+        "peak": 146534,
+        "ticks": 6167
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16318,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 103045,
+        "peak": 153835,
+        "ticks": 16317
+      },
+      {
+        "events": {},
+        "guards": 6002,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 98115,
+        "peak": 137172,
+        "ticks": 6001
+      },
+      {
+        "events": {},
+        "guards": 8181,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 107981,
+        "peak": 162217,
+        "ticks": 8180
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24184,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 89611,
+        "peak": 126173,
+        "ticks": 24183
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 70977,
+        "peak": 111760,
+        "ticks": 8020
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24157,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 74022,
+        "peak": 103255,
+        "ticks": 24156
+      },
+      {
+        "events": {},
+        "guards": 5876,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 84861,
+        "peak": 110923,
+        "ticks": 5875
+      }
+    ],
+    "label": "c113-duel-s1-06",
+    "results": "25176ab8a9f3d395e57844f96945034ed7c54b7243b0db20714a6f08d0a41d25",
+    "run": "m3-c113-duel-s1-06-20261230T230850596214Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 7,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "d5a7a642fd901c42b3c550a5bb8e48b494d38951bee767d6490f369b7247ec7e",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107981,
+      "mirror_wins": 0,
+      "peak": 162217,
+      "ticks": 98899,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6286,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 105343,
+        "peak": 146602,
+        "ticks": 6285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13577,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 77895,
+        "peak": 147955,
+        "ticks": 13576
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102560,
+        "peak": 149058,
+        "ticks": 6050
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15448,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 83923,
+        "peak": 152000,
+        "ticks": 15447
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 25266,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 77677,
+        "peak": 113790,
+        "ticks": 25265
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21961,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 65704,
+        "peak": 111735,
+        "ticks": 21960
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23268,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 61880,
+        "peak": 87485,
+        "ticks": 23267
+      },
+      {
+        "events": {},
+        "guards": 6807,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 80883,
+        "peak": 112263,
+        "ticks": 6806
+      }
+    ],
+    "label": "c113-duel-s1-07",
+    "results": "95c0495820643cb1a34ffb3db7b3d920f89396ff3b8285ddd8fd3708f05ae4ae",
+    "run": "m3-c113-duel-s1-07-20261230T231006257492Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 3,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "7c986ffe6df215c4fae54702f25db8c9cf5f8cd208dcb21d29249cf372500aa4",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105343,
+      "mirror_wins": 0,
+      "peak": 152000,
+      "ticks": 118656,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6793,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 108781,
+        "peak": 158743,
+        "ticks": 6792
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14251,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 80747,
+        "peak": 145070,
+        "ticks": 14250
+      },
+      {
+        "events": {},
+        "guards": 5881,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 98056,
+        "peak": 135502,
+        "ticks": 5880
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14214,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 80120,
+        "peak": 132042,
+        "ticks": 14213
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24992,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 73636,
+        "peak": 120896,
+        "ticks": 24991
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 21144,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 56160,
+        "peak": 109450,
+        "ticks": 21143
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19416,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 52779,
+        "peak": 90384,
+        "ticks": 19415
+      },
+      {
+        "events": {},
+        "guards": 10101,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 62021,
+        "peak": 97854,
+        "ticks": 10100
+      }
+    ],
+    "label": "c113-duel-s1-08",
+    "results": "31875fdd89a8a59990b7502a3650202bf22ed84925ab93421f94615164188bf5",
+    "run": "m3-c113-duel-s1-08-20261230T231146211256Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 18,
+        "INITIATE_ROUTE": 3,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "b199ede2371dab83dfd6185f6211d1a79a5ebb12d468cbd101c14c0de858be91",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108781,
+      "mirror_wins": 0,
+      "peak": 158743,
+      "ticks": 116784,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6550,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 114457,
+        "peak": 166339,
+        "ticks": 6549
+      },
+      {
+        "events": {},
+        "guards": 7760,
+        "key": "YY002",
+        "outcome": "win",
+        "p99": 105433,
+        "peak": 134374,
+        "ticks": 7759
+      },
+      {
+        "events": {},
+        "guards": 6496,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 107041,
+        "peak": 146475,
+        "ticks": 6495
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13405,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 90953,
+        "peak": 149170,
+        "ticks": 13404
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24074,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 72879,
+        "peak": 115324,
+        "ticks": 24073
+      },
+      {
+        "events": {},
+        "guards": 7851,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 77357,
+        "peak": 136552,
+        "ticks": 7850
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 23407,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 69026,
+        "peak": 110435,
+        "ticks": 23406
+      },
+      {
+        "events": {},
+        "guards": 6548,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 85970,
+        "peak": 129811,
+        "ticks": 6547
+      }
+    ],
+    "label": "c113-duel-s1-09",
+    "results": "fad5690ba702d408f1a1cf81327489385a3a46d14e5b5e324a6269e3e40ffac4",
+    "run": "m3-c113-duel-s1-09-20261230T231312884053Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 27,
+        "INITIATE_ROUTE": 3,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "27d19c2824f9db326987107aa1bb2c8138cf7f0035d2474ed9d10e9fc6fb6546",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114457,
+      "mirror_wins": 0,
+      "peak": 166339,
+      "ticks": 96083,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6273,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 98707,
+        "peak": 138427,
+        "ticks": 6272
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15271,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 104470,
+        "peak": 142800,
+        "ticks": 15270
+      },
+      {
+        "events": {},
+        "guards": 5984,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 98563,
+        "peak": 129790,
+        "ticks": 5983
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16027,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 108948,
+        "peak": 158709,
+        "ticks": 16026
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 22249,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 92096,
+        "peak": 124815,
+        "ticks": 22248
+      },
+      {
+        "events": {},
+        "guards": 6031,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 87933,
+        "peak": 115148,
+        "ticks": 6030
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23897,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 60709,
+        "peak": 93033,
+        "ticks": 23896
+      },
+      {
+        "events": {},
+        "guards": 5716,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 77132,
+        "peak": 113417,
+        "ticks": 5715
+      }
+    ],
+    "label": "c113-duel-s1-10",
+    "results": "a1ca1579b07c285f163c4d5450505aeb8094c201baf05a0d8ce9bd11e2676fe1",
+    "run": "m3-c113-duel-s1-10-20261230T231418854814Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 15,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "fcda7a837e5f0e9cf041962a34d7d84881fe2e21f9daf792a9b9c3e6779b837e",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108948,
+      "mirror_wins": 0,
+      "peak": 158709,
+      "ticks": 101440,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6750,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 108101,
+        "peak": 146527,
+        "ticks": 6749
+      },
+      {
+        "events": {},
+        "guards": 8295,
+        "key": "YY002",
+        "outcome": "win",
+        "p99": 110173,
+        "peak": 169622,
+        "ticks": 8294
+      },
+      {
+        "events": {},
+        "guards": 6026,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 103983,
+        "peak": 135800,
+        "ticks": 6025
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 33536,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 89810,
+        "peak": 170939,
+        "ticks": 33535
+      },
+      {
+        "events": {},
+        "guards": 5964,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 77978,
+        "peak": 138343,
+        "ticks": 5963
+      },
+      {
+        "events": {},
+        "guards": 6648,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 91997,
+        "peak": 137682,
+        "ticks": 6647
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 27699,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 86989,
+        "peak": 119210,
+        "ticks": 27698
+      },
+      {
+        "events": {},
+        "guards": 6214,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 83801,
+        "peak": 119752,
+        "ticks": 6213
+      }
+    ],
+    "label": "c113-duel-s1-11",
+    "results": "ce23d4975a051de5fe76fd4bb84858c162e48f6a3d1d58a2dfab78c57ce727fe",
+    "run": "m3-c113-duel-s1-11-20261230T231542114976Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 24,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "24b212370599001ba0599d55825740eed0f2f6f5876cc84abe6d2ca7e4b0b710",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110173,
+      "mirror_wins": 0,
+      "peak": 170939,
+      "ticks": 101124,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6573,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 113860,
+        "peak": 165030,
+        "ticks": 6572
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16697,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 108318,
+        "peak": 177899,
+        "ticks": 16696
+      },
+      {
+        "events": {},
+        "guards": 6470,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 111210,
+        "peak": 144329,
+        "ticks": 6469
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17933,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 109578,
+        "peak": 161617,
+        "ticks": 17932
+      },
+      {
+        "events": {},
+        "guards": 6308,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 79744,
+        "peak": 110045,
+        "ticks": 6307
+      },
+      {
+        "events": {},
+        "guards": 7203,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 88580,
+        "peak": 136258,
+        "ticks": 7202
+      },
+      {
+        "events": {},
+        "guards": 6687,
+        "key": "YY087",
+        "outcome": "win",
+        "p99": 77327,
+        "peak": 99475,
+        "ticks": 6686
+      },
+      {
+        "events": {},
+        "guards": 6534,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 89548,
+        "peak": 138426,
+        "ticks": 6533
+      }
+    ],
+    "label": "c113-duel-s1-12",
+    "results": "cda1dfd0c9e1c3034f22a094a0b9bd4c78685d6e6937e133feb9b9d1b4e43fad",
+    "run": "m3-c113-duel-s1-12-20261230T231717253591Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 28,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "f8bbb29eaf777f1bb3876a1b66783a84b904d32edee87939f1ba079eca5658fe",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113860,
+      "mirror_wins": 0,
+      "peak": 177899,
+      "ticks": 74397,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6349,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 102642,
+        "peak": 138010,
+        "ticks": 6348
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12943,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 77906,
+        "peak": 156697,
+        "ticks": 12942
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102637,
+        "peak": 149052,
+        "ticks": 6050
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14772,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 80457,
+        "peak": 146133,
+        "ticks": 14771
+      },
+      {
+        "events": {},
+        "guards": 6311,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 78233,
+        "peak": 114483,
+        "ticks": 6310
+      },
+      {
+        "events": {},
+        "guards": 6774,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 72435,
+        "peak": 108704,
+        "ticks": 6773
+      },
+      {
+        "events": {},
+        "guards": 16182,
+        "key": "YY087",
+        "outcome": "win",
+        "p99": 70829,
+        "peak": 107949,
+        "ticks": 16181
+      },
+      {
+        "events": {},
+        "guards": 6267,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 83694,
+        "peak": 111008,
+        "ticks": 6266
+      }
+    ],
+    "label": "c113-duel-s1-13",
+    "results": "2f5157408654744d551115e28d9f0a3617f34eb197053759895aec57588ca0de",
+    "run": "m3-c113-duel-s1-13-20261230T231819201358Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 9,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "b20dbf18348058fc233cc1662fe03fd1be4de62a58676cb70a267c109133850f",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102642,
+      "mirror_wins": 0,
+      "peak": 156697,
+      "ticks": 75641,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6301,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 104797,
+        "peak": 133320,
+        "ticks": 6300
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13494,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 81378,
+        "peak": 155876,
+        "ticks": 13493
+      },
+      {
+        "events": {},
+        "guards": 6064,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 105127,
+        "peak": 151089,
+        "ticks": 6063
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13814,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 88552,
+        "peak": 147536,
+        "ticks": 13813
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20176,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 71199,
+        "peak": 113021,
+        "ticks": 20175
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18730,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 55440,
+        "peak": 115921,
+        "ticks": 18729
+      },
+      {
+        "events": {},
+        "guards": 7619,
+        "key": "YY087",
+        "outcome": "win",
+        "p99": 70277,
+        "peak": 99704,
+        "ticks": 7618
+      },
+      {
+        "events": {},
+        "guards": 6241,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 81250,
+        "peak": 117336,
+        "ticks": 6240
+      }
+    ],
+    "label": "c113-duel-s1-14",
+    "results": "66768bf0f9d827fc5303b616c79aa483a27c8a23c326ad463c312698143543ef",
+    "run": "m3-c113-duel-s1-14-20261230T231925237740Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 13,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "337ebae69f8a1a6c37ca42456a86e98daaf9edd5ac4dd0f30e2f11868f88cd4b",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105127,
+      "mirror_wins": 0,
+      "peak": 155876,
+      "ticks": 92431,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6189,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 115309,
+        "peak": 146472,
+        "ticks": 6188
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13151,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 85080,
+        "peak": 164805,
+        "ticks": 13150
+      },
+      {
+        "events": {},
+        "guards": 6232,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 104548,
+        "peak": 136314,
+        "ticks": 6231
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13401,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 80650,
+        "peak": 158749,
+        "ticks": 13400
+      },
+      {
+        "events": {},
+        "guards": 6146,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 115089,
+        "ticks": 6145
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22892,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 65970,
+        "peak": 119146,
+        "ticks": 22891
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23871,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 65051,
+        "peak": 113746,
+        "ticks": 23870
+      },
+      {
+        "events": {},
+        "guards": 7632,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 85355,
+        "peak": 124481,
+        "ticks": 7631
+      }
+    ],
+    "label": "c113-duel-s1-15",
+    "results": "077b34f40e2051769043136add2f8f8fced09eb490d262a0d49954184c2beab8",
+    "run": "m3-c113-duel-s1-15-20261230T232037256378Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 0,
+        "INITIATE_GAP": 11,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "1ce40f5605815046761613f4976373d7bfc9f8dc1b2d6b7696fd4adee41c5d90",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115309,
+      "mirror_wins": 0,
+      "peak": 164805,
+      "ticks": 99506,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6517,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 111644,
+        "peak": 154959,
+        "ticks": 6516
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14164,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 81680,
+        "peak": 139431,
+        "ticks": 14163
+      },
+      {
+        "events": {},
+        "guards": 6506,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 106251,
+        "peak": 137453,
+        "ticks": 6505
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14811,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 87502,
+        "peak": 138227,
+        "ticks": 14810
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19305,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 69181,
+        "peak": 106919,
+        "ticks": 19304
+      },
+      {
+        "events": {},
+        "guards": 7052,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 96597,
+        "peak": 133702,
+        "ticks": 7051
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24784,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 85561,
+        "peak": 115380,
+        "ticks": 24783
+      },
+      {
+        "events": {},
+        "guards": 7103,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 92028,
+        "peak": 123093,
+        "ticks": 7102
+      }
+    ],
+    "label": "c113-duel-s1-16",
+    "results": "a3dab342e34ce4101d6b0036f730ead8a97975662738571cd2149332c6c2cec7",
+    "run": "m3-c113-duel-s1-16-20261230T232157390252Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 11,
+        "INITIATE_GROUP": 27,
+        "INITIATE_ROUTE": 3,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "0df4493851dbc0ca1e224858adfe96a2b1674f201ebb5dd56126cac27a936f87",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 111644,
+      "mirror_wins": 0,
+      "peak": 154959,
+      "ticks": 100234,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6286,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 105268,
+        "peak": 146527,
+        "ticks": 6285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14867,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 105711,
+        "peak": 185571,
+        "ticks": 14866
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102485,
+        "peak": 148983,
+        "ticks": 6050
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16751,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 105347,
+        "peak": 158950,
+        "ticks": 16750
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24184,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 89611,
+        "peak": 126166,
+        "ticks": 24183
+      },
+      {
+        "events": {},
+        "guards": 5876,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 88439,
+        "peak": 120578,
+        "ticks": 5875
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23106,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 79009,
+        "peak": 119597,
+        "ticks": 23105
+      },
+      {
+        "events": {},
+        "guards": 5876,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 84854,
+        "peak": 110916,
+        "ticks": 5875
+      }
+    ],
+    "label": "c113-duel-s1-17",
+    "results": "008d5c69ee639214ba46532262d478339d89154739c3ac0a19c1f61f2b2bab2c",
+    "run": "m3-c113-duel-s1-17-20261230T232333871980Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "BRAWL": 2,
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "d07cef06bc4e1163b201a422cce362ea25b1094a86a2c608c80c97ee4e18e938",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105711,
+      "mirror_wins": 0,
+      "peak": 185571,
+      "ticks": 102989,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6099,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 108952,
+        "peak": 139900,
+        "ticks": 6098
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14652,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 105347,
+        "peak": 184664,
+        "ticks": 14651
+      },
+      {
+        "events": {},
+        "guards": 5992,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 105138,
+        "peak": 151710,
+        "ticks": 5991
+      },
+      {
+        "events": {},
+        "guards": 7808,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 98537,
+        "peak": 164514,
+        "ticks": 7807
+      },
+      {
+        "events": {},
+        "guards": 7028,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 70344,
+        "peak": 99896,
+        "ticks": 7027
+      },
+      {
+        "events": {},
+        "guards": 5808,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 90884,
+        "peak": 123417,
+        "ticks": 5807
+      },
+      {
+        "events": {},
+        "guards": 7578,
+        "key": "YY087",
+        "outcome": "win",
+        "p99": 66672,
+        "peak": 97030,
+        "ticks": 7577
+      },
+      {
+        "events": {},
+        "guards": 6053,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 87111,
+        "peak": 113143,
+        "ticks": 6052
+      }
+    ],
+    "label": "c113-duel-s1-18",
+    "results": "5f1ceaa4d7fb74283efe824224c55bc5bae5061354d8fee0e4977d43ed6dfc71",
+    "run": "m3-c113-duel-s1-18-20261230T232457763444Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "BRAWL": 2,
+        "INITIATE_FIRE": 0,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "562abcbbb58dba3f7b4c680d6ac2654eb33aa8cbdcc0c3a8a1b01c8733919f8c",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108952,
+      "mirror_wins": 0,
+      "peak": 184664,
+      "ticks": 61010,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6286,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 105343,
+        "peak": 146602,
+        "ticks": 6285
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13505,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 92228,
+        "peak": 147396,
+        "ticks": 13504
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102560,
+        "peak": 149058,
+        "ticks": 6050
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21149,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 88985,
+        "peak": 140973,
+        "ticks": 21148
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 25266,
+        "key": "YY085",
+        "outcome": "loss",
+        "p99": 77677,
+        "peak": 113790,
+        "ticks": 25265
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23836,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 62963,
+        "peak": 115906,
+        "ticks": 23835
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 24077,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 74884,
+        "peak": 102925,
+        "ticks": 24076
+      },
+      {
+        "events": {},
+        "guards": 6807,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 80883,
+        "peak": 112263,
+        "ticks": 6806
+      }
+    ],
+    "label": "c113-duel-s1-19",
+    "results": "ed9705a740d0847b7e2f498cbea88d782d86f2e4fb3f94734f197812e732df92",
+    "run": "m3-c113-duel-s1-19-20261230T232558790606Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "BRAWL": 2,
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 3,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "3b4e0d95ea602ed6317e9a2d7e7f7e7b936c534817952b86e588971c2a281604",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105343,
+      "mirror_wins": 0,
+      "peak": 149058,
+      "ticks": 126969,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6750,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 108101,
+        "peak": 146527,
+        "ticks": 6749
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16652,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 110557,
+        "peak": 167505,
+        "ticks": 16651
+      },
+      {
+        "events": {},
+        "guards": 6026,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 103983,
+        "peak": 135800,
+        "ticks": 6025
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15057,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 98343,
+        "peak": 139592,
+        "ticks": 15056
+      },
+      {
+        "events": {},
+        "guards": 5964,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 77978,
+        "peak": 138343,
+        "ticks": 5963
+      },
+      {
+        "events": {},
+        "guards": 6036,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 91669,
+        "peak": 128674,
+        "ticks": 6035
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 25176,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 86527,
+        "peak": 111940,
+        "ticks": 25175
+      },
+      {
+        "events": {},
+        "guards": 6214,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 83801,
+        "peak": 119752,
+        "ticks": 6213
+      }
+    ],
+    "label": "c113-duel-s1-20",
+    "results": "39d6ee2544111f7fa02c56f75e3a8a4ed4daf23d234ebfba776d36d037f02314",
+    "run": "m3-c113-duel-s1-20-20261230T232747756316Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "BRAWL": 2,
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 24,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "b615a0247992917860bbb140003c8ca39faf09869e2e9adb1f1363a8a4766f2b",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110557,
+      "mirror_wins": 0,
+      "peak": 167505,
+      "ticks": 87867,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6838,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 116823,
+        "peak": 138436,
+        "ticks": 6837
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14794,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 115273,
+        "peak": 169329,
+        "ticks": 14793
+      },
+      {
+        "events": {},
+        "guards": 6048,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 114739,
+        "peak": 154877,
+        "ticks": 6047
+      },
+      {
+        "events": {},
+        "guards": 8054,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 124918,
+        "peak": 174728,
+        "ticks": 8053
+      },
+      {
+        "events": {},
+        "guards": 6875,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 85407,
+        "peak": 109468,
+        "ticks": 6874
+      },
+      {
+        "events": {},
+        "guards": 8136,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 82448,
+        "peak": 128686,
+        "ticks": 8135
+      },
+      {
+        "events": {},
+        "guards": 7573,
+        "key": "YY087",
+        "outcome": "win",
+        "p99": 71777,
+        "peak": 93725,
+        "ticks": 7572
+      },
+      {
+        "events": {},
+        "guards": 6217,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 96183,
+        "peak": 115944,
+        "ticks": 6216
+      }
+    ],
+    "label": "c113-duel-s1-21",
+    "results": "790b9b53399b684662f03d581beace6d8f146da69b62873b5b9d229e123d33a4",
+    "run": "m3-c113-duel-s1-21-20261230T232910536457Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "FOCUS_FRAMES": 12,
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1,
+        "REST": 2
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "e67e2be54d2dcca4a851a9d1186d435b5b9c428e3fdf2f73530f3a34221bbe7f",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124918,
+      "mirror_wins": 0,
+      "peak": 174728,
+      "ticks": 64527,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6398,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 103659,
+        "peak": 152808,
+        "ticks": 6397
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15760,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 106473,
+        "peak": 165534,
+        "ticks": 15759
+      },
+      {
+        "events": {},
+        "guards": 5884,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 105839,
+        "peak": 148507,
+        "ticks": 5883
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13506,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 102428,
+        "peak": 141999,
+        "ticks": 13505
+      },
+      {
+        "events": {},
+        "guards": 7047,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 70570,
+        "peak": 105760,
+        "ticks": 7046
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21716,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 76929,
+        "peak": 114171,
+        "ticks": 21715
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 24413,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 71547,
+        "peak": 105050,
+        "ticks": 24412
+      },
+      {
+        "events": {},
+        "guards": 5842,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 85634,
+        "peak": 108168,
+        "ticks": 5841
+      }
+    ],
+    "label": "c113-duel-s1-22",
+    "results": "10f9d8cfb2a94bd38c3889a6fb84e78c25c9eb4564a0d843eeff8bb4d169dcc6",
+    "run": "m3-c113-duel-s1-22-20261230T233004084066Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1,
+        "REST": 1
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "e63869f89afb24f979dfba30973d48a7e3f13300f418c1ce5722b5aa7b8f1b62",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106473,
+      "mirror_wins": 0,
+      "peak": 165534,
+      "ticks": 100558,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6757,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 116153,
+        "peak": 166979,
+        "ticks": 6756
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17825,
+        "key": "YY006",
+        "outcome": "loss",
+        "p99": 101421,
+        "peak": 163721,
+        "ticks": 17824
+      },
+      {
+        "events": {},
+        "guards": 4719,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 78013,
+        "peak": 103736,
+        "ticks": 4718
+      },
+      {
+        "events": {},
+        "guards": 4941,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84613,
+        "peak": 117220,
+        "ticks": 4940
+      },
+      {
+        "events": {},
+        "guards": 5152,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 84270,
+        "peak": 109560,
+        "ticks": 5151
+      },
+      {
+        "events": {},
+        "guards": 5298,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 84754,
+        "peak": 106315,
+        "ticks": 5297
+      },
+      {
+        "events": {},
+        "guards": 6916,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 96134,
+        "peak": 152211,
+        "ticks": 6915
+      },
+      {
+        "events": {},
+        "guards": 7394,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 94897,
+        "peak": 155063,
+        "ticks": 7393
+      },
+      {
+        "events": {},
+        "guards": 6458,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 141058,
+        "peak": 166484,
+        "ticks": 6457
+      },
+      {
+        "events": {},
+        "guards": 6490,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 124284,
+        "peak": 170212,
+        "ticks": 6489
+      },
+      {
+        "events": {},
+        "guards": 6190,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 96597,
+        "peak": 130602,
+        "ticks": 6189
+      },
+      {
+        "events": {},
+        "guards": 5981,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 88884,
+        "peak": 133704,
+        "ticks": 5980
+      },
+      {
+        "events": {},
+        "guards": 5922,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 95998,
+        "peak": 128267,
+        "ticks": 5921
+      },
+      {
+        "events": {},
+        "guards": 5857,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 92759,
+        "peak": 124087,
+        "ticks": 5856
+      },
+      {
+        "events": {},
+        "guards": 5303,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 93457,
+        "peak": 132467,
+        "ticks": 5302
+      },
+      {
+        "events": {},
+        "guards": 6084,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 87248,
+        "peak": 151741,
+        "ticks": 6083
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21833,
+        "key": "YY089",
+        "outcome": "loss",
+        "p99": 84384,
+        "peak": 126181,
+        "ticks": 21832
+      },
+      {
+        "events": {},
+        "guards": 6295,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 86008,
+        "peak": 119283,
+        "ticks": 6294
+      }
+    ],
+    "label": "c113-duel-s2-18",
+    "results": "0b9197f372001d12be3da1564434e9fbe0fc462292142cec403bdd0a0e65b5f9",
+    "run": "m3-c113-duel-s2-18-20261230T233132516694Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "BRAWL": 2,
+        "INITIATE_FIRE": 0,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "562abcbbb58dba3f7b4c680d6ac2654eb33aa8cbdcc0c3a8a1b01c8733919f8c",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 141058,
+      "mirror_wins": 0,
+      "peak": 170212,
+      "ticks": 135397,
+      "total": 18,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7343,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 124812,
+        "peak": 150667,
+        "ticks": 7342
+      },
+      {
+        "events": {},
+        "guards": 7775,
+        "key": "YY006",
+        "outcome": "win",
+        "p99": 135957,
+        "peak": 180413,
+        "ticks": 7774
+      },
+      {
+        "events": {},
+        "guards": 5107,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 91401,
+        "peak": 113602,
+        "ticks": 5106
+      },
+      {
+        "events": {},
+        "guards": 5528,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 94891,
+        "peak": 119662,
+        "ticks": 5527
+      },
+      {
+        "events": {},
+        "guards": 5111,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 91229,
+        "peak": 107199,
+        "ticks": 5110
+      },
+      {
+        "events": {},
+        "guards": 5569,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 91913,
+        "peak": 105947,
+        "ticks": 5568
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19970,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 100063,
+        "peak": 152473,
+        "ticks": 19969
+      },
+      {
+        "events": {},
+        "guards": 7000,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 120854,
+        "peak": 156925,
+        "ticks": 6999
+      },
+      {
+        "events": {},
+        "guards": 6567,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 145322,
+        "peak": 167255,
+        "ticks": 6566
+      },
+      {
+        "events": {},
+        "guards": 6676,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 136730,
+        "peak": 161930,
+        "ticks": 6675
+      },
+      {
+        "events": {},
+        "guards": 6140,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 110643,
+        "peak": 138677,
+        "ticks": 6139
+      },
+      {
+        "events": {},
+        "guards": 5872,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 109815,
+        "peak": 137001,
+        "ticks": 5871
+      },
+      {
+        "events": {},
+        "guards": 6173,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 108247,
+        "peak": 127854,
+        "ticks": 6172
+      },
+      {
+        "events": {},
+        "guards": 8439,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 78879,
+        "peak": 92726,
+        "ticks": 8438
+      },
+      {
+        "events": {},
+        "guards": 5372,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 101332,
+        "peak": 124882,
+        "ticks": 5371
+      },
+      {
+        "events": {},
+        "guards": 6285,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 96642,
+        "peak": 155189,
+        "ticks": 6284
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22697,
+        "key": "YY089",
+        "outcome": "loss",
+        "p99": 99303,
+        "peak": 121852,
+        "ticks": 22696
+      },
+      {
+        "events": {},
+        "guards": 6527,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 95293,
+        "peak": 128241,
+        "ticks": 6526
+      }
+    ],
+    "label": "c113-duel-s2-21",
+    "results": "5530e74f532350bf4ff97fc0c695d6a06d36ad315a70d3dabba93aeed8c64722",
+    "run": "m3-c113-duel-s2-21-20261230T233314941008Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "FOCUS_FRAMES": 12,
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1,
+        "REST": 2
+      },
+      "stage": 2,
+      "variant": 21
+    },
+    "sha256": "e67e2be54d2dcca4a851a9d1186d435b5b9c428e3fdf2f73530f3a34221bbe7f",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 145322,
+      "mirror_wins": 0,
+      "peak": 180413,
+      "ticks": 144133,
+      "total": 18,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7232,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 114904,
+        "peak": 172028,
+        "ticks": 7231
+      },
+      {
+        "events": {},
+        "guards": 7894,
+        "key": "YY006",
+        "outcome": "win",
+        "p99": 120396,
+        "peak": 189806,
+        "ticks": 7893
+      },
+      {
+        "events": {},
+        "guards": 5316,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 77861,
+        "peak": 110854,
+        "ticks": 5315
+      },
+      {
+        "events": {},
+        "guards": 5508,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84498,
+        "peak": 100666,
+        "ticks": 5507
+      },
+      {
+        "events": {},
+        "guards": 5526,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 85074,
+        "peak": 110974,
+        "ticks": 5525
+      },
+      {
+        "events": {},
+        "guards": 5980,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 82889,
+        "peak": 102601,
+        "ticks": 5979
+      },
+      {
+        "events": {},
+        "guards": 7869,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 97771,
+        "peak": 178989,
+        "ticks": 7868
+      },
+      {
+        "events": {},
+        "guards": 7769,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 95420,
+        "peak": 178353,
+        "ticks": 7768
+      },
+      {
+        "events": {},
+        "guards": 6785,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 141210,
+        "peak": 174146,
+        "ticks": 6784
+      },
+      {
+        "events": {},
+        "guards": 7503,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 112074,
+        "peak": 164898,
+        "ticks": 7502
+      },
+      {
+        "events": {},
+        "guards": 6823,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 101991,
+        "peak": 145905,
+        "ticks": 6822
+      },
+      {
+        "events": {},
+        "guards": 6191,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 99154,
+        "peak": 132414,
+        "ticks": 6190
+      },
+      {
+        "events": {},
+        "guards": 6507,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 98294,
+        "peak": 132413,
+        "ticks": 6506
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YY066",
+        "outcome": "timeout",
+        "p99": 82243,
+        "peak": 115324,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 5844,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 101953,
+        "peak": 144342,
+        "ticks": 5843
+      },
+      {
+        "events": {},
+        "guards": 6084,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 93694,
+        "peak": 166885,
+        "ticks": 6083
+      },
+      {
+        "events": {},
+        "guards": 6496,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 81095,
+        "peak": 112249,
+        "ticks": 6495
+      },
+      {
+        "events": {},
+        "guards": 6815,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 86847,
+        "peak": 132500,
+        "ticks": 6814
+      }
+    ],
+    "label": "c113-duel-s2-12",
+    "results": "8405ae4322d4b75dbc396c0e8869a8ee406091cf609d7b1132f11e2db199282a",
+    "run": "m3-c113-duel-s2-12-20261230T233457790595Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 28,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 2,
+      "variant": 12
+    },
+    "sha256": "f8bbb29eaf777f1bb3876a1b66783a84b904d32edee87939f1ba079eca5658fe",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "timeout": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 141210,
+      "mirror_wins": 0,
+      "peak": 189806,
+      "ticks": 152125,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6778,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 111386,
+        "peak": 156590,
+        "ticks": 6777
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18037,
+        "key": "YY006",
+        "outcome": "loss",
+        "p99": 107316,
+        "peak": 159428,
+        "ticks": 18036
+      },
+      {
+        "events": {},
+        "guards": 5132,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 78644,
+        "peak": 128497,
+        "ticks": 5131
+      },
+      {
+        "events": {},
+        "guards": 5522,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 81252,
+        "peak": 103163,
+        "ticks": 5521
+      },
+      {
+        "events": {},
+        "guards": 5368,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 80850,
+        "peak": 105444,
+        "ticks": 5367
+      },
+      {
+        "events": {},
+        "guards": 5507,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 83457,
+        "peak": 102971,
+        "ticks": 5506
+      },
+      {
+        "events": {},
+        "guards": 8349,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 100689,
+        "peak": 160331,
+        "ticks": 8348
+      },
+      {
+        "events": {},
+        "guards": 7125,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 97451,
+        "peak": 174803,
+        "ticks": 7124
+      },
+      {
+        "events": {},
+        "guards": 6552,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 143087,
+        "peak": 168726,
+        "ticks": 6551
+      },
+      {
+        "events": {},
+        "guards": 6945,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 122651,
+        "peak": 170340,
+        "ticks": 6944
+      },
+      {
+        "events": {},
+        "guards": 6256,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 99902,
+        "peak": 171181,
+        "ticks": 6255
+      },
+      {
+        "events": {},
+        "guards": 5927,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 95700,
+        "peak": 130382,
+        "ticks": 5926
+      },
+      {
+        "events": {},
+        "guards": 6159,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 94610,
+        "peak": 118085,
+        "ticks": 6158
+      },
+      {
+        "events": {},
+        "guards": 10700,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 78345,
+        "peak": 110361,
+        "ticks": 10699
+      },
+      {
+        "events": {},
+        "guards": 8261,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 108380,
+        "peak": 130837,
+        "ticks": 8260
+      },
+      {
+        "events": {},
+        "guards": 5785,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 86128,
+        "peak": 139139,
+        "ticks": 5784
+      },
+      {
+        "events": {},
+        "guards": 7892,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 68829,
+        "peak": 94814,
+        "ticks": 7891
+      },
+      {
+        "events": {},
+        "guards": 6415,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 80206,
+        "peak": 120893,
+        "ticks": 6414
+      }
+    ],
+    "label": "c113-duel-s2-11",
+    "results": "2c90c9c3d2aa55d99d93f5f7b52580a51c2a56eb4f3e249bcbce245340d62bf8",
+    "run": "m3-c113-duel-s2-11-20261230T233701084053Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 24,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 2,
+      "variant": 11
+    },
+    "sha256": "24b212370599001ba0599d55825740eed0f2f6f5876cc84abe6d2ca7e4b0b710",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 143087,
+      "mirror_wins": 0,
+      "peak": 174803,
+      "ticks": 132692,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19235,
+        "key": "YY005",
+        "outcome": "loss",
+        "p99": 96456,
+        "peak": 151537,
+        "ticks": 19234
+      },
+      {
+        "events": {},
+        "guards": 7551,
+        "key": "YY006",
+        "outcome": "win",
+        "p99": 118374,
+        "peak": 166731,
+        "ticks": 7550
+      },
+      {
+        "events": {},
+        "guards": 4977,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 77931,
+        "peak": 109895,
+        "ticks": 4976
+      },
+      {
+        "events": {},
+        "guards": 5139,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 83237,
+        "peak": 107855,
+        "ticks": 5138
+      },
+      {
+        "events": {},
+        "guards": 5114,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 80330,
+        "peak": 98611,
+        "ticks": 5113
+      },
+      {
+        "events": {},
+        "guards": 5187,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 77959,
+        "peak": 100680,
+        "ticks": 5186
+      },
+      {
+        "events": {},
+        "guards": 7276,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 91659,
+        "peak": 173380,
+        "ticks": 7275
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 98370,
+        "peak": 165646,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 6454,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 138987,
+        "peak": 167305,
+        "ticks": 6453
+      },
+      {
+        "events": {},
+        "guards": 6546,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 121749,
+        "peak": 162663,
+        "ticks": 6545
+      },
+      {
+        "events": {},
+        "guards": 6376,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 96735,
+        "peak": 127870,
+        "ticks": 6375
+      },
+      {
+        "events": {},
+        "guards": 5903,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 94024,
+        "peak": 130416,
+        "ticks": 5902
+      },
+      {
+        "events": {},
+        "guards": 5993,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 98244,
+        "peak": 123374,
+        "ticks": 5992
+      },
+      {
+        "events": {},
+        "guards": 8085,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 72400,
+        "peak": 96711,
+        "ticks": 8084
+      },
+      {
+        "events": {},
+        "guards": 5260,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 90975,
+        "peak": 126069,
+        "ticks": 5259
+      },
+      {
+        "events": {},
+        "guards": 5541,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 86415,
+        "peak": 153489,
+        "ticks": 5540
+      },
+      {
+        "events": {},
+        "guards": 8898,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 62976,
+        "peak": 94699,
+        "ticks": 8897
+      },
+      {
+        "events": {},
+        "guards": 6121,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 83687,
+        "peak": 116674,
+        "ticks": 6120
+      }
+    ],
+    "label": "c113-duel-s2-05",
+    "results": "8da6883012d5f54b757427c3a894f203f71be66b9a991402e6964545325a397a",
+    "run": "m3-c113-duel-s2-05-20261230T233817129314Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 6,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "48bc1410aa7221b928d19766104b291569aa8f84e856689b687c745dfb39b523",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138987,
+      "mirror_wins": 0,
+      "peak": 173380,
+      "ticks": 126732,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6821,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 109358,
+        "peak": 144878,
+        "ticks": 6820
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16757,
+        "key": "YY006",
+        "outcome": "loss",
+        "p99": 92043,
+        "peak": 156558,
+        "ticks": 16756
+      },
+      {
+        "events": {},
+        "guards": 5068,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 78463,
+        "peak": 103732,
+        "ticks": 5067
+      },
+      {
+        "events": {},
+        "guards": 5343,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 85543,
+        "peak": 118044,
+        "ticks": 5342
+      },
+      {
+        "events": {},
+        "guards": 5079,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 80749,
+        "peak": 101217,
+        "ticks": 5078
+      },
+      {
+        "events": {},
+        "guards": 5258,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 80026,
+        "peak": 104170,
+        "ticks": 5257
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13181,
+        "key": "YY037",
+        "outcome": "loss",
+        "p99": 83924,
+        "peak": 161945,
+        "ticks": 13180
+      },
+      {
+        "events": {},
+        "guards": 7525,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 98610,
+        "peak": 167270,
+        "ticks": 7524
+      },
+      {
+        "events": {},
+        "guards": 6533,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 130435,
+        "peak": 169629,
+        "ticks": 6532
+      },
+      {
+        "events": {},
+        "guards": 6784,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 123141,
+        "peak": 150436,
+        "ticks": 6783
+      },
+      {
+        "events": {},
+        "guards": 6252,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 97473,
+        "peak": 153929,
+        "ticks": 6251
+      },
+      {
+        "events": {},
+        "guards": 5908,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 94066,
+        "peak": 130451,
+        "ticks": 5907
+      },
+      {
+        "events": {},
+        "guards": 6025,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 95383,
+        "peak": 122264,
+        "ticks": 6024
+      },
+      {
+        "events": {},
+        "guards": 8544,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 72322,
+        "peak": 94801,
+        "ticks": 8543
+      },
+      {
+        "events": {},
+        "guards": 5295,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 90964,
+        "peak": 125262,
+        "ticks": 5294
+      },
+      {
+        "events": {},
+        "guards": 5415,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 87402,
+        "peak": 143702,
+        "ticks": 5414
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24120,
+        "key": "YY089",
+        "outcome": "loss",
+        "p99": 57606,
+        "peak": 93780,
+        "ticks": 24119
+      },
+      {
+        "events": {},
+        "guards": 16362,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 71293,
+        "peak": 101544,
+        "ticks": 16361
+      }
+    ],
+    "label": "c113-duel-s2-13",
+    "results": "b9f1fe8028696a8091d51b9839cce20eb5fb3dc505d74106facac675fe412dd1",
+    "run": "m3-c113-duel-s2-13-20261230T233940236309Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 9,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 2,
+      "variant": 13
+    },
+    "sha256": "b20dbf18348058fc233cc1662fe03fd1be4de62a58676cb70a267c109133850f",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 15
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 130435,
+      "mirror_wins": 0,
+      "peak": 169629,
+      "ticks": 156252,
+      "total": 18,
+      "wins": 15
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 6372,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 104569,
+        "peak": 146534,
+        "ticks": 6371
+      },
+      {
+        "events": {},
+        "guards": 8694,
+        "key": "YY002",
+        "outcome": "win",
+        "p99": 99462,
+        "peak": 153867,
+        "ticks": 8693
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 102492,
+        "peak": 148990,
+        "ticks": 6050
+      },
+      {
+        "events": {},
+        "guards": 7889,
+        "key": "YY004",
+        "outcome": "win",
+        "p99": 109387,
+        "peak": 162217,
+        "ticks": 7888
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19235,
+        "key": "YY005",
+        "outcome": "loss",
+        "p99": 96456,
+        "peak": 151537,
+        "ticks": 19234
+      },
+      {
+        "events": {},
+        "guards": 7551,
+        "key": "YY006",
+        "outcome": "win",
+        "p99": 118374,
+        "peak": 166731,
+        "ticks": 7550
+      },
+      {
+        "events": {},
+        "guards": 4977,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 77931,
+        "peak": 109895,
+        "ticks": 4976
+      },
+      {
+        "events": {},
+        "guards": 5139,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 83237,
+        "peak": 107855,
+        "ticks": 5138
+      },
+      {
+        "events": {},
+        "guards": 4964,
+        "key": "YY015",
+        "outcome": "win",
+        "p99": 79978,
+        "peak": 106746,
+        "ticks": 4963
+      },
+      {
+        "events": {},
+        "guards": 4935,
+        "key": "YY016",
+        "outcome": "win",
+        "p99": 78802,
+        "peak": 107338,
+        "ticks": 4934
+      },
+      {
+        "events": {},
+        "guards": 4970,
+        "key": "YY017",
+        "outcome": "win",
+        "p99": 74077,
+        "peak": 103144,
+        "ticks": 4969
+      },
+      {
+        "events": {},
+        "guards": 5126,
+        "key": "YY018",
+        "outcome": "win",
+        "p99": 82940,
+        "peak": 115401,
+        "ticks": 5125
+      },
+      {
+        "events": {},
+        "guards": 5114,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 80330,
+        "peak": 98611,
+        "ticks": 5113
+      },
+      {
+        "events": {},
+        "guards": 5187,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 77959,
+        "peak": 100680,
+        "ticks": 5186
+      },
+      {
+        "events": {},
+        "guards": 5053,
+        "key": "YY027",
+        "outcome": "win",
+        "p99": 83029,
+        "peak": 101738,
+        "ticks": 5052
+      },
+      {
+        "events": {},
+        "guards": 5299,
+        "key": "YY028",
+        "outcome": "win",
+        "p99": 81315,
+        "peak": 108337,
+        "ticks": 5298
+      },
+      {
+        "events": {},
+        "guards": 5067,
+        "key": "YY029",
+        "outcome": "win",
+        "p99": 85425,
+        "peak": 103979,
+        "ticks": 5066
+      },
+      {
+        "events": {},
+        "guards": 5370,
+        "key": "YY030",
+        "outcome": "win",
+        "p99": 85391,
+        "peak": 110279,
+        "ticks": 5369
+      },
+      {
+        "events": {},
+        "guards": 7276,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 91659,
+        "peak": 173380,
+        "ticks": 7275
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 98370,
+        "peak": 165646,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YY039",
+        "outcome": "win",
+        "p99": 98213,
+        "peak": 141916,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7750,
+        "key": "YY040",
+        "outcome": "win",
+        "p99": 107722,
+        "peak": 171849,
+        "ticks": 7749
+      },
+      {
+        "events": {},
+        "guards": 7316,
+        "key": "YY041",
+        "outcome": "win",
+        "p99": 94158,
+        "peak": 131768,
+        "ticks": 7315
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YY042",
+        "outcome": "win",
+        "p99": 110569,
+        "peak": 159420,
+        "ticks": 7334
+      },
+      {
+        "events": {},
+        "guards": 6454,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 138987,
+        "peak": 167305,
+        "ticks": 6453
+      },
+      {
+        "events": {},
+        "guards": 6546,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 121749,
+        "peak": 162663,
+        "ticks": 6545
+      },
+      {
+        "events": {},
+        "guards": 6593,
+        "key": "YY051",
+        "outcome": "win",
+        "p99": 125486,
+        "peak": 163475,
+        "ticks": 6592
+      },
+      {
+        "events": {},
+        "guards": 6388,
+        "key": "YY052",
+        "outcome": "win",
+        "p99": 128544,
+        "peak": 181045,
+        "ticks": 6387
+      },
+      {
+        "events": {},
+        "guards": 6173,
+        "key": "YY053",
+        "outcome": "win",
+        "p99": 114181,
+        "peak": 174539,
+        "ticks": 6172
+      },
+      {
+        "events": {},
+        "guards": 6610,
+        "key": "YY054",
+        "outcome": "win",
+        "p99": 124100,
+        "peak": 150895,
+        "ticks": 6609
+      },
+      {
+        "events": {},
+        "guards": 6376,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 96735,
+        "peak": 127870,
+        "ticks": 6375
+      },
+      {
+        "events": {},
+        "guards": 5903,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 94024,
+        "peak": 130416,
+        "ticks": 5902
+      },
+      {
+        "events": {},
+        "guards": 6394,
+        "key": "YY063",
+        "outcome": "win",
+        "p99": 99781,
+        "peak": 152132,
+        "ticks": 6393
+      },
+      {
+        "events": {},
+        "guards": 5936,
+        "key": "YY064",
+        "outcome": "win",
+        "p99": 90217,
+        "peak": 123700,
+        "ticks": 5935
+      },
+      {
+        "events": {},
+        "guards": 5993,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 98244,
+        "peak": 123374,
+        "ticks": 5992
+      },
+      {
+        "events": {},
+        "guards": 8085,
+        "key": "YY066",
+        "outcome": "win",
+        "p99": 72400,
+        "peak": 96711,
+        "ticks": 8084
+      },
+      {
+        "events": {},
+        "guards": 5260,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 90975,
+        "peak": 126069,
+        "ticks": 5259
+      },
+      {
+        "events": {},
+        "guards": 5541,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 86415,
+        "peak": 153489,
+        "ticks": 5540
+      },
+      {
+        "events": {},
+        "guards": 5220,
+        "key": "YY075",
+        "outcome": "win",
+        "p99": 88551,
+        "peak": 118301,
+        "ticks": 5219
+      },
+      {
+        "events": {},
+        "guards": 5452,
+        "key": "YY076",
+        "outcome": "win",
+        "p99": 86062,
+        "peak": 143406,
+        "ticks": 5451
+      },
+      {
+        "events": {},
+        "guards": 5314,
+        "key": "YY077",
+        "outcome": "win",
+        "p99": 87695,
+        "peak": 114691,
+        "ticks": 5313
+      },
+      {
+        "events": {},
+        "guards": 5377,
+        "key": "YY078",
+        "outcome": "win",
+        "p99": 89459,
+        "peak": 147908,
+        "ticks": 5376
+      },
+      {
+        "events": {},
+        "guards": 7364,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 68336,
+        "peak": 96324,
+        "ticks": 7363
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19165,
+        "key": "YY086",
+        "outcome": "loss",
+        "p99": 53141,
+        "peak": 111760,
+        "ticks": 19164
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10873,
+        "key": "YY087",
+        "outcome": "loss",
+        "p99": 59805,
+        "peak": 88363,
+        "ticks": 10872
+      },
+      {
+        "events": {},
+        "guards": 5876,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 84861,
+        "peak": 110923,
+        "ticks": 5875
+      },
+      {
+        "events": {},
+        "guards": 8898,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 62976,
+        "peak": 94699,
+        "ticks": 8897
+      },
+      {
+        "events": {},
+        "guards": 6121,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 83687,
+        "peak": 116674,
+        "ticks": 6120
+      }
+    ],
+    "label": "c113-duel-s3-05",
+    "results": "912ed8aa3439b3099137d522eb88685a5209a8319742415541d06019be5ab92f",
+    "run": "m3-c113-duel-s3-05-20261230T234116648396Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 6,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 21,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 3,
+      "variant": 5
+    },
+    "sha256": "48bc1410aa7221b928d19766104b291569aa8f84e856689b687c745dfb39b523",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 3,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138987,
+      "mirror_wins": 0,
+      "peak": 181045,
+      "ticks": 328536,
+      "total": 48,
+      "wins": 45
+    }
+  },
+  {
+    "change": "Is a response to known Initiates stronger with a coordinated volley, a short halt before first contact, or earlier deployment against a Brute? Hold the public economic opening fixed. Compare on the paired failed approaches, then repeat the leading strategies on all six starting fixtures per board. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 6573,
+        "key": "YY001",
+        "outcome": "win",
+        "p99": 113860,
+        "peak": 165030,
+        "ticks": 6572
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16697,
+        "key": "YY002",
+        "outcome": "loss",
+        "p99": 108318,
+        "peak": 177899,
+        "ticks": 16696
+      },
+      {
+        "events": {},
+        "guards": 6470,
+        "key": "YY003",
+        "outcome": "win",
+        "p99": 111210,
+        "peak": 144329,
+        "ticks": 6469
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17933,
+        "key": "YY004",
+        "outcome": "loss",
+        "p99": 109578,
+        "peak": 161617,
+        "ticks": 17932
+      },
+      {
+        "events": {},
+        "guards": 7232,
+        "key": "YY005",
+        "outcome": "win",
+        "p99": 114904,
+        "peak": 172028,
+        "ticks": 7231
+      },
+      {
+        "events": {},
+        "guards": 7894,
+        "key": "YY006",
+        "outcome": "win",
+        "p99": 120396,
+        "peak": 189806,
+        "ticks": 7893
+      },
+      {
+        "events": {},
+        "guards": 5316,
+        "key": "YY013",
+        "outcome": "win",
+        "p99": 77861,
+        "peak": 110854,
+        "ticks": 5315
+      },
+      {
+        "events": {},
+        "guards": 5508,
+        "key": "YY014",
+        "outcome": "win",
+        "p99": 84498,
+        "peak": 100666,
+        "ticks": 5507
+      },
+      {
+        "events": {},
+        "guards": 5322,
+        "key": "YY015",
+        "outcome": "win",
+        "p99": 82172,
+        "peak": 115565,
+        "ticks": 5321
+      },
+      {
+        "events": {},
+        "guards": 5443,
+        "key": "YY016",
+        "outcome": "win",
+        "p99": 84486,
+        "peak": 100690,
+        "ticks": 5442
+      },
+      {
+        "events": {},
+        "guards": 5321,
+        "key": "YY017",
+        "outcome": "win",
+        "p99": 78189,
+        "peak": 119940,
+        "ticks": 5320
+      },
+      {
+        "events": {},
+        "guards": 5805,
+        "key": "YY018",
+        "outcome": "win",
+        "p99": 82988,
+        "peak": 104016,
+        "ticks": 5804
+      },
+      {
+        "events": {},
+        "guards": 5526,
+        "key": "YY025",
+        "outcome": "win",
+        "p99": 85074,
+        "peak": 110974,
+        "ticks": 5525
+      },
+      {
+        "events": {},
+        "guards": 5980,
+        "key": "YY026",
+        "outcome": "win",
+        "p99": 82889,
+        "peak": 102601,
+        "ticks": 5979
+      },
+      {
+        "events": {},
+        "guards": 5589,
+        "key": "YY027",
+        "outcome": "win",
+        "p99": 84974,
+        "peak": 113548,
+        "ticks": 5588
+      },
+      {
+        "events": {},
+        "guards": 5876,
+        "key": "YY028",
+        "outcome": "win",
+        "p99": 85162,
+        "peak": 108690,
+        "ticks": 5875
+      },
+      {
+        "events": {},
+        "guards": 5480,
+        "key": "YY029",
+        "outcome": "win",
+        "p99": 87346,
+        "peak": 111193,
+        "ticks": 5479
+      },
+      {
+        "events": {},
+        "guards": 5593,
+        "key": "YY030",
+        "outcome": "win",
+        "p99": 89616,
+        "peak": 123144,
+        "ticks": 5592
+      },
+      {
+        "events": {},
+        "guards": 7869,
+        "key": "YY037",
+        "outcome": "win",
+        "p99": 97771,
+        "peak": 178989,
+        "ticks": 7868
+      },
+      {
+        "events": {},
+        "guards": 7769,
+        "key": "YY038",
+        "outcome": "win",
+        "p99": 95420,
+        "peak": 178353,
+        "ticks": 7768
+      },
+      {
+        "events": {},
+        "guards": 7281,
+        "key": "YY039",
+        "outcome": "win",
+        "p99": 104823,
+        "peak": 157118,
+        "ticks": 7280
+      },
+      {
+        "events": {},
+        "guards": 7830,
+        "key": "YY040",
+        "outcome": "win",
+        "p99": 113174,
+        "peak": 190753,
+        "ticks": 7829
+      },
+      {
+        "events": {},
+        "guards": 6898,
+        "key": "YY041",
+        "outcome": "win",
+        "p99": 108186,
+        "peak": 193346,
+        "ticks": 6897
+      },
+      {
+        "events": {},
+        "guards": 7705,
+        "key": "YY042",
+        "outcome": "win",
+        "p99": 126341,
+        "peak": 176788,
+        "ticks": 7704
+      },
+      {
+        "events": {},
+        "guards": 6785,
+        "key": "YY049",
+        "outcome": "win",
+        "p99": 141210,
+        "peak": 174146,
+        "ticks": 6784
+      },
+      {
+        "events": {},
+        "guards": 7503,
+        "key": "YY050",
+        "outcome": "win",
+        "p99": 112074,
+        "peak": 164898,
+        "ticks": 7502
+      },
+      {
+        "events": {},
+        "guards": 6853,
+        "key": "YY051",
+        "outcome": "win",
+        "p99": 127305,
+        "peak": 185825,
+        "ticks": 6852
+      },
+      {
+        "events": {},
+        "guards": 7311,
+        "key": "YY052",
+        "outcome": "win",
+        "p99": 140958,
+        "peak": 199885,
+        "ticks": 7310
+      },
+      {
+        "events": {},
+        "guards": 6787,
+        "key": "YY053",
+        "outcome": "win",
+        "p99": 118656,
+        "peak": 159115,
+        "ticks": 6786
+      },
+      {
+        "events": {},
+        "guards": 7092,
+        "key": "YY054",
+        "outcome": "win",
+        "p99": 130275,
+        "peak": 176686,
+        "ticks": 7091
+      },
+      {
+        "events": {},
+        "guards": 6823,
+        "key": "YY061",
+        "outcome": "win",
+        "p99": 101991,
+        "peak": 145905,
+        "ticks": 6822
+      },
+      {
+        "events": {},
+        "guards": 6191,
+        "key": "YY062",
+        "outcome": "win",
+        "p99": 99154,
+        "peak": 132414,
+        "ticks": 6190
+      },
+      {
+        "events": {},
+        "guards": 6846,
+        "key": "YY063",
+        "outcome": "win",
+        "p99": 103042,
+        "peak": 140405,
+        "ticks": 6845
+      },
+      {
+        "events": {},
+        "guards": 6371,
+        "key": "YY064",
+        "outcome": "win",
+        "p99": 96124,
+        "peak": 126423,
+        "ticks": 6370
+      },
+      {
+        "events": {},
+        "guards": 6507,
+        "key": "YY065",
+        "outcome": "win",
+        "p99": 98294,
+        "peak": 132413,
+        "ticks": 6506
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 40001,
+        "key": "YY066",
+        "outcome": "timeout",
+        "p99": 82243,
+        "peak": 115324,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 5844,
+        "key": "YY073",
+        "outcome": "win",
+        "p99": 101953,
+        "peak": 144342,
+        "ticks": 5843
+      },
+      {
+        "events": {},
+        "guards": 6084,
+        "key": "YY074",
+        "outcome": "win",
+        "p99": 93694,
+        "peak": 166885,
+        "ticks": 6083
+      },
+      {
+        "events": {},
+        "guards": 5777,
+        "key": "YY075",
+        "outcome": "win",
+        "p99": 101429,
+        "peak": 121821,
+        "ticks": 5776
+      },
+      {
+        "events": {},
+        "guards": 6084,
+        "key": "YY076",
+        "outcome": "win",
+        "p99": 92216,
+        "peak": 164688,
+        "ticks": 6083
+      },
+      {
+        "events": {},
+        "guards": 5951,
+        "key": "YY077",
+        "outcome": "win",
+        "p99": 95651,
+        "peak": 154985,
+        "ticks": 5950
+      },
+      {
+        "events": {},
+        "guards": 5630,
+        "key": "YY078",
+        "outcome": "win",
+        "p99": 88363,
+        "peak": 159221,
+        "ticks": 5629
+      },
+      {
+        "events": {},
+        "guards": 6308,
+        "key": "YY085",
+        "outcome": "win",
+        "p99": 79744,
+        "peak": 110045,
+        "ticks": 6307
+      },
+      {
+        "events": {},
+        "guards": 7203,
+        "key": "YY086",
+        "outcome": "win",
+        "p99": 88580,
+        "peak": 136258,
+        "ticks": 7202
+      },
+      {
+        "events": {},
+        "guards": 6687,
+        "key": "YY087",
+        "outcome": "win",
+        "p99": 77327,
+        "peak": 99475,
+        "ticks": 6686
+      },
+      {
+        "events": {},
+        "guards": 6534,
+        "key": "YY088",
+        "outcome": "win",
+        "p99": 89548,
+        "peak": 138426,
+        "ticks": 6533
+      },
+      {
+        "events": {},
+        "guards": 6496,
+        "key": "YY089",
+        "outcome": "win",
+        "p99": 81095,
+        "peak": 112249,
+        "ticks": 6495
+      },
+      {
+        "events": {},
+        "guards": 6815,
+        "key": "YY090",
+        "outcome": "win",
+        "p99": 86847,
+        "peak": 132500,
+        "ticks": 6814
+      }
+    ],
+    "label": "c113-duel-s3-12",
+    "results": "2a9557f93c6fe6903661390fbe8faf8257549b8d3e6e216d8acac6ef3a893e05",
+    "run": "m3-c113-duel-s3-12-20261230T234422361064Z",
+    "settings": {
+      "design": "e24593ee774faeeaacc56b24b2555817c4aa0fd72221629e0034051a7a5d7595",
+      "settings": {
+        "INITIATE_FIRE": 1,
+        "INITIATE_GAP": 0,
+        "INITIATE_GROUP": 28,
+        "INITIATE_ROUTE": 0,
+        "LATE_PRESSURE": 1
+      },
+      "stage": 3,
+      "variant": 12
+    },
+    "sha256": "f8bbb29eaf777f1bb3876a1b66783a84b904d32edee87939f1ba079eca5658fe",
+    "summary": {
+      "counts": {
+        "YY": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 141210,
+      "mirror_wins": 0,
+      "peak": 199885,
+      "ticks": 365345,
+      "total": 48,
+      "wins": 45
+    }
+  }
+]

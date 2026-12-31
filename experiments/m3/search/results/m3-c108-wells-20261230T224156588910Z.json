@@ -1,0 +1,641 @@
+{
+  "design": {
+    "base": {
+      "GI_RESERVE": 19,
+      "WELL_RADIUS2": 25,
+      "WELL_REFINERIES": 2,
+      "WELL_SQUAD": 20
+    },
+    "groups": "AS",
+    "label": "c108-wells",
+    "perfect_tiebreak": true,
+    "question": "Rebalance the GI wave after a player-visible neutral oil investment. Compare one or two working mines, guard strength and deployment for the cost of the first engineer. The second stage adds paired control games. This limited economic cue must be tested separately from any no-well improvement.",
+    "stages": [
+      {
+        "advance": 4,
+        "selection": "1,2,3,4,5,6"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,3,4,5,6,13,14,37,38,49,50,61,62,73,74"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "WELL_SQUAD": 12
+      },
+      {
+        "WELL_SQUAD": 15
+      },
+      {
+        "WELL_SQUAD": 18
+      },
+      {
+        "WELL_SQUAD": 22
+      },
+      {
+        "WELL_SQUAD": 25
+      },
+      {
+        "WELL_SQUAD": 28
+      },
+      {
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 12
+      },
+      {
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 15
+      },
+      {
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 18
+      },
+      {
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 20
+      },
+      {
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 22
+      },
+      {
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 25
+      },
+      {
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 28
+      },
+      {
+        "GI_RESERVE": 12
+      },
+      {
+        "GI_RESERVE": 16
+      },
+      {
+        "GI_RESERVE": 24
+      },
+      {
+        "WELL_RADIUS2": 29
+      },
+      {
+        "WELL_RADIUS2": 21
+      },
+      {
+        "WELL_RADIUS2": 29,
+        "WELL_REFINERIES": 1
+      },
+      {
+        "WELL_RADIUS2": 29,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 15
+      },
+      {
+        "WELL_RADIUS2": 29,
+        "WELL_REFINERIES": 1,
+        "WELL_SQUAD": 24
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        14,
+        6,
+        17,
+        5
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 14,
+          "params": {
+            "GI_RESERVE": 12,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-15-20261230T230310338231Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            65277
+          ],
+          "sha": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa"
+        },
+        {
+          "index": 6,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-07-20261230T225137851043Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            65808
+          ],
+          "sha": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4"
+        },
+        {
+          "index": 17,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 29,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-18-20261230T230659743261Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            73282
+          ],
+          "sha": "03e0885bb5aa0e776cf9142d58c13fcc901447b5759e2b7161199a4cddade8fa"
+        },
+        {
+          "index": 5,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-06-20261230T225010355506Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            109822
+          ],
+          "sha": "a73cf616f8a1a46493f9bfdf0dda513abf2fb775eb100cfcf69dd2171baae843"
+        },
+        {
+          "index": 0,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-01-20261230T224203107436Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            51989
+          ],
+          "sha": "255a4e6b41da63e952d0ce83db355f1a57a240890c931ad4a2f5ce4a4f6f7ebc"
+        },
+        {
+          "index": 4,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-05-20261230T224820685915Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            43315
+          ],
+          "sha": "35026a52f38905d428a43c0094ab80d4911b20d7d1f718fda829a470bcf6313f"
+        },
+        {
+          "index": 15,
+          "params": {
+            "GI_RESERVE": 16,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-16-20261230T230407994925Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            46874
+          ],
+          "sha": "93c0b0b00df75bf51b6d6bf46260fc7f03b61883a12b05f8984f60732a5ebb54"
+        },
+        {
+          "index": 16,
+          "params": {
+            "GI_RESERVE": 24,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-17-20261230T230524912120Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            49540
+          ],
+          "sha": "1f30cb9c91dcb57ab55069a3f0bcae5acd81d86c4d1d2d2ad524a0c94610cd24"
+        },
+        {
+          "index": 3,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-04-20261230T224645232925Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            77932
+          ],
+          "sha": "b271cf3632e7f86fd0ffe63cab0535e43e30a840bd785ed81757dc696a096add"
+        },
+        {
+          "index": 7,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-08-20261230T225237361503Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            28648
+          ],
+          "sha": "c9bdf753f7922883a18704ac9d27d6734978ff45fc9920a7fd3243242cc3bd4f"
+        },
+        {
+          "index": 19,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 29,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-20-20261230T230922989727Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29800
+          ],
+          "sha": "171e3f38cf57f2d342f71fb6832aad3d27376d94f9e28564b7e2b2327f8b3698"
+        },
+        {
+          "index": 10,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-11-20261230T225655712114Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            31046
+          ],
+          "sha": "02e8f11fe95f44fbe1f56c97b8284e4302e9766af9d60795066589ae66cdca18"
+        },
+        {
+          "index": 20,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 29,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-21-20261230T231043967489Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            47417
+          ],
+          "sha": "69bbed468062f2f271f96061eb23724527e91d7352fd490f36622384558168e3"
+        },
+        {
+          "index": 12,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-13-20261230T230020798882Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            57043
+          ],
+          "sha": "0b9eb2feaf4aa80faa7e9fad819139fb5977280782b72840075e7e7c291bda27"
+        },
+        {
+          "index": 21,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 29,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 24
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-22-20261230T231235346744Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            60963
+          ],
+          "sha": "116f39886a6463fb0f8ae29ac80cf0b269031624d585d14c620b96a82f991643"
+        },
+        {
+          "index": 18,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 21,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-19-20261230T230759108681Z",
+          "score": [
+            0,
+            -3,
+            0,
+            23909
+          ],
+          "sha": "4a562ba0fe7f40ac396c29193a9ad24023bc343a975bd4e7ee67d80e502f2651"
+        },
+        {
+          "index": 2,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-03-20261230T224501923098Z",
+          "score": [
+            0,
+            -3,
+            0,
+            56260
+          ],
+          "sha": "d90a2070e1f0d22411d2e967e49e7ba639af3bc6230c04f3aac7021c93a58798"
+        },
+        {
+          "index": 13,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-14-20261230T230159064393Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            18821
+          ],
+          "sha": "193a8af4eb0b6814f8a46966319285fb42dd2660db412a0e329de7437cc3f1dd"
+        },
+        {
+          "index": 8,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-09-20261230T225353538853Z",
+          "score": [
+            0,
+            -2,
+            0,
+            16357
+          ],
+          "sha": "c3418005cbc1a3bd56c49156bc8612d6524915ca4eeca5f07283c0fcd43849c9"
+        },
+        {
+          "index": 1,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-02-20261230T224320629214Z",
+          "score": [
+            0,
+            -2,
+            0,
+            16420
+          ],
+          "sha": "c5236e57b2a9f1a38cccf83e14ebf2f299c6ede556a7bddb0978a6a5ef7f2bf2"
+        },
+        {
+          "index": 11,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-12-20261230T225834027135Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12561
+          ],
+          "sha": "6540fc97a0724ab7334e50ecb06334c8eff9ff90bedda09e32410d7fb3e0606b"
+        },
+        {
+          "index": 9,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 1,
+            "WELL_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s1-10-20261230T225510916048Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "6f915bd8666e9905a0d169c34891929f250039fbe46453d0957a38f7ef056d99"
+        }
+      ]
+    },
+    {
+      "advance": [
+        14,
+        6
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 14,
+          "params": {
+            "GI_RESERVE": 12,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s2-15-20261230T231352434540Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            135104
+          ],
+          "sha": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa"
+        },
+        {
+          "index": 6,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s2-07-20261230T231527481455Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            135635
+          ],
+          "sha": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4"
+        },
+        {
+          "index": 17,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 29,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s2-18-20261230T231716066530Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            143109
+          ],
+          "sha": "03e0885bb5aa0e776cf9142d58c13fcc901447b5759e2b7161199a4cddade8fa"
+        },
+        {
+          "index": 5,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s2-06-20261230T231848149219Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            179649
+          ],
+          "sha": "a73cf616f8a1a46493f9bfdf0dda513abf2fb775eb100cfcf69dd2171baae843"
+        }
+      ]
+    },
+    {
+      "advance": [
+        14
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 14,
+          "params": {
+            "GI_RESERVE": 12,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s3-15-20261230T232052838269Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            355172
+          ],
+          "sha": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa"
+        },
+        {
+          "index": 6,
+          "params": {
+            "GI_RESERVE": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c108-wells-s3-07-20261230T232451225989Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            355703
+          ],
+          "sha": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c108-wells-20261230T224156588910Z"
+}

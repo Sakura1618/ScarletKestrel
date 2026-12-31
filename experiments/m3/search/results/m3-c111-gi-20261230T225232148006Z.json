@@ -1,0 +1,590 @@
+{
+  "design": {
+    "base": {
+      "SCREEN_RADIUS2": 29,
+      "SCREEN_SQUAD": 20
+    },
+    "groups": "AS",
+    "label": "c111-gi",
+    "perfect_tiebreak": true,
+    "question": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "37,38,41,42,49,50,51,52,53,54"
+      },
+      {
+        "advance": 3,
+        "selection": "13,14,25,26,39,40,49,50,51,52,61,62,73,74,85,86,87,88"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "SCREEN_SQUAD": 11
+      },
+      {
+        "SCREEN_SQUAD": 12
+      },
+      {
+        "SCREEN_SQUAD": 13
+      },
+      {
+        "SCREEN_SQUAD": 14
+      },
+      {
+        "SCREEN_SQUAD": 15
+      },
+      {
+        "SCREEN_SQUAD": 16
+      },
+      {
+        "SCREEN_SQUAD": 17
+      },
+      {
+        "SCREEN_SQUAD": 18
+      },
+      {
+        "SCREEN_SQUAD": 19
+      },
+      {
+        "SCREEN_SQUAD": 21
+      },
+      {
+        "SCREEN_SQUAD": 22
+      },
+      {
+        "SCREEN_SQUAD": 23
+      },
+      {
+        "SCREEN_SQUAD": 24
+      },
+      {
+        "SCREEN_SQUAD": 26
+      },
+      {
+        "SCREEN_RADIUS2": 26
+      },
+      {
+        "SCREEN_RADIUS2": 32
+      },
+      {
+        "SCREEN_RADIUS2": 26,
+        "SCREEN_SQUAD": 12
+      },
+      {
+        "SCREEN_RADIUS2": 32,
+        "SCREEN_SQUAD": 12
+      },
+      {
+        "SCREEN_RADIUS2": 26,
+        "SCREEN_SQUAD": 15
+      },
+      {
+        "SCREEN_RADIUS2": 32,
+        "SCREEN_SQUAD": 18
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        0,
+        18,
+        17,
+        15,
+        10
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-01-20261230T225238488830Z",
+          "score": [
+            0,
+            -9,
+            -4,
+            80895
+          ],
+          "sha": "255a4e6b41da63e952d0ce83db355f1a57a240890c931ad4a2f5ce4a4f6f7ebc"
+        },
+        {
+          "index": 18,
+          "params": {
+            "SCREEN_RADIUS2": 32,
+            "SCREEN_SQUAD": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-19-20261230T232811706281Z",
+          "score": [
+            0,
+            -8,
+            -3,
+            64871
+          ],
+          "sha": "edd96b158a8bca12c572b861d1d275caafa8ef88ef168207b28433aa751383be"
+        },
+        {
+          "index": 17,
+          "params": {
+            "SCREEN_RADIUS2": 26,
+            "SCREEN_SQUAD": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-18-20261230T232614959118Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            56967
+          ],
+          "sha": "ca61cb9f562ea46194dda60b7639ecf5422f2c032a6a08c8064d7ac9eb61b6f5"
+        },
+        {
+          "index": 15,
+          "params": {
+            "SCREEN_RADIUS2": 26,
+            "SCREEN_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-16-20261230T232200173000Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            61946
+          ],
+          "sha": "0b6a329ab60a1c3350ed96addbe1ac47033d25a5d42fa4b44482fe8825e8a608"
+        },
+        {
+          "index": 10,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 21
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-11-20261230T231135416395Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            64593
+          ],
+          "sha": "acdfae6cce8dc9bc42c336ef59589745b82de3dc31f58713aa02075d7596e97c"
+        },
+        {
+          "index": 19,
+          "params": {
+            "SCREEN_RADIUS2": 26,
+            "SCREEN_SQUAD": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-20-20261230T232958759374Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            52696
+          ],
+          "sha": "2416838de0db1c98c0e5b574cca1c11c2a6bd04a8a30347a26297031492901c4"
+        },
+        {
+          "index": 13,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 24
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-14-20261230T231739545552Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            49545
+          ],
+          "sha": "eb7848ce6698e28cc1d9998250625c23dea301b6150a76e6fc717e1d8acef56c"
+        },
+        {
+          "index": 16,
+          "params": {
+            "SCREEN_RADIUS2": 32,
+            "SCREEN_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-17-20261230T232417711769Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            52339
+          ],
+          "sha": "9929516d7579ea1a51e6cc78e55146cbbffa228130d23056a6b8c1deef6354f9"
+        },
+        {
+          "index": 11,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-12-20261230T231332773576Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            54838
+          ],
+          "sha": "6c0fa3631cc55b7ea73203b95cbdf54739494a4d91587d217999e92b1051f024"
+        },
+        {
+          "index": 2,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-03-20261230T225614192063Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            47180
+          ],
+          "sha": "d89b5c23d69cb20711ee6a5828e783a1111d3cac3e006ea07ca9be4180a64432"
+        },
+        {
+          "index": 9,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 19
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-10-20261230T230930156532Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            41535
+          ],
+          "sha": "02be5e481ab88f034fca83dac1eb17fdac9a5048f9ffd6c18d39251fcf4fd8be"
+        },
+        {
+          "index": 8,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-09-20261230T230731848100Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            43641
+          ],
+          "sha": "285661803ccdbdda81be327688bd9b42ab53e49155736e943ccccf61a80003a3"
+        },
+        {
+          "index": 5,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-06-20261230T230210883379Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            52704
+          ],
+          "sha": "2f31234ffb880f62c0532f59852cc750670b677eee13b82917cad31f949c7cd5"
+        },
+        {
+          "index": 1,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-02-20261230T225440352225Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            38280
+          ],
+          "sha": "8ecb8f64f0d9f3132738db9c48414bd68abb0529a7edc607f417f80efa5ec32e"
+        },
+        {
+          "index": 6,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-07-20261230T230351294737Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            39542
+          ],
+          "sha": "bbc41d976e4c8b8ed1a2f3b1f47c3a6caff7c6fc2dd6b441aa16814d7f084ea0"
+        },
+        {
+          "index": 3,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 13
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-04-20261230T225751270677Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            41045
+          ],
+          "sha": "55d9f017f504a3480ed3892326e111d1db3e10eb9d90db061f76f100a7cdc008"
+        },
+        {
+          "index": 12,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 23
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-13-20261230T231528971989Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            47078
+          ],
+          "sha": "f1aba4b524cfafcb2853d22dab5a0190c6c2eaa4b57eb4c388e73df34c43aeed"
+        },
+        {
+          "index": 7,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 17
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-08-20261230T230547359186Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            47429
+          ],
+          "sha": "6102edb8e96770a15496a255452c6ba4c2f9e25aae2bd7573d4c30b61127d29e"
+        },
+        {
+          "index": 20,
+          "params": {
+            "SCREEN_RADIUS2": 32,
+            "SCREEN_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-21-20261230T233202714278Z",
+          "score": [
+            0,
+            -4,
+            0,
+            30939
+          ],
+          "sha": "fde5cda744a5f3fa0de04f8d9d6d55c3aecab66b3716d95d765ba2c7b4e4f42c"
+        },
+        {
+          "index": 4,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 14
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-05-20261230T230001362520Z",
+          "score": [
+            0,
+            -3,
+            0,
+            24443
+          ],
+          "sha": "58efd83310af6cd5558baf8c66cc0814cd76686ee71294018c464ec38e1539ae"
+        },
+        {
+          "index": 14,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 26
+          },
+          "prior_perfect": true,
+          "run": "m3-c111-gi-s1-15-20261230T231929419505Z",
+          "score": [
+            0,
+            -3,
+            0,
+            25475
+          ],
+          "sha": "03d51200726991dfd3783e4aae9b671676a3711acca9c62e5f401511c2df310b"
+        }
+      ]
+    },
+    {
+      "advance": [
+        15,
+        0,
+        17
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 15,
+          "params": {
+            "SCREEN_RADIUS2": 26,
+            "SCREEN_SQUAD": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c111-gi-s2-16-20261230T233854452799Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            119378
+          ],
+          "sha": "0b6a329ab60a1c3350ed96addbe1ac47033d25a5d42fa4b44482fe8825e8a608"
+        },
+        {
+          "index": 0,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c111-gi-s2-01-20261230T233406079249Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            119415
+          ],
+          "sha": "255a4e6b41da63e952d0ce83db355f1a57a240890c931ad4a2f5ce4a4f6f7ebc"
+        },
+        {
+          "index": 17,
+          "params": {
+            "SCREEN_RADIUS2": 26,
+            "SCREEN_SQUAD": 12
+          },
+          "prior_perfect": false,
+          "run": "m3-c111-gi-s2-18-20261230T233716361567Z",
+          "score": [
+            0,
+            -16,
+            -7,
+            103949
+          ],
+          "sha": "ca61cb9f562ea46194dda60b7639ecf5422f2c032a6a08c8064d7ac9eb61b6f5"
+        },
+        {
+          "index": 10,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 21
+          },
+          "prior_perfect": false,
+          "run": "m3-c111-gi-s2-11-20261230T234016242329Z",
+          "score": [
+            0,
+            -15,
+            -6,
+            99599
+          ],
+          "sha": "acdfae6cce8dc9bc42c336ef59589745b82de3dc31f58713aa02075d7596e97c"
+        },
+        {
+          "index": 18,
+          "params": {
+            "SCREEN_RADIUS2": 32,
+            "SCREEN_SQUAD": 12
+          },
+          "prior_perfect": false,
+          "run": "m3-c111-gi-s2-19-20261230T233524926129Z",
+          "score": [
+            0,
+            -15,
+            -6,
+            104374
+          ],
+          "sha": "edd96b158a8bca12c572b861d1d275caafa8ef88ef168207b28433aa751383be"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c111-gi-s3-01-20261230T234537896848Z",
+          "score": [
+            0,
+            -46,
+            -22,
+            341884
+          ],
+          "sha": "255a4e6b41da63e952d0ce83db355f1a57a240890c931ad4a2f5ce4a4f6f7ebc"
+        },
+        {
+          "index": 15,
+          "params": {
+            "SCREEN_RADIUS2": 26,
+            "SCREEN_SQUAD": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c111-gi-s3-16-20261230T234201832414Z",
+          "score": [
+            0,
+            -44,
+            -20,
+            317209
+          ],
+          "sha": "0b6a329ab60a1c3350ed96addbe1ac47033d25a5d42fa4b44482fe8825e8a608"
+        },
+        {
+          "index": 17,
+          "params": {
+            "SCREEN_RADIUS2": 26,
+            "SCREEN_SQUAD": 12
+          },
+          "prior_perfect": false,
+          "run": "m3-c111-gi-s3-18-20261230T234919279770Z",
+          "score": [
+            0,
+            -43,
+            -19,
+            293971
+          ],
+          "sha": "ca61cb9f562ea46194dda60b7639ecf5422f2c032a6a08c8064d7ac9eb61b6f5"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c111-gi-20261230T225232148006Z"
+}

@@ -1,0 +1,5275 @@
+[
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91786,
+        "peak": 115517,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77556,
+        "peak": 118233,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95636,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81044,
+        "peak": 131069,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93141,
+        "peak": 128646,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c111-gi-s1-01",
+    "results": "0960588040be5b660b89a629218a477a697abba933d3832e18c19a1718fba66f",
+    "run": "m3-c111-gi-s1-01-20261230T225238488830Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "255a4e6b41da63e952d0ce83db355f1a57a240890c931ad4a2f5ce4a4f6f7ebc",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 99846,
+      "total": 10,
+      "wins": 9
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19794,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 66508,
+        "peak": 106807,
+        "ticks": 19793
+      },
+      {
+        "events": {},
+        "guards": 7974,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 74323,
+        "peak": 109767,
+        "ticks": 7973
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18264,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 67535,
+        "peak": 112770,
+        "ticks": 18263
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11963,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 68771,
+        "peak": 98725,
+        "ticks": 11962
+      },
+      {
+        "events": {},
+        "guards": 9680,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 80334,
+        "peak": 115575,
+        "ticks": 9679
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21692,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 82934,
+        "peak": 122232,
+        "ticks": 21691
+      },
+      {
+        "events": {},
+        "guards": 6726,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 88728,
+        "peak": 120371,
+        "ticks": 6725
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20684,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 84615,
+        "peak": 127530,
+        "ticks": 20683
+      },
+      {
+        "events": {},
+        "guards": 6289,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 87781,
+        "peak": 118751,
+        "ticks": 6288
+      },
+      {
+        "events": {},
+        "guards": 7616,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 93856,
+        "peak": 115978,
+        "ticks": 7615
+      }
+    ],
+    "label": "c111-gi-s1-02",
+    "results": "156d127aea095790734cf23b199341300127750538be2702a929d68b9d8d212b",
+    "run": "m3-c111-gi-s1-02-20261230T225440352225Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 11
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "8ecb8f64f0d9f3132738db9c48414bd68abb0529a7edc607f417f80efa5ec32e",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 93856,
+      "mirror_wins": 0,
+      "peak": 127530,
+      "ticks": 130672,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6935,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 80987,
+        "peak": 107170,
+        "ticks": 6934
+      },
+      {
+        "events": {},
+        "guards": 7973,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 73729,
+        "peak": 102582,
+        "ticks": 7972
+      },
+      {
+        "events": {},
+        "guards": 6934,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 86602,
+        "peak": 116406,
+        "ticks": 6933
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16302,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 64703,
+        "peak": 99803,
+        "ticks": 16301
+      },
+      {
+        "events": {},
+        "guards": 9200,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 81096,
+        "peak": 119489,
+        "ticks": 9199
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22156,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 73139,
+        "peak": 130365,
+        "ticks": 22155
+      },
+      {
+        "events": {},
+        "guards": 6810,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 88415,
+        "peak": 120591,
+        "ticks": 6809
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18727,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 73291,
+        "peak": 127759,
+        "ticks": 18726
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19783,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 81678,
+        "peak": 120476,
+        "ticks": 19782
+      },
+      {
+        "events": {},
+        "guards": 9334,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 92504,
+        "peak": 118641,
+        "ticks": 9333
+      }
+    ],
+    "label": "c111-gi-s1-03",
+    "results": "b9edd8c6bb6e16ad414cead198cc37364e649477e3d902f981c49018ed29ff79",
+    "run": "m3-c111-gi-s1-03-20261230T225614192063Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 12
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "d89b5c23d69cb20711ee6a5828e783a1111d3cac3e006ea07ca9be4180a64432",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 92504,
+      "mirror_wins": 0,
+      "peak": 130365,
+      "ticks": 124144,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17484,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 64405,
+        "peak": 109640,
+        "ticks": 17483
+      },
+      {
+        "events": {},
+        "guards": 7573,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 75251,
+        "peak": 103422,
+        "ticks": 7572
+      },
+      {
+        "events": {},
+        "guards": 7315,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91180,
+        "peak": 116499,
+        "ticks": 7314
+      },
+      {
+        "events": {},
+        "guards": 8967,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 73986,
+        "peak": 109254,
+        "ticks": 8966
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20392,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 73440,
+        "peak": 120090,
+        "ticks": 20391
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20381,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 78919,
+        "peak": 128561,
+        "ticks": 20380
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20046,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83512,
+        "peak": 120438,
+        "ticks": 20045
+      },
+      {
+        "events": {},
+        "guards": 9490,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 99485,
+        "peak": 129837,
+        "ticks": 9489
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20268,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 74370,
+        "peak": 122230,
+        "ticks": 20267
+      },
+      {
+        "events": {},
+        "guards": 7705,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 93734,
+        "peak": 123615,
+        "ticks": 7704
+      }
+    ],
+    "label": "c111-gi-s1-04",
+    "results": "7c84e796583473f14979f213ea6787155a5d9cbb1ad7a429bb7c1194dddd4526",
+    "run": "m3-c111-gi-s1-04-20261230T225751270677Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 13
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "55d9f017f504a3480ed3892326e111d1db3e10eb9d90db061f76f100a7cdc008",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99485,
+      "mirror_wins": 0,
+      "peak": 129837,
+      "ticks": 139611,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18202,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 64492,
+        "peak": 109606,
+        "ticks": 18201
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 82339,
+        "peak": 102798,
+        "ticks": 7771
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19966,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 61747,
+        "peak": 115368,
+        "ticks": 19965
+      },
+      {
+        "events": {},
+        "guards": 8385,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 75830,
+        "peak": 106433,
+        "ticks": 8384
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18754,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 86280,
+        "peak": 124750,
+        "ticks": 18753
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16304,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 82182,
+        "peak": 122073,
+        "ticks": 16303
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20442,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 75981,
+        "peak": 124000,
+        "ticks": 20441
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22047,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 89832,
+        "peak": 132686,
+        "ticks": 22046
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26433,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 83578,
+        "peak": 125742,
+        "ticks": 26432
+      },
+      {
+        "events": {},
+        "guards": 8289,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94701,
+        "peak": 126927,
+        "ticks": 8288
+      }
+    ],
+    "label": "c111-gi-s1-05",
+    "results": "3e228b537d51213f355a13613fad3b53587972c54d94447b18eace96ab210f14",
+    "run": "m3-c111-gi-s1-05-20261230T230001362520Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 14
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "58efd83310af6cd5558baf8c66cc0814cd76686ee71294018c464ec38e1539ae",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 7,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94701,
+      "mirror_wins": 0,
+      "peak": 132686,
+      "ticks": 166584,
+      "total": 10,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 17328,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 63040,
+        "peak": 104758,
+        "ticks": 17327
+      },
+      {
+        "events": {},
+        "guards": 7850,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 80421,
+        "peak": 112087,
+        "ticks": 7849
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17148,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 62427,
+        "peak": 115368,
+        "ticks": 17147
+      },
+      {
+        "events": {},
+        "guards": 10902,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 74459,
+        "peak": 115215,
+        "ticks": 10901
+      },
+      {
+        "events": {},
+        "guards": 8960,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 82263,
+        "peak": 120838,
+        "ticks": 8959
+      },
+      {
+        "events": {},
+        "guards": 7669,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 101986,
+        "peak": 124754,
+        "ticks": 7668
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 15451,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83029,
+        "peak": 126373,
+        "ticks": 15450
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21856,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 74560,
+        "peak": 130106,
+        "ticks": 21855
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19826,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 82162,
+        "peak": 125091,
+        "ticks": 19825
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15240,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 86101,
+        "peak": 123796,
+        "ticks": 15239
+      }
+    ],
+    "label": "c111-gi-s1-06",
+    "results": "9bc984a9965227750dbb14c31e7eac633e02850ace39af16bba2b4ce33744b0f",
+    "run": "m3-c111-gi-s1-06-20261230T230210883379Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 15
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "2f31234ffb880f62c0532f59852cc750670b677eee13b82917cad31f949c7cd5",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101986,
+      "mirror_wins": 0,
+      "peak": 130106,
+      "ticks": 142220,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13158,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 74151,
+        "peak": 109196,
+        "ticks": 13157
+      },
+      {
+        "events": {},
+        "guards": 8602,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 73043,
+        "peak": 110072,
+        "ticks": 8601
+      },
+      {
+        "events": {},
+        "guards": 6810,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 89782,
+        "peak": 116166,
+        "ticks": 6809
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20536,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 71551,
+        "peak": 119991,
+        "ticks": 20535
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20601,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 87315,
+        "peak": 123968,
+        "ticks": 20600
+      },
+      {
+        "events": {},
+        "guards": 8985,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 100170,
+        "peak": 131162,
+        "ticks": 8984
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20705,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 79678,
+        "peak": 126102,
+        "ticks": 20704
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS052",
+        "outcome": "timeout",
+        "p99": 45010,
+        "peak": 133977,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 7897,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 92302,
+        "peak": 123439,
+        "ticks": 7896
+      },
+      {
+        "events": {},
+        "guards": 7253,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 93132,
+        "peak": 120799,
+        "ticks": 7252
+      }
+    ],
+    "label": "c111-gi-s1-07",
+    "results": "67d694bcbab7f7292eacbc5fe1ff6b152036ef0ba40594f7f3aaaf8409d0dd17",
+    "run": "m3-c111-gi-s1-07-20261230T230351294737Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 16
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "bbc41d976e4c8b8ed1a2f3b1f47c3a6caff7c6fc2dd6b441aa16814d7f084ea0",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100170,
+      "mirror_wins": 0,
+      "peak": 133977,
+      "ticks": 154538,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 13033,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 72642,
+        "peak": 110351,
+        "ticks": 13032
+      },
+      {
+        "events": {},
+        "guards": 8293,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 77572,
+        "peak": 97297,
+        "ticks": 8292
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "AS041",
+        "outcome": "timeout",
+        "p99": 43298,
+        "peak": 116906,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 8802,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 72331,
+        "peak": 107715,
+        "ticks": 8801
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18887,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 78179,
+        "peak": 122377,
+        "ticks": 18886
+      },
+      {
+        "events": {},
+        "guards": 8306,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 102060,
+        "peak": 130087,
+        "ticks": 8305
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17338,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77061,
+        "peak": 124511,
+        "ticks": 17337
+      },
+      {
+        "events": {},
+        "guards": 9000,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 100222,
+        "peak": 132154,
+        "ticks": 8999
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22362,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 82468,
+        "peak": 123446,
+        "ticks": 22361
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14489,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 87729,
+        "peak": 124948,
+        "ticks": 14488
+      }
+    ],
+    "label": "c111-gi-s1-08",
+    "results": "d7e1dfa1f23845ab3b61721b040fc12c0a174f15c81dcdb7b7b8aa3cf085438b",
+    "run": "m3-c111-gi-s1-08-20261230T230547359186Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 17
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "6102edb8e96770a15496a255452c6ba4c2f9e25aae2bd7573d4c30b61127d29e",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102060,
+      "mirror_wins": 0,
+      "peak": 132154,
+      "ticks": 160501,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7491,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82765,
+        "peak": 110713,
+        "ticks": 7490
+      },
+      {
+        "events": {},
+        "guards": 8779,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 83825,
+        "peak": 108207,
+        "ticks": 8778
+      },
+      {
+        "events": {},
+        "guards": 7406,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 90501,
+        "peak": 116892,
+        "ticks": 7405
+      },
+      {
+        "events": {},
+        "guards": 8374,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 74470,
+        "peak": 104248,
+        "ticks": 8373
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22527,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 80553,
+        "peak": 125077,
+        "ticks": 22526
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19454,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 81397,
+        "peak": 130614,
+        "ticks": 19453
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 16133,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83474,
+        "peak": 123641,
+        "ticks": 16132
+      },
+      {
+        "events": {},
+        "guards": 11596,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 91192,
+        "peak": 114520,
+        "ticks": 11595
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26148,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 80809,
+        "peak": 124307,
+        "ticks": 26147
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15079,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 90366,
+        "peak": 125753,
+        "ticks": 15078
+      }
+    ],
+    "label": "c111-gi-s1-09",
+    "results": "7eaaa69a39cfd930139ce3a80dcbb1586bfbd8a10c910fec2b957bad7bbe06ba",
+    "run": "m3-c111-gi-s1-09-20261230T230731848100Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "285661803ccdbdda81be327688bd9b42ab53e49155736e943ccccf61a80003a3",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 91192,
+      "mirror_wins": 0,
+      "peak": 130614,
+      "ticks": 142977,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20988,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 63259,
+        "peak": 110753,
+        "ticks": 20987
+      },
+      {
+        "events": {},
+        "guards": 8110,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 77604,
+        "peak": 107640,
+        "ticks": 8109
+      },
+      {
+        "events": {},
+        "guards": 7622,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91804,
+        "peak": 117092,
+        "ticks": 7621
+      },
+      {
+        "events": {},
+        "guards": 8374,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 74470,
+        "peak": 104248,
+        "ticks": 8373
+      },
+      {
+        "events": {},
+        "guards": 8229,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 91940,
+        "peak": 127215,
+        "ticks": 8228
+      },
+      {
+        "events": {},
+        "guards": 9205,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 100728,
+        "peak": 128360,
+        "ticks": 9204
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24135,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 76220,
+        "peak": 128547,
+        "ticks": 24134
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23788,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 73955,
+        "peak": 121382,
+        "ticks": 23787
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23364,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 83570,
+        "peak": 125112,
+        "ticks": 23363
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19641,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 77535,
+        "peak": 125337,
+        "ticks": 19640
+      }
+    ],
+    "label": "c111-gi-s1-10",
+    "results": "ad06acc86e090f6c2744b6dfbd2a11d958f88a8fec593c52f68734c4b3e7af59",
+    "run": "m3-c111-gi-s1-10-20261230T230930156532Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 19
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "02be5e481ab88f034fca83dac1eb17fdac9a5048f9ffd6c18d39251fcf4fd8be",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100728,
+      "mirror_wins": 0,
+      "peak": 128547,
+      "ticks": 153446,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9442,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 80064,
+        "peak": 111657,
+        "ticks": 9441
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 8979,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 90847,
+        "peak": 118546,
+        "ticks": 8978
+      },
+      {
+        "events": {},
+        "guards": 8813,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 80779,
+        "peak": 112371,
+        "ticks": 8812
+      },
+      {
+        "events": {},
+        "guards": 7898,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 97798,
+        "peak": 128282,
+        "ticks": 7897
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21171,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 81329,
+        "peak": 136776,
+        "ticks": 21170
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19197,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 87634,
+        "peak": 127984,
+        "ticks": 19196
+      },
+      {
+        "events": {},
+        "guards": 10096,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 95575,
+        "peak": 121255,
+        "ticks": 10095
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26250,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76739,
+        "peak": 122401,
+        "ticks": 26249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94651,
+        "peak": 125434,
+        "ticks": 10952
+      }
+    ],
+    "label": "c111-gi-s1-11",
+    "results": "b45e2b5cd2706376970e2c946448f7a08dd3de4b08ffb202bfe21d5adf3d577a",
+    "run": "m3-c111-gi-s1-11-20261230T231135416395Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 21
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "acdfae6cce8dc9bc42c336ef59589745b82de3dc31f58713aa02075d7596e97c",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97798,
+      "mirror_wins": 0,
+      "peak": 136776,
+      "ticks": 131208,
+      "total": 10,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9442,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 80064,
+        "peak": 111657,
+        "ticks": 9441
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 8979,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 90847,
+        "peak": 118546,
+        "ticks": 8978
+      },
+      {
+        "events": {},
+        "guards": 9016,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 82011,
+        "peak": 122400,
+        "ticks": 9015
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20859,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 89776,
+        "peak": 129624,
+        "ticks": 20858
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21171,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 81329,
+        "peak": 136776,
+        "ticks": 21170
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20516,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 82560,
+        "peak": 126901,
+        "ticks": 20515
+      },
+      {
+        "events": {},
+        "guards": 10096,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 95575,
+        "peak": 121255,
+        "ticks": 10095
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21368,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 75158,
+        "peak": 126901,
+        "ticks": 21367
+      },
+      {
+        "events": {},
+        "guards": 8892,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 97678,
+        "peak": 123694,
+        "ticks": 8891
+      }
+    ],
+    "label": "c111-gi-s1-12",
+    "results": "7415958964d77cd07016329b27524d7bb03f166b7992892bfd3f5b26f6b14d52",
+    "run": "m3-c111-gi-s1-12-20261230T231332773576Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 22
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "6c0fa3631cc55b7ea73203b95cbdf54739494a4d91587d217999e92b1051f024",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97678,
+      "mirror_wins": 0,
+      "peak": 136776,
+      "ticks": 138748,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24640,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 52220,
+        "peak": 111828,
+        "ticks": 24639
+      },
+      {
+        "events": {},
+        "guards": 8286,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 81688,
+        "peak": 107487,
+        "ticks": 8285
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 82756,
+        "peak": 118249,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 8862,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 80768,
+        "peak": 114998,
+        "ticks": 8861
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20859,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 89776,
+        "peak": 129624,
+        "ticks": 20858
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21171,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 81329,
+        "peak": 136776,
+        "ticks": 21170
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20516,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 82560,
+        "peak": 126901,
+        "ticks": 20515
+      },
+      {
+        "events": {},
+        "guards": 10096,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 95575,
+        "peak": 121255,
+        "ticks": 10095
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21368,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 75158,
+        "peak": 126901,
+        "ticks": 21367
+      },
+      {
+        "events": {},
+        "guards": 8597,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 95327,
+        "peak": 123812,
+        "ticks": 8596
+      }
+    ],
+    "label": "c111-gi-s1-13",
+    "results": "2b470ac2e99c304192e5ae21d7eff993c76cc83efd615897c528529eff39a35b",
+    "run": "m3-c111-gi-s1-13-20261230T231528971989Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 23
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "f1aba4b524cfafcb2853d22dab5a0190c6c2eaa4b57eb4c388e73df34c43aeed",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95575,
+      "mirror_wins": 0,
+      "peak": 136776,
+      "ticks": 155627,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7765,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 83833,
+        "peak": 113351,
+        "ticks": 7764
+      },
+      {
+        "events": {},
+        "guards": 8701,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79812,
+        "peak": 117046,
+        "ticks": 8700
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 25244,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 55896,
+        "peak": 120595,
+        "ticks": 25243
+      },
+      {
+        "events": {},
+        "guards": 8722,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 79771,
+        "peak": 125480,
+        "ticks": 8721
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19441,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 82005,
+        "peak": 129082,
+        "ticks": 19440
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17419,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 89479,
+        "peak": 128158,
+        "ticks": 17418
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23409,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 85152,
+        "peak": 127738,
+        "ticks": 23408
+      },
+      {
+        "events": {},
+        "guards": 8186,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 99384,
+        "peak": 124619,
+        "ticks": 8185
+      },
+      {
+        "events": {},
+        "guards": 8617,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 98963,
+        "peak": 127782,
+        "ticks": 8616
+      },
+      {
+        "events": {},
+        "guards": 7560,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 98960,
+        "peak": 126863,
+        "ticks": 7559
+      }
+    ],
+    "label": "c111-gi-s1-14",
+    "results": "c952ff58314d35b21c94a9250e6525ada585dbe70cc392d8f09d43b6e036772a",
+    "run": "m3-c111-gi-s1-14-20261230T231739545552Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 24
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "eb7848ce6698e28cc1d9998250625c23dea301b6150a76e6fc717e1d8acef56c",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99384,
+      "mirror_wins": 0,
+      "peak": 129082,
+      "ticks": 135054,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19664,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 65896,
+        "peak": 116760,
+        "ticks": 19663
+      },
+      {
+        "events": {},
+        "guards": 8429,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 81464,
+        "peak": 116737,
+        "ticks": 8428
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19102,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 62064,
+        "peak": 115368,
+        "ticks": 19101
+      },
+      {
+        "events": {},
+        "guards": 8540,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 86772,
+        "peak": 124382,
+        "ticks": 8539
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17639,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 80147,
+        "peak": 136627,
+        "ticks": 17638
+      },
+      {
+        "events": {},
+        "guards": 8509,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 106031,
+        "peak": 129065,
+        "ticks": 8508
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19421,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81852,
+        "peak": 133053,
+        "ticks": 19420
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS052",
+        "outcome": "timeout",
+        "p99": 62055,
+        "peak": 120116,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22420,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 92316,
+        "peak": 127103,
+        "ticks": 22419
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16988,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 90029,
+        "peak": 121238,
+        "ticks": 16987
+      }
+    ],
+    "label": "c111-gi-s1-15",
+    "results": "427d771411b57464aa65fd8935654e7b544ae6b6b0d552ab0e43fc754585c17b",
+    "run": "m3-c111-gi-s1-15-20261230T231929419505Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 26
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "03d51200726991dfd3783e4aae9b671676a3711acca9c62e5f401511c2df310b",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "timeout": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106031,
+      "mirror_wins": 0,
+      "peak": 136627,
+      "ticks": 180703,
+      "total": 10,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8208,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 80932,
+        "peak": 111615,
+        "ticks": 8207
+      },
+      {
+        "events": {},
+        "guards": 8369,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 80058,
+        "peak": 123282,
+        "ticks": 8368
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22269,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 65708,
+        "peak": 115517,
+        "ticks": 22268
+      },
+      {
+        "events": {},
+        "guards": 8246,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 78302,
+        "peak": 118233,
+        "ticks": 8245
+      },
+      {
+        "events": {},
+        "guards": 8345,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 92251,
+        "peak": 125224,
+        "ticks": 8344
+      },
+      {
+        "events": {},
+        "guards": 9910,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 102113,
+        "peak": 131844,
+        "ticks": 9909
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19137,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80903,
+        "peak": 131069,
+        "ticks": 19136
+      },
+      {
+        "events": {},
+        "guards": 11206,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93807,
+        "peak": 122164,
+        "ticks": 11205
+      },
+      {
+        "events": {},
+        "guards": 7669,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 97183,
+        "peak": 128646,
+        "ticks": 7668
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22877,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 81280,
+        "peak": 125426,
+        "ticks": 22876
+      }
+    ],
+    "label": "c111-gi-s1-16",
+    "results": "6d58ce70bf3bec0c1935766af26d7ab5e58d4771ee617f8af038feb3b945749e",
+    "run": "m3-c111-gi-s1-16-20261230T232200173000Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 26,
+        "SCREEN_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "0b6a329ab60a1c3350ed96addbe1ac47033d25a5d42fa4b44482fe8825e8a608",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102113,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 126226,
+      "total": 10,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6970,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82540,
+        "peak": 111615,
+        "ticks": 6969
+      },
+      {
+        "events": {},
+        "guards": 8467,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 83744,
+        "peak": 120722,
+        "ticks": 8466
+      },
+      {
+        "events": {},
+        "guards": 9159,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 86234,
+        "peak": 117403,
+        "ticks": 9158
+      },
+      {
+        "events": {},
+        "guards": 8303,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 82533,
+        "peak": 118233,
+        "ticks": 8302
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22398,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 88014,
+        "peak": 125224,
+        "ticks": 22397
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21739,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 76139,
+        "peak": 131844,
+        "ticks": 21738
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19777,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 91897,
+        "peak": 131069,
+        "ticks": 19776
+      },
+      {
+        "events": {},
+        "guards": 11716,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93043,
+        "peak": 122164,
+        "ticks": 11715
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20382,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 74413,
+        "peak": 128646,
+        "ticks": 20381
+      },
+      {
+        "events": {},
+        "guards": 7730,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 98420,
+        "peak": 124163,
+        "ticks": 7729
+      }
+    ],
+    "label": "c111-gi-s1-17",
+    "results": "7150350aecd2281929cfb35ef24e76366f847086b9e582d2f0cd532827a5a382",
+    "run": "m3-c111-gi-s1-17-20261230T232417711769Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 32,
+        "SCREEN_SQUAD": 20
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "9929516d7579ea1a51e6cc78e55146cbbffa228130d23056a6b8c1deef6354f9",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98420,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 136631,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22885,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 63175,
+        "peak": 107322,
+        "ticks": 22884
+      },
+      {
+        "events": {},
+        "guards": 7963,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 72950,
+        "peak": 102744,
+        "ticks": 7962
+      },
+      {
+        "events": {},
+        "guards": 6872,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 87253,
+        "peak": 116406,
+        "ticks": 6871
+      },
+      {
+        "events": {},
+        "guards": 9438,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 71244,
+        "peak": 96782,
+        "ticks": 9437
+      },
+      {
+        "events": {},
+        "guards": 9320,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 81715,
+        "peak": 119584,
+        "ticks": 9319
+      },
+      {
+        "events": {},
+        "guards": 8885,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 102162,
+        "peak": 130942,
+        "ticks": 8884
+      },
+      {
+        "events": {},
+        "guards": 6855,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 87851,
+        "peak": 120753,
+        "ticks": 6854
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19958,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 86067,
+        "peak": 129037,
+        "ticks": 19957
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23905,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76783,
+        "peak": 120476,
+        "ticks": 23904
+      },
+      {
+        "events": {},
+        "guards": 7641,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94725,
+        "peak": 121123,
+        "ticks": 7640
+      }
+    ],
+    "label": "c111-gi-s1-18",
+    "results": "a45f8aef980d537c01acdfbf2d89e3db2a84537aa4e8fbf5e8ee1cd0b745ccd0",
+    "run": "m3-c111-gi-s1-18-20261230T232614959118Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 26,
+        "SCREEN_SQUAD": 12
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "ca61cb9f562ea46194dda60b7639ecf5422f2c032a6a08c8064d7ac9eb61b6f5",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102162,
+      "mirror_wins": 0,
+      "peak": 130942,
+      "ticks": 123712,
+      "total": 10,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8258,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 78548,
+        "peak": 107170,
+        "ticks": 8257
+      },
+      {
+        "events": {},
+        "guards": 7755,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 74543,
+        "peak": 102582,
+        "ticks": 7754
+      },
+      {
+        "events": {},
+        "guards": 6968,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 86023,
+        "peak": 116406,
+        "ticks": 6967
+      },
+      {
+        "events": {},
+        "guards": 8805,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 71098,
+        "peak": 99803,
+        "ticks": 8804
+      },
+      {
+        "events": {},
+        "guards": 9410,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 81553,
+        "peak": 119462,
+        "ticks": 9409
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19383,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 75112,
+        "peak": 130365,
+        "ticks": 19382
+      },
+      {
+        "events": {},
+        "guards": 6800,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 88686,
+        "peak": 120301,
+        "ticks": 6799
+      },
+      {
+        "events": {},
+        "guards": 9618,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 96817,
+        "peak": 127759,
+        "ticks": 9617
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22317,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 81391,
+        "peak": 119926,
+        "ticks": 22316
+      },
+      {
+        "events": {},
+        "guards": 7265,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94728,
+        "peak": 118641,
+        "ticks": 7264
+      }
+    ],
+    "label": "c111-gi-s1-19",
+    "results": "1db76c673e60ad3e1af75be13c1855b9a5ae5e6bf801b2236ed8b95b3df06f09",
+    "run": "m3-c111-gi-s1-19-20261230T232811706281Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 32,
+        "SCREEN_SQUAD": 12
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "edd96b158a8bca12c572b861d1d275caafa8ef88ef168207b28433aa751383be",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96817,
+      "mirror_wins": 0,
+      "peak": 130365,
+      "ticks": 106569,
+      "total": 10,
+      "wins": 8
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8919,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 79419,
+        "peak": 105142,
+        "ticks": 8918
+      },
+      {
+        "events": {},
+        "guards": 7677,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79209,
+        "peak": 114300,
+        "ticks": 7676
+      },
+      {
+        "events": {},
+        "guards": 10267,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 80193,
+        "peak": 116552,
+        "ticks": 10266
+      },
+      {
+        "events": {},
+        "guards": 8294,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 75702,
+        "peak": 116028,
+        "ticks": 8293
+      },
+      {
+        "events": {},
+        "guards": 9650,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 82012,
+        "peak": 120838,
+        "ticks": 9649
+      },
+      {
+        "events": {},
+        "guards": 7895,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 101893,
+        "peak": 124754,
+        "ticks": 7894
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 16239,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81575,
+        "peak": 126373,
+        "ticks": 16238
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20123,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 75432,
+        "peak": 130065,
+        "ticks": 20122
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22246,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 86177,
+        "peak": 125091,
+        "ticks": 22245
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22498,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 78285,
+        "peak": 123796,
+        "ticks": 22497
+      }
+    ],
+    "label": "c111-gi-s1-20",
+    "results": "ec32eee627fe73254e4d30eaa518fae2eabcbfbb203ad34dd0105ab520a3c8ba",
+    "run": "m3-c111-gi-s1-20-20261230T232958759374Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 26,
+        "SCREEN_SQUAD": 15
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "2416838de0db1c98c0e5b574cca1c11c2a6bd04a8a30347a26297031492901c4",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101893,
+      "mirror_wins": 0,
+      "peak": 130065,
+      "ticks": 133798,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19786,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 60818,
+        "peak": 110713,
+        "ticks": 19785
+      },
+      {
+        "events": {},
+        "guards": 8082,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 83684,
+        "peak": 108728,
+        "ticks": 8081
+      },
+      {
+        "events": {},
+        "guards": 7254,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 90955,
+        "peak": 116892,
+        "ticks": 7253
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20367,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 71508,
+        "peak": 106018,
+        "ticks": 20366
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26738,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 78201,
+        "peak": 124484,
+        "ticks": 26737
+      },
+      {
+        "events": {},
+        "guards": 8398,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 101790,
+        "peak": 130678,
+        "ticks": 8397
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14933,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81526,
+        "peak": 123641,
+        "ticks": 14932
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14934,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 83276,
+        "peak": 114520,
+        "ticks": 14933
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23025,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 72493,
+        "peak": 124307,
+        "ticks": 23024
+      },
+      {
+        "events": {},
+        "guards": 7209,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 97705,
+        "peak": 125753,
+        "ticks": 7208
+      }
+    ],
+    "label": "c111-gi-s1-21",
+    "results": "fa644a951051b36462c516f4e29b5839786e620bb0a9f90b3a7970f6891fbd86",
+    "run": "m3-c111-gi-s1-21-20261230T233202714278Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 32,
+        "SCREEN_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "fde5cda744a5f3fa0de04f8d9d6d55c3aecab66b3716d95d765ba2c7b4e4f42c",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101790,
+      "mirror_wins": 0,
+      "peak": 130678,
+      "ticks": 150716,
+      "total": 10,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 112797,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73827,
+        "peak": 98518,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76984,
+        "peak": 111835,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94516,
+        "peak": 112121,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85456,
+        "peak": 116976,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78233,
+        "peak": 100771,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95636,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81044,
+        "peak": 131069,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96068,
+        "peak": 121338,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81100,
+        "peak": 107241,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86536,
+        "peak": 105330,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89676,
+        "peak": 109578,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82302,
+        "peak": 105971,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87880,
+        "peak": 131010,
+        "ticks": 7658
+      },
+      {
+        "events": {},
+        "guards": 6076,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81804,
+        "peak": 105315,
+        "ticks": 6075
+      },
+      {
+        "events": {},
+        "guards": 6407,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60535,
+        "peak": 96709,
+        "ticks": 6406
+      }
+    ],
+    "label": "c111-gi-s2-01",
+    "results": "e6400436c0ece9f34775eca69cbe74f4da0d590d97e9484c99c347ec5bfc6300",
+    "run": "m3-c111-gi-s2-01-20261230T233406079249Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "255a4e6b41da63e952d0ce83db355f1a57a240890c931ad4a2f5ce4a4f6f7ebc",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 138366,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6416,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 84247,
+        "peak": 106737,
+        "ticks": 6415
+      },
+      {
+        "events": {},
+        "guards": 5544,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 66570,
+        "peak": 83354,
+        "ticks": 5543
+      },
+      {
+        "events": {},
+        "guards": 5148,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 73335,
+        "peak": 109293,
+        "ticks": 5147
+      },
+      {
+        "events": {},
+        "guards": 5194,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 84821,
+        "peak": 109928,
+        "ticks": 5193
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15920,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 62642,
+        "peak": 110949,
+        "ticks": 15919
+      },
+      {
+        "events": {},
+        "guards": 8875,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 72281,
+        "peak": 96309,
+        "ticks": 8874
+      },
+      {
+        "events": {},
+        "guards": 9410,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 81553,
+        "peak": 119462,
+        "ticks": 9409
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19383,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 75112,
+        "peak": 130365,
+        "ticks": 19382
+      },
+      {
+        "events": {},
+        "guards": 6800,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 88686,
+        "peak": 120301,
+        "ticks": 6799
+      },
+      {
+        "events": {},
+        "guards": 9618,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 96817,
+        "peak": 127759,
+        "ticks": 9617
+      },
+      {
+        "events": {},
+        "guards": 6121,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 88351,
+        "peak": 106508,
+        "ticks": 6120
+      },
+      {
+        "events": {},
+        "guards": 6537,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 73302,
+        "peak": 101640,
+        "ticks": 6536
+      },
+      {
+        "events": {},
+        "guards": 5667,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 77617,
+        "peak": 99541,
+        "ticks": 5666
+      },
+      {
+        "events": {},
+        "guards": 6163,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 73210,
+        "peak": 100252,
+        "ticks": 6162
+      },
+      {
+        "events": {},
+        "guards": 6195,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 74837,
+        "peak": 101511,
+        "ticks": 6194
+      },
+      {
+        "events": {},
+        "guards": 6072,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 63302,
+        "peak": 97437,
+        "ticks": 6071
+      },
+      {
+        "events": {},
+        "guards": 10629,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 66809,
+        "peak": 101138,
+        "ticks": 10628
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20348,
+        "key": "AS088",
+        "outcome": "loss",
+        "p99": 55176,
+        "peak": 97717,
+        "ticks": 20347
+      }
+    ],
+    "label": "c111-gi-s2-19",
+    "results": "f42bd16afc48b445eec218418260149a97825a431d9fbb04743255ac2357b836",
+    "run": "m3-c111-gi-s2-19-20261230T233524926129Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 32,
+        "SCREEN_SQUAD": 12
+      },
+      "stage": 2,
+      "variant": 19
+    },
+    "sha256": "edd96b158a8bca12c572b861d1d275caafa8ef88ef168207b28433aa751383be",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 15
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96817,
+      "mirror_wins": 0,
+      "peak": 130365,
+      "ticks": 160022,
+      "total": 18,
+      "wins": 15
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6334,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 84981,
+        "peak": 107342,
+        "ticks": 6333
+      },
+      {
+        "events": {},
+        "guards": 5562,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 65237,
+        "peak": 83731,
+        "ticks": 5561
+      },
+      {
+        "events": {},
+        "guards": 5413,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 72593,
+        "peak": 110076,
+        "ticks": 5412
+      },
+      {
+        "events": {},
+        "guards": 5300,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 84413,
+        "peak": 109928,
+        "ticks": 5299
+      },
+      {
+        "events": {},
+        "guards": 8932,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 80485,
+        "peak": 112181,
+        "ticks": 8931
+      },
+      {
+        "events": {},
+        "guards": 7265,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 75098,
+        "peak": 101000,
+        "ticks": 7264
+      },
+      {
+        "events": {},
+        "guards": 9320,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 81715,
+        "peak": 119584,
+        "ticks": 9319
+      },
+      {
+        "events": {},
+        "guards": 8885,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 102162,
+        "peak": 130942,
+        "ticks": 8884
+      },
+      {
+        "events": {},
+        "guards": 6855,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 87851,
+        "peak": 120753,
+        "ticks": 6854
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19958,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 86067,
+        "peak": 129037,
+        "ticks": 19957
+      },
+      {
+        "events": {},
+        "guards": 5952,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 89080,
+        "peak": 108023,
+        "ticks": 5951
+      },
+      {
+        "events": {},
+        "guards": 5948,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 72934,
+        "peak": 94900,
+        "ticks": 5947
+      },
+      {
+        "events": {},
+        "guards": 5501,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 78295,
+        "peak": 99518,
+        "ticks": 5500
+      },
+      {
+        "events": {},
+        "guards": 6123,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 73207,
+        "peak": 101808,
+        "ticks": 6122
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 33537,
+        "key": "AS085",
+        "outcome": "loss",
+        "p99": 59583,
+        "peak": 101511,
+        "ticks": 33536
+      },
+      {
+        "events": {},
+        "guards": 5891,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 63054,
+        "peak": 94284,
+        "ticks": 5890
+      },
+      {
+        "events": {},
+        "guards": 4649,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 78829,
+        "peak": 101138,
+        "ticks": 4648
+      },
+      {
+        "events": {},
+        "guards": 6035,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60577,
+        "peak": 100274,
+        "ticks": 6034
+      }
+    ],
+    "label": "c111-gi-s2-18",
+    "results": "a08726736836a5088afcd6b1d4423ef74e3e4a3e7602a9ad3945c2411043518b",
+    "run": "m3-c111-gi-s2-18-20261230T233716361567Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 26,
+        "SCREEN_SQUAD": 12
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "ca61cb9f562ea46194dda60b7639ecf5422f2c032a6a08c8064d7ac9eb61b6f5",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102162,
+      "mirror_wins": 0,
+      "peak": 130942,
+      "ticks": 157442,
+      "total": 18,
+      "wins": 16
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6474,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 112797,
+        "ticks": 6473
+      },
+      {
+        "events": {},
+        "guards": 5734,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 74601,
+        "peak": 98518,
+        "ticks": 5733
+      },
+      {
+        "events": {},
+        "guards": 5962,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76655,
+        "peak": 110940,
+        "ticks": 5961
+      },
+      {
+        "events": {},
+        "guards": 5680,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94541,
+        "peak": 112121,
+        "ticks": 5679
+      },
+      {
+        "events": {},
+        "guards": 7597,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85811,
+        "peak": 116976,
+        "ticks": 7596
+      },
+      {
+        "events": {},
+        "guards": 8156,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 77906,
+        "peak": 99518,
+        "ticks": 8155
+      },
+      {
+        "events": {},
+        "guards": 8345,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 92251,
+        "peak": 125224,
+        "ticks": 8344
+      },
+      {
+        "events": {},
+        "guards": 9910,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 102113,
+        "peak": 131844,
+        "ticks": 9909
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19137,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80903,
+        "peak": 131069,
+        "ticks": 19136
+      },
+      {
+        "events": {},
+        "guards": 11206,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93807,
+        "peak": 122164,
+        "ticks": 11205
+      },
+      {
+        "events": {},
+        "guards": 6077,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96141,
+        "peak": 121258,
+        "ticks": 6076
+      },
+      {
+        "events": {},
+        "guards": 6135,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 83336,
+        "peak": 107323,
+        "ticks": 6134
+      },
+      {
+        "events": {},
+        "guards": 5640,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86569,
+        "peak": 105330,
+        "ticks": 5639
+      },
+      {
+        "events": {},
+        "guards": 6133,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89913,
+        "peak": 109578,
+        "ticks": 6132
+      },
+      {
+        "events": {},
+        "guards": 6243,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 83057,
+        "peak": 106528,
+        "ticks": 6242
+      },
+      {
+        "events": {},
+        "guards": 6677,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 90563,
+        "peak": 131010,
+        "ticks": 6676
+      },
+      {
+        "events": {},
+        "guards": 6959,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 80301,
+        "peak": 107568,
+        "ticks": 6958
+      },
+      {
+        "events": {},
+        "guards": 6467,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 59674,
+        "peak": 97502,
+        "ticks": 6466
+      }
+    ],
+    "label": "c111-gi-s2-16",
+    "results": "77c759dfe79f8eaabe24f8fa542d8a318e54d43dc40527339e62244140b54f8a",
+    "run": "m3-c111-gi-s2-16-20261230T233854452799Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 26,
+        "SCREEN_SQUAD": 20
+      },
+      "stage": 2,
+      "variant": 16
+    },
+    "sha256": "0b6a329ab60a1c3350ed96addbe1ac47033d25a5d42fa4b44482fe8825e8a608",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102113,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 138514,
+      "total": 18,
+      "wins": 17
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6486,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91998,
+        "peak": 112338,
+        "ticks": 6485
+      },
+      {
+        "events": {},
+        "guards": 6016,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 77231,
+        "peak": 102833,
+        "ticks": 6015
+      },
+      {
+        "events": {},
+        "guards": 6154,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 74265,
+        "peak": 111226,
+        "ticks": 6153
+      },
+      {
+        "events": {},
+        "guards": 5703,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94551,
+        "peak": 112880,
+        "ticks": 5702
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23884,
+        "key": "AS039",
+        "outcome": "loss",
+        "p99": 60889,
+        "peak": 117847,
+        "ticks": 23883
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78241,
+        "peak": 100779,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 7898,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 97798,
+        "peak": 128282,
+        "ticks": 7897
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21171,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 81329,
+        "peak": 136776,
+        "ticks": 21170
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19197,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 87634,
+        "peak": 127984,
+        "ticks": 19196
+      },
+      {
+        "events": {},
+        "guards": 10096,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 95575,
+        "peak": 121255,
+        "ticks": 10095
+      },
+      {
+        "events": {},
+        "guards": 6432,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 100706,
+        "peak": 123347,
+        "ticks": 6431
+      },
+      {
+        "events": {},
+        "guards": 5920,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 82726,
+        "peak": 108208,
+        "ticks": 5919
+      },
+      {
+        "events": {},
+        "guards": 6019,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 87933,
+        "peak": 106482,
+        "ticks": 6018
+      },
+      {
+        "events": {},
+        "guards": 6200,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 90415,
+        "peak": 109186,
+        "ticks": 6199
+      },
+      {
+        "events": {},
+        "guards": 5587,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 83737,
+        "peak": 105979,
+        "ticks": 5586
+      },
+      {
+        "events": {},
+        "guards": 6040,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 96877,
+        "peak": 131391,
+        "ticks": 6039
+      },
+      {
+        "events": {},
+        "guards": 6363,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 83753,
+        "peak": 105291,
+        "ticks": 6362
+      },
+      {
+        "events": {},
+        "guards": 6482,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 63113,
+        "peak": 108020,
+        "ticks": 6481
+      }
+    ],
+    "label": "c111-gi-s2-11",
+    "results": "bd81bad481d3848db88ac4c79ded7d61d9057a2b611f9651f6b64e0dbb089a8e",
+    "run": "m3-c111-gi-s2-11-20261230T234016242329Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 21
+      },
+      "stage": 2,
+      "variant": 11
+    },
+    "sha256": "acdfae6cce8dc9bc42c336ef59589745b82de3dc31f58713aa02075d7596e97c",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 15
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100706,
+      "mirror_wins": 0,
+      "peak": 136776,
+      "ticks": 163848,
+      "total": 18,
+      "wins": 15
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 8225,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98483,
+        "peak": 131015,
+        "ticks": 8224
+      },
+      {
+        "events": {},
+        "guards": 12886,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 85571,
+        "peak": 119729,
+        "ticks": 12885
+      },
+      {
+        "events": {},
+        "guards": 8405,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 94408,
+        "peak": 130335,
+        "ticks": 8404
+      },
+      {
+        "events": {},
+        "guards": 12196,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 86359,
+        "peak": 119129,
+        "ticks": 12195
+      },
+      {
+        "events": {},
+        "guards": 10282,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 90099,
+        "peak": 131944,
+        "ticks": 10281
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17570,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 81504,
+        "peak": 110485,
+        "ticks": 17569
+      },
+      {
+        "events": {},
+        "guards": 6474,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 112797,
+        "ticks": 6473
+      },
+      {
+        "events": {},
+        "guards": 5734,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 74601,
+        "peak": 98518,
+        "ticks": 5733
+      },
+      {
+        "events": {},
+        "guards": 6475,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 92799,
+        "peak": 116023,
+        "ticks": 6474
+      },
+      {
+        "events": {},
+        "guards": 5978,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 88257,
+        "peak": 104657,
+        "ticks": 5977
+      },
+      {
+        "events": {},
+        "guards": 6454,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 114195,
+        "ticks": 6453
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 82192,
+        "peak": 103871,
+        "ticks": 6050
+      },
+      {
+        "events": {},
+        "guards": 5962,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76655,
+        "peak": 110940,
+        "ticks": 5961
+      },
+      {
+        "events": {},
+        "guards": 5680,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94541,
+        "peak": 112121,
+        "ticks": 5679
+      },
+      {
+        "events": {},
+        "guards": 5551,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 100202,
+        "peak": 118129,
+        "ticks": 5550
+      },
+      {
+        "events": {},
+        "guards": 7814,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 93025,
+        "peak": 108858,
+        "ticks": 7813
+      },
+      {
+        "events": {},
+        "guards": 5482,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 99436,
+        "peak": 115262,
+        "ticks": 5481
+      },
+      {
+        "events": {},
+        "guards": 6350,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 94548,
+        "peak": 113145,
+        "ticks": 6349
+      },
+      {
+        "events": {},
+        "guards": 8208,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 80932,
+        "peak": 111615,
+        "ticks": 8207
+      },
+      {
+        "events": {},
+        "guards": 8369,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 80058,
+        "peak": 123282,
+        "ticks": 8368
+      },
+      {
+        "events": {},
+        "guards": 7597,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85811,
+        "peak": 116976,
+        "ticks": 7596
+      },
+      {
+        "events": {},
+        "guards": 8156,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 77906,
+        "peak": 99518,
+        "ticks": 8155
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22269,
+        "key": "AS041",
+        "outcome": "loss",
+        "p99": 65708,
+        "peak": 115517,
+        "ticks": 22268
+      },
+      {
+        "events": {},
+        "guards": 8246,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 78302,
+        "peak": 118233,
+        "ticks": 8245
+      },
+      {
+        "events": {},
+        "guards": 8345,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 92251,
+        "peak": 125224,
+        "ticks": 8344
+      },
+      {
+        "events": {},
+        "guards": 9910,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 102113,
+        "peak": 131844,
+        "ticks": 9909
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19137,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80903,
+        "peak": 131069,
+        "ticks": 19136
+      },
+      {
+        "events": {},
+        "guards": 11206,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93807,
+        "peak": 122164,
+        "ticks": 11205
+      },
+      {
+        "events": {},
+        "guards": 7669,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 97183,
+        "peak": 128646,
+        "ticks": 7668
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22877,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 81280,
+        "peak": 125426,
+        "ticks": 22876
+      },
+      {
+        "events": {},
+        "guards": 6077,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96141,
+        "peak": 121258,
+        "ticks": 6076
+      },
+      {
+        "events": {},
+        "guards": 6135,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 83336,
+        "peak": 107323,
+        "ticks": 6134
+      },
+      {
+        "events": {},
+        "guards": 7520,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 96855,
+        "peak": 120473,
+        "ticks": 7519
+      },
+      {
+        "events": {},
+        "guards": 6461,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 99474,
+        "peak": 117074,
+        "ticks": 6460
+      },
+      {
+        "events": {},
+        "guards": 6337,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 95861,
+        "peak": 119021,
+        "ticks": 6336
+      },
+      {
+        "events": {},
+        "guards": 6704,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95664,
+        "peak": 118953,
+        "ticks": 6703
+      },
+      {
+        "events": {},
+        "guards": 5640,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86569,
+        "peak": 105330,
+        "ticks": 5639
+      },
+      {
+        "events": {},
+        "guards": 6133,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89913,
+        "peak": 109578,
+        "ticks": 6132
+      },
+      {
+        "events": {},
+        "guards": 5815,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 85815,
+        "peak": 105434,
+        "ticks": 5814
+      },
+      {
+        "events": {},
+        "guards": 5697,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 88408,
+        "peak": 107179,
+        "ticks": 5696
+      },
+      {
+        "events": {},
+        "guards": 6269,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91805,
+        "peak": 113840,
+        "ticks": 6268
+      },
+      {
+        "events": {},
+        "guards": 6052,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 83063,
+        "peak": 107263,
+        "ticks": 6051
+      },
+      {
+        "events": {},
+        "guards": 6243,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 83057,
+        "peak": 106528,
+        "ticks": 6242
+      },
+      {
+        "events": {},
+        "guards": 6677,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 90563,
+        "peak": 131010,
+        "ticks": 6676
+      },
+      {
+        "events": {},
+        "guards": 6959,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 80301,
+        "peak": 107568,
+        "ticks": 6958
+      },
+      {
+        "events": {},
+        "guards": 6467,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 59674,
+        "peak": 97502,
+        "ticks": 6466
+      },
+      {
+        "events": {},
+        "guards": 6293,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 85074,
+        "peak": 107059,
+        "ticks": 6292
+      },
+      {
+        "events": {},
+        "guards": 6069,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 70017,
+        "peak": 98270,
+        "ticks": 6068
+      }
+    ],
+    "label": "c111-gi-s3-16",
+    "results": "808a3c006059a79d653adc962c1cb79a8f500a951948bb60f82f2f7bf866c9f7",
+    "run": "m3-c111-gi-s3-16-20261230T234201832414Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 26,
+        "SCREEN_SQUAD": 20
+      },
+      "stage": 3,
+      "variant": 16
+    },
+    "sha256": "0b6a329ab60a1c3350ed96addbe1ac47033d25a5d42fa4b44482fe8825e8a608",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 44
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102113,
+      "mirror_wins": 0,
+      "peak": 131944,
+      "ticks": 399058,
+      "total": 48,
+      "wins": 44
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 8225,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98483,
+        "peak": 131015,
+        "ticks": 8224
+      },
+      {
+        "events": {},
+        "guards": 12886,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 85571,
+        "peak": 119729,
+        "ticks": 12885
+      },
+      {
+        "events": {},
+        "guards": 8405,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 94408,
+        "peak": 130335,
+        "ticks": 8404
+      },
+      {
+        "events": {},
+        "guards": 12196,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 86359,
+        "peak": 119129,
+        "ticks": 12195
+      },
+      {
+        "events": {},
+        "guards": 10282,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 90099,
+        "peak": 131944,
+        "ticks": 10281
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17570,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 81504,
+        "peak": 110485,
+        "ticks": 17569
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 112797,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73827,
+        "peak": 98518,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6442,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 92806,
+        "peak": 116023,
+        "ticks": 6441
+      },
+      {
+        "events": {},
+        "guards": 6235,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 88047,
+        "peak": 104657,
+        "ticks": 6234
+      },
+      {
+        "events": {},
+        "guards": 6427,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 114195,
+        "ticks": 6426
+      },
+      {
+        "events": {},
+        "guards": 6140,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 81089,
+        "peak": 103871,
+        "ticks": 6139
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76984,
+        "peak": 111835,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94516,
+        "peak": 112121,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 5547,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 100202,
+        "peak": 118129,
+        "ticks": 5546
+      },
+      {
+        "events": {},
+        "guards": 8646,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 93015,
+        "peak": 108858,
+        "ticks": 8645
+      },
+      {
+        "events": {},
+        "guards": 7372,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 98607,
+        "peak": 115262,
+        "ticks": 7371
+      },
+      {
+        "events": {},
+        "guards": 6080,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 95038,
+        "peak": 113158,
+        "ticks": 6079
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85456,
+        "peak": 116976,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78233,
+        "peak": 100771,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91786,
+        "peak": 115517,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77556,
+        "peak": 118233,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95636,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81044,
+        "peak": 131069,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93141,
+        "peak": 128646,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96068,
+        "peak": 121338,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81100,
+        "peak": 107241,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 7580,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 97148,
+        "peak": 121990,
+        "ticks": 7579
+      },
+      {
+        "events": {},
+        "guards": 6539,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 99474,
+        "peak": 117074,
+        "ticks": 6538
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96841,
+        "peak": 119218,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 6676,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95664,
+        "peak": 118953,
+        "ticks": 6675
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86536,
+        "peak": 105330,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89676,
+        "peak": 109578,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6029,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 85180,
+        "peak": 104894,
+        "ticks": 6028
+      },
+      {
+        "events": {},
+        "guards": 5808,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 87670,
+        "peak": 107179,
+        "ticks": 5807
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91805,
+        "peak": 113840,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6168,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 83056,
+        "peak": 107263,
+        "ticks": 6167
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82302,
+        "peak": 105971,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87880,
+        "peak": 131010,
+        "ticks": 7658
+      },
+      {
+        "events": {},
+        "guards": 6076,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81804,
+        "peak": 105315,
+        "ticks": 6075
+      },
+      {
+        "events": {},
+        "guards": 6407,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60535,
+        "peak": 96709,
+        "ticks": 6406
+      },
+      {
+        "events": {},
+        "guards": 6541,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 84483,
+        "peak": 107059,
+        "ticks": 6540
+      },
+      {
+        "events": {},
+        "guards": 6090,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 68909,
+        "peak": 102915,
+        "ticks": 6089
+      }
+    ],
+    "label": "c111-gi-s3-01",
+    "results": "8f056f32c8d848908c32cd640b0db7b2ffb40fff9fe6f64dcb7f1e2df477511b",
+    "run": "m3-c111-gi-s3-01-20261230T234537896848Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20
+      },
+      "stage": 3,
+      "variant": 1
+    },
+    "sha256": "255a4e6b41da63e952d0ce83db355f1a57a240890c931ad4a2f5ce4a4f6f7ebc",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 46
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131944,
+      "ticks": 378404,
+      "total": 48,
+      "wins": 46
+    }
+  },
+  {
+    "change": "After a confirmed conscript line and no oil commitment, which GI concentration and deployment threshold keep contact while avoiding losses on the march? The separate oil policy and US-vs-US behavior are fixed. Recheck both starts at every stage. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 8225,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 98491,
+        "peak": 131023,
+        "ticks": 8224
+      },
+      {
+        "events": {},
+        "guards": 12886,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 85579,
+        "peak": 119737,
+        "ticks": 12885
+      },
+      {
+        "events": {},
+        "guards": 8405,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 94416,
+        "peak": 130343,
+        "ticks": 8404
+      },
+      {
+        "events": {},
+        "guards": 12196,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 86367,
+        "peak": 119137,
+        "ticks": 12195
+      },
+      {
+        "events": {},
+        "guards": 10282,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 90107,
+        "peak": 131952,
+        "ticks": 10281
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17570,
+        "key": "AS006",
+        "outcome": "loss",
+        "p99": 81512,
+        "peak": 110493,
+        "ticks": 17569
+      },
+      {
+        "events": {},
+        "guards": 6334,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 84981,
+        "peak": 107342,
+        "ticks": 6333
+      },
+      {
+        "events": {},
+        "guards": 5562,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 65237,
+        "peak": 83731,
+        "ticks": 5561
+      },
+      {
+        "events": {},
+        "guards": 7113,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 84011,
+        "peak": 112689,
+        "ticks": 7112
+      },
+      {
+        "events": {},
+        "guards": 5548,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 81990,
+        "peak": 98970,
+        "ticks": 5547
+      },
+      {
+        "events": {},
+        "guards": 6358,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 82715,
+        "peak": 105738,
+        "ticks": 6357
+      },
+      {
+        "events": {},
+        "guards": 5603,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 65077,
+        "peak": 88131,
+        "ticks": 5602
+      },
+      {
+        "events": {},
+        "guards": 5413,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 72593,
+        "peak": 110076,
+        "ticks": 5412
+      },
+      {
+        "events": {},
+        "guards": 5300,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 84413,
+        "peak": 109928,
+        "ticks": 5299
+      },
+      {
+        "events": {},
+        "guards": 5810,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 95463,
+        "peak": 114907,
+        "ticks": 5809
+      },
+      {
+        "events": {},
+        "guards": 5738,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 90652,
+        "peak": 107742,
+        "ticks": 5737
+      },
+      {
+        "events": {},
+        "guards": 6446,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 93409,
+        "peak": 114934,
+        "ticks": 6445
+      },
+      {
+        "events": {},
+        "guards": 5269,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 89838,
+        "peak": 108176,
+        "ticks": 5268
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22885,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 63175,
+        "peak": 107322,
+        "ticks": 22884
+      },
+      {
+        "events": {},
+        "guards": 7963,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 72950,
+        "peak": 102744,
+        "ticks": 7962
+      },
+      {
+        "events": {},
+        "guards": 8932,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 80485,
+        "peak": 112181,
+        "ticks": 8931
+      },
+      {
+        "events": {},
+        "guards": 7265,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 75098,
+        "peak": 101000,
+        "ticks": 7264
+      },
+      {
+        "events": {},
+        "guards": 6872,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 87253,
+        "peak": 116406,
+        "ticks": 6871
+      },
+      {
+        "events": {},
+        "guards": 9438,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 71244,
+        "peak": 96782,
+        "ticks": 9437
+      },
+      {
+        "events": {},
+        "guards": 9320,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 81715,
+        "peak": 119584,
+        "ticks": 9319
+      },
+      {
+        "events": {},
+        "guards": 8885,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 102162,
+        "peak": 130942,
+        "ticks": 8884
+      },
+      {
+        "events": {},
+        "guards": 6855,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 87851,
+        "peak": 120753,
+        "ticks": 6854
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19958,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 86067,
+        "peak": 129037,
+        "ticks": 19957
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23905,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76783,
+        "peak": 120476,
+        "ticks": 23904
+      },
+      {
+        "events": {},
+        "guards": 7641,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94725,
+        "peak": 121123,
+        "ticks": 7640
+      },
+      {
+        "events": {},
+        "guards": 5952,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 89080,
+        "peak": 108023,
+        "ticks": 5951
+      },
+      {
+        "events": {},
+        "guards": 5948,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 72934,
+        "peak": 94900,
+        "ticks": 5947
+      },
+      {
+        "events": {},
+        "guards": 6178,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 95731,
+        "peak": 114196,
+        "ticks": 6177
+      },
+      {
+        "events": {},
+        "guards": 6715,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 85109,
+        "peak": 110796,
+        "ticks": 6714
+      },
+      {
+        "events": {},
+        "guards": 6052,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 91310,
+        "peak": 109100,
+        "ticks": 6051
+      },
+      {
+        "events": {},
+        "guards": 5264,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 88992,
+        "peak": 110918,
+        "ticks": 5263
+      },
+      {
+        "events": {},
+        "guards": 5501,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 78295,
+        "peak": 99518,
+        "ticks": 5500
+      },
+      {
+        "events": {},
+        "guards": 6123,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 73207,
+        "peak": 101808,
+        "ticks": 6122
+      },
+      {
+        "events": {},
+        "guards": 5486,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 77141,
+        "peak": 98577,
+        "ticks": 5485
+      },
+      {
+        "events": {},
+        "guards": 5479,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 72966,
+        "peak": 97987,
+        "ticks": 5478
+      },
+      {
+        "events": {},
+        "guards": 5810,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 83340,
+        "peak": 106237,
+        "ticks": 5809
+      },
+      {
+        "events": {},
+        "guards": 6149,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 71702,
+        "peak": 97777,
+        "ticks": 6148
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 33537,
+        "key": "AS085",
+        "outcome": "loss",
+        "p99": 59583,
+        "peak": 101511,
+        "ticks": 33536
+      },
+      {
+        "events": {},
+        "guards": 5891,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 63054,
+        "peak": 94284,
+        "ticks": 5890
+      },
+      {
+        "events": {},
+        "guards": 4649,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 78829,
+        "peak": 101138,
+        "ticks": 4648
+      },
+      {
+        "events": {},
+        "guards": 6035,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60577,
+        "peak": 100274,
+        "ticks": 6034
+      },
+      {
+        "events": {},
+        "guards": 5764,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 75081,
+        "peak": 95851,
+        "ticks": 5763
+      },
+      {
+        "events": {},
+        "guards": 5359,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 66868,
+        "peak": 113524,
+        "ticks": 5358
+      }
+    ],
+    "label": "c111-gi-s3-18",
+    "results": "ca1ce1bd76f84a4a2a7f928cdd83cb8efc904a06c8688c3ac05c163fc2153a33",
+    "run": "m3-c111-gi-s3-18-20261230T234919279770Z",
+    "settings": {
+      "design": "a395cd5b013cfd8bf26c80208e1e8a31eb85cdf4d62aec02c13710a2ba28e447",
+      "settings": {
+        "SCREEN_RADIUS2": 26,
+        "SCREEN_SQUAD": 12
+      },
+      "stage": 3,
+      "variant": 18
+    },
+    "sha256": "ca61cb9f562ea46194dda60b7639ecf5422f2c032a6a08c8064d7ac9eb61b6f5",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 43
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102162,
+      "mirror_wins": 0,
+      "peak": 131952,
+      "ticks": 411821,
+      "total": 48,
+      "wins": 43
+    }
+  }
+]

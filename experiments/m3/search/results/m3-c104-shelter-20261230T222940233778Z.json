@@ -1,0 +1,989 @@
+{
+  "design": {
+    "base": {
+      "MUSTER_GAP": 11,
+      "OPEN_STYLE": 1,
+      "PRIORITY": 1,
+      "TOWN_STYLE": 0,
+      "URBAN_ROUTE": 3,
+      "URBAN_SQUAD": 31
+    },
+    "groups": "YS",
+    "label": "c104-shelter",
+    "perfect_tiebreak": true,
+    "question": "Once a hostile civilian strongpoint has actually been spotted, compare grouping delays, squad size and targeting. Preserve the field policy in the absence of a strongpoint. Initial and second stages cover every paired fixture that switched in C100. Direct replay of 48 trials for each survivor.",
+    "stages": [
+      {
+        "advance": 7,
+        "selection": "3,4,5,6,37,38,49,50"
+      },
+      {
+        "advance": 3,
+        "selection": "1,2,39,40,41,42,51,52,53,54,85,86,87,88,89,90"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "URBAN_SQUAD": 16
+      },
+      {
+        "URBAN_SQUAD": 18
+      },
+      {
+        "URBAN_SQUAD": 21
+      },
+      {
+        "URBAN_SQUAD": 23
+      },
+      {
+        "URBAN_SQUAD": 25
+      },
+      {
+        "URBAN_SQUAD": 27
+      },
+      {
+        "URBAN_SQUAD": 29
+      },
+      {
+        "URBAN_SQUAD": 30
+      },
+      {
+        "URBAN_SQUAD": 32
+      },
+      {
+        "URBAN_SQUAD": 33
+      },
+      {
+        "URBAN_SQUAD": 34
+      },
+      {
+        "URBAN_SQUAD": 36
+      },
+      {
+        "URBAN_SQUAD": 38
+      },
+      {
+        "MUSTER_GAP": 0
+      },
+      {
+        "MUSTER_GAP": 6
+      },
+      {
+        "MUSTER_GAP": 8
+      },
+      {
+        "MUSTER_GAP": 14
+      },
+      {
+        "MUSTER_GAP": 18
+      },
+      {
+        "PRIORITY": 3
+      },
+      {
+        "PRIORITY": 4
+      },
+      {
+        "PRIORITY": 6
+      },
+      {
+        "PRIORITY": 7
+      },
+      {
+        "TOWN_STYLE": 2
+      },
+      {
+        "TOWN_STYLE": 2,
+        "URBAN_SQUAD": 18
+      },
+      {
+        "TOWN_STYLE": 2,
+        "URBAN_SQUAD": 25
+      },
+      {
+        "RUN_UP": 2
+      },
+      {
+        "RUN_UP": 10
+      },
+      {
+        "FIRE_MARGIN": 110
+      },
+      {
+        "TOWN_STYLE": 1,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 18,
+        "VOLLEYS": 2
+      },
+      {
+        "TOWN_STYLE": 1,
+        "URBAN_ROUTE": 0,
+        "URBAN_SQUAD": 36
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        4,
+        25,
+        23,
+        5,
+        7,
+        6,
+        1
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 4,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 23
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-05-20261230T223710775370Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            54012
+          ],
+          "sha": "465c0a03dc0b161013910068a520b696cec1f7f59f42d5ca6ee2549328f37b7a"
+        },
+        {
+          "index": 25,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-26-20261230T231335651461Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            54625
+          ],
+          "sha": "d38c954a37141f200a7eea8430e16b6f002638c65a21999c8886ebbf1c40693b"
+        },
+        {
+          "index": 23,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-24-20261230T231036073850Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            44893
+          ],
+          "sha": "b24ba6442b28debfa1a9454b202b582b1cb61070581835e3bcd738decb900b93"
+        },
+        {
+          "index": 5,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-06-20261230T223841347684Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            32973
+          ],
+          "sha": "2471526bb19ddc7cb7923dc9d3c5144784f0acbc8126191ef68f687ff4e108b6"
+        },
+        {
+          "index": 7,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 29
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-08-20261230T224216328016Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            34288
+          ],
+          "sha": "db8799eced98c4a4722b9ecd676311b47529cde81040713f55a6aac0edef730c"
+        },
+        {
+          "index": 6,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 27
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-07-20261230T224020208937Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            34824
+          ],
+          "sha": "28ee9704f78e038620443d10efb8306bf5105724be5524723da2a7a461de799b"
+        },
+        {
+          "index": 1,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-02-20261230T223148079186Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            37595
+          ],
+          "sha": "a7b6ba0bbc14f44e7f0bc49bbe137b17c68f6be6792cf25ac6456252da908016"
+        },
+        {
+          "index": 30,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 1,
+            "URBAN_ROUTE": 0,
+            "URBAN_SQUAD": 36
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-31-20261230T232203164762Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            43321
+          ],
+          "sha": "c7844d1712d4f321f455d82a50014ab25f0e2d28f798afff0e790718e961b633"
+        },
+        {
+          "index": 19,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 3,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-20-20261230T230404571432Z",
+          "score": [
+            0,
+            -4,
+            0,
+            36535
+          ],
+          "sha": "c9ccac031a274a613cc2bd1ea08a4fceec1662d1752345f2070f0815a3b7caa6"
+        },
+        {
+          "index": 12,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 36
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-13-20261230T225135321445Z",
+          "score": [
+            0,
+            -4,
+            0,
+            47105
+          ],
+          "sha": "841ed9c1e79d34758e8741ba8cdb72e403377b45964ad84ee4b19d55db77d691"
+        },
+        {
+          "index": 13,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-14-20261230T225300681073Z",
+          "score": [
+            0,
+            -4,
+            0,
+            50854
+          ],
+          "sha": "e7fab117f84a00cde863b82e30c473482d4e5bfe6a2136c9ac63af16e80e4b1e"
+        },
+        {
+          "index": 16,
+          "params": {
+            "MUSTER_GAP": 8,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-17-20261230T225827805820Z",
+          "score": [
+            0,
+            -4,
+            0,
+            53995
+          ],
+          "sha": "2d4fc580e8cef359e17fc71a633370d1687bbb02e0c488d80f362a97cf74dfef"
+        },
+        {
+          "index": 0,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-01-20261230T222947525947Z",
+          "score": [
+            0,
+            -4,
+            0,
+            54135
+          ],
+          "sha": "7b9053abc488abd2176bc518216cc8287dead2a80b354cb02f626428b04836bc"
+        },
+        {
+          "index": 17,
+          "params": {
+            "MUSTER_GAP": 14,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-18-20261230T230014485649Z",
+          "score": [
+            0,
+            -4,
+            0,
+            55329
+          ],
+          "sha": "dca10ede2c1dfa17e6245088bdffe979fd6188371f858089b7ea5ff0444a7833"
+        },
+        {
+          "index": 24,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-25-20261230T231156478758Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            26943
+          ],
+          "sha": "0250e87e4b2c25b8e1c0c0903e8a53e9bb86232a1d9b4481616d5c92bfa3ebdd"
+        },
+        {
+          "index": 20,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 4,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-21-20261230T230537719963Z",
+          "score": [
+            0,
+            -3,
+            0,
+            25436
+          ],
+          "sha": "aebcdfaaa79c86315300f6e1996d8840905fd46355ef47638098be650aacc98b"
+        },
+        {
+          "index": 9,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 32
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-10-20261230T224601396688Z",
+          "score": [
+            0,
+            -3,
+            0,
+            26744
+          ],
+          "sha": "740b461ecb4bc96058954813da45fa7df48c9940335cca93f5564fb60e805203"
+        },
+        {
+          "index": 22,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 7,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-23-20261230T230856375703Z",
+          "score": [
+            0,
+            -3,
+            0,
+            26815
+          ],
+          "sha": "ff289873d1dab4961a8a4a97aaae1b9ef8252e0192dee9c8554dd409d56e3e66"
+        },
+        {
+          "index": 3,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 21
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-04-20261230T223513149609Z",
+          "score": [
+            0,
+            -3,
+            0,
+            27380
+          ],
+          "sha": "374197f62945d6cc38e3cba8f95f2e6cc7966421d19dfeca788ca94f6c191f8e"
+        },
+        {
+          "index": 8,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 30
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-09-20261230T224408285410Z",
+          "score": [
+            0,
+            -3,
+            0,
+            27525
+          ],
+          "sha": "6ed1750947354d783722526e160fc10f5e2482228f83ee0655ff38963b0157ff"
+        },
+        {
+          "index": 28,
+          "params": {
+            "FIRE_MARGIN": 110,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-29-20261230T231835789457Z",
+          "score": [
+            0,
+            -3,
+            0,
+            28970
+          ],
+          "sha": "d588499f96a25baa958eb4b5aa8581bd5092cc63db2d1784a867f16f8f8ace3a"
+        },
+        {
+          "index": 14,
+          "params": {
+            "MUSTER_GAP": 0,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-15-20261230T225452679109Z",
+          "score": [
+            0,
+            -3,
+            0,
+            30521
+          ],
+          "sha": "c51e9feda9a27a64ae15697dcc79be40514181888e3c3608baaa454cd4252467"
+        },
+        {
+          "index": 18,
+          "params": {
+            "MUSTER_GAP": 18,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-19-20261230T230215695301Z",
+          "score": [
+            0,
+            -3,
+            0,
+            45443
+          ],
+          "sha": "a743b859d9fd4ac4956aa37969f0813ada8252e8939c6f135a74745652464a5c"
+        },
+        {
+          "index": 2,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-03-20261230T223324515609Z",
+          "score": [
+            0,
+            -2,
+            0,
+            15024
+          ],
+          "sha": "fbc54dbf4d3fff62c6710200d9b74157f2d4753c532980fba6e531d06bb1899f"
+        },
+        {
+          "index": 26,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 2,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-27-20261230T231507101186Z",
+          "score": [
+            0,
+            -2,
+            0,
+            16639
+          ],
+          "sha": "73d91d5b195e187a691d33bdce6d29526b2ae06f70767d2bf66e615146828993"
+        },
+        {
+          "index": 29,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 1,
+            "URBAN_ROUTE": 0,
+            "URBAN_SQUAD": 18,
+            "VOLLEYS": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-30-20261230T232024227156Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17003
+          ],
+          "sha": "0d2bda52ae911461b99d5eb77f1e16b308029187640f07d93ca9cb2f7a7dc966"
+        },
+        {
+          "index": 21,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 6,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-22-20261230T230700070672Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17395
+          ],
+          "sha": "4c913ae0f47995e9683ac6eb723007e8c3c724cef6a13e8f8640c070238a0dff"
+        },
+        {
+          "index": 10,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 33
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-11-20261230T224757822140Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17815
+          ],
+          "sha": "35c5eb494ec999bf4991512e6d74e5368b88ca156db5b4d5ce98b16f54976543"
+        },
+        {
+          "index": 15,
+          "params": {
+            "MUSTER_GAP": 6,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-16-20261230T225629257526Z",
+          "score": [
+            0,
+            -2,
+            0,
+            18299
+          ],
+          "sha": "d7de541982d8361923af30b5088dccc5536ea6c8bb8fb91bd54db942b1d38b05"
+        },
+        {
+          "index": 11,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 34
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-12-20261230T224955213681Z",
+          "score": [
+            0,
+            -2,
+            0,
+            18439
+          ],
+          "sha": "b331d3a99566a2f7448bae2736ca3ab177dd16bef10d5942f59c572749bba236"
+        },
+        {
+          "index": 27,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 10,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c104-shelter-s1-28-20261230T231641984474Z",
+          "score": [
+            0,
+            -2,
+            0,
+            18510
+          ],
+          "sha": "503641dfe56224d7c9fc231ce6618ae4518971edea7699c2c83f5a4267d2c271"
+        }
+      ]
+    },
+    {
+      "advance": [
+        25,
+        23,
+        7
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 25,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s2-26-20261230T232655227974Z",
+          "score": [
+            0,
+            -12,
+            -4,
+            99880
+          ],
+          "sha": "d38c954a37141f200a7eea8430e16b6f002638c65a21999c8886ebbf1c40693b"
+        },
+        {
+          "index": 23,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s2-24-20261230T232910727047Z",
+          "score": [
+            0,
+            -10,
+            -3,
+            87460
+          ],
+          "sha": "b24ba6442b28debfa1a9454b202b582b1cb61070581835e3bcd738decb900b93"
+        },
+        {
+          "index": 7,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 29
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s2-08-20261230T233500960831Z",
+          "score": [
+            0,
+            -8,
+            0,
+            70104
+          ],
+          "sha": "db8799eced98c4a4722b9ecd676311b47529cde81040713f55a6aac0edef730c"
+        },
+        {
+          "index": 1,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 16
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s2-02-20261230T234006029854Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            61093
+          ],
+          "sha": "a7b6ba0bbc14f44e7f0bc49bbe137b17c68f6be6792cf25ac6456252da908016"
+        },
+        {
+          "index": 5,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s2-06-20261230T233210478142Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            51409
+          ],
+          "sha": "2471526bb19ddc7cb7923dc9d3c5144784f0acbc8126191ef68f687ff4e108b6"
+        },
+        {
+          "index": 6,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 27
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s2-07-20261230T233734201998Z",
+          "score": [
+            0,
+            -5,
+            0,
+            42059
+          ],
+          "sha": "28ee9704f78e038620443d10efb8306bf5105724be5524723da2a7a461de799b"
+        },
+        {
+          "index": 4,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 23
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s2-05-20261230T232351964140Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            34429
+          ],
+          "sha": "465c0a03dc0b161013910068a520b696cec1f7f59f42d5ca6ee2549328f37b7a"
+        }
+      ]
+    },
+    {
+      "advance": [
+        25
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 25,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s3-26-20261230T234249632439Z",
+          "score": [
+            0,
+            -39,
+            -15,
+            318296
+          ],
+          "sha": "d38c954a37141f200a7eea8430e16b6f002638c65a21999c8886ebbf1c40693b"
+        },
+        {
+          "index": 23,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 31
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s3-24-20261230T234723554561Z",
+          "score": [
+            0,
+            -36,
+            -14,
+            296144
+          ],
+          "sha": "b24ba6442b28debfa1a9454b202b582b1cb61070581835e3bcd738decb900b93"
+        },
+        {
+          "index": 7,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 0,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 29
+          },
+          "prior_perfect": false,
+          "run": "m3-c104-shelter-s3-08-20261230T235330273510Z",
+          "score": [
+            0,
+            -33,
+            -10,
+            268183
+          ],
+          "sha": "db8799eced98c4a4722b9ecd676311b47529cde81040713f55a6aac0edef730c"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c104-shelter-20261230T222940233778Z"
+}

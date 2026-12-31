@@ -1,0 +1,681 @@
+{
+  "design": {
+    "base": {
+      "BRAWL": 1,
+      "BRAWL_OIL": 0,
+      "LATE_PRESSURE": 0,
+      "YURI_SQUAD": 18
+    },
+    "groups": "YY",
+    "label": "c99-initiate",
+    "perfect_tiebreak": true,
+    "question": "Compared with C96, can Yuri commit a protected force against visible Initiates and Brutes? Separate well investment, pressure recognition, formation size, late contact and flanking. Revalidate any winning profile against the American and Soviet trees when merging.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "1,2,3,4,85,86,87,88"
+      },
+      {
+        "advance": 2,
+        "selection": "5,6,13,14,25,26,37,38,49,50,61,62,65,66,73,74,89,90"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "BRAWL": 2
+      },
+      {
+        "BRAWL_OIL": 1
+      },
+      {
+        "BRAWL": 2,
+        "BRAWL_OIL": 1
+      },
+      {
+        "YURI_SQUAD": 12
+      },
+      {
+        "YURI_SQUAD": 15
+      },
+      {
+        "YURI_SQUAD": 17
+      },
+      {
+        "YURI_SQUAD": 20
+      },
+      {
+        "YURI_SQUAD": 22
+      },
+      {
+        "YURI_SQUAD": 25
+      },
+      {
+        "YURI_SQUAD": 28
+      },
+      {
+        "YURI_SQUAD": 31
+      },
+      {
+        "YURI_SQUAD": 34
+      },
+      {
+        "YURI_WHEEL": 0
+      },
+      {
+        "YURI_WHEEL": 1
+      },
+      {
+        "YURI_WHEEL": 2
+      },
+      {
+        "BRAWL_OIL": 1,
+        "YURI_SQUAD": 22
+      },
+      {
+        "BRAWL_OIL": 1,
+        "YURI_SQUAD": 26
+      },
+      {
+        "BRAWL_OIL": 1,
+        "YURI_SQUAD": 15
+      },
+      {
+        "YURI_SQUAD": 21,
+        "YURI_WHEEL": 0
+      },
+      {
+        "BRAWL": 2,
+        "YURI_SQUAD": 22
+      },
+      {
+        "AIM_STYLE": 0
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        13,
+        19,
+        10,
+        18,
+        3,
+        7
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 13,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18,
+            "YURI_WHEEL": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-14-20261230T222945143027Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            30202
+          ],
+          "sha": "9d3fc167b2d6bc20f56911bcc124f033a6970d6378297d00d38928ba509d9ad5"
+        },
+        {
+          "index": 19,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 21,
+            "YURI_WHEEL": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-20-20261230T223916069150Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            34060
+          ],
+          "sha": "314e655664cf0253d6c5c2b9ef72d6f448a736a0f26dad1caaf0856993d56601"
+        },
+        {
+          "index": 10,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-11-20261230T222511831300Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            35710
+          ],
+          "sha": "8a81d64d127629bc3828c9afaf367ffcf0c7a18d5ad6a4d942a8488c2ca5556e"
+        },
+        {
+          "index": 18,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 1,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-19-20261230T223746509812Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            26239
+          ],
+          "sha": "6932aef7144975b4e1341228ed69c5ab88d9353d03222abdc3dad188afed7f67"
+        },
+        {
+          "index": 3,
+          "params": {
+            "BRAWL": 2,
+            "BRAWL_OIL": 1,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-04-20261230T221427508410Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            26296
+          ],
+          "sha": "6acd9bb050c67d46845f37b3a3878a3fe067ef782650bbb428afff7277383d49"
+        },
+        {
+          "index": 7,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-08-20261230T222034350306Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            27250
+          ],
+          "sha": "1fca3f813e8fa5fb6191c5ff1bb2679a241236456b157b9ede163d59d634eb7a"
+        },
+        {
+          "index": 1,
+          "params": {
+            "BRAWL": 2,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-02-20261230T221112041186Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            28229
+          ],
+          "sha": "470600a0d4573f5eb85e40a819f3dfd64e461524b2cda962349596a6a9121872"
+        },
+        {
+          "index": 15,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18,
+            "YURI_WHEEL": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-16-20261230T223300299192Z",
+          "score": [
+            0,
+            -4,
+            0,
+            24497
+          ],
+          "sha": "1a758bfd9acfef74c3a349c604b71a4303003ed995b1a72d623a716fc6fa3a4e"
+        },
+        {
+          "index": 20,
+          "params": {
+            "BRAWL": 2,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-21-20261230T224039881248Z",
+          "score": [
+            0,
+            -4,
+            0,
+            25990
+          ],
+          "sha": "2fdc28a7df5969f2f7b5687b4d4166d2d7f9da240d771b8046ae6389856e40fe"
+        },
+        {
+          "index": 11,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-12-20261230T222622321215Z",
+          "score": [
+            0,
+            -4,
+            0,
+            28004
+          ],
+          "sha": "9e6b893b6a53e1b624a514c3d934b893991d58b29ba2aee5f22d6d14d33627bd"
+        },
+        {
+          "index": 9,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-10-20261230T222332351598Z",
+          "score": [
+            0,
+            -4,
+            0,
+            29241
+          ],
+          "sha": "c10de4492c1eb9f9a812d96006d36e4d0ee4704f0d7d36d7d92226396a30b791"
+        },
+        {
+          "index": 12,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 34
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-13-20261230T222805940152Z",
+          "score": [
+            0,
+            -4,
+            0,
+            29468
+          ],
+          "sha": "87ee9cbff3d44bd6a76ef846814b78abb2a10d28daf060021b6c60136122de4d"
+        },
+        {
+          "index": 5,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-06-20261230T221732679729Z",
+          "score": [
+            0,
+            -3,
+            0,
+            17777
+          ],
+          "sha": "25744a8964cd47b2b8be6506a9548bc26d67a8398237e7af587a4d14ec4cc925"
+        },
+        {
+          "index": 0,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-01-20261230T220943036922Z",
+          "score": [
+            0,
+            -3,
+            0,
+            18180
+          ],
+          "sha": "dbb77ab0c561444229eb5e27354c8f34f39562f27c18aca5c3d46ebc440a9b2b"
+        },
+        {
+          "index": 2,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 1,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-03-20261230T221247765109Z",
+          "score": [
+            0,
+            -3,
+            0,
+            18303
+          ],
+          "sha": "f53fb9cc3bb88d2e1aa5536d43fcc3ebed7be4ae36430cce3e375a28283e9d0c"
+        },
+        {
+          "index": 8,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-09-20261230T222210874380Z",
+          "score": [
+            0,
+            -3,
+            0,
+            19709
+          ],
+          "sha": "f592a492102b5b52019a00360176875516596d7373c6abd40120015fe28a7fe6"
+        },
+        {
+          "index": 17,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 1,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 26
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-18-20261230T223605561736Z",
+          "score": [
+            0,
+            -3,
+            0,
+            20303
+          ],
+          "sha": "cfe19e000bacb9607092d7b0d1b73f6815c9d789a7433b1520875faacd3087f5"
+        },
+        {
+          "index": 16,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 1,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-17-20261230T223416314792Z",
+          "score": [
+            0,
+            -3,
+            0,
+            20347
+          ],
+          "sha": "59f8712edea2bec94a627a8437bc1ed612a13ced541556a065259508cef63da5"
+        },
+        {
+          "index": 4,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-05-20261230T221549258459Z",
+          "score": [
+            0,
+            -2,
+            0,
+            11135
+          ],
+          "sha": "f3dc7af8a46d427b9b6f8dba1ee1bee6fcce419f9f35d59738f255f47ca7a3f5"
+        },
+        {
+          "index": 6,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 17
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-07-20261230T221857396392Z",
+          "score": [
+            0,
+            -2,
+            0,
+            11743
+          ],
+          "sha": "cf9d860dfb770ff99f3b058addfdccae5089fe716763ab7b42441cf206cc42ad"
+        },
+        {
+          "index": 21,
+          "params": {
+            "AIM_STYLE": 0,
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-22-20261230T224206841005Z",
+          "score": [
+            0,
+            -2,
+            0,
+            16098
+          ],
+          "sha": "aa320ad13dd42a7ba4eea0661630023e10bce469cffc8517e816ef8c27485a74"
+        },
+        {
+          "index": 14,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18,
+            "YURI_WHEEL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c99-initiate-s1-15-20261230T223104774344Z",
+          "score": [
+            0,
+            -1,
+            0,
+            6431
+          ],
+          "sha": "61ffbd96aa18c525cac9099c5b5b299cf9af5d24589e9078b9ae95831dce859a"
+        }
+      ]
+    },
+    {
+      "advance": [
+        7,
+        19
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 7,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c99-initiate-s2-08-20261230T225408460948Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            104195
+          ],
+          "sha": "1fca3f813e8fa5fb6191c5ff1bb2679a241236456b157b9ede163d59d634eb7a"
+        },
+        {
+          "index": 19,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 21,
+            "YURI_WHEEL": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c99-initiate-s2-20-20261230T224629350427Z",
+          "score": [
+            0,
+            -17,
+            -8,
+            105929
+          ],
+          "sha": "314e655664cf0253d6c5c2b9ef72d6f448a736a0f26dad1caaf0856993d56601"
+        },
+        {
+          "index": 3,
+          "params": {
+            "BRAWL": 2,
+            "BRAWL_OIL": 1,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c99-initiate-s2-04-20261230T225228454130Z",
+          "score": [
+            0,
+            -16,
+            -7,
+            92049
+          ],
+          "sha": "6acd9bb050c67d46845f37b3a3878a3fe067ef782650bbb428afff7277383d49"
+        },
+        {
+          "index": 13,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 18,
+            "YURI_WHEEL": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c99-initiate-s2-14-20261230T224414600737Z",
+          "score": [
+            0,
+            -16,
+            -7,
+            93088
+          ],
+          "sha": "9d3fc167b2d6bc20f56911bcc124f033a6970d6378297d00d38928ba509d9ad5"
+        },
+        {
+          "index": 18,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 1,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 15
+          },
+          "prior_perfect": false,
+          "run": "m3-c99-initiate-s2-19-20261230T225045800729Z",
+          "score": [
+            0,
+            -16,
+            -7,
+            93294
+          ],
+          "sha": "6932aef7144975b4e1341228ed69c5ab88d9353d03222abdc3dad188afed7f67"
+        },
+        {
+          "index": 10,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c99-initiate-s2-11-20261230T224812972371Z",
+          "score": [
+            0,
+            -16,
+            -7,
+            106298
+          ],
+          "sha": "8a81d64d127629bc3828c9afaf367ffcf0c7a18d5ad6a4d942a8488c2ca5556e"
+        }
+      ]
+    },
+    {
+      "advance": [
+        19
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 19,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 21,
+            "YURI_WHEEL": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c99-initiate-s3-20-20261230T225915777828Z",
+          "score": [
+            0,
+            -44,
+            -20,
+            270611
+          ],
+          "sha": "314e655664cf0253d6c5c2b9ef72d6f448a736a0f26dad1caaf0856993d56601"
+        },
+        {
+          "index": 7,
+          "params": {
+            "BRAWL": 1,
+            "BRAWL_OIL": 0,
+            "LATE_PRESSURE": 0,
+            "YURI_SQUAD": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c99-initiate-s3-08-20261230T225531037434Z",
+          "score": [
+            0,
+            -43,
+            -20,
+            259409
+          ],
+          "sha": "1fca3f813e8fa5fb6191c5ff1bb2679a241236456b157b9ede163d59d634eb7a"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c99-initiate-20261230T220935631128Z"
+}
