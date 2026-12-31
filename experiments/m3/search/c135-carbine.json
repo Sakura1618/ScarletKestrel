@@ -1,0 +1,87 @@
+{
+  "label": "c135-carbine",
+  "groups": "SS",
+  "question": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads.",
+  "base": {
+    "COLUMN_AIM": 1,
+    "REST": 0,
+    "FOCUS_FRAMES": 24
+  },
+  "variants": [
+    {},
+    {
+      "COLUMN_AIM": 0
+    },
+    {
+      "COLUMN_AIM": 2
+    },
+    {
+      "COLUMN_AIM": 3
+    },
+    {
+      "COLUMN_AIM": 4
+    },
+    {
+      "COLUMN_AIM": 5
+    },
+    {
+      "COLUMN_AIM": 6
+    },
+    {
+      "COLUMN_AIM": 7
+    },
+    {
+      "REST": 1
+    },
+    {
+      "REST": 2
+    },
+    {
+      "FOCUS_FRAMES": 12,
+      "REST": 2
+    },
+    {
+      "FOCUS_FRAMES": 36,
+      "REST": 1
+    },
+    {
+      "FOCUS_FRAMES": 48
+    },
+    {
+      "RUN_UP": 0
+    },
+    {
+      "RUN_UP": 3
+    },
+    {
+      "RUN_UP": 9
+    },
+    {
+      "RUN_UP": 14
+    },
+    {
+      "FIRE_MARGIN": 110
+    },
+    {
+      "FIRE_MARGIN": 160
+    },
+    {
+      "FIRE_MARGIN": 50
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "37,38,39,40,41,42",
+      "advance": 5
+    },
+    {
+      "selection": "37,38,39,40,41,42,49,50,51,52",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
