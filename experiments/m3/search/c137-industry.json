@@ -1,0 +1,121 @@
+{
+  "label": "c137-industry",
+  "groups": "YS",
+  "question": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games.",
+  "base": {
+    "ARMED_LINE": 4,
+    "HARD_GROUP": 31,
+    "HARD_STYLE": 0
+  },
+  "variants": [
+    {},
+    {
+      "HARD_GROUP": 25
+    },
+    {
+      "HARD_GROUP": 26
+    },
+    {
+      "HARD_GROUP": 27
+    },
+    {
+      "HARD_GROUP": 28
+    },
+    {
+      "HARD_GROUP": 29
+    },
+    {
+      "HARD_GROUP": 30
+    },
+    {
+      "HARD_GROUP": 32
+    },
+    {
+      "HARD_GROUP": 33
+    },
+    {
+      "HARD_GROUP": 34
+    },
+    {
+      "HARD_GROUP": 35
+    },
+    {
+      "HARD_GROUP": 36
+    },
+    {
+      "HARD_GROUP": 37
+    },
+    {
+      "HARD_GROUP": 39
+    },
+    {
+      "HARD_GROUP": 41
+    },
+    {
+      "HARD_GROUP": 44
+    },
+    {
+      "HARD_GROUP": 26,
+      "HARD_STYLE": 1
+    },
+    {
+      "HARD_GROUP": 28,
+      "HARD_STYLE": 1
+    },
+    {
+      "HARD_GROUP": 31,
+      "HARD_STYLE": 1
+    },
+    {
+      "HARD_GROUP": 34,
+      "HARD_STYLE": 1
+    },
+    {
+      "HARD_GROUP": 37,
+      "HARD_STYLE": 1
+    },
+    {
+      "HARD_GROUP": 40,
+      "HARD_STYLE": 1
+    },
+    {
+      "HARD_GROUP": 26,
+      "HARD_STYLE": 2
+    },
+    {
+      "HARD_GROUP": 28,
+      "HARD_STYLE": 2
+    },
+    {
+      "HARD_GROUP": 31,
+      "HARD_STYLE": 2
+    },
+    {
+      "HARD_GROUP": 34,
+      "HARD_STYLE": 2
+    },
+    {
+      "HARD_GROUP": 37,
+      "HARD_STYLE": 2
+    },
+    {
+      "HARD_GROUP": 40,
+      "HARD_STYLE": 2
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,5,6,39,40,51,52,53,54",
+      "advance": 5
+    },
+    {
+      "selection": "1,2,3,4,5,6,25,26,37,38,39,40,49,50,51,52,53,54,85,86,89,90",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
