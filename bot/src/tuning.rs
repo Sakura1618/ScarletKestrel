@@ -109,7 +109,7 @@ pub const RUSH_SQUAD: usize = 22;
 pub const COVERED_GROUP: usize = 28;
 pub const SCREEN_MODE: i32 = 2;
 pub const COLUMN_AIM: i32 = 4;
-pub const RELIEF_FUND: i32 = 1500;
+pub const RELIEF_FUND: i32 = 0;
 pub const HEAVY_CONTACTS: i32 = 2;
 pub const ARMED_MINERS: i32 = 1;
 pub const ARMOR_CONFIRM: i32 = 84;
@@ -183,6 +183,8 @@ pub const OPEN_STYLE: i32 = 2;
 pub const TOWN_STYLE: i32 = 2;
 pub const ARMED_LINE: i32 = 4;
 pub const HARD_GROUP: usize = 31;
+pub const HARD_GAP: i32 = 11;
+pub const HARD_SHARE: usize = 42;
 pub const HARD_STYLE: i32 = 0;
 pub const SHELTER_WEIGHT: i32 = 0;
 

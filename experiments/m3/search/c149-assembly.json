@@ -1,0 +1,104 @@
+{
+  "label": "c149-assembly",
+  "groups": "YS",
+  "question": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials.",
+  "base": {
+    "HARD_GAP": 11,
+    "HARD_SHARE": 42,
+    "HARD_GROUP": 31
+  },
+  "variants": [
+    {},
+    {
+      "HARD_GAP": 0
+    },
+    {
+      "HARD_GAP": 5
+    },
+    {
+      "HARD_GAP": 7
+    },
+    {
+      "HARD_GAP": 8
+    },
+    {
+      "HARD_GAP": 9
+    },
+    {
+      "HARD_GAP": 10
+    },
+    {
+      "HARD_GAP": 12
+    },
+    {
+      "HARD_GAP": 13
+    },
+    {
+      "HARD_GAP": 14
+    },
+    {
+      "HARD_GAP": 15
+    },
+    {
+      "HARD_GAP": 16
+    },
+    {
+      "HARD_GAP": 17
+    },
+    {
+      "HARD_GAP": 18
+    },
+    {
+      "HARD_GAP": 20
+    },
+    {
+      "HARD_GAP": 22
+    },
+    {
+      "HARD_SHARE": 22
+    },
+    {
+      "HARD_SHARE": 30
+    },
+    {
+      "HARD_SHARE": 50
+    },
+    {
+      "HARD_SHARE": 60
+    },
+    {
+      "HARD_SHARE": 72
+    },
+    {
+      "HARD_GROUP": 25,
+      "HARD_GAP": 8
+    },
+    {
+      "HARD_GROUP": 26,
+      "HARD_GAP": 14
+    },
+    {
+      "HARD_GROUP": 28,
+      "HARD_GAP": 9
+    },
+    {
+      "HARD_GROUP": 31,
+      "HARD_STYLE": 2
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "51,52,53,54",
+      "advance": 7
+    },
+    {
+      "selection": "1,2,3,4,5,6,37,38,39,40,49,50,51,52,53,54",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}

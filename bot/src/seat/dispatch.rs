@@ -43,7 +43,11 @@ impl Player {
             && self.response.line == Some(Faction::Soviet)
             && self.rifle_style() != 1
         {
-            MUSTER_GAP
+            if self.response.guarded_mine() {
+                HARD_GAP
+            } else {
+                MUSTER_GAP
+            }
         } else {
             0
         };
@@ -51,6 +55,8 @@ impl Player {
             use crate::route::Turn;
             let required = if self.response.covered_conscripts {
                 PLATOON_SHARE
+            } else if self.response.guarded_mine() {
+                HARD_SHARE
             } else {
                 MUSTER_SHARE
             };
