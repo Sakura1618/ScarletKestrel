@@ -1,0 +1,87 @@
+{
+  "label": "c139-lease",
+  "groups": "SS",
+  "question": "Compare an early ordinary engineer for a visible oil derrick with a delayed investment or using only an engineer already present. Hold C124's screening response, mining and other build timings fixed. Retest both sides and complete formations.",
+  "base": {
+    "CONSCRIPT_OIL": 1,
+    "OIL_AFTER": 0
+  },
+  "variants": [
+    {
+      "CONSCRIPT_OIL": 0
+    },
+    {
+      "CONSCRIPT_OIL": 2
+    },
+    {},
+    {
+      "OIL_AFTER": 15
+    },
+    {
+      "OIL_AFTER": 16
+    },
+    {
+      "OIL_AFTER": 17
+    },
+    {
+      "OIL_AFTER": 18
+    },
+    {
+      "OIL_AFTER": 19
+    },
+    {
+      "OIL_AFTER": 20
+    },
+    {
+      "OIL_AFTER": 21
+    },
+    {
+      "OIL_AFTER": 22
+    },
+    {
+      "OIL_AFTER": 23
+    },
+    {
+      "OIL_AFTER": 24
+    },
+    {
+      "OIL_AFTER": 25
+    },
+    {
+      "OIL_AFTER": 26
+    },
+    {
+      "OIL_AFTER": 28
+    },
+    {
+      "OIL_AFTER": 30
+    },
+    {
+      "OIL_AFTER": 32
+    },
+    {
+      "OIL_AFTER": 36
+    },
+    {
+      "OIL_AFTER": 40
+    },
+    {
+      "OIL_AFTER": 48
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,5,6",
+      "advance": 4
+    },
+    {
+      "selection": "1,2,3,4,5,6,13,14,37,38,39,40,49,50",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
