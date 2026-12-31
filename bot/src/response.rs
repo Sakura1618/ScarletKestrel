@@ -7,6 +7,7 @@ pub struct Response {
     pub line: Option<Faction>,
     production_seen: Option<bool>,
     soviet_column: Option<usize>,
+    pub covered_conscripts: bool,
     defended_economy: Option<bool>,
 }
 
@@ -70,6 +71,7 @@ impl Response {
         if live < threshold || self.soviet_column.is_some() {
             return false;
         }
+        self.covered_conscripts = self.conscripts(own) && screen && !power;
         self.soviet_column = Some(if self.conscripts(own) {
             if screen && !power {
                 COVERED_GROUP

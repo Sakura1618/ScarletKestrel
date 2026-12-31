@@ -20,6 +20,9 @@ impl Player {
     }
 
     pub(super) fn concentrate(&self) -> bool {
+        if self.response.covered_conscripts {
+            return COLUMN_AIM > 0;
+        }
         if self.response.initiates(self.view.side) {
             return self.response.initiate_fire() > 0 && self.infantry_pressure;
         }
@@ -49,7 +52,10 @@ impl Player {
         }
         let mut volley = Volley::default();
         let policy = Policy {
-            style: if self.response.initiates(self.view.side) {
+            formation: self.view.side,
+            style: if self.response.covered_conscripts {
+                COLUMN_AIM
+            } else if self.response.initiates(self.view.side) {
                 self.response.initiate_fire()
             } else {
                 PRIORITY

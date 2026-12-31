@@ -108,6 +108,7 @@ pub const YURI_REPLACE: i32 = 9000;
 pub const RUSH_SQUAD: usize = 22;
 pub const COVERED_GROUP: usize = 28;
 pub const SCREEN_MODE: i32 = 2;
+pub const COLUMN_AIM: i32 = 1;
 pub const ADVANCE_GROUP: usize = 26;
 pub const PIVOT_GROUP: usize = 38;
 pub const REINFORCED_GROUP: usize = 28;

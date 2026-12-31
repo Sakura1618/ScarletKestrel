@@ -25,6 +25,7 @@ pub struct Volley {
 
 #[derive(Clone, Copy)]
 pub struct Policy {
+    pub formation: Faction,
     pub style: i32,
     pub reach: i32,
     pub margin: i32,
@@ -78,7 +79,13 @@ impl Volley {
             (1, 1)
         };
         let center = Point::new(c.at.x * 2 + w - 1, c.at.y * 2 + h - 1);
-        let r = 9 + if c.structure { (w + h) / 2 } else { 0 };
+        // Half-cell units, M1 Carbine and Psychic Jab respectively.
+        let radius = if policy.formation == Faction::Soviet {
+            8
+        } else {
+            9
+        };
+        let r = radius + if c.structure { (w + h) / 2 } else { 0 };
         let reach = r + policy.reach;
         let (mut ready, mut close) = (0u64, 0u64);
         for (i, p) in units.iter().take(SHOOTERS).enumerate() {
@@ -96,6 +103,11 @@ impl Volley {
         let (weight, hit) = occupied
             .map(|v| (v.2, 12))
             .unwrap_or_else(|| priority(c, tree, policy.style));
+        let hit = if policy.formation == Faction::Soviet {
+            (hit * 3 / 5).max(1)
+        } else {
+            hit
+        };
         let shots =
             ((100 * hp + hit * policy.margin - 1) / (hit * policy.margin).max(1)).max(1) as usize;
         let available = ready.count_ones() as usize;
@@ -153,10 +165,33 @@ impl Volley {
 mod tests {
     use super::*;
     const RULE: Policy = Policy {
+        formation: Faction::Yuri,
         style: 1,
         reach: 6,
         margin: 100,
     };
+    #[test]
+    fn conscripts_reserve_more_shots_for_the_same_armored_trooper() {
+        let at = Point::new(40, 30);
+        let troops = [at; 12];
+        let target = Contact {
+            kind: Kind::Rifle,
+            at: at.shift(4, 0),
+            ..Contact::default()
+        };
+        let mut fire = Volley::default();
+        fire.add(
+            &troops,
+            (0, target, Some(Faction::Soviet), 120),
+            Policy {
+                formation: Faction::Soviet,
+                ..RULE
+            },
+        );
+        fire.add(&troops, (1, target, Some(Faction::Soviet), 120), RULE);
+        assert_eq!(fire.table[0].shots, 10);
+        assert_eq!(fire.table[1].shots, 6);
+    }
     #[test]
     fn reserves_finishing_fire_then_fills_open_slots() {
         let p = Point::new(14, 20);
