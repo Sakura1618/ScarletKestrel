@@ -1,0 +1,96 @@
+{
+  "label": "c128-energy",
+  "groups": "SS",
+  "question": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response.",
+  "base": {
+    "TURN": 16,
+    "DEPTH": 16
+  },
+  "variants": [
+    {},
+    {
+      "TURN": 6
+    },
+    {
+      "TURN": 9
+    },
+    {
+      "TURN": 11
+    },
+    {
+      "TURN": 12
+    },
+    {
+      "TURN": 13
+    },
+    {
+      "TURN": 14
+    },
+    {
+      "TURN": 15
+    },
+    {
+      "TURN": 17
+    },
+    {
+      "TURN": 18
+    },
+    {
+      "TURN": 19
+    },
+    {
+      "TURN": 20
+    },
+    {
+      "TURN": 22
+    },
+    {
+      "TURN": 25
+    },
+    {
+      "TURN": 28
+    },
+    {
+      "DEPTH": 6
+    },
+    {
+      "DEPTH": 10
+    },
+    {
+      "DEPTH": 12
+    },
+    {
+      "DEPTH": 14
+    },
+    {
+      "DEPTH": 15
+    },
+    {
+      "DEPTH": 17
+    },
+    {
+      "DEPTH": 18
+    },
+    {
+      "DEPTH": 20
+    },
+    {
+      "DEPTH": 24
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,5,6",
+      "advance": 4
+    },
+    {
+      "selection": "1,2,3,4,5,6,37,38,49,50,73,74",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
