@@ -164,7 +164,10 @@ impl Player {
                 ],
             );
         }
-        if self.response.conscripts(self.view.side) && self.attacks == 0 {
+        if (self.response.conscripts(self.view.side)
+            || self.response.facing_psychic_infantry(self.view.side))
+            && self.attacks == 0
+        {
             let screen = contacts
                 .iter()
                 .any(|c| c.structure && (SCREEN_MODE == 1 || c.kind == Kind::Other));

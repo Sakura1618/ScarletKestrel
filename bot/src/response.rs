@@ -51,13 +51,25 @@ impl Response {
         }
     }
 
-    /// A screening position with no exposed power source is harder to rush.
+    pub fn facing_psychic_infantry(self, own: Faction) -> bool {
+        own == Faction::Soviet && self.line == Some(Faction::Yuri)
+    }
+
+    /// A screened position changes the size of the ground assault. An exposed
+    /// power source can compensate when we are facing conscripts.
     /// Commit once rather than changing the departure target as sight fluctuates.
     pub fn screen(&mut self, own: Faction, live: usize, screen: bool, power: bool) -> bool {
-        if !self.conscripts(own) || live < RUSH_SQUAD || self.protected_front.is_some() {
+        let threshold = if self.conscripts(own) {
+            RUSH_SQUAD
+        } else if self.facing_psychic_infantry(own) {
+            ADVANCE_GROUP
+        } else {
+            return false;
+        };
+        if live < threshold || self.protected_front.is_some() {
             return false;
         }
-        self.protected_front = Some(screen && !power);
+        self.protected_front = Some(screen && (!power || self.facing_psychic_infantry(own)));
         true
     }
     pub fn squad(self, own: Faction) -> usize {
@@ -69,6 +81,12 @@ impl Response {
             }
         } else if own == Faction::Yuri && self.line == Some(Faction::Soviet) {
             REINFORCED_SQUAD
+        } else if self.facing_psychic_infantry(own) {
+            if self.protected_front == Some(true) {
+                REINFORCED_GROUP
+            } else {
+                ADVANCE_GROUP
+            }
         } else if self.conscripts(own) {
             if self.protected_front == Some(true) {
                 COVERED_GROUP
@@ -115,6 +133,17 @@ mod tests {
         assert_eq!(prepared.squad(Faction::Yuri), BUILDUP_GROUP);
         assert_eq!(prepared.initiate_fire(), BUILDUP_FIRE);
         assert_eq!(prepared.squad(Faction::Allied), FIRST_GROUP);
+    }
+    #[test]
+    fn different_screens_do_not_affect_other_sides() {
+        let mut c = Response::default();
+        c.identify([0, 0, 2]);
+        assert_eq!(c.squad(Faction::Soviet), ADVANCE_GROUP);
+        assert!(!c.screen(Faction::Allied, 40, true, true));
+        assert!(c.screen(Faction::Soviet, ADVANCE_GROUP, true, true));
+        assert_eq!(c.squad(Faction::Soviet), REINFORCED_GROUP);
+        assert_eq!(c.squad(Faction::Allied), FIRST_GROUP);
+        assert_eq!(c.squad(Faction::Yuri), INITIATE_GROUP);
     }
     #[test]
     fn an_exposed_power_plant_leaves_the_soviet_rush_open() {
