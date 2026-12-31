@@ -1,0 +1,88 @@
+{
+  "label": "c148-reserves",
+  "groups": "SS",
+  "question": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist.",
+  "base": {
+    "RELIEF_FUND": 1500,
+    "HEAVY_CONTACTS": 2,
+    "ARMED_MINERS": 1,
+    "ARMOR_CONFIRM": 84
+  },
+  "variants": [
+    {
+      "RELIEF_FUND": 0
+    },
+    {},
+    {
+      "RELIEF_FUND": 100
+    },
+    {
+      "RELIEF_FUND": 300
+    },
+    {
+      "RELIEF_FUND": 500
+    },
+    {
+      "RELIEF_FUND": 700
+    },
+    {
+      "RELIEF_FUND": 900
+    },
+    {
+      "RELIEF_FUND": 1100
+    },
+    {
+      "RELIEF_FUND": 2000
+    },
+    {
+      "RELIEF_FUND": 3000
+    },
+    {
+      "ARMOR_CONFIRM": 0
+    },
+    {
+      "ARMOR_CONFIRM": 24
+    },
+    {
+      "ARMOR_CONFIRM": 48
+    },
+    {
+      "ARMOR_CONFIRM": 120
+    },
+    {
+      "ARMOR_CONFIRM": 180
+    },
+    {
+      "ARMOR_CONFIRM": 240
+    },
+    {
+      "ARMOR_CONFIRM": 360
+    },
+    {
+      "ARMED_MINERS": 2
+    },
+    {
+      "ARMED_MINERS": 2,
+      "ARMOR_CONFIRM": 12
+    },
+    {
+      "HEAVY_CONTACTS": 1,
+      "ARMED_MINERS": 2
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "37,38,39,40,41,42",
+      "advance": 4
+    },
+    {
+      "selection": "37,38,39,40,41,42,49,50,51,52",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
