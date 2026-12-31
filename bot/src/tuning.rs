@@ -82,7 +82,6 @@ pub const YURI_MIX_HEAVY: i32 = 2;
 
 pub const OIL_LIMIT: i32 = 1;
 pub const OIL_RANGE: i32 = 576;
-pub const OIL_HOLD: i32 = 1;
 
 pub const AIM_STYLE: i32 = 1;
 pub const VOLLEYS: i32 = 1;
@@ -103,12 +102,7 @@ pub const RELIEF_FUND: i32 = 0;
 pub const HEAVY_CONTACTS: i32 = 2;
 pub const ARMED_MINERS: i32 = 1;
 pub const ARMOR_CONFIRM: i32 = 84;
-pub const OBJECTIVE_ONLY: i32 = 1;
-pub const PLATOON_GAP: i32 = 0;
-pub const PLATOON_SHARE: usize = 42;
-pub const PLATOON_ENTRY: i32 = 0;
 pub const MASS_PERCENT: i32 = 140;
-pub const MASS_STYLE: i32 = 2;
 pub const ADVANCE_GROUP: usize = 26;
 pub const PIVOT_GROUP: usize = 38;
 pub const REINFORCED_GROUP: usize = 28;
@@ -132,6 +126,7 @@ pub const AFTER_BREACH: i32 = 1;
 pub const BLIND: i32 = 0;
 
 pub const MUSTER_GAP: i32 = 11;
+pub const MUSTER_DANGER: i32 = 7;
 pub const MUSTER_SHARE: usize = 42;
 
 pub const GROUND_MINES: i32 = 3;
@@ -149,20 +144,11 @@ pub const PRIORITY: i32 = 1;
 pub const FOCUS_FRAMES: i32 = 24;
 pub const FIRE_MARGIN: i32 = 75;
 pub const RUN_UP: i32 = 6;
-pub const REST: i32 = 0;
 pub const CLASSIFY: i32 = 1;
 pub const URBAN_SQUAD: usize = 25;
 pub const URBAN_ROUTE: i32 = 3;
-// 0 coordinated volleys, 1 direct attack, 2 protect units in mid-reload.
-pub const OPEN_STYLE: i32 = 2;
-pub const TOWN_STYLE: i32 = 2;
 pub const RAID_GROUP: usize = 26;
-pub const RAID_STYLE: i32 = 1;
 pub const HARD_GROUP: usize = 31;
-pub const HARD_GAP: i32 = 11;
-pub const HARD_DANGER: i32 = 7;
-pub const HARD_SHARE: usize = 42;
-pub const HARD_STYLE: i32 = 0;
 
 pub const ENGINEERS: i32 = 2;
 pub const INFILTRATE: i32 = 48;
@@ -171,18 +157,11 @@ pub const WELL_INFANTRY: i32 = 38;
 pub const ENGINEER_GAP: i32 = 2;
 pub const ENGINEER_RESERVE: i32 = 350;
 pub const CAPTURE_D2: i32 = 400;
-pub const FIRST_RAID: i32 = 0;
 
 pub const BRAWL_REPLAN: i32 = 1;
-pub const BRAWL_OIL: i32 = 0;
-pub const CONSCRIPT_OIL: i32 = 1;
-pub const YURI_WELL: i32 = 1;
 pub const WELL_SCREEN: i32 = 16;
-pub const OIL_AFTER: i32 = 0;
 pub const LATE_PRESSURE: i32 = 1;
 pub const INITIATE_GROUP: usize = 21;
-pub const INITIATE_ROUTE: i32 = 0;
 pub const INITIATE_FIRE: i32 = 6;
 pub const BUILDUP_GROUP: usize = 28;
 pub const BUILDUP_FIRE: i32 = 1;
-pub const INITIATE_GAP: i32 = 0;

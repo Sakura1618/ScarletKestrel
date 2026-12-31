@@ -20,6 +20,7 @@ use self::view::{MAX_SEEN, Roster, View, cell, point};
 use crate::economy::{self, Kind};
 use crate::faction::Faction;
 use crate::regroup::Phase;
+use crate::response::Fire;
 use crate::strategy::{Contact, Intel, Objective, Point};
 use vera20k_sdk::prelude::*;
 

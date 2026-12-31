@@ -50,7 +50,6 @@ impl Player {
             || r.base.barracks == 0
             || self.infantry_orders < after + self.engineers.ordered * ENGINEER_GAP
             || r.base.cash < ENGINEER_RESERVE
-            || (FIRST_RAID > 0 && !self.breached)
             || now > 11600
             || self.view.own(Prop::Factory_Infantry_Queued) != 0
             || !self.view.permitted(Kind::Engineer)

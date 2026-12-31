@@ -12,6 +12,14 @@ enum Town {
     ArmorScreen,
 }
 
+/// Who assigns the next target, and whether a reloading unit can be redirected.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Fire {
+    Local,
+    Coordinated,
+    HoldReload,
+}
+
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
 pub struct Response {
     pub line: Option<Faction>,
@@ -177,6 +185,35 @@ impl Response {
     pub fn disrupt_armor(self) -> bool {
         self.town == Some(Town::ArmorScreen)
     }
+    pub fn fire(self, own: Faction) -> Fire {
+        if self.siege_objective && COLUMN_AIM > 0 || self.initiates(own) && self.initiate_fire() > 0
+        {
+            return Fire::Coordinated;
+        }
+        if own == Faction::Yuri && self.line == Some(Faction::Soviet) {
+            return match self.town {
+                Some(Town::ArmorScreen) => Fire::Local,
+                Some(Town::ArmedMine) => Fire::Coordinated,
+                _ => Fire::HoldReload,
+            };
+        }
+        Fire::Local
+    }
+
+    pub fn gather(self, own: Faction) -> bool {
+        own == Faction::Yuri && self.line == Some(Faction::Soviet) && !self.disrupt_armor()
+    }
+
+    pub fn town_size(self) -> usize {
+        match self.town {
+            Some(Town::ArmorScreen) => RAID_GROUP,
+            Some(Town::ArmedMine) => HARD_GROUP,
+            Some(Town::Crowded(size)) => size,
+            // Includes a town where an engineer took priority over extra rifles.
+            Some(Town::Light) | None => URBAN_SQUAD,
+        }
+    }
+
     pub fn squad(self, own: Faction) -> usize {
         if self.initiates(own) {
             if self.production_seen == Some(false) {
@@ -311,6 +348,16 @@ mod tests {
             assert!(plan.assess_cover(Faction::Yuri, true, URBAN_SQUAD, seen));
             assert!(!plan.assess_cover(Faction::Yuri, true, URBAN_SQUAD + 3, &[ore]));
             assert_eq!(plan.town, Some(expected));
+            let (formation, fire, gather) = match expected {
+                Town::Light => (URBAN_SQUAD, Fire::HoldReload, true),
+                Town::ArmorScreen => (RAID_GROUP, Fire::Local, false),
+                Town::ArmedMine => (HARD_GROUP, Fire::Coordinated, true),
+                Town::Crowded(_) => unreachable!(),
+            };
+            assert_eq!(plan.town_size(), formation);
+            assert_eq!(plan.fire(Faction::Yuri), fire);
+            assert_eq!(plan.gather(Faction::Yuri), gather);
+            assert!(!plan.gather(Faction::Soviet));
         }
     }
 

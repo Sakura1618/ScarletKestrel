@@ -2,7 +2,7 @@
 use super::{Kind, Player, Point, Roster, event};
 use crate::{
     faction::Faction,
-    tuning::{BRAWL_OIL, CONSCRIPT_OIL, OIL_AFTER, OIL_HOLD, OIL_LIMIT, OIL_RANGE},
+    tuning::{OIL_LIMIT, OIL_RANGE, WELL_SCREEN},
 };
 use vera20k_sdk::prelude::*;
 
@@ -54,30 +54,20 @@ impl Player {
         let Some(site) = target else {
             return;
         };
-        let front = (self.view.side == Faction::Soviet
-            || (self.view.side == Faction::Yuri && crate::tuning::YURI_WELL > 0))
-            && self.response.line == Some(Faction::Soviet)
-            && CONSCRIPT_OIL > 0;
-        if !(front
-            || self.view.side == Faction::Allied
-            || ((self.view.side == Faction::Soviet
-                || (BRAWL_OIL > 0 && self.view.side == Faction::Yuri))
-                && self.response.line == Some(Faction::Yuri)))
-        {
-            return;
-        }
-        if summary[5] > OIL_RANGE
-            || (self.view.side == Faction::Allied && !self.extra_wave())
-            || (OIL_HOLD > 0 && !self.extra_wave())
-        {
+        let supported = match self.view.side {
+            Faction::Allied => true,
+            Faction::Soviet => matches!(self.response.line, Some(Faction::Soviet | Faction::Yuri)),
+            Faction::Yuri => self.response.line == Some(Faction::Soviet),
+        };
+        if !supported || !self.extra_wave() || summary[5] > OIL_RANGE {
             return;
         }
         // Without an interrupted factory order, protect the first rifle
         // allocation. After a cancellation the queue is immediately free.
         let reserve = if self.view.side == Faction::Yuri && !self.replanned {
-            crate::tuning::WELL_SCREEN
+            WELL_SCREEN
         } else {
-            OIL_AFTER
+            0
         };
         if let Some(worker) = engineer {
             if worker.mission != Mission::Capture as i64
@@ -86,10 +76,7 @@ impl Player {
             {
                 event("SK claim", &[summary[5]]);
             }
-        } else if !self.intel.imminent
-            && now < 6200
-            && (!front || (self.infantry_orders >= reserve && CONSCRIPT_OIL == 1))
-        {
+        } else if !self.intel.imminent && now < 6200 && self.infantry_orders >= reserve {
             self.oil.until = now + 90;
         }
     }

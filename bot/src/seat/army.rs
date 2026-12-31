@@ -74,7 +74,9 @@ impl Player {
                 ntoggle += 1;
             } else if !hold
                 && !in_bay
-                && !(self.reload_policy() == 2 && self.concentrate() && self.view.rearming(o))
+                && !(self.infantry_pressure
+                    && self.response.fire(self.view.side) == Fire::HoldReload
+                    && self.view.rearming(o))
             {
                 mobile[nmobile] = o.actor;
                 nmobile += 1;
@@ -193,14 +195,8 @@ impl Player {
             } else {
                 SCREEN_SQUAD
             }
-        } else if let Some(mass) = self.response.peer_force() {
-            mass
-        } else if self.response.disrupt_armor() {
-            RAID_GROUP
-        } else if self.response.guarded_mine() {
-            HARD_GROUP
         } else if self.urban {
-            URBAN_SQUAD
+            self.response.town_size()
         } else {
             self.response.squad(self.view.side)
         };

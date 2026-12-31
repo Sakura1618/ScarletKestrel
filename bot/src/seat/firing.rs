@@ -2,41 +2,6 @@
 use super::*;
 
 impl Player {
-    pub(super) fn rifle_style(&self) -> i32 {
-        if self.view.side != Faction::Yuri || self.response.line != Some(Faction::Soviet) {
-            return 0;
-        }
-        if self.response.peer_force().is_some() {
-            MASS_STYLE
-        } else if self.response.disrupt_armor() {
-            RAID_STYLE
-        } else if self.response.guarded_mine() {
-            HARD_STYLE
-        } else if self.urban {
-            TOWN_STYLE
-        } else {
-            OPEN_STYLE
-        }
-    }
-
-    pub(super) fn reload_policy(&self) -> i32 {
-        if self.rifle_style() == 2 { 2 } else { REST }
-    }
-
-    pub(super) fn concentrate(&self) -> bool {
-        if self.response.covered_conscripts {
-            return COLUMN_AIM > 0 && (OBJECTIVE_ONLY == 0 || self.response.siege_objective);
-        }
-        if self.response.initiates(self.view.side) {
-            return self.response.initiate_fire() > 0 && self.infantry_pressure;
-        }
-        PRIORITY > 0
-            && self.rifle_style() != 1
-            && self.infantry_pressure
-            && self.view.side == Faction::Yuri
-            && self.response.line == Some(Faction::Soviet)
-    }
-
     fn direct_volley(&mut self, now: i32, r: &Roster, visible: &view::Sight) {
         use crate::concentration::{Policy, Volley};
         use crate::volley::{SHOOTERS, TARGETS};
@@ -44,7 +9,7 @@ impl Player {
         let mut points = [Point::default(); SHOOTERS];
         let mut n = 0;
         for o in r.iter().filter(|o| o.kind == Kind::Rifle).take(SHOOTERS) {
-            if self.reload_policy() > 0 && self.view.rearming(o) {
+            if self.response.fire(self.view.side) == Fire::HoldReload && self.view.rearming(o) {
                 continue;
             }
             units[n] = o.actor;
@@ -109,19 +74,16 @@ impl Player {
     ) {
         use crate::volley::{Assignments, SHOOTERS, TARGETS};
         debug_assert!(self.view.side != Faction::Allied);
-        let interval = if self.concentrate() {
-            if self.rifle_style() == 2 {
-                12
-            } else {
-                FOCUS_FRAMES
-            }
-        } else {
-            VOLLEY_FRAMES
+        let fire = self.response.fire(self.view.side);
+        let interval = match fire {
+            Fire::Local => VOLLEY_FRAMES,
+            Fire::Coordinated => FOCUS_FRAMES,
+            Fire::HoldReload => 12,
         };
         if !self.infantry_pressure || now % interval != 4 {
             return;
         }
-        if self.concentrate() {
+        if fire != Fire::Local {
             self.direct_volley(now, roster, visible);
             return;
         }

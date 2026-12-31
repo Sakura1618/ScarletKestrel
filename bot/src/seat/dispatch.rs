@@ -1,4 +1,4 @@
-//! Approach, relief detachment and redeployment of American infantry.
+//! Infantry approach, home defense, and American redeployment.
 use super::*;
 
 impl Player {
@@ -35,37 +35,12 @@ impl Player {
             found: self.found_base,
         };
         let other_initiates = self.response.initiates(self.view.side);
-        let gap = if self.response.covered_conscripts {
-            PLATOON_GAP
-        } else if other_initiates {
-            INITIATE_GAP
-        } else if self.view.side == Faction::Yuri
-            && self.response.line == Some(Faction::Soviet)
-            && self.rifle_style() != 1
-        {
-            if self.response.guarded_mine() {
-                HARD_GAP
-            } else {
-                MUSTER_GAP
-            }
-        } else {
-            0
-        };
-        if gap > 0 && self.extra_wave() {
+        if self.extra_wave() && self.response.gather(self.view.side) {
             use crate::route::Turn;
-            let required = if self.response.covered_conscripts {
-                PLATOON_SHARE
-            } else if self.response.guarded_mine() {
-                HARD_SHARE
-            } else {
-                MUSTER_SHARE
-            };
-            let danger = if self.response.guarded_mine() {
-                HARD_DANGER
-            } else {
-                7
-            };
-            match self.muster.step(now, &force, seen, gap, required, danger) {
+            match self
+                .muster
+                .step(now, &force, seen, MUSTER_GAP, MUSTER_SHARE, MUSTER_DANGER)
+            {
                 Turn::Begin(p) => {
                     event("SK muster", &[p.x, p.y]);
                     return p;
@@ -88,10 +63,8 @@ impl Player {
                 } else {
                     BLIND
                 };
-            if self.response.covered_conscripts {
-                PLATOON_ENTRY
-            } else if other_initiates {
-                INITIATE_ROUTE
+            if self.response.covered_conscripts || other_initiates {
+                0
             } else if self.urban {
                 URBAN_ROUTE
             } else if cautious {
