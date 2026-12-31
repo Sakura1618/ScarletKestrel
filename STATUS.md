@@ -4,10 +4,11 @@
 
 北京时间 2026 年 12 月 31 日，本地分支 `develop/m3`。先读 [M3](docs/M3.md) 和 [实验记录](experiments/m3/README.md)。仅八张开发图，三种子双起点，未开 M4。日常目录仍为只读。先前美军冠军 P56 保持不动，`python -X utf8 -m tools.m3_baseline` 可从标签和原始证据核验。
 
-- [C95 战报](experiments/m3/c95/index.html) 是目前单模块完整最高记录。821 胜、41 负、2 超时。VERA 389/432，SkyLyn 432/432，保持美军镜像 96 胜。全部健康且每组至少 35/48，尚无整套逐步复跑。标签 `m3-c95`，提交 `69e4bff`，目录 `runs/m3-c95-matrix-20261230T214818362733Z`。[审计与复现入口](docs/M3.md)。
+- [C120 完整战报](experiments/m3/c120/index.html) 840/864 胜，VERA 408/432，SkyLyn 432/432，美军镜像 96/96，24 负且无超时，尚未附整轮复跑。标签 `m3-c120`，提交 `5bf0446`。C123 尤里镜像和 C134 美军对苏俄、苏俄对尤里各 48/48，单列专项证据。C124 对苏俄镜像与 C136 尤里对苏俄各 45 胜。C138 将检验这些响应能否共同保持。不得拼接胜局。
+- [C95 战报](experiments/m3/c95/index.html) 为前一轮记录。821 胜、41 负、2 超时。VERA 389/432，SkyLyn 432/432，保持美军镜像 96 胜。全部健康且每组至少 35/48，尚无整套逐步复跑。标签 `m3-c95`，提交 `69e4bff`，目录 `runs/m3-c95-matrix-20261230T214818362733Z`。[审计与复现入口](docs/M3.md)。
 - [C67](experiments/m3/c67/index.html) 原为 783 胜，无异常。[C35](experiments/m3/c35/index.html)、[C52](experiments/m3/c52/index.html) 分别发生 22 和 2 次对手失效，仅作失败对照。所有完整版本均保留在独立目录与 Git 标记下。P56 仍保留原始交付版和独立 96 局证据。
 - 主线 C102 之后把侦察、机动、火控和训练分离。C103 实测尤里对苏俄 37/48，C107 美军对苏俄 46/48，均为 VERA 专项，尚未作为一份模块整合。C97 双席海战自测的 4 个场次都已分出胜负，81,631 步重放一致，不计入对手样本。
-- 归档至 523 批、13,636 场。继续比较 C98–101 的攻势、C104 的驻防接触、C108–112 的经济与机动。新一轮计分使用干净的同一提交和唯一标签。先运行 `node tests/suite.mjs --history`、`python -X utf8 -m tools.m3_cross lab/Bots/ScarletKestrel.wasm` 与 `python -X utf8 -m tools.m3_hidden lab/Bots/ScarletKestrel.wasm`。最终模块与评测器必须验证完整复跑和重放，再使用 `tools.verify_m3` 封存 M3，不能开启 M4。
+- 归档至 788 批、18,458 场。C115 以后的分轮实验与积分材料各自独立。新一轮计分使用干净的同一提交和唯一标签。先运行 `node tests/suite.mjs --history`、`python -X utf8 -m tools.m3_cross lab/Bots/ScarletKestrel.wasm` 与 `python -X utf8 -m tools.m3_hidden lab/Bots/ScarletKestrel.wasm`。最终模块与评测器必须验证完整复跑和重放，再使用 `tools.verify_m3` 封存 M3，不能开启 M4。
 - 大规模试验统一由 `tools.m3`、`tools.m3_sweep` 或 `tools.m3_race` 启动，每批目录只写一次。用 `tools.m3_verify` 复核，`tools.m3_ledger --freeze 起始序号 结束序号` 校验已完成且未归档的连续批次。对手失效不得计胜，禁止调整其预算。下列 M2 记录为历史状态。
 
 ## M2 历史基线

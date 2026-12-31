@@ -1,0 +1,213 @@
+{
+  "certificate": null,
+  "platform": {
+    "evaluation/battle.json": "016a6877c738e50059e12c4e81c0ef66cccde6ce8c6cbd55a07917033de41d92",
+    "evaluation/development.json": "e38943ee778aee554340e4eab89ccd35b0cf2ac0a41c125c40bd52efb191beeb",
+    "evaluation/sources.json": "2dc7035d40bda0ecaa2bbe601f0d998af50777838cdb03bc1cb36cf5cbfcc677",
+    "evaluation/绯隼AI-原版评测清单.json": "870bd917aab1bc2372c4847cc7c076f7a4f3e9b747d618a2645357c56a6351ed",
+    "patches/vera20k-v0.5.4.patch": "c29597cdf3f2f1f883b02d2c1d0e11629c989ae9c50f91a0d19aa2f8587341a7",
+    "tests/airborne.mjs": "b25644f97e3db3f3da69a5f4a9f3bd7f8564d64075019c8f99167d099d7d15c0",
+    "tests/callbacks.mjs": "f16ec5702efeacc61492612da40af0ed7d9e9ba7730f2522f73aa344dff88d52",
+    "tests/civic.mjs": "2c772c37a050fd8a92e6671e54acf19b908a21888e2aed500480665679dfd3f9",
+    "tests/countries.mjs": "a47de0292a27985172aff9b06184e3680f83e253c84cbcc170cdd7ca914171ea",
+    "tests/crew.mjs": "8570a1cf592b35410c9588986db107d9c71046768c84ccb67434ba71102266f8",
+    "tests/engineers.mjs": "5efc36cceb052e4b652d828c537826d617676877c89d07ad8c0d73ea7a2a0409",
+    "tests/guardians.mjs": "3cc97cc8174848dd3bbad924be92a6350398c63023d35b15b474eaf0f1839e13",
+    "tests/host/cross.rs": "662c6c767f67fec700ee161a6e1a4d53d26b671004acace408f9cc1f0b04306f",
+    "tests/oil.mjs": "ff369f753a6c021af32c81d4284a03f40bd96166593714ee5d80392824687842",
+    "tests/patrol.mjs": "a2cfdb4ea2bc4eba6bd9ba0a28d71df50c5e49b45beccdf8560b9fd391303ed2",
+    "tests/probe/.cargo/config.toml": "00a176a533ad7f40d8db8fa507fa28f6c6b9c50ca3a2aeab4225b977cdd0adf1",
+    "tests/probe/Cargo.lock": "93545793364fa076ba543f471532207ac2a97ddd4670540bd18fde422d25f8af",
+    "tests/probe/Cargo.toml": "9e1c6d8abe129d010df83fee4f0f4fa6e54e7fbc326ef23bdddbca63a2ddf995",
+    "tests/probe/src/lib.rs": "fae6c4e4c78ede840c16099def66f4acfd162d784c431c07783929fa43a06cc6",
+    "tests/retire.mjs": "1ff2f6659df849708d159fb7bf98eb8d1674af715a890c597329796cf5141fed",
+    "tests/sappers.mjs": "7c221b22db04c974e5904eaa7369f50bfab2408f22ff555d9783786e21274ee9",
+    "tests/sea.mjs": "0297c4e3e205a57ab729f50f74d5318d1e06087ddf599fb812521746a874f191",
+    "tests/seat.mjs": "96e01637f92aec58e47f9c7cb8e80d9a82b4ad986318bbb60eff9619e46eeb4b",
+    "tests/suite.mjs": "4f1c3b127a8bd1ebae2d87c2553363262da1af82db4561f2ca7619c38b9fb70e",
+    "tests/tactics.mjs": "787aeb483b8399590c041afbc7c41120ed7c6fddfd515f150841fc3cf52df745",
+    "tests/test_audit.py": "c15e1b8d99b9ab7201c858a61e8be36e6f59e45057645cf4eddb6f1445e6af91",
+    "tests/test_m2.py": "837398d2063a65206e4a276fce98054e1945ae6dc337a2c34e16312b36dc05c3",
+    "tests/test_m2plus.py": "36371bcf592db91663014d28e8495f25ad904d0edfe77bf66fd0d4076e4e6ff1",
+    "tests/test_m3.py": "6df8ed872aa10aad3a6c0ecea3e69203a27a6311c6551124c9668ac67a37970c",
+    "tests/test_verification.py": "3a0f84fc642e9f91a965b1807902298c6ac2abd928a39fe6d6a3eff90d37fc1e",
+    "tools/__init__.py": "64841f8c5eab54418eb45b593b65ba0164cba2db16cdaffe56c3c8c3658f497a",
+    "tools/admit.py": "a42a286f703f6805e408e102e8f5e1a315cd972b9e2ac7ef9b8d57be1516961f",
+    "tools/arena.py": "0a6caab16117c3d5d255938d4a6855b8ac7083cdb9bc18269222d87c540d53e4",
+    "tools/audit.py": "13b32cadc7dde89f149ff61eac7c15f7e3a383e4880182c4525bbec3a8e660e3",
+    "tools/build.py": "87a8cb8d5b62161f0b380cb90ba432a7cb87bcdffa619c4796c1403720f1cdc1",
+    "tools/check_report.py": "00983214414709f5ab5493706b024d3903220b4ee451cddb24fe6519107896cf",
+    "tools/develop.py": "d2bc5e400f775062209105761e43a0d89a06bb8ffd1b5c599deced1a31e86ad9",
+    "tools/evidence.py": "c450f015ed0c05864e913d871c88998b4f8a13211d881cf24ba1b33b5620d2e1",
+    "tools/ledger.py": "931c6102ea9809ed22e16bc6cea5e4ff7fba42f44e53d5ca39cba49e77a48d4c",
+    "tools/m2_page.html": "aaf8387f8d833058a569583de318057754a58a62e686662563c19f9fd48ea906",
+    "tools/m2_report.py": "30bfa9a70684b0631da319719bb19957268f7797ddb0ce7a4ed54f30ac9fd227",
+    "tools/m2_verify.py": "d66f0ad5900cd852e93a786ce42ffb3c521a7c4e30d9ba9c43b859eafec43b68",
+    "tools/m2plus.py": "832c707583ac0bbe57cbecb58700567f43b7073860595251e25062dc2b68a0e2",
+    "tools/m2plus_page.html": "c313449c4ac9fa1afb785231e2f602c5bed43e9600756eba276baa2360e421fe",
+    "tools/m2plus_report.py": "bc6bc61297776590791dfc0ebebb49835ccc273cc5e93f98ce277fe0924bdde4",
+    "tools/m3.py": "dd3b3753cf2b0833e8589f9a96918b2559d966d66dc88e0c787dd3aa22c54bee",
+    "tools/m3_admit.py": "56118b7e3cfdc6e38ddf648473e5796c1e03109f3e5373e95acc9474199a8f8c",
+    "tools/m3_baseline.py": "28f108f93acbdd001539db6902ac9784dac773b0e0b0fa0d07aac6a18826ec09",
+    "tools/m3_capacity.py": "2118dd14005b6d28b0dd33315030e083c1097a2213ad03cbe600d86326d129e1",
+    "tools/m3_check.py": "eb12f4a856bd0cc83ae2b9abe05182ed0d3964eda540e933de9cc1dc7a9922b1",
+    "tools/m3_checks.py": "310a56e6a0d22a8622ae0f96bf44d9d0d2e6ff6ad830716149107b3e1ca0de27",
+    "tools/m3_cross.py": "ba4325d87a064df6b24434641bac5d4ec6e44dc6a8a937dfb71db7488f97a35a",
+    "tools/m3_fleet.py": "a6e2ac535eb991187c251329857cbbe5c69ed124c6b0d7f33f73161e3c5e7480",
+    "tools/m3_front.py": "497a033c9dcb00dc98a16710f1723b6036e33b5d0fa9ea7e1410dd4ecda4c528",
+    "tools/m3_hidden.py": "2d958f192a8748fe4fe24a8e6cd7164fa9c529f08d682f5caf2eeada377a9d66",
+    "tools/m3_ledger.py": "9a22fefc5ff88949569f06bda946bba99a7da55866bc3c438f8d1b498713a37b",
+    "tools/m3_losses.py": "da4c43f533898722c816007d1789caee3538b0d883a34a445230fed040c7e7fd",
+    "tools/m3_navy.py": "c8db28584cba6f02e4d35519346dd6af34a27084f765f44b3b71b8760cc71749",
+    "tools/m3_page.html": "01251d4171087bcf63bc54babc9fd878049042de913a409d1e2f02e726940119",
+    "tools/m3_provenance.py": "25d49dd8d65f4c084abb8e655777e0b375d4fc42ed5531edec7f1e809c21f4ab",
+    "tools/m3_public.py": "934641754e78c1fd26731bc69a309bf3053250beb6cfa02070e4baf7031fbbf7",
+    "tools/m3_race.py": "079775a266dfca699719b90a37fb3dc291d6b0010bfd4d2cef407c18fa116bf6",
+    "tools/m3_rebuild.py": "47866951b3e8ffb0af0baa56521109567d843552ea5d609af355d7b18b1ab2fc",
+    "tools/m3_report.py": "5f76b4061c7c962a05f0b391180842df7d3a393f4a9316c8c0afe59a1963a47d",
+    "tools/m3_study.py": "f440977faf2cde3da4c914da5fa4ddf6d5289ac1bf6956be6e31323fb1f13c70",
+    "tools/m3_sweep.py": "e5b0b07426b831d4772dd24a1ea4aab2af3c1f318c2f3e6fd19aa5c8635e9496",
+    "tools/m3_trace.py": "284554eb08006e0736076a01b2d1284b4ce45d0c38fa038b91bc2aaca9f5f656",
+    "tools/m3_verify.py": "71387d4c4b28caaa94d55f6e5c0cf323ac30de45b7d0acb8eea9b691af479ba1",
+    "tools/report.html": "8959bb3fcbc9bfacb5ede501067940b64958c69d2b2fa0251eb2f66d0a6f57bb",
+    "tools/report.py": "7146bff3431bcaaddcedd3b318ef009e3ded16d9dc03fc1fbf1849ad8159b3f0",
+    "tools/sight.py": "aa1ed658a787e40a8f9fc37c72801820aba5b9c2a0d112f849557937a3862827",
+    "tools/sweep.py": "f41830233b02a5450f079f830a6dba4b30807b0d9078f635430eecd882c47bc6",
+    "tools/verify.py": "09424f826dca824f3469f910a727ca59b31618c6dbb7d6c8a0916010e46c1148",
+    "tools/verify_m3.py": "16c31b3018378c5c730cbc5d0cd5e98ca71a63eaa26b171a6e129c18176b5ff0",
+    "tools/verify_p56.py": "8047b1ee312d876b0cc401406255593993d7056406126f740f529da3587c3e50",
+    "tools/wasm.py": "e045898a9b7ee86c594189bd840a12a571695eb7a9355f50064b7ba5249670a3",
+    "tools/workspace.py": "5a6612ec99512a641f71ab19edb49f60d7a235da97af6ff35f69cbba3f7c3642"
+  },
+  "proof": null,
+  "results": "1cc7c17d78374aa3feda8f724baa6090ee1f0d703a83d2010e89f3eeb559d782",
+  "runner": "5bf044657df9313df92163bb974990aa0dbeab8f",
+  "score": "m3-c120-matrix-20261230T234733789058Z",
+  "sha256": "006e1bc6ff32239bc89ee850fde65e0b54934ecd41115ac2a13b2b7b5cd50d11",
+  "source": {
+    "bot/.cargo/config.toml": "f762013b199aa5adaab12585613130118462fbeb8a5164db0300c253222e0cbe",
+    "bot/Cargo.lock": "c38bf981da92d0db88dc1a67e549d42461444a20cf64be076f83ffd0519f86b4",
+    "bot/Cargo.toml": "39ec00adf94fac5e73d0b8d6251a535c1c9e309cf5473778851b5f89fbca3d90",
+    "bot/src/assault.rs": "b9b989e887cc3ae6dc85175bb1e77b2df04fc73b3934c5f16ad9d7297e2c2bb8",
+    "bot/src/catalog.rs": "041518abeac47c286cbc1bc613f45f39ba450889f05329c214fd171a8c50b64e",
+    "bot/src/concentration.rs": "6bbbd1b103f4f45f821ed48a67c34eaac5a30e9c8dbae78ed18dc5033d5446d2",
+    "bot/src/economy.rs": "da8fecdabc417b64b2edd8b8a6786ad39aca7258e0d4572f83c3cd022987f446",
+    "bot/src/faction.rs": "074a928fa5fb55b0aa196d3c2b15172dba1aa030a8a27952da40e19802e95c33",
+    "bot/src/finish.rs": "4ff85da9cd6e18bee8712895e850765e928f71c38824828fad1ecd79f93b2f6d",
+    "bot/src/fire_control.rs": "872b775da2aad7ee4d7077a791adeacb102b0a87029798c6b97a46e22ee15acf",
+    "bot/src/lib.rs": "c979165527d7b79761a65505db3547bd11b34ee214f8c3f81a489f70d42b733a",
+    "bot/src/ore.rs": "f45d79af193b7fc007b220067479bcca428b36ca3268deaf862b8f3f3fa68eb7",
+    "bot/src/regroup.rs": "05f2ac8b438594a014bc44c31cdf4c9f9ff594ef6a92502663c1c88a69989d29",
+    "bot/src/response.rs": "847781c28068973cb900da66002eec32a20f2dafb49958c8a164183d140b6800",
+    "bot/src/route.rs": "86fac66eb69089d1619b6aaaa9e6268a76d7ac7be2b85b2e47f096ef32914b89",
+    "bot/src/seaborne.rs": "ec3f6525645baa4d0c831859df6a32b822a23a6001dade60f2035567e80359eb",
+    "bot/src/seat/army.rs": "125b6b2c6df6e729721daa036c5d5d11b8280d124f44f0eea05ee5a51be03182",
+    "bot/src/seat/dispatch.rs": "faac4fb273b145bda4c188ca31592ee607faa3aa84ba7645c76f801753ef1288",
+    "bot/src/seat/engineers.rs": "8360dd297e73b357fd47ea34a9153f277eb7bd0ae039579b14399a108e288c75",
+    "bot/src/seat/escort.rs": "e9fbe46bd2fe46643b462bd334db8cad74851bb78cbcb12773bc3dc549897f9f",
+    "bot/src/seat/expansion.rs": "bd7900735ee87542d2a88ab364cb07b8a877c80951dbff4e2ef2f16c66d5597d",
+    "bot/src/seat/firing.rs": "dd5d8c83e60216eda67070fac0a3778d49474f0385ee1dbe970b0a2adb1eb491",
+    "bot/src/seat/log.rs": "33859ca0e17cbdd442b7b40c783e9bdba72beda9764c8fe020a4f869fcfb7cc9",
+    "bot/src/seat/logistics.rs": "19557013f7a4b2b82014a41a4bb3a73b688d1a84c8c023f7738c6aac91ff8b89",
+    "bot/src/seat/mod.rs": "79d1ea4d800bf420023ac0bd9d486bd2a7f33c6adbb702783f9b0aeb47ec68e2",
+    "bot/src/seat/navy.rs": "dbea55bf98a7834e2d303079beb8730417e9f041d1c176b367ad43340933d462",
+    "bot/src/seat/recon.rs": "96aade45c7d6ce93b74a0c9ecbbd164e5354690d8450e7ff9293f8fbc6c78dfc",
+    "bot/src/seat/shelters.rs": "09f651b615ba5eb7de1e77f858d6a7ce64fd247a4a76f84caedbfb4e83d7d185",
+    "bot/src/seat/training.rs": "2a7dafcc38b2a66fa06d78f48353ad1099e045d9c3644991ea77a9c71a10a30b",
+    "bot/src/seat/view.rs": "db3cef68ad96abbc9ea3c1bed62fe45269c153e3c8bd06ca6f9edc6073c304ad",
+    "bot/src/strategy.rs": "3c2e61fe69b638696c4f3823c4e41de66b704455188b21a73dc93ec643a93300",
+    "bot/src/tuning.rs": "1547ec58755d260b7e20992a46f1707e232bc9e9706af2cc6e72d67ae31085b3",
+    "bot/src/volley.rs": "b96d579e3f81aa88e17cae176e7df7767f824cb2ad12f2799b3e05899c16b6af"
+  },
+  "strategy": "5bf044657df9313df92163bb974990aa0dbeab8f",
+  "tag": "m3-c120",
+  "tally": {
+    "counts": {
+      "AA": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "AS": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "loss": 1,
+          "win": 47
+        }
+      },
+      "AY": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "SA": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "SS": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "loss": 6,
+          "win": 42
+        }
+      },
+      "SY": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "loss": 2,
+          "win": 46
+        }
+      },
+      "YA": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "win": 48
+        }
+      },
+      "YS": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "loss": 11,
+          "win": 37
+        }
+      },
+      "YY": {
+        "skylyn": {
+          "win": 48
+        },
+        "vera": {
+          "loss": 4,
+          "win": 44
+        }
+      }
+    },
+    "full": true,
+    "healthy": true,
+    "max_p99": 151381,
+    "mirror_wins": 96,
+    "peak": 198262,
+    "ticks": 9080808,
+    "total": 864,
+    "wins": 840
+  }
+}
