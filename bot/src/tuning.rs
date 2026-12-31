@@ -98,10 +98,11 @@ pub const YURI_REPLACE: i32 = 9000;
 pub const RUSH_SQUAD: usize = 22;
 pub const COVERED_GROUP: usize = 28;
 pub const COLUMN_AIM: i32 = 4;
-pub const RELIEF_FUND: i32 = 0;
+// Recheck vehicle pressure in the same callback as the one-way sale.
+pub const RELIEF_FUND: i32 = 1500;
 pub const HEAVY_CONTACTS: i32 = 2;
 pub const ARMED_MINERS: i32 = 1;
-pub const ARMOR_CONFIRM: i32 = 84;
+pub const ARMOR_CONFIRM: i32 = 48;
 pub const MASS_PERCENT: i32 = 140;
 pub const ADVANCE_GROUP: usize = 26;
 pub const PIVOT_GROUP: usize = 38;

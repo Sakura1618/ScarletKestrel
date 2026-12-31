@@ -1,7 +1,36 @@
 //! Process only this seat’s visible contacts, scouts and local troop counts.
 use super::*;
 
+impl view::Sight {
+    /// Count visible combat vehicles and armed miners, without retaining their identities.
+    pub(super) fn armored_column(&self) -> Option<(i32, i32)> {
+        let mut armor = 0;
+        let mut miners = 0;
+        for v in &self.live[..self.n] {
+            if v.family == Some(Faction::Soviet) && !v.contact.structure {
+                match v.contact.kind {
+                    Kind::Tank | Kind::Support | Kind::Advanced => armor += 1,
+                    Kind::Miner => miners += 1,
+                    _ => {}
+                }
+            }
+        }
+
+        (armor >= HEAVY_CONTACTS && miners >= ARMED_MINERS).then_some((armor, miners))
+    }
+}
+
 impl Player {
+    /// The construction callback may follow the last tactical sample by several
+    /// frames. Losing sight even at commitment restarts the observation window.
+    pub(super) fn confirm_armor(&mut self) -> bool {
+        if self.view.enemies().armored_column().is_some() {
+            return true;
+        }
+        self.armor_pressure = None;
+        false
+    }
+
     pub(super) fn observe_raid(&mut self, now: i32, home: Point, seen: &[Contact]) {
         let mut force = [0; 4];
         for c in seen
@@ -42,18 +71,7 @@ impl Player {
             && !self.breached
             && !self.retired_yard
         {
-            let mut armor = 0;
-            let mut miners = 0;
-            for v in &visible.live[..visible.n] {
-                if v.family == Some(Faction::Soviet) && !v.contact.structure {
-                    match v.contact.kind {
-                        Kind::Tank | Kind::Support | Kind::Advanced => armor += 1,
-                        Kind::Miner => miners += 1,
-                        _ => {}
-                    }
-                }
-            }
-            if armor >= HEAVY_CONTACTS && miners >= ARMED_MINERS {
+            if let Some((armor, miners)) = visible.armored_column() {
                 if self.armor_pressure.is_none() {
                     event("SK armored_wave", &[armor, miners, roster.base.cash]);
                     self.armor_pressure = Some(now);

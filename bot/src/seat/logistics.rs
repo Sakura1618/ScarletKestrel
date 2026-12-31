@@ -249,6 +249,7 @@ impl Player {
             && (now < 4800 || emergency)
             && self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(yard) = roster.get(Kind::Yard)
+            && (!emergency || self.confirm_armor())
             && self.submit(Order::sell(&[yard.actor]))
         {
             self.retired_yard = true;
