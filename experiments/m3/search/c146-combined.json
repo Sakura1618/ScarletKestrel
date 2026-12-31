@@ -1,0 +1,92 @@
+{
+  "label": "c146-combined",
+  "groups": "SS",
+  "question": "With armor-focused fire restricted to a covered economic objective, compare a shorter or stronger assault column. Do the timings that held with independent fire still work with volley allocation? All research uses the same economic and visibility rules.",
+  "base": {
+    "COLUMN_AIM": 4,
+    "OBJECTIVE_ONLY": 1
+  },
+  "variants": [
+    {
+      "COVERED_GROUP": 28
+    },
+    {
+      "COVERED_GROUP": 22
+    },
+    {
+      "COVERED_GROUP": 23
+    },
+    {
+      "COVERED_GROUP": 24
+    },
+    {
+      "COVERED_GROUP": 25
+    },
+    {
+      "COVERED_GROUP": 26
+    },
+    {
+      "COVERED_GROUP": 27
+    },
+    {
+      "COVERED_GROUP": 29
+    },
+    {
+      "COVERED_GROUP": 30
+    },
+    {
+      "COVERED_GROUP": 31
+    },
+    {
+      "COVERED_GROUP": 32
+    },
+    {
+      "COVERED_GROUP": 33
+    },
+    {
+      "COVERED_GROUP": 34
+    },
+    {
+      "COVERED_GROUP": 35
+    },
+    {
+      "COVERED_GROUP": 36
+    },
+    {
+      "COVERED_GROUP": 37
+    },
+    {
+      "COVERED_GROUP": 38
+    },
+    {
+      "COVERED_GROUP": 39
+    },
+    {
+      "COVERED_GROUP": 40
+    },
+    {
+      "COVERED_GROUP": 42
+    },
+    {
+      "COVERED_GROUP": 45
+    },
+    {
+      "COVERED_GROUP": 48
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "37,38,39,40",
+      "advance": 6
+    },
+    {
+      "selection": "37,38,39,40,41,42,49,50,51,52",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}

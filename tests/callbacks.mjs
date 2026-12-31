@@ -9,6 +9,8 @@ import { createHash } from "node:crypto";
 // Opt-in experimental policies have distinct contracts. Only these dedicated
 // scripts default to a pinned historical module. Explicit CLI paths take priority.
 const references = {
+  "spacing.mjs":["m3-c140-treads-s1-02-20261231T013813346408Z","7ca6f56233c1f2acecc70631ce3bf66547ddd7c13fe1fa36792b655407705c7e"],
+  "motor.mjs":["m3-c144-motor-s1-02-20261231T015811750786Z","92c69fb97af221c733528c489d93b254a62d9d51a666ebb091e720022c6dcc8e"],
   "crew.mjs":["m3-c116-crew-20261230T230733979380Z","e8a55c24daffb0e4d3de4a48fac2aad300dff1ae7315bf1b0973ae0eb890abb8"],
   "guardians.mjs":["m3-c106-guardians-20261230T223031720047Z","05b35c769f721805f99f11f00498d51ad2a9b557766448385bc65dae57f9f342"],
   "airborne.mjs":["m3-c56-para-01-20261230T193850882444Z","f17359f3ab046ba3313af1680c67e8fba069d3efba14541c57975e103707a308"],
