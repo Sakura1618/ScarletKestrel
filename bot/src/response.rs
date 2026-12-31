@@ -6,7 +6,7 @@ use crate::{faction::Faction, tuning::*};
 pub struct Response {
     pub line: Option<Faction>,
     production_seen: Option<bool>,
-    protected_front: Option<bool>,
+    soviet_column: Option<usize>,
     defended_economy: Option<bool>,
 }
 
@@ -67,10 +67,25 @@ impl Response {
         } else {
             return false;
         };
-        if live < threshold || self.protected_front.is_some() {
+        if live < threshold || self.soviet_column.is_some() {
             return false;
         }
-        self.protected_front = Some(screen && (!power || self.facing_psychic_infantry(own)));
+        self.soviet_column = Some(if self.conscripts(own) {
+            if screen && !power {
+                COVERED_GROUP
+            } else {
+                RUSH_SQUAD
+            }
+        } else if screen {
+            // Deny new hostile posts while retaining a short infantry screen.
+            REINFORCED_GROUP
+        } else if power {
+            // With an exposed base and no immediate post, group the full siege wave.
+            PIVOT_GROUP
+        } else {
+            // No target behind the visible fighters yet: scout in force.
+            ADVANCE_GROUP
+        });
         true
     }
     /// A screened industrial area can support armored defenders and armed
@@ -124,17 +139,9 @@ impl Response {
         } else if own == Faction::Yuri && self.line == Some(Faction::Soviet) {
             REINFORCED_SQUAD
         } else if self.facing_psychic_infantry(own) {
-            if self.protected_front == Some(true) {
-                REINFORCED_GROUP
-            } else {
-                ADVANCE_GROUP
-            }
+            self.soviet_column.unwrap_or(ADVANCE_GROUP)
         } else if self.conscripts(own) {
-            if self.protected_front == Some(true) {
-                COVERED_GROUP
-            } else {
-                RUSH_SQUAD
-            }
+            self.soviet_column.unwrap_or(RUSH_SQUAD)
         } else {
             own.squad()
         }
@@ -161,6 +168,21 @@ impl Response {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn distinguish_forward_posts_from_a_known_exposed_base() {
+        for (screen, power, expected) in [
+            (false, false, ADVANCE_GROUP),
+            (false, true, PIVOT_GROUP),
+            (true, false, REINFORCED_GROUP),
+            (true, true, REINFORCED_GROUP),
+        ] {
+            let mut plan = Response::default();
+            plan.identify([0, 0, 3]);
+            assert!(plan.screen(Faction::Soviet, ADVANCE_GROUP, screen, power));
+            assert!(!plan.screen(Faction::Soviet, 42, !screen, !power));
+            assert_eq!(plan.squad(Faction::Soviet), expected);
+        }
+    }
     #[test]
     fn formation_choice_depends_on_recon_at_readiness() {
         let mut early = Response::default();
