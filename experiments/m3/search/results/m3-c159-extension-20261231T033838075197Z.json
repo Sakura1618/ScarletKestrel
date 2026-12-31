@@ -1,0 +1,269 @@
+{
+  "design": {
+    "base": {
+      "GUARD_CASH": 1000,
+      "MOTOR_LIMIT": 3
+    },
+    "groups": "cases",
+    "label": "c159-extension",
+    "origin": "m3-c156",
+    "perfect_tiebreak": true,
+    "question": "When a non-infantry force has retreated twice, a stable mining economy may use excess cash for additional factory capacity. Compare caps and minimum cash reserves above 2,000 cost. Never preempt standard prerequisites or an existing naval project. Use both starts, then retest the whole eligible cohort.",
+    "stages": [
+      {
+        "advance": 3,
+        "selection": "AA071,AA072,AS057,AS058,SS055,SS056,SS093,SS094,YS059,YS060"
+      },
+      {
+        "advance": 2,
+        "selection": "AA081,AA082,AS057,AS058,SS007,SS008,SS033,SS034,SS055,SS056,SS093,SS094,YS059,YS060,YS067,YS068,YS069,YS070,YS071,YS072"
+      },
+      {
+        "advance": 1,
+        "selection": "AA067,AA068,AA071,AA072,AA081,AA082,AS019,AS020,AS031,AS032,AS033,AS034,AS047,AS048,AS055,AS056,AS057,AS058,AS059,AS060,AS067,AS068,AS071,AS072,AS079,AS080,AS081,AS082,SS007,SS008,SS021,SS022,SS033,SS034,SS045,SS046,SS055,SS056,SS081,SS082,SS093,SS094,YS011,YS012,YS021,YS022,YS035,YS036,YS043,YS044,YS047,YS048,YS055,YS056,YS057,YS058,YS059,YS060,YS067,YS068,YS069,YS070,YS071,YS072,YS079,YS080,YS081,YS082"
+      }
+    ],
+    "strategy_patch": "5ec535cb7bf8314aef0c38900738928d09e478a2336c77cfd7d957d21eecc95a",
+    "variants": [
+      {
+        "MOTOR_LIMIT": 2
+      },
+      {},
+      {
+        "GUARD_CASH": 0
+      },
+      {
+        "GUARD_CASH": 500
+      },
+      {
+        "GUARD_CASH": 1500
+      },
+      {
+        "GUARD_CASH": 2000
+      },
+      {
+        "MOTOR_LIMIT": 4
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        2,
+        1,
+        5
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 2,
+          "params": {
+            "GUARD_CASH": 0,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s1-03-20261231T034641898028Z",
+          "score": [
+            0,
+            -10,
+            -5,
+            240110
+          ],
+          "sha": "190d5c87787d186219d276a5951284b87650718f6060cab6651c9f9b7d27e9fb"
+        },
+        {
+          "index": 1,
+          "params": {
+            "GUARD_CASH": 1000,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s1-02-20261231T034256284135Z",
+          "score": [
+            0,
+            -10,
+            -5,
+            246463
+          ],
+          "sha": "e241a81135be88c78725a0c31aac49b8de7c0491f809c2b1ca249c58c1755158"
+        },
+        {
+          "index": 5,
+          "params": {
+            "GUARD_CASH": 2000,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s1-06-20261231T035841850555Z",
+          "score": [
+            0,
+            -10,
+            -5,
+            249246
+          ],
+          "sha": "cdafc8ac3184b7e4d043f0fdd6f51adadfb015b72f9df9cb34f38b6fc4f467b9"
+        },
+        {
+          "index": 4,
+          "params": {
+            "GUARD_CASH": 1500,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s1-05-20261231T035442537355Z",
+          "score": [
+            0,
+            -10,
+            -5,
+            250234
+          ],
+          "sha": "04148ad9f6d0241a05ef44eb1617a8cb6daa3a75508a61b8c9f5f9655df9d92b"
+        },
+        {
+          "index": 3,
+          "params": {
+            "GUARD_CASH": 500,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s1-04-20261231T035028867428Z",
+          "score": [
+            0,
+            -10,
+            -5,
+            250266
+          ],
+          "sha": "fb1b08d221d32217a56e3fd6f6f268945c5e44f4bc559eb4838a7994ee865c7b"
+        },
+        {
+          "index": 0,
+          "params": {
+            "GUARD_CASH": 1000,
+            "MOTOR_LIMIT": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s1-01-20261231T033844672316Z",
+          "score": [
+            0,
+            -10,
+            -5,
+            256912
+          ],
+          "sha": "98016dcdec36a57e1fa8b4cc2aa8eb31c1a6d6260118efc2628fab016f6372a9"
+        },
+        {
+          "index": 6,
+          "params": {
+            "GUARD_CASH": 1000,
+            "MOTOR_LIMIT": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s1-07-20261231T040235550999Z",
+          "score": [
+            1,
+            -9,
+            -4,
+            206183
+          ],
+          "sha": "7a03e6992aab5a0c08ac894f898ed0326e721b1cdc4cf9b5844fea85169f2f90"
+        }
+      ]
+    },
+    {
+      "advance": [
+        1,
+        5
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 1,
+          "params": {
+            "GUARD_CASH": 1000,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s2-02-20261231T041319543086Z",
+          "score": [
+            0,
+            -20,
+            -10,
+            464149
+          ],
+          "sha": "e241a81135be88c78725a0c31aac49b8de7c0491f809c2b1ca249c58c1755158"
+        },
+        {
+          "index": 5,
+          "params": {
+            "GUARD_CASH": 2000,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s2-06-20261231T041950180193Z",
+          "score": [
+            0,
+            -20,
+            -10,
+            470340
+          ],
+          "sha": "cdafc8ac3184b7e4d043f0fdd6f51adadfb015b72f9df9cb34f38b6fc4f467b9"
+        },
+        {
+          "index": 2,
+          "params": {
+            "GUARD_CASH": 0,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s2-03-20261231T040621217967Z",
+          "score": [
+            0,
+            -19,
+            -9,
+            444161
+          ],
+          "sha": "190d5c87787d186219d276a5951284b87650718f6060cab6651c9f9b7d27e9fb"
+        }
+      ]
+    },
+    {
+      "advance": [],
+      "stage": 3,
+      "table": [
+        {
+          "index": 5,
+          "params": {
+            "GUARD_CASH": 2000,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s3-06-20261231T044618112784Z",
+          "score": [
+            1,
+            -67,
+            -33,
+            1350990
+          ],
+          "sha": "cdafc8ac3184b7e4d043f0fdd6f51adadfb015b72f9df9cb34f38b6fc4f467b9"
+        },
+        {
+          "index": 1,
+          "params": {
+            "GUARD_CASH": 1000,
+            "MOTOR_LIMIT": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c159-extension-s3-02-20261231T042656662968Z",
+          "score": [
+            2,
+            -66,
+            -32,
+            1331523
+          ],
+          "sha": "e241a81135be88c78725a0c31aac49b8de7c0491f809c2b1ca249c58c1755158"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c159-extension-20261231T033838075197Z"
+}

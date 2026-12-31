@@ -1,10 +1,10 @@
 # 绯隼 AI · Scarlet Kestrel
 
-**M3 的 C156 在八张开发图取得 864/864 胜。** 同一模块对 VERA、SkyLyn 各 432/432。美、苏、尤里全部九种组合每组对每位对手各 48/48。美军镜像保持 96/96。独立复跑进行中，尚未封存。仅为开发成绩，未使用验收地图。
+**M3 的 C156 在八张开发图取得 864/864 胜。** 同一模块对 VERA、SkyLyn 各 432/432。美、苏、尤里全部九种组合每组对每位对手各 48/48。美军镜像保持 96/96。8,809,907 步独立复跑和逐局重放已通过。仅为开发成绩，未使用验收地图。
 
-[对阵和用时](docs/M3.md) · [原始计分](runs/m3-c156-matrix-20261231T032231463274Z/score.json) · [公平性审计](docs/M3公平性审计.md) · [实验记录](experiments/m3/README.md) · [交接](STATUS.md) · [C138 历史战报](experiments/m3/c138/index.html)
+[C156 交互战报](experiments/m3/c156/index.html) · [对阵和用时](docs/M3.md) · [原始计分](runs/m3-c156-matrix-20261231T032231463274Z/score.json) · [公平性审计](docs/M3公平性审计.md) · [实验记录](experiments/m3/README.md) · [交接](STATUS.md) · [C138 历史战报](experiments/m3/c138/index.html)
 
-构建后用 `node tests/suite.mjs --history` 验证当前模块和单独保留的历史试验。用 `python -X utf8 -m tools.m3_provenance runs/m3-c156-matrix-20261231T032231463274Z m3-c156 --unified` 对照 Git、原始日志、环境和控制权。自我博弈只用于诊断，不混入 VERA 或 SkyLyn 赛程。
+构建后用 `node tests/suite.mjs --history` 验证当前模块和单独保留的历史试验。用 `python -X utf8 -m tools.m3_provenance runs/m3-c156-matrix-20261231T032231463274Z m3-c156 --unified --proof runs/m3-proof-20261231T034649085270Z` 对照 Git、原始日志、环境和控制权。自我博弈只用于诊断，不混入 VERA 或 SkyLyn 赛程。
 
 **0.2.1 · P56 已在开发集取得 96/96 胜。** 在原版《尤里的复仇》1.001 的美军镜像赛程上，VERA AI 与 SkyLyn Experimental 0.1.3 均为 48 胜、0 负、0 超时。8 张图全部双起点全胜。所有 969,383 步均通过独立复跑和重放核验。独立地图和其他阵营尚未验收。
 
@@ -57,7 +57,7 @@ python -X utf8 -m tools.develop reproduce all "Local development repeat" --jobs 
 | 新工作区拉取依赖及编译 | `python -X utf8 -m tools.build setup` |
 | 验证资源和独立副本 | `python -X utf8 -m tools.workspace` |
 | 重建工作副本 | `python -X utf8 -m tools.build bot` |
-| 当前 Wasm 和独立的历史客体回归 | `node tests/suite.mjs --history` |
+| 当前 Wasm 和历史模块回归 | `node tests/suite.mjs --history` |
 | Rust 策略单测 | `cargo +1.99.1 test --manifest-path bot/Cargo.toml --target x86_64-pc-windows-msvc --lib --locked` |
 | Python 计分、隔离、回归 | `python -X utf8 -m unittest discover -s tests -v` |
 | P56 的权限、改道、清场、部署和集火 | `node tests/tactics.mjs artifacts/0.2.1/ScarletKestrel.wasm` |

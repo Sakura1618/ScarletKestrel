@@ -1,0 +1,102 @@
+[
+  {
+    "params": {
+      "GUARD_CASH": 0,
+      "MOTOR_LIMIT": 3
+    },
+    "sha256": "c589016e2c03cfda175025dfaf3736b9babad3f923dd35c8f2b785565595ef27",
+    "source": "m3-c161-capacity-s1-02-20261231T044959671211Z",
+    "tests": {
+      "factory-check.mjs": {
+        "exit": 0,
+        "status": "Only a supplied ground force with two retreats can fund more capacity. A blocked extension is cancelled at most once.",
+        "test": "33e51cc76fe8d36ee083c2077d8362f4937ecd59d317868cecc5ab2e4f2e80f6"
+      },
+      "factory-trees.mjs": {
+        "exit": 0,
+        "status": "Third factory funds are checked separately for mixed and armored columns. Both slave-miner forms retain the original production plan.",
+        "test": "3129c74366a2bd2442830591f68075da98f72caee6b8fef07db3345d8b462119"
+      }
+    }
+  },
+  {
+    "params": {
+      "GUARD_CASH": 500,
+      "MOTOR_LIMIT": 3
+    },
+    "sha256": "6832227447e4d616ab514571eae3e0b338f72c5e99daefffc1d72070804c0fd4",
+    "source": "m3-c161-capacity-s1-03-20261231T045351679144Z",
+    "tests": {
+      "factory-check.mjs": {
+        "exit": 0,
+        "status": "Only a supplied ground force with two retreats can fund more capacity. A blocked extension is cancelled at most once.",
+        "test": "33e51cc76fe8d36ee083c2077d8362f4937ecd59d317868cecc5ab2e4f2e80f6"
+      },
+      "factory-trees.mjs": {
+        "exit": 0,
+        "status": "Third factory funds are checked separately for mixed and armored columns. Both slave-miner forms retain the original production plan.",
+        "test": "3129c74366a2bd2442830591f68075da98f72caee6b8fef07db3345d8b462119"
+      }
+    }
+  },
+  {
+    "params": {
+      "GUARD_CASH": 1000,
+      "MOTOR_LIMIT": 3
+    },
+    "sha256": "b6765166e3866305f62b5c2ea2e01d7b6309c690dd01749f70b0086276b50150",
+    "source": "m3-c161-capacity-s1-04-20261231T045735608477Z",
+    "tests": {
+      "factory-check.mjs": {
+        "exit": 0,
+        "status": "Only a supplied ground force with two retreats can fund more capacity. A blocked extension is cancelled at most once.",
+        "test": "33e51cc76fe8d36ee083c2077d8362f4937ecd59d317868cecc5ab2e4f2e80f6"
+      },
+      "factory-trees.mjs": {
+        "exit": 0,
+        "status": "Third factory funds are checked separately for mixed and armored columns. Both slave-miner forms retain the original production plan.",
+        "test": "3129c74366a2bd2442830591f68075da98f72caee6b8fef07db3345d8b462119"
+      }
+    }
+  },
+  {
+    "params": {
+      "GUARD_CASH": 1500,
+      "MOTOR_LIMIT": 3
+    },
+    "sha256": "1b0649e0cb67be3b7055992264459cc1deba46ef26fced5f05059338000b1af5",
+    "source": "m3-c161-capacity-s1-05-20261231T050125468853Z",
+    "tests": {
+      "factory-check.mjs": {
+        "exit": 0,
+        "status": "Only a supplied ground force with two retreats can fund more capacity. A blocked extension is cancelled at most once.",
+        "test": "33e51cc76fe8d36ee083c2077d8362f4937ecd59d317868cecc5ab2e4f2e80f6"
+      },
+      "factory-trees.mjs": {
+        "exit": 0,
+        "status": "Third factory funds are checked separately for mixed and armored columns. Both slave-miner forms retain the original production plan.",
+        "test": "3129c74366a2bd2442830591f68075da98f72caee6b8fef07db3345d8b462119"
+      }
+    }
+  },
+  {
+    "params": {
+      "GUARD_CASH": 2000,
+      "MOTOR_LIMIT": 3
+    },
+    "sha256": "3174c37fe1c770f5f50cbe2450e3c16275021921fd8e998252a98a0d6c05d12f",
+    "source": "m3-c161-capacity-s1-06-20261231T050504847429Z",
+    "tests": {
+      "factory-check.mjs": {
+        "exit": 0,
+        "status": "Only a supplied ground force with two retreats can fund more capacity. A blocked extension is cancelled at most once.",
+        "test": "33e51cc76fe8d36ee083c2077d8362f4937ecd59d317868cecc5ab2e4f2e80f6"
+      },
+      "factory-trees.mjs": {
+        "exit": 0,
+        "status": "Third factory funds are checked separately for mixed and armored columns. Both slave-miner forms retain the original production plan.",
+        "test": "3129c74366a2bd2442830591f68075da98f72caee6b8fef07db3345d8b462119"
+      }
+    }
+  }
+]
