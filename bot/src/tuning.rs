@@ -53,6 +53,7 @@ pub const SCOUT_DEADLINE: i32 = 6000;
 
 pub const WHEEL: i32 = 1;
 pub const OFFSET: i32 = 25;
+pub const BYPASS_OFFSET: i32 = 28;
 pub const SETBACK: i32 = 12;
 pub const FORM_UP: usize = 9;
 pub const FREE_FIRE: i32 = 0;

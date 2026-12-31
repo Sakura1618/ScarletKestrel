@@ -83,7 +83,8 @@ impl Player {
         if method > 0 && self.extra_wave() {
             use crate::route::Turn;
             self.approach.direct();
-            match self.route.step(now, &force, seen, method) {
+            let avoid_screen = self.allied_screen() && !self.oil.committed();
+            match self.route.step(now, &force, seen, method, avoid_screen) {
                 Turn::Direct => {}
                 Turn::Begin(p) => {
                     event("SK arc", &[p.x, p.y]);

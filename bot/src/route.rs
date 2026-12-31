@@ -93,6 +93,18 @@ pub fn entry(normal: i32, exception: i32, contacts: &[Contact]) -> i32 {
     }
 }
 
+/// Without an exposed power target, take a wider line around multiple
+/// hostile outposts. This is sampled only once at the initial deployment.
+fn obscured_power(seen: &[Contact]) -> bool {
+    !seen.iter().any(|c| c.structure && c.kind == Kind::Power)
+        && seen
+            .iter()
+            .filter(|c| c.structure && c.kind == Kind::Other)
+            .take(2)
+            .count()
+            == 2
+}
+
 impl Route {
     pub fn active(&self) -> bool {
         self.leg.is_some()
@@ -104,6 +116,7 @@ impl Route {
         force: &crate::assault::Force<'_>,
         contacts: &[Contact],
         mode: i32,
+        avoid_screen: bool,
     ) -> Turn {
         let (home, goal, group, idle) = (force.home, force.goal, force.riflemen, force.idle);
         if !self.decided {
@@ -111,7 +124,12 @@ impl Route {
             if mode == 3 {
                 return Turn::Direct;
             }
-            let Some(via) = choose(home, goal, contacts, OFFSET, SETBACK, mode == 1) else {
+            let width = if avoid_screen && obscured_power(contacts) {
+                crate::tuning::BYPASS_OFFSET
+            } else {
+                OFFSET
+            };
+            let Some(via) = choose(home, goal, contacts, width, SETBACK, mode == 1) else {
                 return Turn::Direct;
             };
             let limit = 720 + 24 * home.distance2(via).isqrt();
@@ -212,6 +230,26 @@ impl Muster {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn a_cluster_merits_a_wider_arc_only_without_visible_power() {
+        let outpost = Contact {
+            structure: true,
+            ..Contact::default()
+        };
+        let second = Contact {
+            at: Point::new(2, 2),
+            ..outpost
+        };
+        let power = Contact {
+            kind: Kind::Power,
+            ..outpost
+        };
+        assert!(!obscured_power(&[]));
+        assert!(!obscured_power(&[outpost]));
+        assert!(obscured_power(&[outpost, second]));
+        assert!(!obscured_power(&[outpost, second, power]));
+    }
+
     #[test]
     fn muster_ends_on_contact_or_concentration() {
         use crate::assault::Force;
