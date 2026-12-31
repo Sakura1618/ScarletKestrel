@@ -1,0 +1,1737 @@
+[
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116282,
+        "peak": 150326,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71444,
+        "peak": 136511,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91137,
+        "peak": 140528,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121483,
+        "ticks": 9843
+      }
+    ],
+    "label": "c150-perimeter-s1-01",
+    "results": "92a72758ca1235fe629fea463fa0cf6f904b88cdb3a870afd1061d1abe1c5caa",
+    "run": "m3-c150-perimeter-s1-01-20261231T023800474706Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 7,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "aab5f2948b086d37af17ac29dc64b3fd7c7a2bd7db0a304e7fa9e18888f63116",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116282,
+      "mirror_wins": 0,
+      "peak": 150326,
+      "ticks": 46990,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18572,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 82302,
+        "peak": 134457,
+        "ticks": 18571
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14085,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 87905,
+        "peak": 127176,
+        "ticks": 14084
+      }
+    ],
+    "label": "c150-perimeter-s1-02",
+    "results": "98c9274f823f4eb418faf6f34b238e25dbb3ad16ed3eb5d75e08ed69be66fe7c",
+    "run": "m3-c150-perimeter-s1-02-20261231T023923646113Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 4,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "83805f8a13c230e4794aabe2f981398f3396dcb349c85228b16a282578b6145a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 50287,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17263,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 78468,
+        "peak": 136862,
+        "ticks": 17262
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17454,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 79840,
+        "peak": 127651,
+        "ticks": 17453
+      }
+    ],
+    "label": "c150-perimeter-s1-03",
+    "results": "148e328de8febd35964a65de374f6c57881da32a5e63dd1d5082deecba538e49",
+    "run": "m3-c150-perimeter-s1-03-20261231T024129733976Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 5,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "67f980e77e799ceac7203bf52d5d757d987698e3d6c807c8d6ae6e7019e9d57f",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 52347,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18888,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 67198,
+        "peak": 141066,
+        "ticks": 18887
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14818,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 81851,
+        "peak": 133100,
+        "ticks": 14817
+      }
+    ],
+    "label": "c150-perimeter-s1-04",
+    "results": "8b8f5450f887cfa67c886c79ff1169605911f3fef620fa2b02ed864e7160eba4",
+    "run": "m3-c150-perimeter-s1-04-20261231T024256105058Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 6,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "0c802dbe52529cd1dc948374e9b5fa0f1e07a68c5ba2409a96cf71a15ec2bc99",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 51336,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 10729,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 90622,
+        "peak": 147863,
+        "ticks": 10728
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19079,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 81477,
+        "peak": 126985,
+        "ticks": 19078
+      }
+    ],
+    "label": "c150-perimeter-s1-05",
+    "results": "c5118a74e9f6859aaf7d7da304d3e396b9fdbb3f408fa0619990498a541b8090",
+    "run": "m3-c150-perimeter-s1-05-20261231T024423149851Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 8,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "d5777eb2b33b48806059f566cee248c9c2bc132a40983afc0a020ced76f48ecf",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 47438,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14546,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 69466,
+        "peak": 138681,
+        "ticks": 14545
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18865,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 76762,
+        "peak": 122058,
+        "ticks": 18864
+      }
+    ],
+    "label": "c150-perimeter-s1-06",
+    "results": "5a5338c8433af84b860099b369bc7a035efea6057477eb4e5438069bab748825",
+    "run": "m3-c150-perimeter-s1-06-20261231T024552321550Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 9,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "1140809e1b179cc487aa0ece4f1392452ea03e7978cda0b76af4a791c2c50729",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 51041,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 12987,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90743,
+        "peak": 131490,
+        "ticks": 12986
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9544,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 81148,
+        "peak": 126561,
+        "ticks": 9543
+      }
+    ],
+    "label": "c150-perimeter-s1-07",
+    "results": "e2f5ca43274f252fda79bc94f6eacadb105aeedb78cc728ee8ebdf46582db6a2",
+    "run": "m3-c150-perimeter-s1-07-20261231T024733125107Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 10,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "9dd30399f387af9ed9f88af582ebbd47806a3db32eab4efe5a170c8699cd03e5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 40161,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 11564,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 83405,
+        "peak": 133495,
+        "ticks": 11563
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18197,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 82993,
+        "peak": 127683,
+        "ticks": 18196
+      }
+    ],
+    "label": "c150-perimeter-s1-08",
+    "results": "72d0fcb0032547d0e93a79aa82daaf07e382223825758fbe262fc4d24d737bc2",
+    "run": "m3-c150-perimeter-s1-08-20261231T024842174198Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 11,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "360387ace7bd2ffdcad56e63aaff88418c61e39e429f989584685107ceb0663a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 47391,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18827,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 89182,
+        "peak": 131634,
+        "ticks": 18826
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18371,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 76093,
+        "peak": 127092,
+        "ticks": 18370
+      }
+    ],
+    "label": "c150-perimeter-s1-09",
+    "results": "db3ddf913e384f0efe764abd0a2158d8a16123169d79adeb4ce479ec37426614",
+    "run": "m3-c150-perimeter-s1-09-20261231T025008662170Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 3,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "166758e8fe0c041d38bf866f4367b6feeed347b2b910c2191afd4fad6c40f91d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 54828,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 13677,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 85353,
+        "peak": 132451,
+        "ticks": 13676
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9676,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 87754,
+        "peak": 121487,
+        "ticks": 9675
+      }
+    ],
+    "label": "c150-perimeter-s1-10",
+    "results": "48cccfa641f76a866ee01e8bd83bd67aef00df85d69559232762e487a52f89f3",
+    "run": "m3-c150-perimeter-s1-10-20261231T025205704521Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 2,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "2641417dc8af7b79a20a2e0805a94ed04cea49da4f3b45771a05e643744cc0be",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 40983,
+      "total": 4,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 11564,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 83405,
+        "peak": 133495,
+        "ticks": 11563
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18197,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 82993,
+        "peak": 127683,
+        "ticks": 18196
+      }
+    ],
+    "label": "c150-perimeter-s1-11",
+    "results": "ae361f7b6556d043a9977707dc6e8ebe06321d5b607164b0bcfbe0362aefb3f2",
+    "run": "m3-c150-perimeter-s1-11-20261231T025342076207Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 12,
+        "HARD_GAP": 11
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "9b2b73bf6ad79527b55ffa4a1dcecb34bd1993d8f16ea44cf3f25d726cca4423",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 150332,
+      "ticks": 47391,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 83276,
+        "peak": 169483,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98743,
+        "peak": 153754,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112228,
+        "peak": 152515,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18132,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 58438,
+        "peak": 141049,
+        "ticks": 18131
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 13677,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 85353,
+        "peak": 132451,
+        "ticks": 13676
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9676,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 87754,
+        "peak": 121487,
+        "ticks": 9675
+      }
+    ],
+    "label": "c150-perimeter-s2-10",
+    "results": "4ff6aa1d8299fc6dad209d167550239125feda276fcc51dabd0d7d2c343dd77b",
+    "run": "m3-c150-perimeter-s2-10-20261231T025509545202Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 2,
+        "HARD_GAP": 11
+      },
+      "stage": 2,
+      "variant": 10
+    },
+    "sha256": "2641417dc8af7b79a20a2e0805a94ed04cea49da4f3b45771a05e643744cc0be",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 169483,
+      "ticks": 85489,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10642,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 96377,
+        "peak": 161411,
+        "ticks": 10641
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98743,
+        "peak": 153754,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112228,
+        "peak": 152515,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 8719,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 82089,
+        "peak": 145115,
+        "ticks": 8718
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 12987,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90743,
+        "peak": 131490,
+        "ticks": 12986
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9544,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 81148,
+        "peak": 126561,
+        "ticks": 9543
+      }
+    ],
+    "label": "c150-perimeter-s2-07",
+    "results": "10d906c211521d6ab2a75e1acc421aca7b277176e10fa59a19c2b79b81f4d161",
+    "run": "m3-c150-perimeter-s2-07-20261231T025645342726Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 10,
+        "HARD_GAP": 11
+      },
+      "stage": 2,
+      "variant": 7
+    },
+    "sha256": "9dd30399f387af9ed9f88af582ebbd47806a3db32eab4efe5a170c8699cd03e5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 161411,
+      "ticks": 75014,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86589,
+        "peak": 168827,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98737,
+        "peak": 153748,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112222,
+        "peak": 152509,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 67018,
+        "peak": 143360,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116282,
+        "peak": 150326,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71444,
+        "peak": 136511,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91137,
+        "peak": 140528,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121483,
+        "ticks": 9843
+      }
+    ],
+    "label": "c150-perimeter-s2-01",
+    "results": "3b266f2117123d6abb384c39145c69b474a2469eb6666380ecaebf61f69d170a",
+    "run": "m3-c150-perimeter-s2-01-20261231T025815419791Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 7,
+        "HARD_GAP": 11
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "aab5f2948b086d37af17ac29dc64b3fd7c7a2bd7db0a304e7fa9e18888f63116",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116282,
+      "mirror_wins": 0,
+      "peak": 168827,
+      "ticks": 88486,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86595,
+        "peak": 168833,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98743,
+        "peak": 153754,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112228,
+        "peak": 152515,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 9564,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 74395,
+        "peak": 142684,
+        "ticks": 9563
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 10729,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 90622,
+        "peak": 147863,
+        "ticks": 10728
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19079,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 81477,
+        "peak": 126985,
+        "ticks": 19078
+      }
+    ],
+    "label": "c150-perimeter-s2-05",
+    "results": "5d7667cce81d114f1b9fbf45e1f7ecf6b6fa804fcb17dbf6e2dc3cafd5cfb9e1",
+    "run": "m3-c150-perimeter-s2-05-20261231T025944567468Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 8,
+        "HARD_GAP": 11
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "d5777eb2b33b48806059f566cee248c9c2bc132a40983afc0a020ced76f48ecf",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116288,
+      "mirror_wins": 0,
+      "peak": 168833,
+      "ticks": 83376,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 83276,
+        "peak": 169483,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98743,
+        "peak": 153754,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100678,
+        "peak": 145763,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100826,
+        "peak": 137228,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87086,
+        "peak": 136568,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92703,
+        "peak": 151557,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 96223,
+        "peak": 136881,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 107662,
+        "peak": 137647,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 113005,
+        "peak": 147795,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 103487,
+        "peak": 129665,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 87878,
+        "peak": 130600,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 108480,
+        "peak": 130685,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 82813,
+        "peak": 147158,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 124023,
+        "peak": 148680,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 119386,
+        "peak": 142587,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 116518,
+        "peak": 154233,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 96371,
+        "peak": 140721,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 124122,
+        "peak": 151493,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99299,
+        "peak": 148128,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75614,
+        "peak": 149451,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112228,
+        "peak": 152515,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18132,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 58438,
+        "peak": 141049,
+        "ticks": 18131
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 108034,
+        "peak": 147603,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 100309,
+        "peak": 139670,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99671,
+        "peak": 132184,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93964,
+        "peak": 135035,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116288,
+        "peak": 150332,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 13677,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 85353,
+        "peak": 132451,
+        "ticks": 13676
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91143,
+        "peak": 140534,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9676,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 87754,
+        "peak": 121487,
+        "ticks": 9675
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 123684,
+        "peak": 154781,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 71219,
+        "peak": 139693,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 118826,
+        "peak": 140006,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 96472,
+        "peak": 125525,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 123225,
+        "peak": 157670,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 87061,
+        "peak": 124563,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 127346,
+        "peak": 150870,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 134406,
+        "peak": 151622,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 124489,
+        "peak": 151504,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 134505,
+        "peak": 163182,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 89722,
+        "peak": 162019,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 130907,
+        "peak": 151400,
+        "ticks": 8157
+      },
+      {
+        "events": {},
+        "guards": 8348,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110110,
+        "peak": 137091,
+        "ticks": 8347
+      },
+      {
+        "events": {},
+        "guards": 7459,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 97041,
+        "peak": 127439,
+        "ticks": 7458
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103131,
+        "peak": 136895,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102883,
+        "peak": 154629,
+        "ticks": 7246
+      },
+      {
+        "events": {},
+        "guards": 8190,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 102671,
+        "peak": 144584,
+        "ticks": 8189
+      },
+      {
+        "events": {},
+        "guards": 7735,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 130041,
+        "peak": 158709,
+        "ticks": 7734
+      }
+    ],
+    "label": "c150-perimeter-s3-10",
+    "results": "224571bb75b4d38991b760a8acb65d95d4638c98a6e303b09239d7e6e3eade32",
+    "run": "m3-c150-perimeter-s3-10-20261231T030128553296Z",
+    "settings": {
+      "design": "b6e422e3f6e38c5e40dd245483c0bbd96edb2dea93d181dd8b7d4069755a6c13",
+      "settings": {
+        "HARD_DANGER": 2,
+        "HARD_GAP": 11
+      },
+      "stage": 3,
+      "variant": 10
+    },
+    "sha256": "2641417dc8af7b79a20a2e0805a94ed04cea49da4f3b45771a05e643744cc0be",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 47
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 134505,
+      "mirror_wins": 0,
+      "peak": 169483,
+      "ticks": 419980,
+      "total": 48,
+      "wins": 47
+    }
+  }
+]

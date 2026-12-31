@@ -1,0 +1,569 @@
+{
+  "design": {
+    "base": {
+      "MOTOR": 2,
+      "MOTOR_AFTER": 22,
+      "MOTOR_LIMIT": 3,
+      "MOTOR_RESERVE": 38
+    },
+    "groups": "SS",
+    "label": "c144-motor",
+    "perfect_tiebreak": true,
+    "question": "If a protected advance is signaled, should the Soviet infantry-only build resume its ordinary vehicle factory before the forward battle? Compare short paid packets of tanks, terror drones, Flak Tracks or a war miner plus drones. Release economic constraints at the time cap. Do not modify opposing armies.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "37,38,39,40"
+      },
+      {
+        "advance": 2,
+        "selection": "37,38,39,40,41,42,49,50,51,52"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {
+        "MOTOR": 0
+      },
+      {},
+      {
+        "MOTOR": 1
+      },
+      {
+        "MOTOR": 3
+      },
+      {
+        "MOTOR": 4
+      },
+      {
+        "MOTOR_LIMIT": 1
+      },
+      {
+        "MOTOR_LIMIT": 2
+      },
+      {
+        "MOTOR_LIMIT": 5
+      },
+      {
+        "MOTOR": 1,
+        "MOTOR_LIMIT": 1
+      },
+      {
+        "MOTOR": 1,
+        "MOTOR_LIMIT": 2
+      },
+      {
+        "MOTOR": 4,
+        "MOTOR_LIMIT": 2
+      },
+      {
+        "MOTOR_RESERVE": 30
+      },
+      {
+        "MOTOR_RESERVE": 48
+      },
+      {
+        "MOTOR_AFTER": 26
+      },
+      {
+        "MOTOR_AFTER": 30
+      },
+      {
+        "MOTOR_AFTER": 36
+      },
+      {
+        "MOTOR": 1,
+        "MOTOR_AFTER": 30
+      },
+      {
+        "MOTOR": 3,
+        "MOTOR_AFTER": 30
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "MOTOR": 0,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-01-20261231T015534935822Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            44170
+          ],
+          "sha": "6c75c0eadc4d72cff074a82e65f17a90ee1e7e63f486d7252af9f88062cf931b"
+        },
+        {
+          "index": 2,
+          "params": {
+            "MOTOR": 1,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-03-20261231T020050541624Z",
+          "score": [
+            0,
+            -1,
+            0,
+            11819
+          ],
+          "sha": "e5cb8655ef91eb39599b1caddf38db454a0c7eff5bd5c36c8849f53a703efbdd"
+        },
+        {
+          "index": 1,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-02-20261231T015811750786Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "92c69fb97af221c733528c489d93b254a62d9d51a666ebb091e720022c6dcc8e"
+        },
+        {
+          "index": 3,
+          "params": {
+            "MOTOR": 3,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-04-20261231T020239481570Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "a086e537f4fc8eee9838b47060e693eabb0d08851aca2951b330fa2d77f60f92"
+        },
+        {
+          "index": 4,
+          "params": {
+            "MOTOR": 4,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-05-20261231T020444716287Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "80a2777741b3f890ce796828295824cdf19bc5a23467ff577697fd7d7fdeddf1"
+        },
+        {
+          "index": 5,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 1,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-06-20261231T020740019083Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "d778e78465e75912f7e406d7e49a15172a92164db2fd75b064346c4cd478e7bc"
+        },
+        {
+          "index": 6,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 2,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-07-20261231T020954345291Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "4962a0bef9c07b0dff8b8d728e75b07e823e67d1412a8b787867753bb507c93a"
+        },
+        {
+          "index": 7,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 5,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-08-20261231T021142225048Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "e3478e8bac0439097b044282398d31462480080d32a342f789e96fa9d927ab7a"
+        },
+        {
+          "index": 8,
+          "params": {
+            "MOTOR": 1,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 1,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-09-20261231T021405248327Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "e0049ec36c29970aad1379ae8a92c985bb564b87d829d72a58c277c8d468ece9"
+        },
+        {
+          "index": 9,
+          "params": {
+            "MOTOR": 1,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 2,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-10-20261231T021617666222Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "5a6fa4cab915461d71b2ce41fe96af9825126093cff2b70803c8a3e896b474ed"
+        },
+        {
+          "index": 10,
+          "params": {
+            "MOTOR": 4,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 2,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-11-20261231T021817432976Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "3fd9ef0cc90f94b615d74629840a9d615c7d88405f153f34114c3848bb42eaea"
+        },
+        {
+          "index": 11,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 30
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-12-20261231T022109921326Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "c99debf4b44c60534c537712cc1bf4355a37b2cb78feb0deadd5d1a2f718bb96"
+        },
+        {
+          "index": 12,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-13-20261231T022316904079Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "1e0e646490ba54b0b6d79d6ed3558bc486ac2504b25529f36a01c3c859afd409"
+        },
+        {
+          "index": 13,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 26,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-14-20261231T022501279621Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "84fc35d37fd440ddd74df6e2982157628cadde39d263f82f292cb1df77d0f814"
+        },
+        {
+          "index": 14,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 30,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-15-20261231T022700675552Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "5a97e22315f3aedf9637f92b33dfda69039ad19401e6aedfe288f9f6aff89b8e"
+        },
+        {
+          "index": 15,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 36,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-16-20261231T022927593661Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "6cda9ae21877faa8f096a85490dc395eabb6eceeaacc6d1c9e50adacd4365900"
+        },
+        {
+          "index": 16,
+          "params": {
+            "MOTOR": 1,
+            "MOTOR_AFTER": 30,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-17-20261231T023159354882Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "64a186e5ccffb489221022fea68028070ad7369ab12845b244a9c171abb37e54"
+        },
+        {
+          "index": 17,
+          "params": {
+            "MOTOR": 3,
+            "MOTOR_AFTER": 30,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c144-motor-s1-18-20261231T023345261531Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "ccbc2830760933e65a07d6d1783b8d66f29350c5aaf90a56df84c2a963995a17"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0,
+        2
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "MOTOR": 0,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c144-motor-s2-01-20261231T023537458919Z",
+          "score": [
+            0,
+            -8,
+            -4,
+            116293
+          ],
+          "sha": "6c75c0eadc4d72cff074a82e65f17a90ee1e7e63f486d7252af9f88062cf931b"
+        },
+        {
+          "index": 2,
+          "params": {
+            "MOTOR": 1,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c144-motor-s2-03-20261231T023902092782Z",
+          "score": [
+            0,
+            -4,
+            0,
+            50721
+          ],
+          "sha": "e5cb8655ef91eb39599b1caddf38db454a0c7eff5bd5c36c8849f53a703efbdd"
+        },
+        {
+          "index": 4,
+          "params": {
+            "MOTOR": 4,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c144-motor-s2-05-20261231T024852970960Z",
+          "score": [
+            0,
+            -3,
+            0,
+            28916
+          ],
+          "sha": "80a2777741b3f890ce796828295824cdf19bc5a23467ff577697fd7d7fdeddf1"
+        },
+        {
+          "index": 3,
+          "params": {
+            "MOTOR": 3,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c144-motor-s2-04-20261231T024548910546Z",
+          "score": [
+            0,
+            -3,
+            0,
+            29054
+          ],
+          "sha": "a086e537f4fc8eee9838b47060e693eabb0d08851aca2951b330fa2d77f60f92"
+        },
+        {
+          "index": 1,
+          "params": {
+            "MOTOR": 2,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c144-motor-s2-02-20261231T024207141231Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17797
+          ],
+          "sha": "92c69fb97af221c733528c489d93b254a62d9d51a666ebb091e720022c6dcc8e"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "MOTOR": 0,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c144-motor-s3-01-20261231T025255169374Z",
+          "score": [
+            0,
+            -46,
+            -23,
+            475182
+          ],
+          "sha": "6c75c0eadc4d72cff074a82e65f17a90ee1e7e63f486d7252af9f88062cf931b"
+        },
+        {
+          "index": 2,
+          "params": {
+            "MOTOR": 1,
+            "MOTOR_AFTER": 22,
+            "MOTOR_LIMIT": 3,
+            "MOTOR_RESERVE": 38
+          },
+          "prior_perfect": false,
+          "run": "m3-c144-motor-s3-03-20261231T030046160619Z",
+          "score": [
+            0,
+            -42,
+            -19,
+            409610
+          ],
+          "sha": "e5cb8655ef91eb39599b1caddf38db454a0c7eff5bd5c36c8849f53a703efbdd"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c144-motor-20261231T015524126995Z"
+}

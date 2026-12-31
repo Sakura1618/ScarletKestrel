@@ -1,0 +1,1324 @@
+[
+  {
+    "after": "m3-c151-refactor-20261231T025204404073Z",
+    "before": "m3-c138-matrix-20261231T010839145786Z",
+    "evidence": [
+      {
+        "digests": [
+          "195fb6542b9cc2a6e3086635e8b3f385ba27c21f5c8530332fb1bc684381e92f",
+          "195fb6542b9cc2a6e3086635e8b3f385ba27c21f5c8530332fb1bc684381e92f"
+        ],
+        "events": [
+          317,
+          317
+        ],
+        "first_change": null,
+        "key": "AA021",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          11499,
+          11499
+        ]
+      },
+      {
+        "digests": [
+          "de3b6d6a01ec287dd07dfc2d974c0131ff5b9afc71bfedd0cf69b2b5a5e59c55",
+          "de3b6d6a01ec287dd07dfc2d974c0131ff5b9afc71bfedd0cf69b2b5a5e59c55"
+        ],
+        "events": [
+          315,
+          315
+        ],
+        "first_change": null,
+        "key": "AA022",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          11550,
+          11550
+        ]
+      },
+      {
+        "digests": [
+          "d079c7fb85c3abf1879d99587253406cefce8ecab0e7e868fb6b45555b2dca10",
+          "d079c7fb85c3abf1879d99587253406cefce8ecab0e7e868fb6b45555b2dca10"
+        ],
+        "events": [
+          1003,
+          1003
+        ],
+        "first_change": null,
+        "key": "AA081",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          31264,
+          31264
+        ]
+      },
+      {
+        "digests": [
+          "905154ff0dffc26cad387ddcf7f0835d2741575530ea2e51dd5896e099ab0747",
+          "905154ff0dffc26cad387ddcf7f0835d2741575530ea2e51dd5896e099ab0747"
+        ],
+        "events": [
+          323,
+          323
+        ],
+        "first_change": null,
+        "key": "AA082",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          11802,
+          11802
+        ]
+      },
+      {
+        "digests": [
+          "fc3c5745d340875f1c744e778dc558e52030b95580b0bc09dbbd95d97676b5e7",
+          "fc3c5745d340875f1c744e778dc558e52030b95580b0bc09dbbd95d97676b5e7"
+        ],
+        "events": [
+          259,
+          259
+        ],
+        "first_change": null,
+        "key": "AS051",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          7760,
+          7760
+        ]
+      },
+      {
+        "digests": [
+          "522906d8e538783ff9854cbb0f3b6b7696646e92cf9b38ecd1ee245ae09dd801",
+          "522906d8e538783ff9854cbb0f3b6b7696646e92cf9b38ecd1ee245ae09dd801"
+        ],
+        "events": [
+          372,
+          372
+        ],
+        "first_change": null,
+        "key": "AS052",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          10995,
+          10995
+        ]
+      },
+      {
+        "digests": [
+          "43ca759b53cfc6e0285453954c4989098b5ac153cfc64509f211b2ce2810e611",
+          "43ca759b53cfc6e0285453954c4989098b5ac153cfc64509f211b2ce2810e611"
+        ],
+        "events": [
+          713,
+          713
+        ],
+        "first_change": null,
+        "key": "AS079",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          25826,
+          25826
+        ]
+      },
+      {
+        "digests": [
+          "cef8721b46501be556b6512bcb73a06a6a66c126c3ef9ac100d686e63efaa602",
+          "cef8721b46501be556b6512bcb73a06a6a66c126c3ef9ac100d686e63efaa602"
+        ],
+        "events": [
+          471,
+          471
+        ],
+        "first_change": null,
+        "key": "AS080",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          18246,
+          18246
+        ]
+      },
+      {
+        "digests": [
+          "e3524d5f82a3d8f1c0c6e3adaa6dbe52519419a52dcd5c681022bc7e00c6e958",
+          "e3524d5f82a3d8f1c0c6e3adaa6dbe52519419a52dcd5c681022bc7e00c6e958"
+        ],
+        "events": [
+          730,
+          730
+        ],
+        "first_change": null,
+        "key": "AS081",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          26748,
+          26748
+        ]
+      },
+      {
+        "digests": [
+          "ffc4550790e7623f68dffec801bc4137fae2a023ce5dfb7c5a1c14d73bc79a64",
+          "ffc4550790e7623f68dffec801bc4137fae2a023ce5dfb7c5a1c14d73bc79a64"
+        ],
+        "events": [
+          546,
+          546
+        ],
+        "first_change": null,
+        "key": "AS082",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          20695,
+          20695
+        ]
+      },
+      {
+        "digests": [
+          "6a847704f95a7ccad0c94e03126ce0c1b2d7e9302f8b081994194cb76bc988d8",
+          "6a847704f95a7ccad0c94e03126ce0c1b2d7e9302f8b081994194cb76bc988d8"
+        ],
+        "events": [
+          194,
+          194
+        ],
+        "first_change": null,
+        "key": "AY013",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          5747,
+          5747
+        ]
+      },
+      {
+        "digests": [
+          "b685b24b012e738079e4f212d881b1766c9f69474c74d025e15ccdd8e6d363d3",
+          "b685b24b012e738079e4f212d881b1766c9f69474c74d025e15ccdd8e6d363d3"
+        ],
+        "events": [
+          173,
+          173
+        ],
+        "first_change": null,
+        "key": "AY014",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          5221,
+          5221
+        ]
+      },
+      {
+        "digests": [
+          "33e1a32ac3b72170ff7abb0ff82ff0a8aade79285eccf41bcdba326971ca8a22",
+          "33e1a32ac3b72170ff7abb0ff82ff0a8aade79285eccf41bcdba326971ca8a22"
+        ],
+        "events": [
+          250,
+          250
+        ],
+        "first_change": null,
+        "key": "SA013",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          7273,
+          7273
+        ]
+      },
+      {
+        "digests": [
+          "3b7d96fc1d6165f76b2d1f147b6a3525b88f92a6ee86fa673fd7ddfd30fb5923",
+          "3b7d96fc1d6165f76b2d1f147b6a3525b88f92a6ee86fa673fd7ddfd30fb5923"
+        ],
+        "events": [
+          228,
+          228
+        ],
+        "first_change": null,
+        "key": "SA014",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          6863,
+          6863
+        ]
+      },
+      {
+        "digests": [
+          "999aebb9bf6a407fc64ed056262c3eadba2653614ea027f8832943b4d9d3d102",
+          "999aebb9bf6a407fc64ed056262c3eadba2653614ea027f8832943b4d9d3d102"
+        ],
+        "events": [
+          791,
+          791
+        ],
+        "first_change": null,
+        "key": "SS081",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          29109,
+          29109
+        ]
+      },
+      {
+        "digests": [
+          "bc4c6808852721b42bc9ed4aea72d7f81e57fe7288f1aa0d7b38838d185d3a64",
+          "bc4c6808852721b42bc9ed4aea72d7f81e57fe7288f1aa0d7b38838d185d3a64"
+        ],
+        "events": [
+          288,
+          288
+        ],
+        "first_change": null,
+        "key": "SS082",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          10247,
+          10247
+        ]
+      },
+      {
+        "digests": [
+          "b657d4fe1618be88e8d53355872f67bf481bb91607a8daee6351cec07ee5abfc",
+          "b657d4fe1618be88e8d53355872f67bf481bb91607a8daee6351cec07ee5abfc"
+        ],
+        "events": [
+          284,
+          284
+        ],
+        "first_change": null,
+        "key": "SY001",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8196,
+          8196
+        ]
+      },
+      {
+        "digests": [
+          "bb803ef52579bd16726e74c949fe6f369fa1085c9aefd245583241eb22ada0c8",
+          "bb803ef52579bd16726e74c949fe6f369fa1085c9aefd245583241eb22ada0c8"
+        ],
+        "events": [
+          361,
+          361
+        ],
+        "first_change": null,
+        "key": "SY002",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          10420,
+          10420
+        ]
+      },
+      {
+        "digests": [
+          "1d5c1a4687d8ffe7a9743f8c8590bc5b737ffa818db97087f0a5edf93cb54175",
+          "1d5c1a4687d8ffe7a9743f8c8590bc5b737ffa818db97087f0a5edf93cb54175"
+        ],
+        "events": [
+          571,
+          571
+        ],
+        "first_change": null,
+        "key": "SY049",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          16882,
+          16882
+        ]
+      },
+      {
+        "digests": [
+          "b7ca51fbe0b8ac06cc1199a921c27408b40d332f550b8637087734b5a9479563",
+          "b7ca51fbe0b8ac06cc1199a921c27408b40d332f550b8637087734b5a9479563"
+        ],
+        "events": [
+          290,
+          290
+        ],
+        "first_change": null,
+        "key": "SY050",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8121,
+          8121
+        ]
+      },
+      {
+        "digests": [
+          "bee243943f34bc4d39495aa0dedd837b81b37a4cf1f8d7278ddcaf52749bcc17",
+          "bee243943f34bc4d39495aa0dedd837b81b37a4cf1f8d7278ddcaf52749bcc17"
+        ],
+        "events": [
+          333,
+          333
+        ],
+        "first_change": null,
+        "key": "SY085",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          9532,
+          9532
+        ]
+      },
+      {
+        "digests": [
+          "4a082873596df9f4786239baded4f4cd71677b1f223a826151df496a12c5253e",
+          "4a082873596df9f4786239baded4f4cd71677b1f223a826151df496a12c5253e"
+        ],
+        "events": [
+          287,
+          287
+        ],
+        "first_change": null,
+        "key": "SY086",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          7827,
+          7827
+        ]
+      },
+      {
+        "digests": [
+          "c4a086612fb23db60bcc967c5f58a4c391b21b093146ae41c153e1a15e14ef0e",
+          "c4a086612fb23db60bcc967c5f58a4c391b21b093146ae41c153e1a15e14ef0e"
+        ],
+        "events": [
+          335,
+          335
+        ],
+        "first_change": null,
+        "key": "SY087",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          9891,
+          9891
+        ]
+      },
+      {
+        "digests": [
+          "5ab52d71d8e54de17b53d3ef4944a15ea97fb5e2a6a5663abec6d3e1231da27b",
+          "5ab52d71d8e54de17b53d3ef4944a15ea97fb5e2a6a5663abec6d3e1231da27b"
+        ],
+        "events": [
+          382,
+          382
+        ],
+        "first_change": null,
+        "key": "SY088",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          11966,
+          11966
+        ]
+      },
+      {
+        "digests": [
+          "dc8fe7cc0010b11c9335274851c9a474366203b4383d01c2ead3823e2c49dd86",
+          "dc8fe7cc0010b11c9335274851c9a474366203b4383d01c2ead3823e2c49dd86"
+        ],
+        "events": [
+          172,
+          172
+        ],
+        "first_change": null,
+        "key": "YA013",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          4852,
+          4852
+        ]
+      },
+      {
+        "digests": [
+          "35e0402da1f4a61aa925606351eebfb88936506ba166dc1fc995f5f607092336",
+          "35e0402da1f4a61aa925606351eebfb88936506ba166dc1fc995f5f607092336"
+        ],
+        "events": [
+          221,
+          221
+        ],
+        "first_change": null,
+        "key": "YA014",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          6053,
+          6053
+        ]
+      },
+      {
+        "digests": [
+          "c0ab20e56e5ff07e4f874488a7d887893b55a8cf3d5db1dfb0ef01e65a329e2f",
+          "c0ab20e56e5ff07e4f874488a7d887893b55a8cf3d5db1dfb0ef01e65a329e2f"
+        ],
+        "events": [
+          781,
+          781
+        ],
+        "first_change": null,
+        "key": "YS079",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          25537,
+          25537
+        ]
+      },
+      {
+        "digests": [
+          "c33907b3ad455f603ff64891d3588f61dc307c940eeb4d01e1055a3259e97e2b",
+          "c33907b3ad455f603ff64891d3588f61dc307c940eeb4d01e1055a3259e97e2b"
+        ],
+        "events": [
+          563,
+          563
+        ],
+        "first_change": null,
+        "key": "YS080",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          20286,
+          20286
+        ]
+      },
+      {
+        "digests": [
+          "5da30c82670ebd010b3d1f28f0849ce15d60eeea8f3ba9fc81b3e91dce6ced29",
+          "5da30c82670ebd010b3d1f28f0849ce15d60eeea8f3ba9fc81b3e91dce6ced29"
+        ],
+        "events": [
+          439,
+          439
+        ],
+        "first_change": null,
+        "key": "YS081",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          15625,
+          15625
+        ]
+      },
+      {
+        "digests": [
+          "11203c7427adb4c8eaa3a3d003ddde2972db6a75e96adef1ba32a1e44e019e2a",
+          "11203c7427adb4c8eaa3a3d003ddde2972db6a75e96adef1ba32a1e44e019e2a"
+        ],
+        "events": [
+          543,
+          543
+        ],
+        "first_change": null,
+        "key": "YS082",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          19821,
+          19821
+        ]
+      },
+      {
+        "digests": [
+          "ccd9d37dd6e50414ec50b3008cf9a5d8b9dd0435803f5cc6d20686344dad4e33",
+          "ccd9d37dd6e50414ec50b3008cf9a5d8b9dd0435803f5cc6d20686344dad4e33"
+        ],
+        "events": [
+          241,
+          241
+        ],
+        "first_change": null,
+        "key": "YY001",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          6572,
+          6572
+        ]
+      },
+      {
+        "digests": [
+          "6785d30ffb393ce9dc36d551c693213ddba8d52c10ea432becb1e513a2818284",
+          "6785d30ffb393ce9dc36d551c693213ddba8d52c10ea432becb1e513a2818284"
+        ],
+        "events": [
+          317,
+          317
+        ],
+        "first_change": null,
+        "key": "YY002",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8693,
+          8693
+        ]
+      },
+      {
+        "digests": [
+          "059e55fca5bbb9380ac86bb8f3cfe4364c5ee9a5c5c30b664ba376ccced0b92a",
+          "059e55fca5bbb9380ac86bb8f3cfe4364c5ee9a5c5c30b664ba376ccced0b92a"
+        ],
+        "events": [
+          236,
+          236
+        ],
+        "first_change": null,
+        "key": "YY085",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          6307,
+          6307
+        ]
+      },
+      {
+        "digests": [
+          "67048ddd1a43d3af0a8c7fe4c27e3170a49321dd189a83a219dc6428bb4fcfef",
+          "67048ddd1a43d3af0a8c7fe4c27e3170a49321dd189a83a219dc6428bb4fcfef"
+        ],
+        "events": [
+          270,
+          270
+        ],
+        "first_change": null,
+        "key": "YY086",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          7202,
+          7202
+        ]
+      },
+      {
+        "digests": [
+          "8fbb96e027f23bbf71b14f21db1e9913f9d68f1eaf660e2b36453ddda4a89355",
+          "8fbb96e027f23bbf71b14f21db1e9913f9d68f1eaf660e2b36453ddda4a89355"
+        ],
+        "events": [
+          246,
+          246
+        ],
+        "first_change": null,
+        "key": "YY087",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          6686,
+          6686
+        ]
+      },
+      {
+        "digests": [
+          "e5f6fde69eedf3c2a0293e7346e5813755a5aeb60b6eef0b25f995f0886f823d",
+          "e5f6fde69eedf3c2a0293e7346e5813755a5aeb60b6eef0b25f995f0886f823d"
+        ],
+        "events": [
+          241,
+          241
+        ],
+        "first_change": null,
+        "key": "YY088",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          6533,
+          6533
+        ]
+      },
+      {
+        "digests": [
+          "ed4e13056e984f379277e9bdbe5e5b111b73df64fa81d9a5765cde80b4422305",
+          "ed4e13056e984f379277e9bdbe5e5b111b73df64fa81d9a5765cde80b4422305"
+        ],
+        "events": [
+          239,
+          239
+        ],
+        "first_change": null,
+        "key": "YY089",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          6495,
+          6495
+        ]
+      },
+      {
+        "digests": [
+          "8dd543e6db6207a6fd2bf11ff9c4e96512690b1c87de587c25e5f1399d7d1021",
+          "8dd543e6db6207a6fd2bf11ff9c4e96512690b1c87de587c25e5f1399d7d1021"
+        ],
+        "events": [
+          256,
+          256
+        ],
+        "first_change": null,
+        "key": "YY090",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          6814,
+          6814
+        ]
+      }
+    ],
+    "games": 38,
+    "matching_events": 38,
+    "matching_lengths": 38,
+    "matching_verdicts": 38,
+    "modules": [
+      "71358656b5f140b3011b62b1e4e49fbd72b695649d31d1f446333259de9dd93e",
+      "e48d0fb10a14ba8ed85f2449e3c06123b68cd42e937933054763891aacfc9ee1"
+    ]
+  },
+  {
+    "after": "m3-c151-refactor-20261231T025204404073Z",
+    "before": "m3-c145-objective-20261231T015921159534Z",
+    "evidence": [
+      {
+        "digests": [
+          "2cfb93f946a3f6dd6d0c7a2a22dec33bdd25b78c0d2a9fae5d0c004d750ccf3f",
+          "2cfb93f946a3f6dd6d0c7a2a22dec33bdd25b78c0d2a9fae5d0c004d750ccf3f"
+        ],
+        "events": [
+          392,
+          392
+        ],
+        "first_change": null,
+        "key": "SS005",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          10340,
+          10340
+        ]
+      },
+      {
+        "digests": [
+          "1a55cf94b0464f6452c57c38534a0438fead7e0a5cb09118222cd846a8ea03dd",
+          "1a55cf94b0464f6452c57c38534a0438fead7e0a5cb09118222cd846a8ea03dd"
+        ],
+        "events": [
+          644,
+          644
+        ],
+        "first_change": null,
+        "key": "SS006",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          16395,
+          16395
+        ]
+      },
+      {
+        "digests": [
+          "47b73567e198b5724bbab726eeef0edfc866d56a5545516ea52c5d36e47cf9c0",
+          "47b73567e198b5724bbab726eeef0edfc866d56a5545516ea52c5d36e47cf9c0"
+        ],
+        "events": [
+          438,
+          438
+        ],
+        "first_change": null,
+        "key": "SS037",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          11513,
+          11513
+        ]
+      },
+      {
+        "digests": [
+          "3449e737ecb72b2ed76538c4728247278ec00464ce84245c89d9ade32431701a",
+          "3449e737ecb72b2ed76538c4728247278ec00464ce84245c89d9ade32431701a"
+        ],
+        "events": [
+          379,
+          379
+        ],
+        "first_change": null,
+        "key": "SS038",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          10041,
+          10041
+        ]
+      },
+      {
+        "digests": [
+          "6070d2d627ee7afee2c845a1b99766673c838b3991ac48d847a630ff435d28f6",
+          "6070d2d627ee7afee2c845a1b99766673c838b3991ac48d847a630ff435d28f6"
+        ],
+        "events": [
+          331,
+          331
+        ],
+        "first_change": null,
+        "key": "SS039",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8417,
+          8417
+        ]
+      },
+      {
+        "digests": [
+          "5ce57921f0a16db56f356fcfb42599f73dfdc99c234a6ce7a4ff05d92dff6235",
+          "5ce57921f0a16db56f356fcfb42599f73dfdc99c234a6ce7a4ff05d92dff6235"
+        ],
+        "events": [
+          705,
+          705
+        ],
+        "first_change": null,
+        "key": "SS040",
+        "results": [
+          "loss",
+          "loss"
+        ],
+        "ticks": [
+          20759,
+          20759
+        ]
+      },
+      {
+        "digests": [
+          "c65bdc550c226a8e4ab8646dbf714dfdc1e25609131bd27f12a6eab75530dbe4",
+          "c65bdc550c226a8e4ab8646dbf714dfdc1e25609131bd27f12a6eab75530dbe4"
+        ],
+        "events": [
+          325,
+          325
+        ],
+        "first_change": null,
+        "key": "SS041",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8227,
+          8227
+        ]
+      },
+      {
+        "digests": [
+          "b920ab33dead79a922051eef8fcbd03e0953e34bddf5076a58377a1cd9bcdd3f",
+          "b920ab33dead79a922051eef8fcbd03e0953e34bddf5076a58377a1cd9bcdd3f"
+        ],
+        "events": [
+          348,
+          348
+        ],
+        "first_change": null,
+        "key": "SS042",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          9323,
+          9323
+        ]
+      },
+      {
+        "digests": [
+          "867108f73c4c11fc3b911b4bc3553311d07c2e9bec5d0ddda136d87aaa3d24db",
+          "867108f73c4c11fc3b911b4bc3553311d07c2e9bec5d0ddda136d87aaa3d24db"
+        ],
+        "events": [
+          431,
+          431
+        ],
+        "first_change": null,
+        "key": "SS049",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          11337,
+          11337
+        ]
+      },
+      {
+        "digests": [
+          "fa9021dfbb0c85c89370302009b780d8d4646f0e67ffad3a17deb05610adf7d1",
+          "fa9021dfbb0c85c89370302009b780d8d4646f0e67ffad3a17deb05610adf7d1"
+        ],
+        "events": [
+          349,
+          349
+        ],
+        "first_change": null,
+        "key": "SS050",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          9223,
+          9223
+        ]
+      },
+      {
+        "digests": [
+          "217d9747f418f4f5c9a49de227634e5e7dd227eea4caaf99cf873f2bd088c21e",
+          "217d9747f418f4f5c9a49de227634e5e7dd227eea4caaf99cf873f2bd088c21e"
+        ],
+        "events": [
+          367,
+          367
+        ],
+        "first_change": null,
+        "key": "SS051",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          9346,
+          9346
+        ]
+      },
+      {
+        "digests": [
+          "ac89e5d3a5fff8864fd49f21dab0fea54d17dfad1061d3f46d5744493ae70450",
+          "ac89e5d3a5fff8864fd49f21dab0fea54d17dfad1061d3f46d5744493ae70450"
+        ],
+        "events": [
+          328,
+          328
+        ],
+        "first_change": null,
+        "key": "SS052",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8574,
+          8574
+        ]
+      }
+    ],
+    "games": 12,
+    "matching_events": 12,
+    "matching_lengths": 12,
+    "matching_verdicts": 12,
+    "modules": [
+      "b03a3c26e575138e31121ab91c407b916b02df7884155c243dfc6ee9dd130e86",
+      "e48d0fb10a14ba8ed85f2449e3c06123b68cd42e937933054763891aacfc9ee1"
+    ]
+  },
+  {
+    "after": "m3-c151-refactor-20261231T025204404073Z",
+    "before": "m3-c147-outlay-20261231T021723473478Z",
+    "evidence": [
+      {
+        "digests": [
+          "b49e8658c201c3c6db29d4b16f6097064962d66bc311a5a1f1bca4b9b595e6a1",
+          "b49e8658c201c3c6db29d4b16f6097064962d66bc311a5a1f1bca4b9b595e6a1"
+        ],
+        "events": [
+          436,
+          436
+        ],
+        "first_change": null,
+        "key": "YS001",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          10881,
+          10881
+        ]
+      },
+      {
+        "digests": [
+          "349a7e2f30c465cce1c99a9eef7e6356fb28fac21de33367a821463de18e3a18",
+          "349a7e2f30c465cce1c99a9eef7e6356fb28fac21de33367a821463de18e3a18"
+        ],
+        "events": [
+          313,
+          313
+        ],
+        "first_change": null,
+        "key": "YS002",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8250,
+          8250
+        ]
+      },
+      {
+        "digests": [
+          "28a888b5577ca2a28c555f6e5ca8b7647d7ac27dfdea17fe175190ca45a985db",
+          "28a888b5577ca2a28c555f6e5ca8b7647d7ac27dfdea17fe175190ca45a985db"
+        ],
+        "events": [
+          475,
+          475
+        ],
+        "first_change": null,
+        "key": "YS003",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          13189,
+          13189
+        ]
+      },
+      {
+        "digests": [
+          "e5991dbc708e8dfdedfb573173ecdac3be0e52e818c95c2423b63c3895527b5f",
+          "e5991dbc708e8dfdedfb573173ecdac3be0e52e818c95c2423b63c3895527b5f"
+        ],
+        "events": [
+          330,
+          330
+        ],
+        "first_change": null,
+        "key": "YS004",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          9219,
+          9219
+        ]
+      },
+      {
+        "digests": [
+          "ee1237f7e85ecb4acf43be98c09ba543e8b43f525e52d23b160c5e9c4de3a745",
+          "ee1237f7e85ecb4acf43be98c09ba543e8b43f525e52d23b160c5e9c4de3a745"
+        ],
+        "events": [
+          910,
+          910
+        ],
+        "first_change": null,
+        "key": "YS005",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          27951,
+          27951
+        ]
+      },
+      {
+        "digests": [
+          "e5746df037912ee9a9c704abfd753f7ae0bbb371dbe521155045499efee72be0",
+          "e5746df037912ee9a9c704abfd753f7ae0bbb371dbe521155045499efee72be0"
+        ],
+        "events": [
+          514,
+          514
+        ],
+        "first_change": null,
+        "key": "YS006",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          13221,
+          13221
+        ]
+      },
+      {
+        "digests": [
+          "b64525be8df2108fe922ab7823ecde606f96cb7897b6aa3c99d55cf53f368372",
+          "b64525be8df2108fe922ab7823ecde606f96cb7897b6aa3c99d55cf53f368372"
+        ],
+        "events": [
+          275,
+          275
+        ],
+        "first_change": null,
+        "key": "YS039",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          7244,
+          7244
+        ]
+      },
+      {
+        "digests": [
+          "45967b4cf15476244efd0a25f5c6a4232a01e2e495eac8967c5cea4fa9e24555",
+          "45967b4cf15476244efd0a25f5c6a4232a01e2e495eac8967c5cea4fa9e24555"
+        ],
+        "events": [
+          527,
+          527
+        ],
+        "first_change": null,
+        "key": "YS040",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          15121,
+          15121
+        ]
+      },
+      {
+        "digests": [
+          "64da27abdadb1c5c5353be34d5aeb11e3a976d4ac87322151afe59ed18d382db",
+          "64da27abdadb1c5c5353be34d5aeb11e3a976d4ac87322151afe59ed18d382db"
+        ],
+        "events": [
+          316,
+          316
+        ],
+        "first_change": null,
+        "key": "YS051",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8634,
+          8634
+        ]
+      },
+      {
+        "digests": [
+          "f8ad01b60f7f778d8fb5875a06d7ca90c10547c558dcebf86758aa296ee2183b",
+          "f8ad01b60f7f778d8fb5875a06d7ca90c10547c558dcebf86758aa296ee2183b"
+        ],
+        "events": [
+          616,
+          616
+        ],
+        "first_change": null,
+        "key": "YS052",
+        "results": [
+          "loss",
+          "loss"
+        ],
+        "ticks": [
+          19515,
+          19515
+        ]
+      },
+      {
+        "digests": [
+          "550842d551699cfa5bbd6536f8b844e003119979345503f4d75bf87e3766dc32",
+          "550842d551699cfa5bbd6536f8b844e003119979345503f4d75bf87e3766dc32"
+        ],
+        "events": [
+          329,
+          329
+        ],
+        "first_change": null,
+        "key": "YS053",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8998,
+          8998
+        ]
+      },
+      {
+        "digests": [
+          "529d069f0da683476906e96bf1fc377952104cfbf40155593dc1794ab04a7c59",
+          "529d069f0da683476906e96bf1fc377952104cfbf40155593dc1794ab04a7c59"
+        ],
+        "events": [
+          357,
+          357
+        ],
+        "first_change": null,
+        "key": "YS054",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          9843,
+          9843
+        ]
+      },
+      {
+        "digests": [
+          "311d8e01d10197f0400989100cdaea4a642d41ee18647d50bed257893467c343",
+          "311d8e01d10197f0400989100cdaea4a642d41ee18647d50bed257893467c343"
+        ],
+        "events": [
+          305,
+          305
+        ],
+        "first_change": null,
+        "key": "YS089",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          8189,
+          8189
+        ]
+      },
+      {
+        "digests": [
+          "d34aba420e6755f80a1fea7d4fca993bea745bd7668eb35cbf7eca0434c9ab32",
+          "d34aba420e6755f80a1fea7d4fca993bea745bd7668eb35cbf7eca0434c9ab32"
+        ],
+        "events": [
+          282,
+          282
+        ],
+        "first_change": null,
+        "key": "YS090",
+        "results": [
+          "win",
+          "win"
+        ],
+        "ticks": [
+          7734,
+          7734
+        ]
+      }
+    ],
+    "games": 14,
+    "matching_events": 14,
+    "matching_lengths": 14,
+    "matching_verdicts": 14,
+    "modules": [
+      "ae9439a253f8e52d65675543c575b8c48f083382c2203d39350ff6bf9dee7558",
+      "e48d0fb10a14ba8ed85f2449e3c06123b68cd42e937933054763891aacfc9ee1"
+    ]
+  }
+]

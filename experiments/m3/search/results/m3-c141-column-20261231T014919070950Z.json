@@ -1,0 +1,716 @@
+{
+  "design": {
+    "base": {
+      "PLATOON_ENTRY": 0,
+      "PLATOON_GAP": 10,
+      "PLATOON_SHARE": 42
+    },
+    "groups": "SS",
+    "label": "c141-column",
+    "perfect_tiebreak": true,
+    "question": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged.",
+    "stages": [
+      {
+        "advance": 7,
+        "selection": "37,38,39,40"
+      },
+      {
+        "advance": 2,
+        "selection": "37,38,39,40,41,42,49,50,51,52"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {
+        "PLATOON_GAP": 0
+      },
+      {},
+      {
+        "PLATOON_GAP": 6
+      },
+      {
+        "PLATOON_GAP": 8
+      },
+      {
+        "PLATOON_GAP": 9
+      },
+      {
+        "PLATOON_GAP": 11
+      },
+      {
+        "PLATOON_GAP": 12
+      },
+      {
+        "PLATOON_GAP": 13
+      },
+      {
+        "PLATOON_GAP": 14
+      },
+      {
+        "PLATOON_GAP": 15
+      },
+      {
+        "PLATOON_GAP": 16
+      },
+      {
+        "PLATOON_GAP": 17
+      },
+      {
+        "PLATOON_GAP": 18
+      },
+      {
+        "PLATOON_GAP": 20
+      },
+      {
+        "PLATOON_GAP": 22
+      },
+      {
+        "PLATOON_SHARE": 22
+      },
+      {
+        "PLATOON_SHARE": 30
+      },
+      {
+        "PLATOON_SHARE": 50
+      },
+      {
+        "PLATOON_SHARE": 60
+      },
+      {
+        "PLATOON_SHARE": 70
+      },
+      {
+        "PLATOON_ENTRY": 1
+      },
+      {
+        "PLATOON_ENTRY": 2
+      },
+      {
+        "PLATOON_ENTRY": 3
+      },
+      {
+        "PLATOON_ENTRY": 1,
+        "PLATOON_GAP": 16
+      },
+      {
+        "PLATOON_ENTRY": 2,
+        "PLATOON_GAP": 16
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        15
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 0,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-01-20261231T014929045038Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            44170
+          ],
+          "sha": "68db8b89c90db21c4e9d5185898b1e4a9208d9304180a1030207da5be9defaeb"
+        },
+        {
+          "index": 1,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-02-20261231T015104275352Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "42669f9ada6f7c383be17bcf905537ae03ee980daf5e8fe89d7f155b60901fd7"
+        },
+        {
+          "index": 10,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 16,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-11-20261231T020851693484Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "70a87758c6731b4aa0f54b97ea189ca5fb30da015a440951d5aab7c2366686e7"
+        },
+        {
+          "index": 11,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 17,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-12-20261231T021039914343Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "1bd212c3e84789e52c6131883b030e6518a220fa424bbdc07292cf9819a60391"
+        },
+        {
+          "index": 12,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 18,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-13-20261231T021245490612Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "71fb5a592603926c1acf12526b844d92a3455d1133d3e1afbddaf7bbf54092ad"
+        },
+        {
+          "index": 13,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 20,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-14-20261231T021503861769Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "737a16533e99ffda8a86663b6f4fd45f01d256f828c7c2aae1a3ebe2064a9006"
+        },
+        {
+          "index": 15,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-16-20261231T021834917611Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "5195937078a25f2734898b93674df010e25688a16a85953fa2ca520e7cbc0670"
+        },
+        {
+          "index": 16,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 30
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-17-20261231T022018298479Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "e17c7fba5d9266301368027f0db5b15fe3274fe84644ea1a7ee15d494d6c56f3"
+        },
+        {
+          "index": 17,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 50
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-18-20261231T022222839686Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "e5c7f6992a395de3e3b0eae80181a130796a9fc5ee11a442c15d7e307b05e404"
+        },
+        {
+          "index": 18,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 60
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-19-20261231T022407264858Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "58ec1fbb626257be4fd14b2bbc8d6161f74f9efa6bfa66f1e7a2a35bf4ada031"
+        },
+        {
+          "index": 19,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 70
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-20-20261231T022604785221Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12541
+          ],
+          "sha": "80c2e57c8d2de702cb17b6ea441dfb2eddc8dbb34da1a2f2201060270fe1c85a"
+        },
+        {
+          "index": 22,
+          "params": {
+            "PLATOON_ENTRY": 3,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-23-20261231T023059179313Z",
+          "score": [
+            0,
+            -1,
+            0,
+            13715
+          ],
+          "sha": "68dcae932ab4f091826b53d7734d9dba31bf9f4b1f7d6e081cab14cd07d57e40"
+        },
+        {
+          "index": 2,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 6,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-03-20261231T015301424991Z",
+          "score": [
+            0,
+            -1,
+            0,
+            15758
+          ],
+          "sha": "e84e34f28a61f1afed6e9b8d461762cbda2c475c22f8f7db2a4fe602b26ca650"
+        },
+        {
+          "index": 5,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 11,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-06-20261231T015833128743Z",
+          "score": [
+            0,
+            -1,
+            0,
+            16183
+          ],
+          "sha": "26dc1888c4b9d434e1e8742caefff96377eef793b6347c625328e29d0c2d4953"
+        },
+        {
+          "index": 9,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 15,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-10-20261231T020629464948Z",
+          "score": [
+            0,
+            -1,
+            0,
+            18824
+          ],
+          "sha": "5dbd850f0b58ff98f92ad058fffd3b346a6e1b6b50618b0ac512c753ba9bb4e4"
+        },
+        {
+          "index": 3,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 8,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-04-20261231T015510040189Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "70f81c0ef933ab6938118a3e7352b4f22558265118c8a92efd708ce47295b8f6"
+        },
+        {
+          "index": 4,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 9,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-05-20261231T015649978655Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "0badb010689deb4a52be8cc667023ee4d045d3907e72680f0f5d29d6b03dcdb0"
+        },
+        {
+          "index": 6,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 12,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-07-20261231T020037634565Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "2c75a8e3d3efeaa483ea85a326963167c75d28266ade1bcd4e2a6307b68e0804"
+        },
+        {
+          "index": 7,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 13,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-08-20261231T020224641499Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "2c8e6bc6e313a36db29153b73d4c69a0ed74ee2c162d074f67d5fd88bf53c36d"
+        },
+        {
+          "index": 8,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 14,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-09-20261231T020421760984Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "a6d0c25295ad6429565f63a7f3bed7a833c910d594fe6a5c1c0df55887a3e295"
+        },
+        {
+          "index": 14,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 22,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-15-20261231T021659889958Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "858db53abf3a227fc5bc8d3d5ad4dbc2acd47cd3cc9c09e4de1c244408030083"
+        },
+        {
+          "index": 20,
+          "params": {
+            "PLATOON_ENTRY": 1,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-21-20261231T022736822538Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "5405e9e706a92a1ab8e5c2b675a912e8d7d3da31d9a18c55ad1b6a96debd1012"
+        },
+        {
+          "index": 21,
+          "params": {
+            "PLATOON_ENTRY": 2,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-22-20261231T022930672098Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "1d9f596323020bf0151ec3198c1e45681339542f8593044b4de8cb0f3096b33f"
+        },
+        {
+          "index": 23,
+          "params": {
+            "PLATOON_ENTRY": 1,
+            "PLATOON_GAP": 16,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-24-20261231T023238285793Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "68aad057adaeaffb4001e87323bda18ce65ba43813f147082052a640165008ce"
+        },
+        {
+          "index": 24,
+          "params": {
+            "PLATOON_ENTRY": 2,
+            "PLATOON_GAP": 16,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c141-column-s1-25-20261231T023426132331Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "6a74e7aecd3390bc5e58f44c8820ea9e760b2e725abbb72a477f599fa9c330d2"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0,
+        1
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 0,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c141-column-s2-01-20261231T023619461382Z",
+          "score": [
+            0,
+            -8,
+            -4,
+            116293
+          ],
+          "sha": "68db8b89c90db21c4e9d5185898b1e4a9208d9304180a1030207da5be9defaeb"
+        },
+        {
+          "index": 1,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c141-column-s2-02-20261231T023905814130Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            68514
+          ],
+          "sha": "42669f9ada6f7c383be17bcf905537ae03ee980daf5e8fe89d7f155b60901fd7"
+        },
+        {
+          "index": 15,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 22
+          },
+          "prior_perfect": false,
+          "run": "m3-c141-column-s2-16-20261231T025125602198Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            68514
+          ],
+          "sha": "5195937078a25f2734898b93674df010e25688a16a85953fa2ca520e7cbc0670"
+        },
+        {
+          "index": 10,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 16,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c141-column-s2-11-20261231T024125735611Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            49732
+          ],
+          "sha": "70a87758c6731b4aa0f54b97ea189ca5fb30da015a440951d5aab7c2366686e7"
+        },
+        {
+          "index": 11,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 17,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c141-column-s2-12-20261231T024340734609Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            54916
+          ],
+          "sha": "1bd212c3e84789e52c6131883b030e6518a220fa424bbdc07292cf9819a60391"
+        },
+        {
+          "index": 13,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 20,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c141-column-s2-14-20261231T024839661192Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            56389
+          ],
+          "sha": "737a16533e99ffda8a86663b6f4fd45f01d256f828c7c2aae1a3ebe2064a9006"
+        },
+        {
+          "index": 12,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 18,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c141-column-s2-13-20261231T024559984334Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            41620
+          ],
+          "sha": "71fb5a592603926c1acf12526b844d92a3455d1133d3e1afbddaf7bbf54092ad"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 0,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c141-column-s3-01-20261231T025350209030Z",
+          "score": [
+            0,
+            -45,
+            -22,
+            466772
+          ],
+          "sha": "68db8b89c90db21c4e9d5185898b1e4a9208d9304180a1030207da5be9defaeb"
+        },
+        {
+          "index": 1,
+          "params": {
+            "PLATOON_ENTRY": 0,
+            "PLATOON_GAP": 10,
+            "PLATOON_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c141-column-s3-02-20261231T025913827681Z",
+          "score": [
+            0,
+            -43,
+            -20,
+            418993
+          ],
+          "sha": "42669f9ada6f7c383be17bcf905537ae03ee980daf5e8fe89d7f155b60901fd7"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c141-column-20261231T014919070950Z"
+}

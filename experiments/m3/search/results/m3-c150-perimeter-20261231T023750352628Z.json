@@ -1,0 +1,345 @@
+{
+  "design": {
+    "base": {
+      "HARD_DANGER": 7,
+      "HARD_GAP": 11
+    },
+    "groups": "YS",
+    "label": "c150-perimeter",
+    "perfect_tiebreak": true,
+    "question": "Only change the release perimeter around a threatened industrial rally. A narrow perimeter lets more of the wave collect, while a wider one avoids forming in sight of mobile defenders. Test both starts on every pair that triggered the policy, then all fixtures.",
+    "stages": [
+      {
+        "advance": 4,
+        "selection": "51,52,53,54"
+      },
+      {
+        "advance": 1,
+        "selection": "1,2,39,40,51,52,53,54"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "HARD_DANGER": 4
+      },
+      {
+        "HARD_DANGER": 5
+      },
+      {
+        "HARD_DANGER": 6
+      },
+      {
+        "HARD_DANGER": 8
+      },
+      {
+        "HARD_DANGER": 9
+      },
+      {
+        "HARD_DANGER": 10
+      },
+      {
+        "HARD_DANGER": 11
+      },
+      {
+        "HARD_DANGER": 3
+      },
+      {
+        "HARD_DANGER": 2
+      },
+      {
+        "HARD_DANGER": 12
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        9,
+        6,
+        0,
+        4
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 9,
+          "params": {
+            "HARD_DANGER": 2,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-10-20261231T025205704521Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            40983
+          ],
+          "sha": "2641417dc8af7b79a20a2e0805a94ed04cea49da4f3b45771a05e643744cc0be"
+        },
+        {
+          "index": 6,
+          "params": {
+            "HARD_DANGER": 10,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-07-20261231T024733125107Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27175
+          ],
+          "sha": "9dd30399f387af9ed9f88af582ebbd47806a3db32eab4efe5a170c8699cd03e5"
+        },
+        {
+          "index": 0,
+          "params": {
+            "HARD_DANGER": 7,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-01-20261231T023800474706Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27475
+          ],
+          "sha": "aab5f2948b086d37af17ac29dc64b3fd7c7a2bd7db0a304e7fa9e18888f63116"
+        },
+        {
+          "index": 4,
+          "params": {
+            "HARD_DANGER": 8,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-05-20261231T024423149851Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            28360
+          ],
+          "sha": "d5777eb2b33b48806059f566cee248c9c2bc132a40983afc0a020ced76f48ecf"
+        },
+        {
+          "index": 7,
+          "params": {
+            "HARD_DANGER": 11,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-08-20261231T024842174198Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29195
+          ],
+          "sha": "360387ace7bd2ffdcad56e63aaff88418c61e39e429f989584685107ceb0663a"
+        },
+        {
+          "index": 10,
+          "params": {
+            "HARD_DANGER": 12,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-11-20261231T025342076207Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29195
+          ],
+          "sha": "9b2b73bf6ad79527b55ffa4a1dcecb34bd1993d8f16ea44cf3f25d726cca4423"
+        },
+        {
+          "index": 1,
+          "params": {
+            "HARD_DANGER": 4,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-02-20261231T023923646113Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "83805f8a13c230e4794aabe2f981398f3396dcb349c85228b16a282578b6145a"
+        },
+        {
+          "index": 2,
+          "params": {
+            "HARD_DANGER": 5,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-03-20261231T024129733976Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "67f980e77e799ceac7203bf52d5d757d987698e3d6c807c8d6ae6e7019e9d57f"
+        },
+        {
+          "index": 3,
+          "params": {
+            "HARD_DANGER": 6,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-04-20261231T024256105058Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "0c802dbe52529cd1dc948374e9b5fa0f1e07a68c5ba2409a96cf71a15ec2bc99"
+        },
+        {
+          "index": 5,
+          "params": {
+            "HARD_DANGER": 9,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-06-20261231T024552321550Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "1140809e1b179cc487aa0ece4f1392452ea03e7978cda0b76af4a791c2c50729"
+        },
+        {
+          "index": 8,
+          "params": {
+            "HARD_DANGER": 3,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s1-09-20261231T025008662170Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "166758e8fe0c041d38bf866f4367b6feeed347b2b910c2191afd4fad6c40f91d"
+        }
+      ]
+    },
+    {
+      "advance": [
+        9
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 9,
+          "params": {
+            "HARD_DANGER": 2,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c150-perimeter-s2-10-20261231T025509545202Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            67358
+          ],
+          "sha": "2641417dc8af7b79a20a2e0805a94ed04cea49da4f3b45771a05e643744cc0be"
+        },
+        {
+          "index": 6,
+          "params": {
+            "HARD_DANGER": 10,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": false,
+          "run": "m3-c150-perimeter-s2-07-20261231T025645342726Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            62028
+          ],
+          "sha": "9dd30399f387af9ed9f88af582ebbd47806a3db32eab4efe5a170c8699cd03e5"
+        },
+        {
+          "index": 4,
+          "params": {
+            "HARD_DANGER": 8,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": false,
+          "run": "m3-c150-perimeter-s2-05-20261231T025944567468Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            64298
+          ],
+          "sha": "d5777eb2b33b48806059f566cee248c9c2bc132a40983afc0a020ced76f48ecf"
+        },
+        {
+          "index": 0,
+          "params": {
+            "HARD_DANGER": 7,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": false,
+          "run": "m3-c150-perimeter-s2-01-20261231T025815419791Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            68971
+          ],
+          "sha": "aab5f2948b086d37af17ac29dc64b3fd7c7a2bd7db0a304e7fa9e18888f63116"
+        }
+      ]
+    },
+    {
+      "advance": [
+        9
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 9,
+          "params": {
+            "HARD_DANGER": 2,
+            "HARD_GAP": 11
+          },
+          "prior_perfect": false,
+          "run": "m3-c150-perimeter-s3-10-20261231T030128553296Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            401849
+          ],
+          "sha": "2641417dc8af7b79a20a2e0805a94ed04cea49da4f3b45771a05e643744cc0be"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c150-perimeter-20261231T023750352628Z"
+}

@@ -1,0 +1,605 @@
+{
+  "design": {
+    "base": {
+      "TRACKS": 1,
+      "TRACK_DISTANCE": 4
+    },
+    "groups": "SS",
+    "label": "c140-treads",
+    "perfect_tiebreak": true,
+    "question": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions.",
+    "stages": [
+      {
+        "advance": 7,
+        "selection": "37,38,39,40"
+      },
+      {
+        "advance": 2,
+        "selection": "37,38,39,40,41,42,49,50,51,52"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {
+        "TRACKS": 0
+      },
+      {},
+      {
+        "TRACKS": 2
+      },
+      {
+        "TRACKS": 3
+      },
+      {
+        "TRACKS": 4
+      },
+      {
+        "TRACK_DISTANCE": 2
+      },
+      {
+        "TRACK_DISTANCE": 9
+      },
+      {
+        "TRACK_DISTANCE": 16
+      },
+      {
+        "TRACK_PERIOD": 12
+      },
+      {
+        "TRACK_PERIOD": 48
+      },
+      {
+        "TRACKS": 2,
+        "TRACK_DISTANCE": 9
+      },
+      {
+        "TRACKS": 2,
+        "TRACK_STEP": 3
+      },
+      {
+        "TRACKS": 4,
+        "TRACK_STEP": 3
+      },
+      {
+        "TRACKS": 4,
+        "TRACK_DISTANCE": 9
+      },
+      {
+        "TRACKS": 3,
+        "TRACK_FOCUS": 25
+      },
+      {
+        "TRACKS": 3,
+        "TRACK_FOCUS": 49
+      },
+      {
+        "TRACKS": 3,
+        "TRACK_FOCUS": 64
+      },
+      {
+        "INCLUDE_MINERS": 1
+      },
+      {
+        "INCLUDE_MINERS": 1,
+        "TRACKS": 3
+      },
+      {
+        "INCLUDE_MINERS": 1,
+        "TRACKS": 4
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        11,
+        2,
+        3,
+        4,
+        12,
+        1,
+        0
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 11,
+          "params": {
+            "TRACKS": 2,
+            "TRACK_DISTANCE": 4,
+            "TRACK_STEP": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-12-20261231T020217079554Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            70477
+          ],
+          "sha": "d71c993a5c56543acf1f62a1f263c1fb610bb3de503a7a910994647356545b7d"
+        },
+        {
+          "index": 2,
+          "params": {
+            "TRACKS": 2,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-03-20261231T014109135018Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            73360
+          ],
+          "sha": "dacff977d284cb92ece19cbc3375d50a0a18f5c6b5a6b5aa667e17cfdae2f4b8"
+        },
+        {
+          "index": 3,
+          "params": {
+            "TRACKS": 3,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-04-20261231T014342148041Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            25187
+          ],
+          "sha": "6d57b6a297610e0c74853f77e23253126eb11dc9ab89927a9af5b88ce3e11de7"
+        },
+        {
+          "index": 4,
+          "params": {
+            "TRACKS": 4,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-05-20261231T014618090072Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            25187
+          ],
+          "sha": "98c2341f46e9bb88a0063166887bb666e8b4cd2fc378939b140ec6b825f53ffb"
+        },
+        {
+          "index": 12,
+          "params": {
+            "TRACKS": 4,
+            "TRACK_DISTANCE": 4,
+            "TRACK_STEP": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-13-20261231T020429795119Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            25187
+          ],
+          "sha": "5c2526b514cd75452a46dc2a654b896592862d69fb35d2f6d2461f78f97f53a5"
+        },
+        {
+          "index": 1,
+          "params": {
+            "TRACKS": 1,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-02-20261231T013813346408Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            44136
+          ],
+          "sha": "7ca6f56233c1f2acecc70631ce3bf66547ddd7c13fe1fa36792b655407705c7e"
+        },
+        {
+          "index": 0,
+          "params": {
+            "TRACKS": 0,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-01-20261231T013519403521Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            44170
+          ],
+          "sha": "1d3f19f563f3762f89c0c715e38df99a701cadbb592aa34fe8d5fcfc5f1c6e42"
+        },
+        {
+          "index": 9,
+          "params": {
+            "TRACKS": 1,
+            "TRACK_DISTANCE": 4,
+            "TRACK_PERIOD": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-10-20261231T015803576229Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            44350
+          ],
+          "sha": "d5d077d52598ae55ed5b959e0b0cd5896e554b4907b088a1ce00b64fe76fc388"
+        },
+        {
+          "index": 5,
+          "params": {
+            "TRACKS": 1,
+            "TRACK_DISTANCE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-06-20261231T014831643375Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            52681
+          ],
+          "sha": "f741461518dd519dac83aa8285d4ffac8c5df31b913c94e2a1a21a67482b5df4"
+        },
+        {
+          "index": 15,
+          "params": {
+            "TRACKS": 3,
+            "TRACK_DISTANCE": 4,
+            "TRACK_FOCUS": 49
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-16-20261231T021111378273Z",
+          "score": [
+            0,
+            -2,
+            0,
+            32933
+          ],
+          "sha": "8d30ff92edd683a46924493c639087dfdd89f22a668212c311347d982fe8ef2a"
+        },
+        {
+          "index": 10,
+          "params": {
+            "TRACKS": 2,
+            "TRACK_DISTANCE": 9
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-11-20261231T020020067877Z",
+          "score": [
+            0,
+            -1,
+            0,
+            9954
+          ],
+          "sha": "fc89df8ba718e57bce5d0248535e9b057a8c92ae3d8ca8bb8fda5362525ced5e"
+        },
+        {
+          "index": 14,
+          "params": {
+            "TRACKS": 3,
+            "TRACK_DISTANCE": 4,
+            "TRACK_FOCUS": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-15-20261231T020851790591Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12564
+          ],
+          "sha": "87c8a677a2f1906094dc3ac8b72c21aa5338e29ff9591db7366a010adae4782f"
+        },
+        {
+          "index": 13,
+          "params": {
+            "TRACKS": 4,
+            "TRACK_DISTANCE": 9
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-14-20261231T020643578658Z",
+          "score": [
+            0,
+            -1,
+            0,
+            14434
+          ],
+          "sha": "50260e4db25ff61dbc02e2afa643f3e24c28c3d3a132616eeb8bff2cf6a94ecf"
+        },
+        {
+          "index": 7,
+          "params": {
+            "TRACKS": 1,
+            "TRACK_DISTANCE": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-08-20261231T015330284688Z",
+          "score": [
+            0,
+            -1,
+            0,
+            14477
+          ],
+          "sha": "eadce9f986e5ceb0ec23cb02e6682623097a9e8a7bd1c17319756b1fc0c9feec"
+        },
+        {
+          "index": 6,
+          "params": {
+            "TRACKS": 1,
+            "TRACK_DISTANCE": 9
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-07-20261231T015048721047Z",
+          "score": [
+            0,
+            -1,
+            0,
+            15509
+          ],
+          "sha": "2e3ac1f68ca3b2b79f430ffbd063ebe22307ca0cf682593d59a01c06ba45c6ed"
+        },
+        {
+          "index": 19,
+          "params": {
+            "INCLUDE_MINERS": 1,
+            "TRACKS": 4,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-20-20261231T022018703756Z",
+          "score": [
+            0,
+            -1,
+            0,
+            21204
+          ],
+          "sha": "ea307e1683c2c889a50a77f7f64d76d2495c207bbbef5e8ee56b19a1d62bb0cd"
+        },
+        {
+          "index": 8,
+          "params": {
+            "TRACKS": 1,
+            "TRACK_DISTANCE": 4,
+            "TRACK_PERIOD": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-09-20261231T015529538023Z",
+          "score": [
+            0,
+            -1,
+            0,
+            32549
+          ],
+          "sha": "cbfa1ad6c9341f5a40b44ce73fe2866209473d034e247691ea8f396a4b01cd84"
+        },
+        {
+          "index": 16,
+          "params": {
+            "TRACKS": 3,
+            "TRACK_DISTANCE": 4,
+            "TRACK_FOCUS": 64
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-17-20261231T021305008211Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "5bccfc58ca7f17000e182d92102cfe4ac86b28119a18d91aeb5c921a819b498c"
+        },
+        {
+          "index": 17,
+          "params": {
+            "INCLUDE_MINERS": 1,
+            "TRACKS": 1,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-18-20261231T021521866615Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "bef6c59767b1a2ae673e835955fe21a56854713654916e9e9873906bd1b1b648"
+        },
+        {
+          "index": 18,
+          "params": {
+            "INCLUDE_MINERS": 1,
+            "TRACKS": 3,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": true,
+          "run": "m3-c140-treads-s1-19-20261231T021814495318Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "6202ad5e83d335e8412d2c10e73abb1297e753171909b88109e5949be6ad3655"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0,
+        3
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "TRACKS": 0,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": false,
+          "run": "m3-c140-treads-s2-01-20261231T024354615877Z",
+          "score": [
+            0,
+            -8,
+            -4,
+            116293
+          ],
+          "sha": "1d3f19f563f3762f89c0c715e38df99a701cadbb592aa34fe8d5fcfc5f1c6e42"
+        },
+        {
+          "index": 3,
+          "params": {
+            "TRACKS": 3,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": false,
+          "run": "m3-c140-treads-s2-04-20261231T023028821134Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            77316
+          ],
+          "sha": "6d57b6a297610e0c74853f77e23253126eb11dc9ab89927a9af5b88ce3e11de7"
+        },
+        {
+          "index": 12,
+          "params": {
+            "TRACKS": 4,
+            "TRACK_DISTANCE": 4,
+            "TRACK_STEP": 3
+          },
+          "prior_perfect": false,
+          "run": "m3-c140-treads-s2-13-20261231T023644700057Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            81144
+          ],
+          "sha": "5c2526b514cd75452a46dc2a654b896592862d69fb35d2f6d2461f78f97f53a5"
+        },
+        {
+          "index": 11,
+          "params": {
+            "TRACKS": 2,
+            "TRACK_DISTANCE": 4,
+            "TRACK_STEP": 3
+          },
+          "prior_perfect": false,
+          "run": "m3-c140-treads-s2-12-20261231T022230881202Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            113298
+          ],
+          "sha": "d71c993a5c56543acf1f62a1f263c1fb610bb3de503a7a910994647356545b7d"
+        },
+        {
+          "index": 2,
+          "params": {
+            "TRACKS": 2,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": false,
+          "run": "m3-c140-treads-s2-03-20261231T022621809150Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            116161
+          ],
+          "sha": "dacff977d284cb92ece19cbc3375d50a0a18f5c6b5a6b5aa667e17cfdae2f4b8"
+        },
+        {
+          "index": 4,
+          "params": {
+            "TRACKS": 4,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": false,
+          "run": "m3-c140-treads-s2-05-20261231T023330154269Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            64319
+          ],
+          "sha": "98c2341f46e9bb88a0063166887bb666e8b4cd2fc378939b140ec6b825f53ffb"
+        },
+        {
+          "index": 1,
+          "params": {
+            "TRACKS": 1,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": false,
+          "run": "m3-c140-treads-s2-02-20261231T023955058766Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            92802
+          ],
+          "sha": "7ca6f56233c1f2acecc70631ce3bf66547ddd7c13fe1fa36792b655407705c7e"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "TRACKS": 0,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": false,
+          "run": "m3-c140-treads-s3-01-20261231T024655159307Z",
+          "score": [
+            0,
+            -45,
+            -22,
+            466772
+          ],
+          "sha": "1d3f19f563f3762f89c0c715e38df99a701cadbb592aa34fe8d5fcfc5f1c6e42"
+        },
+        {
+          "index": 3,
+          "params": {
+            "TRACKS": 3,
+            "TRACK_DISTANCE": 4
+          },
+          "prior_perfect": false,
+          "run": "m3-c140-treads-s3-04-20261231T025545050416Z",
+          "score": [
+            0,
+            -44,
+            -21,
+            427795
+          ],
+          "sha": "6d57b6a297610e0c74853f77e23253126eb11dc9ab89927a9af5b88ce3e11de7"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c140-treads-20261231T013506092881Z"
+}

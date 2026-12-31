@@ -1,0 +1,3425 @@
+[
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104643,
+        "peak": 153846,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 98388,
+        "peak": 174490,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91423,
+        "peak": 156539,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77962,
+        "peak": 177692,
+        "ticks": 14389
+      }
+    ],
+    "label": "c140-treads-s1-01",
+    "results": "7814153883782f967f185e0828ee18df8d9e4cec76d5ac010de91bcb4e531a00",
+    "run": "m3-c140-treads-s1-01-20261231T013519403521Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 0,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "1d3f19f563f3762f89c0c715e38df99a701cadbb592aa34fe8d5fcfc5f1c6e42",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104643,
+      "mirror_wins": 0,
+      "peak": 177692,
+      "ticks": 82664,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 105624,
+        "peak": 154314,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11588,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97121,
+        "peak": 175122,
+        "ticks": 11587
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20892,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90334,
+        "peak": 161413,
+        "ticks": 20891
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15228,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 76143,
+        "peak": 182627,
+        "ticks": 15227
+      }
+    ],
+    "label": "c140-treads-s1-02",
+    "results": "59591521804b0fc410d5e2f2b67e646937ecd9ebc3ec918a15d62625c7e742ae",
+    "run": "m3-c140-treads-s1-02-20261231T013813346408Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 1,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "7ca6f56233c1f2acecc70631ce3bf66547ddd7c13fe1fa36792b655407705c7e",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105624,
+      "mirror_wins": 0,
+      "peak": 182627,
+      "ticks": 80254,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 105624,
+        "peak": 154314,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 23423,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 78768,
+        "peak": 175122,
+        "ticks": 23422
+      },
+      {
+        "events": {},
+        "guards": 17390,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110407,
+        "peak": 161465,
+        "ticks": 17389
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14679,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 79224,
+        "peak": 182707,
+        "ticks": 14678
+      }
+    ],
+    "label": "c140-treads-s1-03",
+    "results": "19461107a726f15cfc065cd1922d0758aba9f24120d4590103005687a77fb3f4",
+    "run": "m3-c140-treads-s1-03-20261231T014109135018Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 2,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "dacff977d284cb92ece19cbc3375d50a0a18f5c6b5a6b5aa667e17cfdae2f4b8",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110407,
+      "mirror_wins": 0,
+      "peak": 182707,
+      "ticks": 88038,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 14043,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 108713,
+        "peak": 142968,
+        "ticks": 14042
+      },
+      {
+        "events": {},
+        "guards": 11146,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 101511,
+        "peak": 175122,
+        "ticks": 11145
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17539,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 101307,
+        "peak": 177920,
+        "ticks": 17538
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16981,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 72514,
+        "peak": 188703,
+        "ticks": 16980
+      }
+    ],
+    "label": "c140-treads-s1-04",
+    "results": "0502655b5b1f8df4381fb82737e9968469bd08f99b125b7ae965d6155c343f4a",
+    "run": "m3-c140-treads-s1-04-20261231T014342148041Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 3,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "6d57b6a297610e0c74853f77e23253126eb11dc9ab89927a9af5b88ce3e11de7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108713,
+      "mirror_wins": 0,
+      "peak": 188703,
+      "ticks": 59705,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 14043,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 108713,
+        "peak": 142968,
+        "ticks": 14042
+      },
+      {
+        "events": {},
+        "guards": 11146,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 101566,
+        "peak": 175122,
+        "ticks": 11145
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19454,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 97891,
+        "peak": 178919,
+        "ticks": 19453
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19346,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 68222,
+        "peak": 188793,
+        "ticks": 19345
+      }
+    ],
+    "label": "c140-treads-s1-05",
+    "results": "303797c4c2882dc1a4790f6686ef45b1c1dbb8423ab127e21d2184075da0fc30",
+    "run": "m3-c140-treads-s1-05-20261231T014618090072Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 4,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "98c2341f46e9bb88a0063166887bb666e8b4cd2fc378939b140ec6b825f53ffb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108713,
+      "mirror_wins": 0,
+      "peak": 188793,
+      "ticks": 63985,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 105624,
+        "peak": 154314,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 20133,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 87974,
+        "peak": 175122,
+        "ticks": 20132
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21397,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 105245,
+        "peak": 161413,
+        "ticks": 21396
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18549,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 72514,
+        "peak": 182627,
+        "ticks": 18548
+      }
+    ],
+    "label": "c140-treads-s1-06",
+    "results": "2c3a673425f6873942b13ea75d7191d2ed767b7b974e320ce2bf68b007eb5e97",
+    "run": "m3-c140-treads-s1-06-20261231T014831643375Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 1,
+        "TRACK_DISTANCE": 2
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "f741461518dd519dac83aa8285d4ffac8c5df31b913c94e2a1a21a67482b5df4",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105624,
+      "mirror_wins": 0,
+      "peak": 182627,
+      "ticks": 92625,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 15510,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 114055,
+        "peak": 147680,
+        "ticks": 15509
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19916,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 73808,
+        "peak": 175122,
+        "ticks": 19915
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16644,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 92170,
+        "peak": 161413,
+        "ticks": 16643
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19759,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 72867,
+        "peak": 182627,
+        "ticks": 19758
+      }
+    ],
+    "label": "c140-treads-s1-07",
+    "results": "be32f06c8e2a415c7836143415e3cfae4867a4cd9616a67c0ff11e445e117c3a",
+    "run": "m3-c140-treads-s1-07-20261231T015048721047Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 1,
+        "TRACK_DISTANCE": 9
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "2e3ac1f68ca3b2b79f430ffbd063ebe22307ca0cf682593d59a01c06ba45c6ed",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114055,
+      "mirror_wins": 0,
+      "peak": 182627,
+      "ticks": 71825,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18295,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 95911,
+        "peak": 142968,
+        "ticks": 18294
+      },
+      {
+        "events": {},
+        "guards": 14478,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 89097,
+        "peak": 175122,
+        "ticks": 14477
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19230,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 99700,
+        "peak": 161413,
+        "ticks": 19229
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13756,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78625,
+        "peak": 182627,
+        "ticks": 13755
+      }
+    ],
+    "label": "c140-treads-s1-08",
+    "results": "50f13d22d82236d8fb2ba2fec99603c049a0f3140c58f7db5e6f64f6c0e2a48a",
+    "run": "m3-c140-treads-s1-08-20261231T015330284688Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 1,
+        "TRACK_DISTANCE": 16
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "eadce9f986e5ceb0ec23cb02e6682623097a9e8a7bd1c17319756b1fc0c9feec",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99700,
+      "mirror_wins": 0,
+      "peak": 182627,
+      "ticks": 65755,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 105625,
+        "peak": 154315,
+        "ticks": 32549
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25078,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 76119,
+        "peak": 175123,
+        "ticks": 25077
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16102,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 103140,
+        "peak": 161414,
+        "ticks": 16101
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22359,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 69971,
+        "peak": 182628,
+        "ticks": 22358
+      }
+    ],
+    "label": "c140-treads-s1-09",
+    "results": "3d30a4b8bd0126e1f43b5441aeb5642edaac3c9675c9499080f933fcac097a7b",
+    "run": "m3-c140-treads-s1-09-20261231T015529538023Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 1,
+        "TRACK_DISTANCE": 4,
+        "TRACK_PERIOD": 12
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "cbfa1ad6c9341f5a40b44ce73fe2866209473d034e247691ea8f396a4b01cd84",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105625,
+      "mirror_wins": 0,
+      "peak": 182628,
+      "ticks": 96085,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 105159,
+        "peak": 154315,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11802,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95966,
+        "peak": 175123,
+        "ticks": 11801
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23354,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91215,
+        "peak": 156546,
+        "ticks": 23353
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16994,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71697,
+        "peak": 182628,
+        "ticks": 16993
+      }
+    ],
+    "label": "c140-treads-s1-10",
+    "results": "772c7cddb48a8c548450fd72f6eb16acf25c2557827ab3172ae000a976685f79",
+    "run": "m3-c140-treads-s1-10-20261231T015803576229Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 1,
+        "TRACK_DISTANCE": 4,
+        "TRACK_PERIOD": 48
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "d5d077d52598ae55ed5b959e0b0cd5896e554b4907b088a1ce00b64fe76fc388",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105159,
+      "mirror_wins": 0,
+      "peak": 182628,
+      "ticks": 84696,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22492,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 107511,
+        "peak": 149193,
+        "ticks": 22491
+      },
+      {
+        "events": {},
+        "guards": 9955,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 102713,
+        "peak": 175122,
+        "ticks": 9954
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16595,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 107600,
+        "peak": 161465,
+        "ticks": 16594
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15518,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 79403,
+        "peak": 182707,
+        "ticks": 15517
+      }
+    ],
+    "label": "c140-treads-s1-11",
+    "results": "62b4e903c933732de8b8621d2520d42306c1074622c9ac246f716ea8d29c55f1",
+    "run": "m3-c140-treads-s1-11-20261231T020020067877Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 2,
+        "TRACK_DISTANCE": 9
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "fc89df8ba718e57bce5d0248535e9b057a8c92ae3d8ca8bb8fda5362525ced5e",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 107600,
+      "mirror_wins": 0,
+      "peak": 182707,
+      "ticks": 64556,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 105624,
+        "peak": 154314,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 17331,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 88041,
+        "peak": 175122,
+        "ticks": 17330
+      },
+      {
+        "events": {},
+        "guards": 20599,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 104684,
+        "peak": 161465,
+        "ticks": 20598
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15814,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77985,
+        "peak": 182707,
+        "ticks": 15813
+      }
+    ],
+    "label": "c140-treads-s1-12",
+    "results": "3a141b7fe0497bf2d75db011b95606895defd556568be2b80ca1369682dd1abc",
+    "run": "m3-c140-treads-s1-12-20261231T020217079554Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 2,
+        "TRACK_DISTANCE": 4,
+        "TRACK_STEP": 3
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "d71c993a5c56543acf1f62a1f263c1fb610bb3de503a7a910994647356545b7d",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105624,
+      "mirror_wins": 0,
+      "peak": 182707,
+      "ticks": 86290,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 14043,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 108713,
+        "peak": 142968,
+        "ticks": 14042
+      },
+      {
+        "events": {},
+        "guards": 11146,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 101566,
+        "peak": 175122,
+        "ticks": 11145
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21449,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 93451,
+        "peak": 178919,
+        "ticks": 21448
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 20414,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 67883,
+        "peak": 188793,
+        "ticks": 20413
+      }
+    ],
+    "label": "c140-treads-s1-13",
+    "results": "7dd6ec323aa7032e63b3b24d3771405fae2a7ed49734bfed075133f57372a8ed",
+    "run": "m3-c140-treads-s1-13-20261231T020429795119Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 4,
+        "TRACK_DISTANCE": 4,
+        "TRACK_STEP": 3
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "5c2526b514cd75452a46dc2a654b896592862d69fb35d2f6d2461f78f97f53a5",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108713,
+      "mirror_wins": 0,
+      "peak": 188793,
+      "ticks": 67048,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19458,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 106019,
+        "peak": 142968,
+        "ticks": 19457
+      },
+      {
+        "events": {},
+        "guards": 14435,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 92453,
+        "peak": 175122,
+        "ticks": 14434
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16091,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 93508,
+        "peak": 173174,
+        "ticks": 16090
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15685,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77867,
+        "peak": 188793,
+        "ticks": 15684
+      }
+    ],
+    "label": "c140-treads-s1-14",
+    "results": "87007bc4e18b75b69752af3179dd444e012903305241a25c71af5d215de614ea",
+    "run": "m3-c140-treads-s1-14-20261231T020643578658Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 4,
+        "TRACK_DISTANCE": 9
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "50260e4db25ff61dbc02e2afa643f3e24c28c3d3a132616eeb8bff2cf6a94ecf",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106019,
+      "mirror_wins": 0,
+      "peak": 188793,
+      "ticks": 65665,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21525,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99902,
+        "peak": 142968,
+        "ticks": 21524
+      },
+      {
+        "events": {},
+        "guards": 12565,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 94589,
+        "peak": 175122,
+        "ticks": 12564
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 28027,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 93308,
+        "peak": 161052,
+        "ticks": 28026
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14157,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77880,
+        "peak": 182324,
+        "ticks": 14156
+      }
+    ],
+    "label": "c140-treads-s1-15",
+    "results": "7f435f74c35eb083f6e90a9194ff41239c4cfdad54f9b4e0d43553249e5f3096",
+    "run": "m3-c140-treads-s1-15-20261231T020851790591Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 3,
+        "TRACK_DISTANCE": 4,
+        "TRACK_FOCUS": 25
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "87c8a677a2f1906094dc3ac8b72c21aa5338e29ff9591db7366a010adae4782f",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99902,
+      "mirror_wins": 0,
+      "peak": 182324,
+      "ticks": 76270,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18419,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 93394,
+        "peak": 142968,
+        "ticks": 18418
+      },
+      {
+        "events": {},
+        "guards": 15403,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 85201,
+        "peak": 175122,
+        "ticks": 15402
+      },
+      {
+        "events": {},
+        "guards": 17532,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 103469,
+        "peak": 181440,
+        "ticks": 17531
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14952,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77833,
+        "peak": 187363,
+        "ticks": 14951
+      }
+    ],
+    "label": "c140-treads-s1-16",
+    "results": "c36c5722e386d3ebf9ab6b014bcedc756e1b33c7a1773ff27a22f9f891a95145",
+    "run": "m3-c140-treads-s1-16-20261231T021111378273Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 3,
+        "TRACK_DISTANCE": 4,
+        "TRACK_FOCUS": 49
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "8d30ff92edd683a46924493c639087dfdd89f22a668212c311347d982fe8ef2a",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103469,
+      "mirror_wins": 0,
+      "peak": 187363,
+      "ticks": 66302,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22767,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 95761,
+        "peak": 142968,
+        "ticks": 22766
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19206,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 73982,
+        "peak": 175122,
+        "ticks": 19205
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18327,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 78603,
+        "peak": 204365,
+        "ticks": 18326
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17950,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77257,
+        "peak": 194861,
+        "ticks": 17949
+      }
+    ],
+    "label": "c140-treads-s1-17",
+    "results": "d34716d8ee5e37f2d0eadfeda74d5dd2ac67982369fc62afd664fdafec08429a",
+    "run": "m3-c140-treads-s1-17-20261231T021305008211Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 3,
+        "TRACK_DISTANCE": 4,
+        "TRACK_FOCUS": 64
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "5bccfc58ca7f17000e182d92102cfe4ac86b28119a18d91aeb5c921a819b498c",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95761,
+      "mirror_wins": 0,
+      "peak": 204365,
+      "ticks": 78246,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "SS037",
+        "outcome": "timeout",
+        "p99": 102068,
+        "peak": 160356,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 27205,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71078,
+        "peak": 181751,
+        "ticks": 27204
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18293,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 99473,
+        "peak": 162666,
+        "ticks": 18292
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15228,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77229,
+        "peak": 185087,
+        "ticks": 15227
+      }
+    ],
+    "label": "c140-treads-s1-18",
+    "results": "79ffb5fd1c821976776bce97aa450d39417d164f1266c336eb078e5531659675",
+    "run": "m3-c140-treads-s1-18-20261231T021521866615Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "INCLUDE_MINERS": 1,
+        "TRACKS": 1,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "bef6c59767b1a2ae673e835955fe21a56854713654916e9e9873906bd1b1b648",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102068,
+      "mirror_wins": 0,
+      "peak": 185087,
+      "ticks": 100723,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24407,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 104748,
+        "peak": 146804,
+        "ticks": 24406
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20066,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 78412,
+        "peak": 181619,
+        "ticks": 20065
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18046,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 94743,
+        "peak": 179526,
+        "ticks": 18045
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16981,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 74005,
+        "peak": 191645,
+        "ticks": 16980
+      }
+    ],
+    "label": "c140-treads-s1-19",
+    "results": "f971edc5adecdc6cf7310256cf3851696c05008e44e4fef9c584fe4372156a6b",
+    "run": "m3-c140-treads-s1-19-20261231T021814495318Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "INCLUDE_MINERS": 1,
+        "TRACKS": 3,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "6202ad5e83d335e8412d2c10e73abb1297e753171909b88109e5949be6ad3655",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104748,
+      "mirror_wins": 0,
+      "peak": 191645,
+      "ticks": 79496,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22223,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 103477,
+        "peak": 146868,
+        "ticks": 22222
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21701,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 74980,
+        "peak": 181896,
+        "ticks": 21700
+      },
+      {
+        "events": {},
+        "guards": 21205,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 101229,
+        "peak": 180631,
+        "ticks": 21204
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19346,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 69574,
+        "peak": 191947,
+        "ticks": 19345
+      }
+    ],
+    "label": "c140-treads-s1-20",
+    "results": "983374024356034e4f05f599959acd2b2680bbebfd34ac20a0b9a1caa755396a",
+    "run": "m3-c140-treads-s1-20-20261231T022018703756Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "INCLUDE_MINERS": 1,
+        "TRACKS": 4,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "ea307e1683c2c889a50a77f7f64d76d2495c207bbbef5e8ee56b19a1d62bb0cd",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103477,
+      "mirror_wins": 0,
+      "peak": 191947,
+      "ticks": 84471,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 105624,
+        "peak": 154314,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 17331,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 88041,
+        "peak": 175122,
+        "ticks": 17330
+      },
+      {
+        "events": {},
+        "guards": 20599,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 104684,
+        "peak": 161465,
+        "ticks": 20598
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15814,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77985,
+        "peak": 182707,
+        "ticks": 15813
+      },
+      {
+        "events": {},
+        "guards": 13246,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 92300,
+        "peak": 147779,
+        "ticks": 13245
+      },
+      {
+        "events": {},
+        "guards": 11780,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 93621,
+        "peak": 154975,
+        "ticks": 11779
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18629,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 97373,
+        "peak": 147723,
+        "ticks": 18628
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17806,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 93781,
+        "peak": 139069,
+        "ticks": 17805
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c140-treads-s2-12",
+    "results": "e5f728cb97326d20a15d88795e4f6013671613703507b48d5ea88c350fa2c8fd",
+    "run": "m3-c140-treads-s2-12-20261231T022230881202Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 2,
+        "TRACK_DISTANCE": 4,
+        "TRACK_STEP": 3
+      },
+      "stage": 2,
+      "variant": 12
+    },
+    "sha256": "d71c993a5c56543acf1f62a1f263c1fb610bb3de503a7a910994647356545b7d",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105624,
+      "mirror_wins": 0,
+      "peak": 182707,
+      "ticks": 165544,
+      "total": 10,
+      "wins": 7
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 105624,
+        "peak": 154314,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 23423,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 78768,
+        "peak": 175122,
+        "ticks": 23422
+      },
+      {
+        "events": {},
+        "guards": 17390,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110407,
+        "peak": 161465,
+        "ticks": 17389
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14679,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 79224,
+        "peak": 182707,
+        "ticks": 14678
+      },
+      {
+        "events": {},
+        "guards": 13246,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 92300,
+        "peak": 147791,
+        "ticks": 13245
+      },
+      {
+        "events": {},
+        "guards": 11760,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 93691,
+        "peak": 154975,
+        "ticks": 11759
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16355,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 100824,
+        "peak": 147723,
+        "ticks": 16354
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 23942,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 92943,
+        "peak": 143088,
+        "ticks": 23941
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c140-treads-s2-03",
+    "results": "8889f60104c3762399d44dac1993da10ec4bcfb73084461939ad806152ba3e71",
+    "run": "m3-c140-treads-s2-03-20261231T022621809150Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 2,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 2,
+      "variant": 3
+    },
+    "sha256": "dacff977d284cb92ece19cbc3375d50a0a18f5c6b5a6b5aa667e17cfdae2f4b8",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110407,
+      "mirror_wins": 0,
+      "peak": 182707,
+      "ticks": 171134,
+      "total": 10,
+      "wins": 7
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 14043,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 108713,
+        "peak": 142968,
+        "ticks": 14042
+      },
+      {
+        "events": {},
+        "guards": 11146,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 101511,
+        "peak": 175122,
+        "ticks": 11145
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17539,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 101307,
+        "peak": 177920,
+        "ticks": 17538
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16981,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 72514,
+        "peak": 188703,
+        "ticks": 16980
+      },
+      {
+        "events": {},
+        "guards": 12755,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 94654,
+        "peak": 142601,
+        "ticks": 12754
+      },
+      {
+        "events": {},
+        "guards": 9773,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95119,
+        "peak": 160975,
+        "ticks": 9772
+      },
+      {
+        "events": {},
+        "guards": 11807,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 112140,
+        "peak": 147358,
+        "ticks": 11806
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24999,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 89050,
+        "peak": 132843,
+        "ticks": 24998
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c140-treads-s2-04",
+    "results": "9af2dd71809cc10ecb4f52dc11cb039e2e796cb0b754491bc07ddf8815062b76",
+    "run": "m3-c140-treads-s2-04-20261231T023028821134Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 3,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 2,
+      "variant": 4
+    },
+    "sha256": "6d57b6a297610e0c74853f77e23253126eb11dc9ab89927a9af5b88ce3e11de7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 112140,
+      "mirror_wins": 0,
+      "peak": 188703,
+      "ticks": 136832,
+      "total": 10,
+      "wins": 7
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 14043,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 108713,
+        "peak": 142968,
+        "ticks": 14042
+      },
+      {
+        "events": {},
+        "guards": 11146,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 101566,
+        "peak": 175122,
+        "ticks": 11145
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19454,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 97891,
+        "peak": 178919,
+        "ticks": 19453
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19346,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 68222,
+        "peak": 188793,
+        "ticks": 19345
+      },
+      {
+        "events": {},
+        "guards": 11564,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 94647,
+        "peak": 142534,
+        "ticks": 11563
+      },
+      {
+        "events": {},
+        "guards": 9773,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95119,
+        "peak": 161097,
+        "ticks": 9772
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20864,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 104311,
+        "peak": 154646,
+        "ticks": 20863
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22408,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 93503,
+        "peak": 143088,
+        "ticks": 22407
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c140-treads-s2-05",
+    "results": "0ae6f0e8deb61778297b289e695b5ef75d4f916a3915460621239b4226d6ba34",
+    "run": "m3-c140-treads-s2-05-20261231T023330154269Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 4,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "98c2341f46e9bb88a0063166887bb666e8b4cd2fc378939b140ec6b825f53ffb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108713,
+      "mirror_wins": 0,
+      "peak": 188793,
+      "ticks": 146387,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 14043,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 108713,
+        "peak": 142968,
+        "ticks": 14042
+      },
+      {
+        "events": {},
+        "guards": 11146,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 101566,
+        "peak": 175122,
+        "ticks": 11145
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21449,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 93451,
+        "peak": 178919,
+        "ticks": 21448
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 20414,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 67883,
+        "peak": 188793,
+        "ticks": 20413
+      },
+      {
+        "events": {},
+        "guards": 11564,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 94647,
+        "peak": 142534,
+        "ticks": 11563
+      },
+      {
+        "events": {},
+        "guards": 9773,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95119,
+        "peak": 161097,
+        "ticks": 9772
+      },
+      {
+        "events": {},
+        "guards": 16826,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 116699,
+        "peak": 147433,
+        "ticks": 16825
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21801,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 89919,
+        "peak": 139069,
+        "ticks": 21800
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c140-treads-s2-13",
+    "results": "9b5a3eb9fab9e08d09635c9c93fa8b7d116060044a92bffa7b0bd9d0290a0209",
+    "run": "m3-c140-treads-s2-13-20261231T023644700057Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 4,
+        "TRACK_DISTANCE": 4,
+        "TRACK_STEP": 3
+      },
+      "stage": 2,
+      "variant": 13
+    },
+    "sha256": "5c2526b514cd75452a46dc2a654b896592862d69fb35d2f6d2461f78f97f53a5",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116699,
+      "mirror_wins": 0,
+      "peak": 188793,
+      "ticks": 144805,
+      "total": 10,
+      "wins": 7
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 105624,
+        "peak": 154314,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11588,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97121,
+        "peak": 175122,
+        "ticks": 11587
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20892,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90334,
+        "peak": 161413,
+        "ticks": 20891
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15228,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 76143,
+        "peak": 182627,
+        "ticks": 15227
+      },
+      {
+        "events": {},
+        "guards": 40001,
+        "key": "SS041",
+        "outcome": "timeout",
+        "p99": 95306,
+        "peak": 133652,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 10901,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 98263,
+        "peak": 154799,
+        "ticks": 10900
+      },
+      {
+        "events": {},
+        "guards": 19970,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 104058,
+        "peak": 152385,
+        "ticks": 19969
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22221,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 85420,
+        "peak": 134827,
+        "ticks": 22220
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c140-treads-s2-02",
+    "results": "f73022039661a5b6b60dcdf888d1fb3f75aafdc0e79476f9eeed58204d118108",
+    "run": "m3-c140-treads-s2-02-20261231T023955058766Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 1,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "7ca6f56233c1f2acecc70631ce3bf66547ddd7c13fe1fa36792b655407705c7e",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105624,
+      "mirror_wins": 0,
+      "peak": 182627,
+      "ticks": 191140,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104643,
+        "peak": 153846,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 98388,
+        "peak": 174490,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91423,
+        "peak": 156539,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77962,
+        "peak": 177692,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99926,
+        "peak": 130014,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95990,
+        "peak": 150172,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114801,
+        "peak": 144469,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105243,
+        "peak": 135922,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 97153,
+        "peak": 149634,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102973,
+        "peak": 150561,
+        "ticks": 8574
+      }
+    ],
+    "label": "c140-treads-s2-01",
+    "results": "9ae2747fa34b7e02ecc06cae5a0bc9f19c535c1991f928996f188c17af3c114c",
+    "run": "m3-c140-treads-s2-01-20261231T024354615877Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 0,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "1d3f19f563f3762f89c0c715e38df99a701cadbb592aa34fe8d5fcfc5f1c6e42",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114801,
+      "mirror_wins": 0,
+      "peak": 177692,
+      "ticks": 154787,
+      "total": 10,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104693,
+        "peak": 158784,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 113358,
+        "peak": 160546,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105921,
+        "peak": 153572,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116488,
+        "peak": 180694,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92969,
+        "peak": 154602,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100295,
+        "peak": 166285,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 90188,
+        "peak": 152575,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75640,
+        "peak": 150205,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88792,
+        "peak": 157884,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86660,
+        "peak": 132862,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88766,
+        "peak": 155070,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88830,
+        "peak": 153216,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97576,
+        "peak": 157146,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 93173,
+        "peak": 142479,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 98281,
+        "peak": 151029,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80722,
+        "peak": 141406,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87900,
+        "peak": 152693,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85960,
+        "peak": 145571,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104643,
+        "peak": 153846,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 98388,
+        "peak": 174490,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91423,
+        "peak": 156539,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77962,
+        "peak": 177692,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99926,
+        "peak": 130014,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95990,
+        "peak": 150172,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114801,
+        "peak": 144469,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105243,
+        "peak": 135922,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 97153,
+        "peak": 149634,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102973,
+        "peak": 150561,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 104240,
+        "peak": 141242,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 106444,
+        "peak": 143784,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97696,
+        "peak": 135627,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114596,
+        "peak": 152179,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 99066,
+        "peak": 133031,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 96106,
+        "peak": 158007,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 107234,
+        "peak": 145887,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103985,
+        "peak": 162554,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93870,
+        "peak": 144862,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83583,
+        "peak": 148799,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 88029,
+        "peak": 138114,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 91076,
+        "peak": 152826,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 95070,
+        "peak": 148941,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102774,
+        "peak": 133958,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94873,
+        "peak": 163887,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66533,
+        "peak": 110299,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 102371,
+        "peak": 155354,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 98080,
+        "peak": 139490,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101788,
+        "peak": 162335,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 97295,
+        "peak": 154210,
+        "ticks": 8020
+      }
+    ],
+    "label": "c140-treads-s3-01",
+    "results": "b10ce8906af2be4933742c99777fb904511f03956556ab00a339f8339c8e59a6",
+    "run": "m3-c140-treads-s3-01-20261231T024655159307Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 0,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 3,
+      "variant": 1
+    },
+    "sha256": "1d3f19f563f3762f89c0c715e38df99a701cadbb592aa34fe8d5fcfc5f1c6e42",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116488,
+      "mirror_wins": 0,
+      "peak": 180694,
+      "ticks": 522506,
+      "total": 48,
+      "wins": 45
+    }
+  },
+  {
+    "change": "How should infantry contest visible armor along a protected approach? Compare ordinary scatter, lateral moves on revealed passable terrain, concentrated attacks, and spacing with fire. No change to the open column. Include fresh control runs and both starting positions. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104705,
+        "peak": 158796,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 113370,
+        "peak": 160558,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105933,
+        "peak": 153584,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116500,
+        "peak": 180706,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92981,
+        "peak": 154614,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100307,
+        "peak": 166297,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 90200,
+        "peak": 152587,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75652,
+        "peak": 150217,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88804,
+        "peak": 157896,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86672,
+        "peak": 132874,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88778,
+        "peak": 155082,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88842,
+        "peak": 153228,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97588,
+        "peak": 157158,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 93185,
+        "peak": 142491,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 98293,
+        "peak": 151041,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80734,
+        "peak": 141418,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87912,
+        "peak": 152705,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85972,
+        "peak": 145583,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 14043,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 108713,
+        "peak": 142968,
+        "ticks": 14042
+      },
+      {
+        "events": {},
+        "guards": 11146,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 101511,
+        "peak": 175122,
+        "ticks": 11145
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17539,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 101307,
+        "peak": 177920,
+        "ticks": 17538
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16981,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 72514,
+        "peak": 188703,
+        "ticks": 16980
+      },
+      {
+        "events": {},
+        "guards": 12755,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 94654,
+        "peak": 142601,
+        "ticks": 12754
+      },
+      {
+        "events": {},
+        "guards": 9773,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95119,
+        "peak": 160975,
+        "ticks": 9772
+      },
+      {
+        "events": {},
+        "guards": 11807,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 112140,
+        "peak": 147358,
+        "ticks": 11806
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24999,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 89050,
+        "peak": 132843,
+        "ticks": 24998
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 104252,
+        "peak": 141254,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 106456,
+        "peak": 143796,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97708,
+        "peak": 135639,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114608,
+        "peak": 152191,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 99078,
+        "peak": 133043,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 96118,
+        "peak": 158019,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 107246,
+        "peak": 145899,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103997,
+        "peak": 162566,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93882,
+        "peak": 144874,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83595,
+        "peak": 148811,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 88041,
+        "peak": 138126,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 91088,
+        "peak": 152838,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 95082,
+        "peak": 148953,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102786,
+        "peak": 133970,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94885,
+        "peak": 163899,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66533,
+        "peak": 110311,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 102383,
+        "peak": 155366,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 98092,
+        "peak": 139502,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101800,
+        "peak": 162347,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 97307,
+        "peak": 154222,
+        "ticks": 8020
+      }
+    ],
+    "label": "c140-treads-s3-04",
+    "results": "db20ea5147e27542e6a894554f17b5970db83acdd884512540bbf77891fe375d",
+    "run": "m3-c140-treads-s3-04-20261231T025545050416Z",
+    "settings": {
+      "design": "646e31ab482ea4309c4cbe1aa50ae469c62ddb97f54cedbdc6df951be01cb18f",
+      "settings": {
+        "TRACKS": 3,
+        "TRACK_DISTANCE": 4
+      },
+      "stage": 3,
+      "variant": 4
+    },
+    "sha256": "6d57b6a297610e0c74853f77e23253126eb11dc9ab89927a9af5b88ce3e11de7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 44
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116500,
+      "mirror_wins": 0,
+      "peak": 188703,
+      "ticks": 504551,
+      "total": 48,
+      "wins": 44
+    }
+  }
+]

@@ -1,0 +1,3888 @@
+[
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104645,
+        "peak": 153848,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 98390,
+        "peak": 174492,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91425,
+        "peak": 156541,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77964,
+        "peak": 177694,
+        "ticks": 14389
+      }
+    ],
+    "label": "c141-column-s1-01",
+    "results": "de34808762df9f6d494594cb69f9cd784f10681aa3568dab7a3c09a888a14387",
+    "run": "m3-c141-column-s1-01-20261231T014929045038Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 0,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "68db8b89c90db21c4e9d5185898b1e4a9208d9304180a1030207da5be9defaeb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104645,
+      "mirror_wins": 0,
+      "peak": 177694,
+      "ticks": 82664,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99830,
+        "peak": 140196,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19654,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75506,
+        "peak": 172968,
+        "ticks": 19653
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18445,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71450,
+        "peak": 179380,
+        "ticks": 18444
+      }
+    ],
+    "label": "c141-column-s1-02",
+    "results": "7f2c81634c45808bea1732929d6c2c63caeae0aa6037076440fa54f7ec4b5d6f",
+    "run": "m3-c141-column-s1-02-20261231T015104275352Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "42669f9ada6f7c383be17bcf905537ae03ee980daf5e8fe89d7f155b60901fd7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 179380,
+      "ticks": 67527,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17014,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 84472,
+        "peak": 143214,
+        "ticks": 17013
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18616,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 74880,
+        "peak": 157731,
+        "ticks": 18615
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26075,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 106445,
+        "peak": 165405,
+        "ticks": 26074
+      },
+      {
+        "events": {},
+        "guards": 15759,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 87051,
+        "peak": 179563,
+        "ticks": 15758
+      }
+    ],
+    "label": "c141-column-s1-03",
+    "results": "fda2504db1d5cce2b8669c7c202f2c97f30e4041c005240272aa34265119c728",
+    "run": "m3-c141-column-s1-03-20261231T015301424991Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 6,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "e84e34f28a61f1afed6e9b8d461762cbda2c475c22f8f7db2a4fe602b26ca650",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106445,
+      "mirror_wins": 0,
+      "peak": 179563,
+      "ticks": 77460,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16426,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 82161,
+        "peak": 146444,
+        "ticks": 16425
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21147,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 70362,
+        "peak": 173233,
+        "ticks": 21146
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16541,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 97980,
+        "peak": 156177,
+        "ticks": 16540
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17940,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 74938,
+        "peak": 176139,
+        "ticks": 17939
+      }
+    ],
+    "label": "c141-column-s1-04",
+    "results": "e3b85063c1196c8f79499e9c49cefe23f1e0f998ba4f0a12066a6a0dc258516b",
+    "run": "m3-c141-column-s1-04-20261231T015510040189Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 8,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "70f81c0ef933ab6938118a3e7352b4f22558265118c8a92efd708ce47295b8f6",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97980,
+      "mirror_wins": 0,
+      "peak": 176139,
+      "ticks": 72050,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99830,
+        "peak": 140196,
+        "ticks": 16889
+      },
+      {
+        "events": {},
+        "guards": 16241,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 78030,
+        "peak": 180304,
+        "ticks": 16240
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16620,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 93175,
+        "peak": 155083,
+        "ticks": 16619
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15827,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 79655,
+        "peak": 190203,
+        "ticks": 15826
+      }
+    ],
+    "label": "c141-column-s1-05",
+    "results": "b06b1811ac82880be5d9bdd70ab0c801f7f8214b2f5b87fff911a1db6331693b",
+    "run": "m3-c141-column-s1-05-20261231T015649978655Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 9,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "0badb010689deb4a52be8cc667023ee4d045d3907e72680f0f5d29d6b03dcdb0",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 99830,
+      "mirror_wins": 0,
+      "peak": 190203,
+      "ticks": 65574,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99828,
+        "peak": 140194,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22923,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 74503,
+        "peak": 176984,
+        "ticks": 22922
+      },
+      {
+        "events": {},
+        "guards": 16184,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 100582,
+        "peak": 154885,
+        "ticks": 16183
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15845,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77222,
+        "peak": 171336,
+        "ticks": 15844
+      }
+    ],
+    "label": "c141-column-s1-06",
+    "results": "9d05821764c07e2d509a6335a5caad6b5c4bd2f91ed2ad7d7c7b32e3796c44fe",
+    "run": "m3-c141-column-s1-06-20261231T015833128743Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 11,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "26dc1888c4b9d434e1e8742caefff96377eef793b6347c625328e29d0c2d4953",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100582,
+      "mirror_wins": 0,
+      "peak": 176984,
+      "ticks": 71838,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19097,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 87888,
+        "peak": 140818,
+        "ticks": 19096
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23662,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 65562,
+        "peak": 171506,
+        "ticks": 23661
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18302,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90981,
+        "peak": 162964,
+        "ticks": 18301
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17242,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 79134,
+        "peak": 189327,
+        "ticks": 17241
+      }
+    ],
+    "label": "c141-column-s1-07",
+    "results": "1383ded9ddcd986adbdab462a4f55d130021fa21d61c6231e6d1a0599638ac94",
+    "run": "m3-c141-column-s1-07-20261231T020037634565Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 12,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "2c75a8e3d3efeaa483ea85a326963167c75d28266ade1bcd4e2a6307b68e0804",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90981,
+      "mirror_wins": 0,
+      "peak": 189327,
+      "ticks": 78299,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26326,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 97760,
+        "peak": 147076,
+        "ticks": 26325
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25493,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71205,
+        "peak": 168859,
+        "ticks": 25492
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20467,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 82806,
+        "peak": 163895,
+        "ticks": 20466
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17920,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78223,
+        "peak": 172269,
+        "ticks": 17919
+      }
+    ],
+    "label": "c141-column-s1-08",
+    "results": "c1264f3c6666ead0799abee301d3f36bc75e31b83304b9c1a47b8d939e4ec188",
+    "run": "m3-c141-column-s1-08-20261231T020224641499Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 13,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "2c8e6bc6e313a36db29153b73d4c69a0ed74ee2c162d074f67d5fd88bf53c36d",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97760,
+      "mirror_wins": 0,
+      "peak": 172269,
+      "ticks": 90202,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 33846,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 96359,
+        "peak": 142124,
+        "ticks": 33845
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18793,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72798,
+        "peak": 163838,
+        "ticks": 18792
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21371,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 86841,
+        "peak": 153751,
+        "ticks": 21370
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20538,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 69466,
+        "peak": 188940,
+        "ticks": 20537
+      }
+    ],
+    "label": "c141-column-s1-09",
+    "results": "714e0bd3771031ff3739cc2b39756594a50a2318a43c767a14cead4dd9bcc329",
+    "run": "m3-c141-column-s1-09-20261231T020421760984Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 14,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "a6d0c25295ad6429565f63a7f3bed7a833c910d594fe6a5c1c0df55887a3e295",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96359,
+      "mirror_wins": 0,
+      "peak": 188940,
+      "ticks": 94544,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 18825,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 108693,
+        "peak": 146769,
+        "ticks": 18824
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25493,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71205,
+        "peak": 168859,
+        "ticks": 25492
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17532,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 97657,
+        "peak": 158326,
+        "ticks": 17531
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13667,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 73236,
+        "peak": 174519,
+        "ticks": 13666
+      }
+    ],
+    "label": "c141-column-s1-10",
+    "results": "65e26bdad453c6c2fd0e672605f8340b7a2c80b4ffd8d8dce7f3fca2628b0c1c",
+    "run": "m3-c141-column-s1-10-20261231T020629464948Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 15,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "5dbd850f0b58ff98f92ad058fffd3b346a6e1b6b50618b0ac512c753ba9bb4e4",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108693,
+      "mirror_wins": 0,
+      "peak": 174519,
+      "ticks": 75513,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 34204,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 84682,
+        "peak": 143858,
+        "ticks": 34203
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25493,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71205,
+        "peak": 168859,
+        "ticks": 25492
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18117,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77233,
+        "peak": 166692,
+        "ticks": 18116
+      }
+    ],
+    "label": "c141-column-s1-11",
+    "results": "eef4d01c426765bfe6cae69fdc47ed62937b9e594549a6fdf06f5fc7dca2fdca",
+    "run": "m3-c141-column-s1-11-20261231T020851693484Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 16,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "70a87758c6731b4aa0f54b97ea189ca5fb30da015a440951d5aab7c2366686e7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 168859,
+      "ticks": 90352,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15804,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 96533,
+        "peak": 141813,
+        "ticks": 15803
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25493,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71205,
+        "peak": 168859,
+        "ticks": 25492
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27550,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 70953,
+        "peak": 190264,
+        "ticks": 27549
+      }
+    ],
+    "label": "c141-column-s1-12",
+    "results": "8fcbcfd3d9a2d4bca98417fee2a25a80119a99d2c4a6fd12e9b78df9d55e6dc2",
+    "run": "m3-c141-column-s1-12-20261231T021039914343Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 17,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "1bd212c3e84789e52c6131883b030e6518a220fa424bbdc07292cf9819a60391",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 190264,
+      "ticks": 81385,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18568,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 102620,
+        "peak": 139208,
+        "ticks": 18567
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21039,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77188,
+        "peak": 166406,
+        "ticks": 21038
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27550,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 70953,
+        "peak": 190264,
+        "ticks": 27549
+      }
+    ],
+    "label": "c141-column-s1-13",
+    "results": "f3611e99a4ad8589b5365c1034834f012c72235b762d4f6ff38841dacc24dae6",
+    "run": "m3-c141-column-s1-13-20261231T021245490612Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 18,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "71fb5a592603926c1acf12526b844d92a3455d1133d3e1afbddaf7bbf54092ad",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 190264,
+      "ticks": 79695,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16820,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 94716,
+        "peak": 173539,
+        "ticks": 16819
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24182,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 73281,
+        "peak": 166620,
+        "ticks": 24181
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22757,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 67189,
+        "peak": 175897,
+        "ticks": 22756
+      }
+    ],
+    "label": "c141-column-s1-14",
+    "results": "214843b49e1e5da119465a1e03d99ed53e9cd01582c3434ca7da9441157e7755",
+    "run": "m3-c141-column-s1-14-20261231T021503861769Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 20,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "737a16533e99ffda8a86663b6f4fd45f01d256f828c7c2aae1a3ebe2064a9006",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 175897,
+      "ticks": 76297,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14809,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 89453,
+        "peak": 138916,
+        "ticks": 14808
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21397,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 76923,
+        "peak": 161157,
+        "ticks": 21396
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15862,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 84405,
+        "peak": 171687,
+        "ticks": 15861
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17782,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 70274,
+        "peak": 177401,
+        "ticks": 17781
+      }
+    ],
+    "label": "c141-column-s1-15",
+    "results": "1939cd44748f13c29bd4bbee4a344a1e2f72dc9c068ee8e20fff0f6e6d8870ce",
+    "run": "m3-c141-column-s1-15-20261231T021659889958Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 22,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "858db53abf3a227fc5bc8d3d5ad4dbc2acd47cd3cc9c09e4de1c244408030083",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 89453,
+      "mirror_wins": 0,
+      "peak": 177401,
+      "ticks": 69846,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99832,
+        "peak": 140198,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19975,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77113,
+        "peak": 167364,
+        "ticks": 19974
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110638,
+        "peak": 155898,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18445,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71452,
+        "peak": 179382,
+        "ticks": 18444
+      }
+    ],
+    "label": "c141-column-s1-16",
+    "results": "cfab91662484d2e63e0e64370d692bbcba8a8014e41e2cc8522a0b01bd66852e",
+    "run": "m3-c141-column-s1-16-20261231T021834917611Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 22
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "5195937078a25f2734898b93674df010e25688a16a85953fa2ca520e7cbc0670",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110638,
+      "mirror_wins": 0,
+      "peak": 179382,
+      "ticks": 67848,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99832,
+        "peak": 140198,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19654,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75508,
+        "peak": 172970,
+        "ticks": 19653
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110638,
+        "peak": 155898,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18445,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71452,
+        "peak": 179382,
+        "ticks": 18444
+      }
+    ],
+    "label": "c141-column-s1-17",
+    "results": "af3e2a03d63bb586c4479eb7997541ae3dd51fd2031cbae7435bbd3c5950dc14",
+    "run": "m3-c141-column-s1-17-20261231T022018298479Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 30
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "e17c7fba5d9266301368027f0db5b15fe3274fe84644ea1a7ee15d494d6c56f3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110638,
+      "mirror_wins": 0,
+      "peak": 179382,
+      "ticks": 67527,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99832,
+        "peak": 140198,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19654,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75508,
+        "peak": 172970,
+        "ticks": 19653
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110638,
+        "peak": 155898,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18445,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71452,
+        "peak": 179382,
+        "ticks": 18444
+      }
+    ],
+    "label": "c141-column-s1-18",
+    "results": "914967b5e2816082d6051c8ad1e8a8209e313e7dd7b7510900b5d10317e65561",
+    "run": "m3-c141-column-s1-18-20261231T022222839686Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 50
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "e5c7f6992a395de3e3b0eae80181a130796a9fc5ee11a442c15d7e307b05e404",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110638,
+      "mirror_wins": 0,
+      "peak": 179382,
+      "ticks": 67527,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99832,
+        "peak": 140198,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19654,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75508,
+        "peak": 172970,
+        "ticks": 19653
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110638,
+        "peak": 155898,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18445,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71452,
+        "peak": 179382,
+        "ticks": 18444
+      }
+    ],
+    "label": "c141-column-s1-19",
+    "results": "e0d302524eeb040421132e74616ba2ea5028cf0367c9d2869fae92f657e5ec44",
+    "run": "m3-c141-column-s1-19-20261231T022407264858Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 60
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "58ec1fbb626257be4fd14b2bbc8d6161f74f9efa6bfa66f1e7a2a35bf4ada031",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110638,
+      "mirror_wins": 0,
+      "peak": 179382,
+      "ticks": 67527,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99832,
+        "peak": 140198,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19654,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75508,
+        "peak": 172970,
+        "ticks": 19653
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110638,
+        "peak": 155898,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18445,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71452,
+        "peak": 179382,
+        "ticks": 18444
+      }
+    ],
+    "label": "c141-column-s1-20",
+    "results": "c3b53d074ebd41ba021a2cc24b19ab335ab30f57a418a5e5d31f16ea8b4bfefb",
+    "run": "m3-c141-column-s1-20-20261231T022604785221Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 70
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "80c2e57c8d2de702cb17b6ea441dfb2eddc8dbb34da1a2f2201060270fe1c85a",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110638,
+      "mirror_wins": 0,
+      "peak": 179382,
+      "ticks": 67527,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14317,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 69580,
+        "peak": 136751,
+        "ticks": 14316
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17610,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 78426,
+        "peak": 155737,
+        "ticks": 17609
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15087,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 75954,
+        "peak": 154130,
+        "ticks": 15086
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17208,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 76059,
+        "peak": 160456,
+        "ticks": 17207
+      }
+    ],
+    "label": "c141-column-s1-21",
+    "results": "4969f571dd2cfd3ef1824d536ef9aae5dd815b16910dd3e879a7d6fe9cd2790f",
+    "run": "m3-c141-column-s1-21-20261231T022736822538Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 1,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "5405e9e706a92a1ab8e5c2b675a912e8d7d3da31d9a18c55ad1b6a96debd1012",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 78426,
+      "mirror_wins": 0,
+      "peak": 160456,
+      "ticks": 64218,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14846,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 86925,
+        "peak": 165070,
+        "ticks": 14845
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16069,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77728,
+        "peak": 154908,
+        "ticks": 16068
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17998,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 100387,
+        "peak": 155983,
+        "ticks": 17997
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17708,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 73880,
+        "peak": 180649,
+        "ticks": 17707
+      }
+    ],
+    "label": "c141-column-s1-22",
+    "results": "0799126abb51a3f31a59b1e40824bcc78b314e0775d980ae2d4e160e651546b6",
+    "run": "m3-c141-column-s1-22-20261231T022930672098Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 2,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "1d9f596323020bf0151ec3198c1e45681339542f8593044b4de8cb0f3096b33f",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100387,
+      "mirror_wins": 0,
+      "peak": 180649,
+      "ticks": 66617,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99911,
+        "peak": 140277,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19859,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75521,
+        "peak": 173049,
+        "ticks": 19858
+      },
+      {
+        "events": {},
+        "guards": 13716,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 115189,
+        "peak": 154080,
+        "ticks": 13715
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15669,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 73678,
+        "peak": 177008,
+        "ticks": 15668
+      }
+    ],
+    "label": "c141-column-s1-23",
+    "results": "5f3749c0b68a198e8ef1e51ad0c456d61aa0a437a02715ae160ab005c5f511c5",
+    "run": "m3-c141-column-s1-23-20261231T023059179313Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 3,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "68dcae932ab4f091826b53d7734d9dba31bf9f4b1f7d6e081cab14cd07d57e40",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115189,
+      "mirror_wins": 0,
+      "peak": 177008,
+      "ticks": 66130,
+      "total": 4,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15773,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 71445,
+        "peak": 139410,
+        "ticks": 15772
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17902,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 78034,
+        "peak": 152422,
+        "ticks": 17901
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15087,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 75954,
+        "peak": 154130,
+        "ticks": 15086
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15861,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77441,
+        "peak": 152960,
+        "ticks": 15860
+      }
+    ],
+    "label": "c141-column-s1-24",
+    "results": "ace989c1c6bcc16f2f5e6c477b3198a9b9969b6a4aa84f88485ef27d6e765871",
+    "run": "m3-c141-column-s1-24-20261231T023238285793Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 1,
+        "PLATOON_GAP": 16,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "68aad057adaeaffb4001e87323bda18ce65ba43813f147082052a640165008ce",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 78034,
+      "mirror_wins": 0,
+      "peak": 154130,
+      "ticks": 64619,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21646,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 79722,
+        "peak": 139410,
+        "ticks": 21645
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18651,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 79273,
+        "peak": 183054,
+        "ticks": 18650
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17998,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 100387,
+        "peak": 155983,
+        "ticks": 17997
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15953,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 87094,
+        "peak": 189104,
+        "ticks": 15952
+      }
+    ],
+    "label": "c141-column-s1-25",
+    "results": "0f507b6b4714a04b0d86fc8085c1931555b402c16fdefda8a6c8751603bcb244",
+    "run": "m3-c141-column-s1-25-20261231T023426132331Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 2,
+        "PLATOON_GAP": 16,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 25
+    },
+    "sha256": "6a74e7aecd3390bc5e58f44c8820ea9e760b2e725abbb72a477f599fa9c330d2",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100387,
+      "mirror_wins": 0,
+      "peak": 189104,
+      "ticks": 74244,
+      "total": 4,
+      "wins": 0
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104645,
+        "peak": 153848,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 98390,
+        "peak": 174492,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91425,
+        "peak": 156541,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77964,
+        "peak": 177694,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99928,
+        "peak": 130016,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95992,
+        "peak": 150174,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114803,
+        "peak": 144471,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105245,
+        "peak": 135924,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 97155,
+        "peak": 149636,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102975,
+        "peak": 150563,
+        "ticks": 8574
+      }
+    ],
+    "label": "c141-column-s2-01",
+    "results": "c4d94f81a889047236a18ad634623cc64cf24eb89e34ec2b304c28da6b3803dd",
+    "run": "m3-c141-column-s2-01-20261231T023619461382Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 0,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "68db8b89c90db21c4e9d5185898b1e4a9208d9304180a1030207da5be9defaeb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114803,
+      "mirror_wins": 0,
+      "peak": 177694,
+      "ticks": 154787,
+      "total": 10,
+      "wins": 8
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99830,
+        "peak": 140196,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19654,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75506,
+        "peak": 172968,
+        "ticks": 19653
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18445,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71450,
+        "peak": 179380,
+        "ticks": 18444
+      },
+      {
+        "events": {},
+        "guards": 12416,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 103493,
+        "peak": 131746,
+        "ticks": 12415
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 30095,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 68993,
+        "peak": 159984,
+        "ticks": 30094
+      },
+      {
+        "events": {},
+        "guards": 14480,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 108856,
+        "peak": 143249,
+        "ticks": 14479
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 11283,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 109080,
+        "peak": 140229,
+        "ticks": 11282
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c141-column-s2-02",
+    "results": "786ff3ee773f4eb04b37723dfd6f6d55fd13a7b23ad84ede3815c26f2aab7bc6",
+    "run": "m3-c141-column-s2-02-20261231T023905814130Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "42669f9ada6f7c383be17bcf905537ae03ee980daf5e8fe89d7f155b60901fd7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 179380,
+      "ticks": 153594,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 34204,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 84682,
+        "peak": 143858,
+        "ticks": 34203
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25493,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71205,
+        "peak": 168859,
+        "ticks": 25492
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18117,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77233,
+        "peak": 166692,
+        "ticks": 18116
+      },
+      {
+        "events": {},
+        "guards": 11269,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 100352,
+        "peak": 135377,
+        "ticks": 11268
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 25451,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 77542,
+        "peak": 146989,
+        "ticks": 25450
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18946,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 87266,
+        "peak": 147109,
+        "ticks": 18945
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 8127,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 103543,
+        "peak": 133320,
+        "ticks": 8126
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c141-column-s2-11",
+    "results": "02e72eaf59d408c31620732a1780bac28384ee2ca88566e46ea77449c0712372",
+    "run": "m3-c141-column-s2-11-20261231T024125735611Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 16,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 11
+    },
+    "sha256": "70a87758c6731b4aa0f54b97ea189ca5fb30da015a440951d5aab7c2366686e7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 168859,
+      "ticks": 171938,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15804,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 96533,
+        "peak": 141813,
+        "ticks": 15803
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25493,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71205,
+        "peak": 168859,
+        "ticks": 25492
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27550,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 70953,
+        "peak": 190264,
+        "ticks": 27549
+      },
+      {
+        "events": {},
+        "guards": 12560,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 104128,
+        "peak": 140029,
+        "ticks": 12559
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24105,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 72883,
+        "peak": 145911,
+        "ticks": 24104
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19385,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 101932,
+        "peak": 160997,
+        "ticks": 19384
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 12020,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98124,
+        "peak": 139118,
+        "ticks": 12019
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c141-column-s2-12",
+    "results": "47b41ca631bd9f6701ae09d45dd458718ff28d2d8a0771159a50e4d5e7b79f95",
+    "run": "m3-c141-column-s2-12-20261231T024340734609Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 17,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 12
+    },
+    "sha256": "1bd212c3e84789e52c6131883b030e6518a220fa424bbdc07292cf9819a60391",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 190264,
+      "ticks": 167248,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18568,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 102620,
+        "peak": 139208,
+        "ticks": 18567
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21039,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77188,
+        "peak": 166406,
+        "ticks": 21038
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27550,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 70953,
+        "peak": 190264,
+        "ticks": 27549
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17350,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 87684,
+        "peak": 126519,
+        "ticks": 17349
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24105,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 72883,
+        "peak": 145911,
+        "ticks": 24104
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19385,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 101932,
+        "peak": 160997,
+        "ticks": 19384
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 11283,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 109080,
+        "peak": 140229,
+        "ticks": 11282
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c141-column-s2-13",
+    "results": "99330caae54ad9b7dce284e53c966cf0de9196ed35ec2b44ddd64aa1296b1f7d",
+    "run": "m3-c141-column-s2-13-20261231T024559984334Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 18,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 13
+    },
+    "sha256": "71fb5a592603926c1acf12526b844d92a3455d1133d3e1afbddaf7bbf54092ad",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 190264,
+      "ticks": 169611,
+      "total": 10,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16820,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 94716,
+        "peak": 173539,
+        "ticks": 16819
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24182,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 73281,
+        "peak": 166620,
+        "ticks": 24181
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22757,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 67189,
+        "peak": 175897,
+        "ticks": 22756
+      },
+      {
+        "events": {},
+        "guards": 14770,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97383,
+        "peak": 125572,
+        "ticks": 14769
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18807,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 77512,
+        "peak": 143949,
+        "ticks": 18806
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19385,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 101932,
+        "peak": 160997,
+        "ticks": 19384
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 11283,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 109080,
+        "peak": 140229,
+        "ticks": 11282
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c141-column-s2-14",
+    "results": "c733cd7729b90ff752fe3a1524ae1ce4a36c9ac17b6d81feee146ff716edc41e",
+    "run": "m3-c141-column-s2-14-20261231T024839661192Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 20,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 14
+    },
+    "sha256": "737a16533e99ffda8a86663b6f4fd45f01d256f828c7c2aae1a3ebe2064a9006",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110636,
+      "mirror_wins": 0,
+      "peak": 175897,
+      "ticks": 158335,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99832,
+        "peak": 140198,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19975,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77113,
+        "peak": 167364,
+        "ticks": 19974
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110638,
+        "peak": 155898,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18445,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71452,
+        "peak": 179382,
+        "ticks": 18444
+      },
+      {
+        "events": {},
+        "guards": 12416,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 103493,
+        "peak": 131748,
+        "ticks": 12415
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 30095,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 68995,
+        "peak": 159986,
+        "ticks": 30094
+      },
+      {
+        "events": {},
+        "guards": 14480,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 108858,
+        "peak": 143251,
+        "ticks": 14479
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105253,
+        "peak": 135932,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 11283,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 109082,
+        "peak": 140231,
+        "ticks": 11282
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102983,
+        "peak": 150571,
+        "ticks": 8574
+      }
+    ],
+    "label": "c141-column-s2-16",
+    "results": "d23547ccca654ece68a10fbea3f072c89c280b94b1a13cf94a27d18c32a14ed4",
+    "run": "m3-c141-column-s2-16-20261231T025125602198Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 22
+      },
+      "stage": 2,
+      "variant": 16
+    },
+    "sha256": "5195937078a25f2734898b93674df010e25688a16a85953fa2ca520e7cbc0670",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110638,
+      "mirror_wins": 0,
+      "peak": 179382,
+      "ticks": 153915,
+      "total": 10,
+      "wins": 6
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104695,
+        "peak": 158786,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 113360,
+        "peak": 160548,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105923,
+        "peak": 153574,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116490,
+        "peak": 180696,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92971,
+        "peak": 154604,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100297,
+        "peak": 166287,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 90190,
+        "peak": 152577,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75642,
+        "peak": 150207,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88794,
+        "peak": 157886,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86662,
+        "peak": 132864,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88768,
+        "peak": 155072,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88832,
+        "peak": 153218,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97578,
+        "peak": 157148,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 93175,
+        "peak": 142481,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 98283,
+        "peak": 151031,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80724,
+        "peak": 141408,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87902,
+        "peak": 152695,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85962,
+        "peak": 145573,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104645,
+        "peak": 153848,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 98390,
+        "peak": 174492,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91425,
+        "peak": 156541,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77964,
+        "peak": 177694,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99928,
+        "peak": 130016,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95992,
+        "peak": 150174,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114803,
+        "peak": 144471,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105245,
+        "peak": 135924,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 97155,
+        "peak": 149636,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102975,
+        "peak": 150563,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 104242,
+        "peak": 141244,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 106446,
+        "peak": 143786,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97698,
+        "peak": 135629,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114598,
+        "peak": 152181,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 99068,
+        "peak": 133033,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 96108,
+        "peak": 158009,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 107236,
+        "peak": 145889,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103987,
+        "peak": 162556,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93872,
+        "peak": 144864,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83585,
+        "peak": 148801,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 88031,
+        "peak": 138116,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 91078,
+        "peak": 152828,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 95072,
+        "peak": 148943,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102776,
+        "peak": 133960,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94875,
+        "peak": 163889,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66533,
+        "peak": 110301,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 102373,
+        "peak": 155356,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 98082,
+        "peak": 139492,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101790,
+        "peak": 162337,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 97297,
+        "peak": 154212,
+        "ticks": 8020
+      }
+    ],
+    "label": "c141-column-s3-01",
+    "results": "01dbd259bf4359ff5bdacafb42a4c937b6778d9437a87fcf2a24d20b19d12484",
+    "run": "m3-c141-column-s3-01-20261231T025350209030Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 0,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 3,
+      "variant": 1
+    },
+    "sha256": "68db8b89c90db21c4e9d5185898b1e4a9208d9304180a1030207da5be9defaeb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116490,
+      "mirror_wins": 0,
+      "peak": 180696,
+      "ticks": 522506,
+      "total": 48,
+      "wins": 45
+    }
+  },
+  {
+    "change": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104705,
+        "peak": 158796,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 113370,
+        "peak": 160558,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105933,
+        "peak": 153584,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116500,
+        "peak": 180706,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92981,
+        "peak": 154614,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100307,
+        "peak": 166297,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 90200,
+        "peak": 152587,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75652,
+        "peak": 150217,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88804,
+        "peak": 157896,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86672,
+        "peak": 132874,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88778,
+        "peak": 155082,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88842,
+        "peak": 153228,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97588,
+        "peak": 157158,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 93185,
+        "peak": 142491,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 98293,
+        "peak": 151041,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80734,
+        "peak": 141418,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87912,
+        "peak": 152705,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85972,
+        "peak": 145583,
+        "ticks": 8061
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16890,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 99830,
+        "peak": 140196,
+        "ticks": 16889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19654,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 75506,
+        "peak": 172968,
+        "ticks": 19653
+      },
+      {
+        "events": {},
+        "guards": 12542,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110636,
+        "peak": 155896,
+        "ticks": 12541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18445,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 71450,
+        "peak": 179380,
+        "ticks": 18444
+      },
+      {
+        "events": {},
+        "guards": 12416,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 103493,
+        "peak": 131746,
+        "ticks": 12415
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 30095,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 68993,
+        "peak": 159984,
+        "ticks": 30094
+      },
+      {
+        "events": {},
+        "guards": 14480,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 108856,
+        "peak": 143249,
+        "ticks": 14479
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105255,
+        "peak": 135934,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 11283,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 109080,
+        "peak": 140229,
+        "ticks": 11282
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102985,
+        "peak": 150573,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 104252,
+        "peak": 141254,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 106456,
+        "peak": 143796,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97708,
+        "peak": 135639,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114608,
+        "peak": 152191,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 99078,
+        "peak": 133043,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 96118,
+        "peak": 158019,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 107246,
+        "peak": 145899,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103997,
+        "peak": 162566,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93882,
+        "peak": 144874,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83595,
+        "peak": 148811,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 88041,
+        "peak": 138126,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 91088,
+        "peak": 152838,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 95082,
+        "peak": 148953,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102786,
+        "peak": 133970,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94885,
+        "peak": 163899,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66533,
+        "peak": 110311,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 102383,
+        "peak": 155366,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 98092,
+        "peak": 139502,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101800,
+        "peak": 162347,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 97307,
+        "peak": 154222,
+        "ticks": 8020
+      }
+    ],
+    "label": "c141-column-s3-02",
+    "results": "00a8fee530878c727d1bf233a3f72fb83631f1368f3409772eeab2d1fcb12862",
+    "run": "m3-c141-column-s3-02-20261231T025913827681Z",
+    "settings": {
+      "design": "fd518e35ef7e708535c5d9c951c36d6a7f4b7b8965ca69508d1c1343fb3b6c90",
+      "settings": {
+        "PLATOON_ENTRY": 0,
+        "PLATOON_GAP": 10,
+        "PLATOON_SHARE": 42
+      },
+      "stage": 3,
+      "variant": 2
+    },
+    "sha256": "42669f9ada6f7c383be17bcf905537ae03ee980daf5e8fe89d7f155b60901fd7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 43
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116500,
+      "mirror_wins": 0,
+      "peak": 180706,
+      "ticks": 521313,
+      "total": 48,
+      "wins": 43
+    }
+  }
+]
