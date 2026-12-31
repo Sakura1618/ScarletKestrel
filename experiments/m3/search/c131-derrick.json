@@ -1,0 +1,99 @@
+{
+  "label": "c131-derrick",
+  "groups": "YS",
+  "question": "Does a visible neutral derrick on the approach warrant an engineer from Yuri's production queue against conscripts? Hold the main force at the C126 settings and vary only the timing of that expense. Recheck paired controls without the asset and all 48 final positions.",
+  "base": {
+    "CONSCRIPT_OIL": 1,
+    "OIL_AFTER": 0
+  },
+  "variants": [
+    {
+      "CONSCRIPT_OIL": 0
+    },
+    {
+      "CONSCRIPT_OIL": 2
+    },
+    {},
+    {
+      "OIL_AFTER": 10
+    },
+    {
+      "OIL_AFTER": 11
+    },
+    {
+      "OIL_AFTER": 12
+    },
+    {
+      "OIL_AFTER": 13
+    },
+    {
+      "OIL_AFTER": 14
+    },
+    {
+      "OIL_AFTER": 15
+    },
+    {
+      "OIL_AFTER": 16
+    },
+    {
+      "OIL_AFTER": 17
+    },
+    {
+      "OIL_AFTER": 18
+    },
+    {
+      "OIL_AFTER": 19
+    },
+    {
+      "OIL_AFTER": 20
+    },
+    {
+      "OIL_AFTER": 21
+    },
+    {
+      "OIL_AFTER": 22
+    },
+    {
+      "OIL_AFTER": 23
+    },
+    {
+      "OIL_AFTER": 24
+    },
+    {
+      "OIL_AFTER": 25
+    },
+    {
+      "OIL_AFTER": 26
+    },
+    {
+      "OIL_AFTER": 28
+    },
+    {
+      "OIL_AFTER": 30
+    },
+    {
+      "OIL_AFTER": 32
+    },
+    {
+      "OIL_AFTER": 36
+    },
+    {
+      "OIL_AFTER": 40
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,5,6",
+      "advance": 5
+    },
+    {
+      "selection": "1,2,3,4,5,6,13,14,37,38,49,50,73,74",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
