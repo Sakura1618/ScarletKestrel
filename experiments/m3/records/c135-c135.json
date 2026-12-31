@@ -1,0 +1,3545 @@
+[
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12359,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100728,
+        "peak": 135139,
+        "ticks": 12358
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 28042,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 74642,
+        "peak": 160363,
+        "ticks": 28041
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 105646,
+        "peak": 149128,
+        "ticks": 8250
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20683,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 76929,
+        "peak": 170598,
+        "ticks": 20682
+      },
+      {
+        "events": {},
+        "guards": 7080,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 100751,
+        "peak": 126874,
+        "ticks": 7079
+      },
+      {
+        "events": {},
+        "guards": 10106,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 98009,
+        "peak": 141595,
+        "ticks": 10105
+      }
+    ],
+    "label": "c135-carbine-s1-01",
+    "results": "cc7ec80460b67018a629326d535ae0b7b5382585fca28a08205eeb3e40089608",
+    "run": "m3-c135-carbine-s1-01-20261231T010843822904Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "3bd2fdec46f4a3129ff20909439f066c0373732372dc85c7d254dc2f3c89f79b",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105646,
+      "mirror_wins": 0,
+      "peak": 170598,
+      "ticks": 86515,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104525,
+        "peak": 153712,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 98268,
+        "peak": 174350,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91281,
+        "peak": 156403,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77849,
+        "peak": 177544,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99778,
+        "peak": 129874,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95904,
+        "peak": 150026,
+        "ticks": 11865
+      }
+    ],
+    "label": "c135-carbine-s1-02",
+    "results": "49c4425068a62e08295f29058a635313a140069c825127e79fa82e3a6c45b677",
+    "run": "m3-c135-carbine-s1-02-20261231T011123615801Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 0,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "cf32c1926010a273aa8ade126e3972a9b5236bdcd5ebb69b55cdc13b5b4bc8bc",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104525,
+      "mirror_wins": 0,
+      "peak": 177544,
+      "ticks": 106775,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12359,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100728,
+        "peak": 135139,
+        "ticks": 12358
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18046,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 76408,
+        "peak": 160352,
+        "ticks": 18045
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 105646,
+        "peak": 149128,
+        "ticks": 8250
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20683,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 76929,
+        "peak": 170598,
+        "ticks": 20682
+      },
+      {
+        "events": {},
+        "guards": 7080,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 100751,
+        "peak": 126874,
+        "ticks": 7079
+      },
+      {
+        "events": {},
+        "guards": 9807,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 98321,
+        "peak": 141595,
+        "ticks": 9806
+      }
+    ],
+    "label": "c135-carbine-s1-03",
+    "results": "75c3a618994bfc270c95fb5a42d36c781f917a555c6cc5354eda32c3f847039d",
+    "run": "m3-c135-carbine-s1-03-20261231T011439913231Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 2,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "bb53878e48539e772fb3d7e8a50524248b1bb6ee1ccf4728425edb62b75c24b7",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105646,
+      "mirror_wins": 0,
+      "peak": 170598,
+      "ticks": 76220,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16493,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 96123,
+        "peak": 135139,
+        "ticks": 16492
+      },
+      {
+        "events": {},
+        "guards": 10445,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95991,
+        "peak": 160363,
+        "ticks": 10444
+      },
+      {
+        "events": {},
+        "guards": 8385,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 105646,
+        "peak": 149128,
+        "ticks": 8384
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28968,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 70567,
+        "peak": 170598,
+        "ticks": 28967
+      },
+      {
+        "events": {},
+        "guards": 8067,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 100055,
+        "peak": 126874,
+        "ticks": 8066
+      },
+      {
+        "events": {},
+        "guards": 9389,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 100773,
+        "peak": 141595,
+        "ticks": 9388
+      }
+    ],
+    "label": "c135-carbine-s1-04",
+    "results": "128fa7da5f2a00adbc32789386cb3c1ef4a1c94e33e8ebfdb91b27abe1fe47ac",
+    "run": "m3-c135-carbine-s1-04-20261231T011701324398Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 3,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "fc84083312885a8f4a34245c9063ac10994581a752246ead9a51b4154f3e2d38",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105646,
+      "mirror_wins": 0,
+      "peak": 170598,
+      "ticks": 81741,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100017,
+        "peak": 135139,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 94913,
+        "peak": 168544,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106091,
+        "peak": 150789,
+        "ticks": 8417
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20760,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78111,
+        "peak": 174198,
+        "ticks": 20759
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97834,
+        "peak": 130314,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95226,
+        "peak": 141595,
+        "ticks": 9323
+      }
+    ],
+    "label": "c135-carbine-s1-05",
+    "results": "ab50f062b47b5faff97ed54cfcafdf46c7e15912fc64054621fce8954add0e06",
+    "run": "m3-c135-carbine-s1-05-20261231T011924921703Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 4,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "b325325d219e1b1904a4a7e7dced7ac8db6cbc8d2ae9e96151098ec899e103e3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106091,
+      "mirror_wins": 0,
+      "peak": 174198,
+      "ticks": 68280,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9332,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 102559,
+        "peak": 135139,
+        "ticks": 9331
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19589,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77394,
+        "peak": 160363,
+        "ticks": 19588
+      },
+      {
+        "events": {},
+        "guards": 7798,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106730,
+        "peak": 149128,
+        "ticks": 7797
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20683,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 76929,
+        "peak": 170598,
+        "ticks": 20682
+      },
+      {
+        "events": {},
+        "guards": 7107,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 100751,
+        "peak": 126874,
+        "ticks": 7106
+      },
+      {
+        "events": {},
+        "guards": 11260,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 94268,
+        "peak": 141595,
+        "ticks": 11259
+      }
+    ],
+    "label": "c135-carbine-s1-06",
+    "results": "b58c029c6604591caec37bea087336776fc4e6e2c2c9034ab94a54e7a99ae4bc",
+    "run": "m3-c135-carbine-s1-06-20261231T012142539102Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 5,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "626bcad6de75fd583fb5d6f485b7d1c599ac2166e0a025e7c6eb72e44d6b21bd",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106730,
+      "mirror_wins": 0,
+      "peak": 170598,
+      "ticks": 75763,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 14092,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 98087,
+        "peak": 135139,
+        "ticks": 14091
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25204,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 70776,
+        "peak": 160363,
+        "ticks": 25203
+      },
+      {
+        "events": {},
+        "guards": 8184,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 105618,
+        "peak": 149128,
+        "ticks": 8183
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22535,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 75665,
+        "peak": 166164,
+        "ticks": 22534
+      },
+      {
+        "events": {},
+        "guards": 6899,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 98092,
+        "peak": 132135,
+        "ticks": 6898
+      },
+      {
+        "events": {},
+        "guards": 9265,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 96682,
+        "peak": 141595,
+        "ticks": 9264
+      }
+    ],
+    "label": "c135-carbine-s1-07",
+    "results": "1d11c16e4c15124df9b99f47bd5ab5d9fce945afde21d92006cfe13a295d6c5d",
+    "run": "m3-c135-carbine-s1-07-20261231T012401442229Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 6,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "971c0b76e661ee17e15a2f303b82301268b5f4494da2215455368103acafb35c",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105618,
+      "mirror_wins": 0,
+      "peak": 166164,
+      "ticks": 86173,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27561,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 74068,
+        "peak": 135139,
+        "ticks": 27560
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26936,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72819,
+        "peak": 160363,
+        "ticks": 26935
+      },
+      {
+        "events": {},
+        "guards": 8899,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 105646,
+        "peak": 149128,
+        "ticks": 8898
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19121,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 80725,
+        "peak": 170598,
+        "ticks": 19120
+      },
+      {
+        "events": {},
+        "guards": 7080,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 100751,
+        "peak": 126874,
+        "ticks": 7079
+      },
+      {
+        "events": {},
+        "guards": 10061,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 97873,
+        "peak": 141595,
+        "ticks": 10060
+      }
+    ],
+    "label": "c135-carbine-s1-08",
+    "results": "4572bc399202d398819c81ce24f0db571beae2b0c5a0312186f7391a6defe5b7",
+    "run": "m3-c135-carbine-s1-08-20261231T012709991310Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 7,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "ad6f0aefb3208440eb64d7b7bec2111b3ee592ea661bd2efb043d96dde6dea42",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105646,
+      "mirror_wins": 0,
+      "peak": 170598,
+      "ticks": 99652,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18228,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 89946,
+        "peak": 136358,
+        "ticks": 18227
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 26465,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 69066,
+        "peak": 150721,
+        "ticks": 26464
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16384,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 89523,
+        "peak": 149060,
+        "ticks": 16383
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16168,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78374,
+        "peak": 156284,
+        "ticks": 16167
+      },
+      {
+        "events": {},
+        "guards": 8335,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 120414,
+        "ticks": 8334
+      },
+      {
+        "events": {},
+        "guards": 9486,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 93325,
+        "peak": 143707,
+        "ticks": 9485
+      }
+    ],
+    "label": "c135-carbine-s1-09",
+    "results": "6219353cda1ca73599f0580ec5babf6704bd983d128a28ffc93f4394eb12ade9",
+    "run": "m3-c135-carbine-s1-09-20261231T012948628422Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 24,
+        "REST": 1
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "a0087ad53fd34006e467870a16572558ef25a2218f2df5df5d2c5f9b5791f338",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95233,
+      "mirror_wins": 0,
+      "peak": 156284,
+      "ticks": 95060,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20012,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 86722,
+        "peak": 138472,
+        "ticks": 20011
+      },
+      {
+        "events": {},
+        "guards": 10133,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 96999,
+        "peak": 158551,
+        "ticks": 10132
+      },
+      {
+        "events": {},
+        "guards": 8915,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 105903,
+        "peak": 152793,
+        "ticks": 8914
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21850,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 80318,
+        "peak": 159797,
+        "ticks": 21849
+      },
+      {
+        "events": {},
+        "guards": 7561,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99175,
+        "peak": 129328,
+        "ticks": 7560
+      },
+      {
+        "events": {},
+        "guards": 9641,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 97227,
+        "peak": 147039,
+        "ticks": 9640
+      }
+    ],
+    "label": "c135-carbine-s1-10",
+    "results": "43037ded928b544a67f3093d02a44320a365ee7a715a24065c43ccff66ffe384",
+    "run": "m3-c135-carbine-s1-10-20261231T013237071599Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 24,
+        "REST": 2
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "6b97ec44c6f75185054e26f56d9841e9cf411beba979fcb88b7dbfbb73d733ba",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105903,
+      "mirror_wins": 0,
+      "peak": 159797,
+      "ticks": 78106,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9001,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 115558,
+        "peak": 144642,
+        "ticks": 9000
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22312,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 92685,
+        "peak": 162030,
+        "ticks": 22311
+      },
+      {
+        "events": {},
+        "guards": 14122,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 108425,
+        "peak": 152786,
+        "ticks": 14121
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24333,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 87584,
+        "peak": 156876,
+        "ticks": 24332
+      },
+      {
+        "events": {},
+        "guards": 7451,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 105490,
+        "peak": 126361,
+        "ticks": 7450
+      },
+      {
+        "events": {},
+        "guards": 10498,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 102691,
+        "peak": 156390,
+        "ticks": 10497
+      }
+    ],
+    "label": "c135-carbine-s1-11",
+    "results": "0feb8786cc52668d8a5edc0a80b9bc722978e59ea82326b418f4d944e9cf01b0",
+    "run": "m3-c135-carbine-s1-11-20261231T013449716378Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 12,
+        "REST": 2
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "30323ea6943630fd394d132d64838147dca87d8a0f9805d5767bbc263721a3e5",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115558,
+      "mirror_wins": 0,
+      "peak": 162030,
+      "ticks": 87711,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17860,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 79469,
+        "peak": 150183,
+        "ticks": 17859
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23561,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 68192,
+        "peak": 158841,
+        "ticks": 23560
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21487,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 85278,
+        "peak": 161342,
+        "ticks": 21486
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20183,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 70065,
+        "peak": 151666,
+        "ticks": 20182
+      },
+      {
+        "events": {},
+        "guards": 9223,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 91044,
+        "peak": 122241,
+        "ticks": 9222
+      },
+      {
+        "events": {},
+        "guards": 13576,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 79688,
+        "peak": 153716,
+        "ticks": 13575
+      }
+    ],
+    "label": "c135-carbine-s1-12",
+    "results": "facd592cf29f82bb98dfbaa14088d5bd58fdd5a8ef3c9de4fcab458485d17bf7",
+    "run": "m3-c135-carbine-s1-12-20261231T013733349697Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 36,
+        "REST": 1
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "559b59457316d528444c3103a101d109d57c180c432e197c8cbcb1eef1318ce3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 91044,
+      "mirror_wins": 0,
+      "peak": 161342,
+      "ticks": 105884,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17304,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 72082,
+        "peak": 135994,
+        "ticks": 17303
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21588,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 69954,
+        "peak": 175887,
+        "ticks": 21587
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17431,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 79604,
+        "peak": 144758,
+        "ticks": 17430
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20755,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 69088,
+        "peak": 165601,
+        "ticks": 20754
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23970,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 77905,
+        "peak": 130766,
+        "ticks": 23969
+      },
+      {
+        "events": {},
+        "guards": 9252,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 86216,
+        "peak": 141244,
+        "ticks": 9251
+      }
+    ],
+    "label": "c135-carbine-s1-13",
+    "results": "d35e4f46177661637364f9ee37192225fd2f4ed168d24e56f9b2ffe19869c26a",
+    "run": "m3-c135-carbine-s1-13-20261231T014032367457Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 48,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "6b8cbee66d1c1e43c6f2c3dfef5dc2a437d8c2fb0cea28dac0735f1d41eaee4a",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 86216,
+      "mirror_wins": 0,
+      "peak": 175887,
+      "ticks": 110294,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9072,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 108866,
+        "peak": 136974,
+        "ticks": 9071
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 28279,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 76623,
+        "peak": 163113,
+        "ticks": 28278
+      },
+      {
+        "events": {},
+        "guards": 10104,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 96415,
+        "peak": 149175,
+        "ticks": 10103
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20900,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 70308,
+        "peak": 166148,
+        "ticks": 20899
+      },
+      {
+        "events": {},
+        "guards": 8595,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 96560,
+        "peak": 128880,
+        "ticks": 8594
+      },
+      {
+        "events": {},
+        "guards": 9575,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 97122,
+        "peak": 138043,
+        "ticks": 9574
+      }
+    ],
+    "label": "c135-carbine-s1-14",
+    "results": "32aaf80e28062f05c91e9241c058425a2eb97ecc24fe9b1f88d38e7c793767ec",
+    "run": "m3-c135-carbine-s1-14-20261231T014331854211Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 24,
+        "REST": 0,
+        "RUN_UP": 0
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "ab535a26f77379332eb0501d1b7f52f0b4a8018813e9aac81b288ad2b9526652",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108866,
+      "mirror_wins": 0,
+      "peak": 166148,
+      "ticks": 86519,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20586,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 82378,
+        "peak": 136530,
+        "ticks": 20585
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17119,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77244,
+        "peak": 165167,
+        "ticks": 17118
+      },
+      {
+        "events": {},
+        "guards": 8194,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 105183,
+        "peak": 148441,
+        "ticks": 8193
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16527,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77805,
+        "peak": 163917,
+        "ticks": 16526
+      },
+      {
+        "events": {},
+        "guards": 12262,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 87374,
+        "peak": 125600,
+        "ticks": 12261
+      },
+      {
+        "events": {},
+        "guards": 8427,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 97451,
+        "peak": 143760,
+        "ticks": 8426
+      }
+    ],
+    "label": "c135-carbine-s1-15",
+    "results": "14de63a07c96cc8d15ae463536765a3b79a078706ffb6cd97da3023fd315e929",
+    "run": "m3-c135-carbine-s1-15-20261231T014618755222Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 24,
+        "REST": 0,
+        "RUN_UP": 3
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "94a37d0e5928cfb2402c677718270bd0a2f19c23840d1cb2dcb82bd6d5ed76c4",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105183,
+      "mirror_wins": 0,
+      "peak": 165167,
+      "ticks": 83109,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10506,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 98369,
+        "peak": 141256,
+        "ticks": 10505
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27690,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72496,
+        "peak": 171132,
+        "ticks": 27689
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16881,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 82749,
+        "peak": 157565,
+        "ticks": 16880
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15828,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78574,
+        "peak": 173764,
+        "ticks": 15827
+      },
+      {
+        "events": {},
+        "guards": 6907,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 102595,
+        "peak": 127347,
+        "ticks": 6906
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27853,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 78112,
+        "peak": 151423,
+        "ticks": 27852
+      }
+    ],
+    "label": "c135-carbine-s1-16",
+    "results": "b4747461a20a7cbb34abb00af506fdc8a591b294f1334db23afef275f3a844f6",
+    "run": "m3-c135-carbine-s1-16-20261231T014844729706Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 24,
+        "REST": 0,
+        "RUN_UP": 9
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "128a9d365c7ad54b0c56170a5ccd9504e9124cd9ca7491fb0c1f700d2e1ed30d",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102595,
+      "mirror_wins": 0,
+      "peak": 173764,
+      "ticks": 105659,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16990,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 92356,
+        "peak": 139460,
+        "ticks": 16989
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18773,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 74642,
+        "peak": 161196,
+        "ticks": 18772
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17385,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 89474,
+        "peak": 155876,
+        "ticks": 17384
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22744,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 80427,
+        "peak": 170354,
+        "ticks": 22743
+      },
+      {
+        "events": {},
+        "guards": 18142,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 83742,
+        "peak": 128226,
+        "ticks": 18141
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25065,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 76565,
+        "peak": 151962,
+        "ticks": 25064
+      }
+    ],
+    "label": "c135-carbine-s1-17",
+    "results": "1e3f04961dc77f97ba687ffb525b794705f1e1a8619253b53dfc4488b10a8c1b",
+    "run": "m3-c135-carbine-s1-17-20261231T015120750439Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 24,
+        "REST": 0,
+        "RUN_UP": 14
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "1ba9f094b80df8a7e1e6a0ff1f2a50a372645d3f9bc178f12677b8c9895c6c67",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 92356,
+      "mirror_wins": 0,
+      "peak": 170354,
+      "ticks": 119093,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16430,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 92796,
+        "peak": 139961,
+        "ticks": 16429
+      },
+      {
+        "events": {},
+        "guards": 10115,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 94143,
+        "peak": 160306,
+        "ticks": 10114
+      },
+      {
+        "events": {},
+        "guards": 9607,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 100143,
+        "peak": 149620,
+        "ticks": 9606
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21763,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 73914,
+        "peak": 172419,
+        "ticks": 21762
+      },
+      {
+        "events": {},
+        "guards": 10212,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 88956,
+        "peak": 128470,
+        "ticks": 10211
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15973,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 97803,
+        "peak": 141780,
+        "ticks": 15972
+      }
+    ],
+    "label": "c135-carbine-s1-18",
+    "results": "27b639e2f0768c2c1c9e6d236932e162b45c6f50226bb60d7a4dec2ecfa0f9a1",
+    "run": "m3-c135-carbine-s1-18-20261231T015449397941Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FIRE_MARGIN": 110,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "4ad84ad584f7346084a1429961468c95ce562e3a716955a7ef38b24449ee5572",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100143,
+      "mirror_wins": 0,
+      "peak": 172419,
+      "ticks": 84094,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18834,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 88144,
+        "peak": 140679,
+        "ticks": 18833
+      },
+      {
+        "events": {},
+        "guards": 9628,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97045,
+        "peak": 160722,
+        "ticks": 9627
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17478,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 94688,
+        "peak": 150936,
+        "ticks": 17477
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19333,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77100,
+        "peak": 176227,
+        "ticks": 19332
+      },
+      {
+        "events": {},
+        "guards": 7120,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 102355,
+        "peak": 134175,
+        "ticks": 7119
+      },
+      {
+        "events": {},
+        "guards": 10078,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 96833,
+        "peak": 142333,
+        "ticks": 10077
+      }
+    ],
+    "label": "c135-carbine-s1-19",
+    "results": "f806c5efb87726e7581c3c9c0289be230bf5e8037865cd1a134cf4308afa75df",
+    "run": "m3-c135-carbine-s1-19-20261231T015700384431Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FIRE_MARGIN": 160,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "6bdf5aaf1cfadd1a067098778676e30ea3c9a837e6a113208647ba52328f2500",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102355,
+      "mirror_wins": 0,
+      "peak": 176227,
+      "ticks": 82465,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9883,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 103624,
+        "peak": 134683,
+        "ticks": 9882
+      },
+      {
+        "events": {},
+        "guards": 11247,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97064,
+        "peak": 159710,
+        "ticks": 11246
+      },
+      {
+        "events": {},
+        "guards": 9144,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106050,
+        "peak": 149110,
+        "ticks": 9143
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15494,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 80030,
+        "peak": 172978,
+        "ticks": 15493
+      },
+      {
+        "events": {},
+        "guards": 9461,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 87684,
+        "peak": 126242,
+        "ticks": 9460
+      },
+      {
+        "events": {},
+        "guards": 9802,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 97126,
+        "peak": 141225,
+        "ticks": 9801
+      }
+    ],
+    "label": "c135-carbine-s1-20",
+    "results": "9749bf9b285236ec343d2d5a4f148ffe1bbf0b52bb20c725582b1b6ec92d11ea",
+    "run": "m3-c135-carbine-s1-20-20261231T015920751463Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FIRE_MARGIN": 50,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "8f5ce5eee40303948f3d63d3975b3d8ffe8dc53c9151a77a32c673e9840d8578",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106050,
+      "mirror_wins": 0,
+      "peak": 172978,
+      "ticks": 65025,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100017,
+        "peak": 135139,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 94913,
+        "peak": 168544,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106091,
+        "peak": 150789,
+        "ticks": 8417
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20760,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78111,
+        "peak": 174198,
+        "ticks": 20759
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97834,
+        "peak": 130314,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95226,
+        "peak": 141595,
+        "ticks": 9323
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17630,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 108416,
+        "peak": 168346,
+        "ticks": 17629
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105106,
+        "peak": 135773,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9347,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98611,
+        "peak": 129037,
+        "ticks": 9346
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102842,
+        "peak": 150444,
+        "ticks": 8574
+      }
+    ],
+    "label": "c135-carbine-s2-05",
+    "results": "18ebc2b144c77de74caef01b4a7d85b2039694a474f20c35bc49f542343bfd32",
+    "run": "m3-c135-carbine-s2-05-20261231T020109855987Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 4,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "b325325d219e1b1904a4a7e7dced7ac8db6cbc8d2ae9e96151098ec899e103e3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108416,
+      "mirror_wins": 0,
+      "peak": 174198,
+      "ticks": 113052,
+      "total": 10,
+      "wins": 8
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 9883,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 103624,
+        "peak": 134683,
+        "ticks": 9882
+      },
+      {
+        "events": {},
+        "guards": 11247,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97064,
+        "peak": 159710,
+        "ticks": 11246
+      },
+      {
+        "events": {},
+        "guards": 9144,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106050,
+        "peak": 149110,
+        "ticks": 9143
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15494,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 80030,
+        "peak": 172978,
+        "ticks": 15493
+      },
+      {
+        "events": {},
+        "guards": 9461,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 87684,
+        "peak": 126242,
+        "ticks": 9460
+      },
+      {
+        "events": {},
+        "guards": 9802,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 97126,
+        "peak": 141225,
+        "ticks": 9801
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19630,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 90064,
+        "peak": 135012,
+        "ticks": 19629
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105106,
+        "peak": 135773,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 8750,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 104254,
+        "peak": 129411,
+        "ticks": 8749
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102842,
+        "peak": 150444,
+        "ticks": 8574
+      }
+    ],
+    "label": "c135-carbine-s2-20",
+    "results": "24b9bf80dc03866599213abbdbffc6c6e58aee71d29447274ee8ee93b7f30f67",
+    "run": "m3-c135-carbine-s2-20-20261231T020406899644Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FIRE_MARGIN": 50,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 2,
+      "variant": 20
+    },
+    "sha256": "8f5ce5eee40303948f3d63d3975b3d8ffe8dc53c9151a77a32c673e9840d8578",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106050,
+      "mirror_wins": 0,
+      "peak": 172978,
+      "ticks": 111200,
+      "total": 10,
+      "wins": 8
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104525,
+        "peak": 153712,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 98268,
+        "peak": 174350,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91281,
+        "peak": 156403,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77849,
+        "peak": 177544,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99778,
+        "peak": 129874,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95904,
+        "peak": 150026,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114665,
+        "peak": 144327,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105103,
+        "peak": 135764,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 97051,
+        "peak": 149478,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102837,
+        "peak": 150441,
+        "ticks": 8574
+      }
+    ],
+    "label": "c135-carbine-s2-02",
+    "results": "4cf89b827fbb7fff3cd68e855bbdc5120d2e3ad95d90887e60d4b3c10ba0f251",
+    "run": "m3-c135-carbine-s2-02-20261231T020636249422Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 0,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "cf32c1926010a273aa8ade126e3972a9b5236bdcd5ebb69b55cdc13b5b4bc8bc",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114665,
+      "mirror_wins": 0,
+      "peak": 177544,
+      "ticks": 154787,
+      "total": 10,
+      "wins": 8
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 9332,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 102559,
+        "peak": 135139,
+        "ticks": 9331
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19589,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 77394,
+        "peak": 160363,
+        "ticks": 19588
+      },
+      {
+        "events": {},
+        "guards": 7798,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106730,
+        "peak": 149128,
+        "ticks": 7797
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20683,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 76929,
+        "peak": 170598,
+        "ticks": 20682
+      },
+      {
+        "events": {},
+        "guards": 7107,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 100751,
+        "peak": 126874,
+        "ticks": 7106
+      },
+      {
+        "events": {},
+        "guards": 11260,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 94268,
+        "peak": 141595,
+        "ticks": 11259
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17719,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 90604,
+        "peak": 135012,
+        "ticks": 17718
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105106,
+        "peak": 135773,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 8981,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 99860,
+        "peak": 146328,
+        "ticks": 8980
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102842,
+        "peak": 150444,
+        "ticks": 8574
+      }
+    ],
+    "label": "c135-carbine-s2-06",
+    "results": "74d503437f6ce993030a36a48a0f989f11c1f15e3efc52bbc79beb6326fe044b",
+    "run": "m3-c135-carbine-s2-06-20261231T021017253467Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 5,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 2,
+      "variant": 6
+    },
+    "sha256": "626bcad6de75fd583fb5d6f485b7d1c599ac2166e0a025e7c6eb72e44d6b21bd",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106730,
+      "mirror_wins": 0,
+      "peak": 170598,
+      "ticks": 120258,
+      "total": 10,
+      "wins": 7
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20012,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 86722,
+        "peak": 138472,
+        "ticks": 20011
+      },
+      {
+        "events": {},
+        "guards": 10133,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 96999,
+        "peak": 158551,
+        "ticks": 10132
+      },
+      {
+        "events": {},
+        "guards": 8915,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 105903,
+        "peak": 152793,
+        "ticks": 8914
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21850,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 80318,
+        "peak": 159797,
+        "ticks": 21849
+      },
+      {
+        "events": {},
+        "guards": 7561,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99175,
+        "peak": 129328,
+        "ticks": 7560
+      },
+      {
+        "events": {},
+        "guards": 9641,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 97227,
+        "peak": 147039,
+        "ticks": 9640
+      },
+      {
+        "events": {},
+        "guards": 10562,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 104440,
+        "peak": 140688,
+        "ticks": 10561
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 106234,
+        "peak": 136913,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 8205,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 103153,
+        "peak": 134017,
+        "ticks": 8204
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 103868,
+        "peak": 151280,
+        "ticks": 8574
+      }
+    ],
+    "label": "c135-carbine-s2-10",
+    "results": "75c1eaac3dbbf11ac3e326b2885f8500ffc379f69f531c3ca93e4e394edb8a5d",
+    "run": "m3-c135-carbine-s2-10-20261231T021313254668Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 24,
+        "REST": 2
+      },
+      "stage": 2,
+      "variant": 10
+    },
+    "sha256": "6b97ec44c6f75185054e26f56d9841e9cf411beba979fcb88b7dbfbb73d733ba",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106234,
+      "mirror_wins": 0,
+      "peak": 159797,
+      "ticks": 114668,
+      "total": 10,
+      "wins": 8
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104573,
+        "peak": 158654,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 113214,
+        "peak": 160424,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105799,
+        "peak": 153440,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116370,
+        "peak": 180566,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92847,
+        "peak": 154472,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100181,
+        "peak": 166161,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 90036,
+        "peak": 152457,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75532,
+        "peak": 150091,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88684,
+        "peak": 157766,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86506,
+        "peak": 132748,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88620,
+        "peak": 154950,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88750,
+        "peak": 153104,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97434,
+        "peak": 157018,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 93031,
+        "peak": 142351,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 98143,
+        "peak": 150909,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80608,
+        "peak": 141292,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87784,
+        "peak": 152573,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85838,
+        "peak": 145449,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104525,
+        "peak": 153712,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 98268,
+        "peak": 174350,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 91281,
+        "peak": 156403,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77849,
+        "peak": 177544,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99778,
+        "peak": 129874,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95904,
+        "peak": 150026,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114665,
+        "peak": 144327,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105103,
+        "peak": 135764,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 97051,
+        "peak": 149478,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102837,
+        "peak": 150441,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 104124,
+        "peak": 141084,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 106342,
+        "peak": 143648,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97604,
+        "peak": 135509,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114442,
+        "peak": 152067,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 98912,
+        "peak": 132895,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 96024,
+        "peak": 157869,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 107134,
+        "peak": 145749,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103841,
+        "peak": 162420,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93728,
+        "peak": 144742,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83481,
+        "peak": 148679,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 88006,
+        "peak": 137996,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 90940,
+        "peak": 152702,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 94975,
+        "peak": 148815,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102626,
+        "peak": 133846,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94791,
+        "peak": 163777,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66533,
+        "peak": 110197,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 102235,
+        "peak": 155234,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 97996,
+        "peak": 139376,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101664,
+        "peak": 162213,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 97205,
+        "peak": 154098,
+        "ticks": 8020
+      }
+    ],
+    "label": "c135-carbine-s3-02",
+    "results": "8d582040408c9a0826dacd84669972e4baf4b47492f598d51017c968406beaea",
+    "run": "m3-c135-carbine-s3-02-20261231T021627664179Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 0,
+        "FOCUS_FRAMES": 24,
+        "REST": 0
+      },
+      "stage": 3,
+      "variant": 2
+    },
+    "sha256": "cf32c1926010a273aa8ade126e3972a9b5236bdcd5ebb69b55cdc13b5b4bc8bc",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116370,
+      "mirror_wins": 0,
+      "peak": 180566,
+      "ticks": 522506,
+      "total": 48,
+      "wins": 45
+    }
+  },
+  {
+    "change": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 105395,
+        "peak": 159588,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 114263,
+        "peak": 161163,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 106640,
+        "peak": 154359,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 117157,
+        "peak": 181430,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 93621,
+        "peak": 155321,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100931,
+        "peak": 167004,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 91105,
+        "peak": 153226,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 76257,
+        "peak": 150822,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 89166,
+        "peak": 158535,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 87651,
+        "peak": 133496,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 89428,
+        "peak": 155721,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 89665,
+        "peak": 153816,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 98448,
+        "peak": 157865,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 94028,
+        "peak": 143198,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 98751,
+        "peak": 151714,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 81339,
+        "peak": 142057,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 88551,
+        "peak": 153361,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 86696,
+        "peak": 146273,
+        "ticks": 8061
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20012,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 86722,
+        "peak": 138472,
+        "ticks": 20011
+      },
+      {
+        "events": {},
+        "guards": 10133,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 96999,
+        "peak": 158551,
+        "ticks": 10132
+      },
+      {
+        "events": {},
+        "guards": 8915,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 105903,
+        "peak": 152793,
+        "ticks": 8914
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21850,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 80318,
+        "peak": 159797,
+        "ticks": 21849
+      },
+      {
+        "events": {},
+        "guards": 7561,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99175,
+        "peak": 129328,
+        "ticks": 7560
+      },
+      {
+        "events": {},
+        "guards": 9641,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 97227,
+        "peak": 147039,
+        "ticks": 9640
+      },
+      {
+        "events": {},
+        "guards": 10562,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 104440,
+        "peak": 140688,
+        "ticks": 10561
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 106234,
+        "peak": 136913,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 8205,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 103153,
+        "peak": 134017,
+        "ticks": 8204
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 103868,
+        "peak": 151280,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 104925,
+        "peak": 142233,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 107314,
+        "peak": 144571,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 98177,
+        "peak": 136329,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 115570,
+        "peak": 152830,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 100057,
+        "peak": 133835,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 96801,
+        "peak": 158828,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 107783,
+        "peak": 146708,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 104880,
+        "peak": 163341,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 94466,
+        "peak": 145564,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 84115,
+        "peak": 149467,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 88315,
+        "peak": 138799,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 91897,
+        "peak": 153511,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 95517,
+        "peak": 149660,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 103731,
+        "peak": 134609,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 95269,
+        "peak": 164521,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66650,
+        "peak": 110848,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 103226,
+        "peak": 156005,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 98493,
+        "peak": 140124,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 102490,
+        "peak": 163003,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 98035,
+        "peak": 154844,
+        "ticks": 8020
+      }
+    ],
+    "label": "c135-carbine-s3-10",
+    "results": "cd147318ddd8e5caaa4a86aaacd694f156ef3b0776f63d42d75e23a640d8f1ad",
+    "run": "m3-c135-carbine-s3-10-20261231T022621924299Z",
+    "settings": {
+      "design": "57406b4eee266f81141abb3c39a1033e1df1a9cef1405f0a342372d23f8a0009",
+      "settings": {
+        "COLUMN_AIM": 1,
+        "FOCUS_FRAMES": 24,
+        "REST": 2
+      },
+      "stage": 3,
+      "variant": 10
+    },
+    "sha256": "6b97ec44c6f75185054e26f56d9841e9cf411beba979fcb88b7dbfbb73d733ba",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 117157,
+      "mirror_wins": 0,
+      "peak": 181430,
+      "ticks": 482387,
+      "total": 48,
+      "wins": 45
+    }
+  }
+]

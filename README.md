@@ -1,8 +1,8 @@
 # 绯隼 AI · Scarlet Kestrel
 
-**M3 三阵营开发进行中。** [C120 全量战报](experiments/m3/c120/index.html) 在 8 张开发图使用同一模块完成 864 局，840 胜。SkyLyn 432/432，VERA 408/432，美军镜像 96/96。各组至少 37 胜，尚未冻结。详见 [跨阵营实验](docs/M3.md)、[迭代记录](experiments/m3/README.md) 和 [进度交接](STATUS.md)。
+**M3 三阵营开发进行中。** [C138 全量战报](experiments/m3/c138/index.html) 在 8 张开发图使用同一模块完成 864 局，858 胜。SkyLyn 432/432，VERA 426/432，美军镜像 96/96。各组至少 45 胜，尚未冻结。详见 [跨阵营实验](docs/M3.md)、[迭代记录](experiments/m3/README.md) 和 [进度交接](STATUS.md)。
 
-构建后用 `node tests/suite.mjs --history` 验证当前模块和单独保留的历史试验。用 `python -X utf8 -m tools.m3_provenance runs/m3-c120-matrix-20261230T234733789058Z m3-c120 --unified` 对照 Git、原始日志、环境和控制权。自我博弈只用于诊断，不混入 VERA 或 SkyLyn 赛程。
+构建后用 `node tests/suite.mjs --history` 验证当前模块和单独保留的历史试验。用 `python -X utf8 -m tools.m3_provenance runs/m3-c138-matrix-20261231T010839145786Z m3-c138 --unified` 对照 Git、原始日志、环境和控制权。自我博弈只用于诊断，不混入 VERA 或 SkyLyn 赛程。
 
 **0.2.1 · P56 已在开发集取得 96/96 胜。** 在原版《尤里的复仇》1.001 的美军镜像赛程上，VERA AI 与 SkyLyn Experimental 0.1.3 均为 48 胜、0 负、0 超时。8 张图全部双起点全胜。所有 969,383 步均通过独立复跑和重放核验。独立地图和其他阵营尚未验收。
 

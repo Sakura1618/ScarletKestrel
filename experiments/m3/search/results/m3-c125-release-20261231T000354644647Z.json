@@ -1,0 +1,645 @@
+{
+  "design": {
+    "base": {
+      "RESUME": 36,
+      "STEP": 132
+    },
+    "groups": "AS",
+    "label": "c125-release",
+    "perfect_tiebreak": true,
+    "question": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "49,50,51,52,53,54"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,3,4,37,38,49,50,51,52,53,54,65,66"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "STEP": 24
+      },
+      {
+        "STEP": 36
+      },
+      {
+        "STEP": 48
+      },
+      {
+        "STEP": 60
+      },
+      {
+        "STEP": 72
+      },
+      {
+        "STEP": 84
+      },
+      {
+        "STEP": 96
+      },
+      {
+        "STEP": 108
+      },
+      {
+        "STEP": 120
+      },
+      {
+        "STEP": 144
+      },
+      {
+        "STEP": 156
+      },
+      {
+        "STEP": 168
+      },
+      {
+        "STEP": 180
+      },
+      {
+        "STEP": 192
+      },
+      {
+        "STEP": 204
+      },
+      {
+        "STEP": 216
+      },
+      {
+        "STEP": 240
+      },
+      {
+        "STEP": 264
+      },
+      {
+        "STEP": 300
+      },
+      {
+        "RESUME": 12
+      },
+      {
+        "RESUME": 24
+      },
+      {
+        "RESUME": 48
+      },
+      {
+        "RESUME": 60
+      },
+      {
+        "RESUME": 96
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        20,
+        7,
+        17,
+        0,
+        10
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 20,
+          "params": {
+            "RESUME": 12,
+            "STEP": 132
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-21-20261231T003914347208Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            46948
+          ],
+          "sha": "642685cd69d8af7839c00a8dd0e729250bb39cdabec04d44804c5be7ba5b373e"
+        },
+        {
+          "index": 7,
+          "params": {
+            "RESUME": 36,
+            "STEP": 96
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-08-20261231T001543280358Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            46996
+          ],
+          "sha": "158a34882c958a545aa5a33937280d724300680e406d3672e2e1aa569d9b26ce"
+        },
+        {
+          "index": 17,
+          "params": {
+            "RESUME": 36,
+            "STEP": 240
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-18-20261231T003325478573Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            47204
+          ],
+          "sha": "0431d4e7696f707a378825d8dd4ecd2aec43dd74366631e996bfbfa392810685"
+        },
+        {
+          "index": 0,
+          "params": {
+            "RESUME": 36,
+            "STEP": 132
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-01-20261231T000401709537Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            47676
+          ],
+          "sha": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa"
+        },
+        {
+          "index": 10,
+          "params": {
+            "RESUME": 36,
+            "STEP": 144
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-11-20261231T002010010769Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            48116
+          ],
+          "sha": "09e8107d62f4bbc159449bf2617779ee8d833c38901ded3dda35fe047a402d06"
+        },
+        {
+          "index": 16,
+          "params": {
+            "RESUME": 36,
+            "STEP": 216
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-17-20261231T003140556900Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            50718
+          ],
+          "sha": "8f201487e7941296df0cb5049466e74fdc9aee707666daf58ba4008e84f5ed25"
+        },
+        {
+          "index": 9,
+          "params": {
+            "RESUME": 36,
+            "STEP": 120
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-10-20261231T001837683132Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            38445
+          ],
+          "sha": "b456ebf7df490664d2787cf81461191f4773eaf32ac3bac348fb98bd47bc9889"
+        },
+        {
+          "index": 18,
+          "params": {
+            "RESUME": 36,
+            "STEP": 264
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-19-20261231T003515835896Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            38467
+          ],
+          "sha": "1d6d47a6b861126cda6a83d7ae92f857bc1587434b8376c7e694deacb8a5fb17"
+        },
+        {
+          "index": 8,
+          "params": {
+            "RESUME": 36,
+            "STEP": 108
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-09-20261231T001700984646Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            38557
+          ],
+          "sha": "9412194b45498fe1e789fddb25fd7115c996431885afedc30db845d6d24008c7"
+        },
+        {
+          "index": 5,
+          "params": {
+            "RESUME": 36,
+            "STEP": 72
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-06-20261231T001219382893Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            38726
+          ],
+          "sha": "8c5e73af898c0739f4404f0d07a2a549a66fe2b090dc2776e652f6cfa2dad56a"
+        },
+        {
+          "index": 23,
+          "params": {
+            "RESUME": 60,
+            "STEP": 132
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-24-20261231T004531271338Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            39666
+          ],
+          "sha": "20ff5a3a8d4b4cd47e3e5414d2e863b0ef4a5708221a87c5bd87d1708f27b921"
+        },
+        {
+          "index": 22,
+          "params": {
+            "RESUME": 48,
+            "STEP": 132
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-23-20261231T004320663374Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40204
+          ],
+          "sha": "b1eacfe99505e3c1fe6f0c791155163ec4ab21a087bc4e52d8da2bc30ba524ab"
+        },
+        {
+          "index": 3,
+          "params": {
+            "RESUME": 36,
+            "STEP": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-04-20261231T000856002940Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40229
+          ],
+          "sha": "a56a3237e36e9a9b8f203b575354833acedca61df6838f47401dff0ed4a54189"
+        },
+        {
+          "index": 19,
+          "params": {
+            "RESUME": 36,
+            "STEP": 300
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-20-20261231T003729199660Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40485
+          ],
+          "sha": "18ec83977527544e82fd3dc4078b9815931445e1c2b2278950ef7e78d52c1399"
+        },
+        {
+          "index": 15,
+          "params": {
+            "RESUME": 36,
+            "STEP": 204
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-16-20261231T003012702410Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            42924
+          ],
+          "sha": "4859467f89f1e02b43d3e2411b360a8dd6b93805a1eec22ea05fce9596304b11"
+        },
+        {
+          "index": 13,
+          "params": {
+            "RESUME": 36,
+            "STEP": 180
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-14-20261231T002600505194Z",
+          "score": [
+            0,
+            -3,
+            0,
+            30933
+          ],
+          "sha": "766d7050fbeeb473e43b4e5027792ffa78b7c7dd08908dca86bd420e1012ea12"
+        },
+        {
+          "index": 24,
+          "params": {
+            "RESUME": 96,
+            "STEP": 132
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-25-20261231T004758838439Z",
+          "score": [
+            0,
+            -3,
+            0,
+            31023
+          ],
+          "sha": "14751a4d90fb550819b3ec7dd6edb08bafcb6b18768d4407602a611ff3b01a68"
+        },
+        {
+          "index": 4,
+          "params": {
+            "RESUME": 36,
+            "STEP": 60
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-05-20261231T001045891099Z",
+          "score": [
+            0,
+            -3,
+            0,
+            31053
+          ],
+          "sha": "807371066222f514fe5e364dd784d5d959f0bacb7ef5d9f1fb450b1139674c35"
+        },
+        {
+          "index": 21,
+          "params": {
+            "RESUME": 24,
+            "STEP": 132
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-22-20261231T004103329430Z",
+          "score": [
+            0,
+            -3,
+            0,
+            31143
+          ],
+          "sha": "9618ef5f11f060b9d7fe4a5d013b3f391f1f087a5060ecf77cd7b0176a279eef"
+        },
+        {
+          "index": 6,
+          "params": {
+            "RESUME": 36,
+            "STEP": 84
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-07-20261231T001348111706Z",
+          "score": [
+            0,
+            -3,
+            0,
+            31173
+          ],
+          "sha": "df70f857721247fd252c5c3e767ccef339207579af58a7918a29dba057686246"
+        },
+        {
+          "index": 2,
+          "params": {
+            "RESUME": 36,
+            "STEP": 36
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-03-20261231T000715633588Z",
+          "score": [
+            0,
+            -3,
+            0,
+            31263
+          ],
+          "sha": "c4639e89467e9035e65f4a9a143bec560b671c70b6dc102c9f7431df83ab6baf"
+        },
+        {
+          "index": 1,
+          "params": {
+            "RESUME": 36,
+            "STEP": 24
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-02-20261231T000519486473Z",
+          "score": [
+            0,
+            -3,
+            0,
+            31293
+          ],
+          "sha": "a18558c29c7287205f5ca425007df6fc34da900c95c4ab20440fadd61009a75b"
+        },
+        {
+          "index": 11,
+          "params": {
+            "RESUME": 36,
+            "STEP": 156
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-12-20261231T002151013032Z",
+          "score": [
+            0,
+            -3,
+            0,
+            31383
+          ],
+          "sha": "8da3803f2c7b352aea20d6937ff6f469b4fa9cd750e9476797eacc11a37a7bec"
+        },
+        {
+          "index": 12,
+          "params": {
+            "RESUME": 36,
+            "STEP": 168
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-13-20261231T002358245334Z",
+          "score": [
+            0,
+            -3,
+            0,
+            31383
+          ],
+          "sha": "3be96b62e7c2bae4276342c7331a63bca4ef43006184d67ddfce29b14ed5c64f"
+        },
+        {
+          "index": 14,
+          "params": {
+            "RESUME": 36,
+            "STEP": 192
+          },
+          "prior_perfect": true,
+          "run": "m3-c125-release-s1-15-20261231T002815821908Z",
+          "score": [
+            0,
+            -3,
+            0,
+            31563
+          ],
+          "sha": "de12dca7b2cccb183f12cc0903b19d318a4e9ced98d6ba0fed263005b046001f"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0,
+        7
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "RESUME": 36,
+            "STEP": 132
+          },
+          "prior_perfect": false,
+          "run": "m3-c125-release-s2-01-20261231T005638024211Z",
+          "score": [
+            0,
+            -13,
+            -6,
+            117641
+          ],
+          "sha": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa"
+        },
+        {
+          "index": 7,
+          "params": {
+            "RESUME": 36,
+            "STEP": 96
+          },
+          "prior_perfect": false,
+          "run": "m3-c125-release-s2-08-20261231T005156803535Z",
+          "score": [
+            0,
+            -12,
+            -5,
+            104540
+          ],
+          "sha": "158a34882c958a545aa5a33937280d724300680e406d3672e2e1aa569d9b26ce"
+        },
+        {
+          "index": 20,
+          "params": {
+            "RESUME": 12,
+            "STEP": 132
+          },
+          "prior_perfect": false,
+          "run": "m3-c125-release-s2-21-20261231T004938384588Z",
+          "score": [
+            0,
+            -12,
+            -5,
+            104868
+          ],
+          "sha": "642685cd69d8af7839c00a8dd0e729250bb39cdabec04d44804c5be7ba5b373e"
+        },
+        {
+          "index": 17,
+          "params": {
+            "RESUME": 36,
+            "STEP": 240
+          },
+          "prior_perfect": false,
+          "run": "m3-c125-release-s2-18-20261231T005431912700Z",
+          "score": [
+            0,
+            -12,
+            -5,
+            105377
+          ],
+          "sha": "0431d4e7696f707a378825d8dd4ecd2aec43dd74366631e996bfbfa392810685"
+        },
+        {
+          "index": 10,
+          "params": {
+            "RESUME": 36,
+            "STEP": 144
+          },
+          "prior_perfect": false,
+          "run": "m3-c125-release-s2-11-20261231T005836230963Z",
+          "score": [
+            0,
+            -12,
+            -5,
+            106443
+          ],
+          "sha": "09e8107d62f4bbc159449bf2617779ee8d833c38901ded3dda35fe047a402d06"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "RESUME": 36,
+            "STEP": 132
+          },
+          "prior_perfect": false,
+          "run": "m3-c125-release-s3-01-20261231T010049020949Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            355172
+          ],
+          "sha": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa"
+        },
+        {
+          "index": 7,
+          "params": {
+            "RESUME": 36,
+            "STEP": 96
+          },
+          "prior_perfect": false,
+          "run": "m3-c125-release-s3-08-20261231T010511014996Z",
+          "score": [
+            0,
+            -46,
+            -22,
+            342071
+          ],
+          "sha": "158a34882c958a545aa5a33937280d724300680e406d3672e2e1aa569d9b26ce"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c125-release-20261231T000354644647Z"
+}

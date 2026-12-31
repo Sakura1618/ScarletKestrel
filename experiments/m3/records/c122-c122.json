@@ -1,0 +1,6782 @@
+[
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9254,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 149386,
+        "peak": 222813,
+        "ticks": 9253
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29932,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 154698,
+        "peak": 204176,
+        "ticks": 29931
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12224,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 131014,
+        "peak": 192207,
+        "ticks": 12223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31216,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 169131,
+        "peak": 240180,
+        "ticks": 31215
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9014,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 143567,
+        "peak": 209157,
+        "ticks": 9013
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8896,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131860,
+        "peak": 217319,
+        "ticks": 8895
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8500,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 118954,
+        "peak": 202567,
+        "ticks": 8499
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10128,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 123218,
+        "peak": 197594,
+        "ticks": 10127
+      },
+      {
+        "events": {},
+        "guards": 18509,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 162161,
+        "peak": 211515,
+        "ticks": 18508
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8122,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125173,
+        "peak": 183887,
+        "ticks": 8121
+      },
+      {
+        "events": {},
+        "guards": 9892,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 101283,
+        "peak": 146178,
+        "ticks": 9891
+      },
+      {
+        "events": {},
+        "guards": 19835,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 72894,
+        "peak": 110588,
+        "ticks": 19834
+      }
+    ],
+    "label": "c122-guards-s1-01",
+    "results": "a4325d17744b65bdda86ab4be9f7b27c58f39a54a0fb3578bf94ff3e66f2a68f",
+    "run": "m3-c122-guards-s1-01-20261230T234752713597Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "b97fa3d291242ac16e38a2edf04343d0545d073bb09722ff5008b0f43d46917b",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 169131,
+      "mirror_wins": 0,
+      "peak": 240180,
+      "ticks": 175510,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9672,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 129590,
+        "peak": 188290,
+        "ticks": 9671
+      },
+      {
+        "events": {},
+        "guards": 28988,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 161502,
+        "peak": 213992,
+        "ticks": 28987
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11857,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 144442,
+        "peak": 212785,
+        "ticks": 11856
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23875,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 148862,
+        "peak": 184471,
+        "ticks": 23874
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11817,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 120140,
+        "peak": 140977,
+        "ticks": 11816
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9468,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 124739,
+        "peak": 168535,
+        "ticks": 9467
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6855,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 112739,
+        "peak": 153621,
+        "ticks": 6854
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22113,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 94839,
+        "peak": 145759,
+        "ticks": 22112
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19578,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 152455,
+        "peak": 185533,
+        "ticks": 19577
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7357,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 110290,
+        "peak": 167579,
+        "ticks": 7356
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6797,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 87639,
+        "peak": 113167,
+        "ticks": 6796
+      },
+      {
+        "events": {},
+        "guards": 26132,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 73652,
+        "peak": 124095,
+        "ticks": 26131
+      }
+    ],
+    "label": "c122-guards-s1-02",
+    "results": "ab6b8668109cd9a13c6f9fd0c2b2fe418c623c947d675c761295b8e211009187",
+    "run": "m3-c122-guards-s1-02-20261230T235031322282Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 18,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "659219e1dae7cb93adaecd5b914cfda54d60d7e955bdf65f556e7b08035413e8",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 161502,
+      "mirror_wins": 0,
+      "peak": 213992,
+      "ticks": 184497,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10311,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 143989,
+        "peak": 226645,
+        "ticks": 10310
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29329,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 148161,
+        "peak": 182963,
+        "ticks": 29328
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8442,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 131754,
+        "peak": 186257,
+        "ticks": 8441
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22323,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 145671,
+        "peak": 182763,
+        "ticks": 22322
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7425,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 125621,
+        "peak": 163928,
+        "ticks": 7424
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "SY038",
+        "outcome": "timeout",
+        "p99": 94667,
+        "peak": 183184,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6866,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 113132,
+        "peak": 172424,
+        "ticks": 6865
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22909,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 117207,
+        "peak": 162671,
+        "ticks": 22908
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27205,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 158761,
+        "peak": 194347,
+        "ticks": 27204
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7503,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 109863,
+        "peak": 143835,
+        "ticks": 7502
+      },
+      {
+        "events": {},
+        "guards": 6223,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 93214,
+        "peak": 120225,
+        "ticks": 6222
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23965,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 78077,
+        "peak": 107963,
+        "ticks": 23964
+      }
+    ],
+    "label": "c122-guards-s1-03",
+    "results": "ee9fc0f1e2b26ddcc5462ed0360ba3191d656e2b75dc7a391115848532c682de",
+    "run": "m3-c122-guards-s1-03-20261230T235323071105Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 22,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "a2e62321e71ed7116eb6e9677812714ab257709feec05678b34b0d53cebe81d7",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 5,
+            "timeout": 1,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 158761,
+      "mirror_wins": 0,
+      "peak": 226645,
+      "ticks": 212490,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8199,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 124984,
+        "peak": 192067,
+        "ticks": 8198
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21908,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 155216,
+        "peak": 186495,
+        "ticks": 21907
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8041,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 127891,
+        "peak": 166699,
+        "ticks": 8040
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25930,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 140181,
+        "peak": 172082,
+        "ticks": 25929
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7808,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 120508,
+        "peak": 169491,
+        "ticks": 7807
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8512,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 120144,
+        "peak": 181800,
+        "ticks": 8511
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7026,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 116709,
+        "peak": 151384,
+        "ticks": 7025
+      },
+      {
+        "events": {},
+        "guards": 20918,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 112737,
+        "peak": 156741,
+        "ticks": 20917
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24854,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 150263,
+        "peak": 178734,
+        "ticks": 24853
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8229,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 121896,
+        "peak": 162882,
+        "ticks": 8228
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 100107,
+        "peak": 130694,
+        "ticks": 6291
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8406,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 79858,
+        "peak": 120331,
+        "ticks": 8405
+      }
+    ],
+    "label": "c122-guards-s1-04",
+    "results": "e6854b22d271551856938adb0499a99ddd1859f156875d786515462e0b9df2cd",
+    "run": "m3-c122-guards-s1-04-20261230T235620883307Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 24,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "779275e17fb86a4c49169afa08517e3733c1871644ac10e6324efc9cf6c69345",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 155216,
+      "mirror_wins": 0,
+      "peak": 192067,
+      "ticks": 156111,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10312,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 160483,
+        "peak": 204789,
+        "ticks": 10311
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27749,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 153469,
+        "peak": 181459,
+        "ticks": 27748
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7130,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 124872,
+        "peak": 166118,
+        "ticks": 7129
+      },
+      {
+        "events": {},
+        "guards": 13844,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 157568,
+        "peak": 196451,
+        "ticks": 13843
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7808,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 124508,
+        "peak": 168792,
+        "ticks": 7807
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7044,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131167,
+        "peak": 184936,
+        "ticks": 7043
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8395,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 120686,
+        "peak": 162227,
+        "ticks": 8394
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10577,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 111117,
+        "peak": 181519,
+        "ticks": 10576
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25599,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 166292,
+        "peak": 212535,
+        "ticks": 25598
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7327,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 117675,
+        "peak": 150903,
+        "ticks": 7326
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10809,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 90763,
+        "peak": 131164,
+        "ticks": 10808
+      },
+      {
+        "events": {},
+        "guards": 11967,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 94630,
+        "peak": 168873,
+        "ticks": 11966
+      }
+    ],
+    "label": "c122-guards-s1-05",
+    "results": "ac69401abc78d03d6ca61207bdfc2f010d9613da116b78324244949d4e998e6a",
+    "run": "m3-c122-guards-s1-05-20261230T235835126713Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 26,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "ff6e13bf8a7dda68043f629e22ea975dd4f0b16873eaab4bc3dcde8e2daa84d6",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 166292,
+      "mirror_wins": 0,
+      "peak": 212535,
+      "ticks": 148549,
+      "total": 12,
+      "wins": 10
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12346,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 180582,
+        "peak": 225435,
+        "ticks": 12345
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7974,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 134117,
+        "peak": 186162,
+        "ticks": 7973
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7828,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 137373,
+        "peak": 205845,
+        "ticks": 7827
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10151,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 132935,
+        "peak": 173547,
+        "ticks": 10150
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8780,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 129501,
+        "peak": 175438,
+        "ticks": 8779
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7868,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 126618,
+        "peak": 180567,
+        "ticks": 7867
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8501,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 113462,
+        "peak": 159073,
+        "ticks": 8500
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 26226,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 124184,
+        "peak": 177705,
+        "ticks": 26225
+      },
+      {
+        "events": {},
+        "guards": 16883,
+        "key": "SY049",
+        "outcome": "win",
+        "p99": 133383,
+        "peak": 193825,
+        "ticks": 16882
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8366,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 128556,
+        "peak": 165855,
+        "ticks": 8365
+      },
+      {
+        "events": {},
+        "guards": 8119,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 91154,
+        "peak": 132077,
+        "ticks": 8118
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20467,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 80090,
+        "peak": 130806,
+        "ticks": 20466
+      }
+    ],
+    "label": "c122-guards-s1-06",
+    "results": "5334f32f4f0d7c46d92696cfe6f517b4129373a82e38201b522c74b29a2773ff",
+    "run": "m3-c122-guards-s1-06-20261231T000100437322Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 28,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "6c3cc92845b34d70b32eed95d36600be85464c886958ac1eb04571ce9a59d548",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 180582,
+      "mirror_wins": 0,
+      "peak": 225435,
+      "ticks": 143497,
+      "total": 12,
+      "wins": 10
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9937,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 138658,
+        "peak": 184443,
+        "ticks": 9936
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 34203,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 160224,
+        "peak": 193457,
+        "ticks": 34202
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10182,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 128845,
+        "peak": 182618,
+        "ticks": 10181
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11201,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 130519,
+        "peak": 185081,
+        "ticks": 11200
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7753,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 123678,
+        "peak": 193860,
+        "ticks": 7752
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8514,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 126154,
+        "peak": 192306,
+        "ticks": 8513
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11342,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 112785,
+        "peak": 165678,
+        "ticks": 11341
+      },
+      {
+        "events": {},
+        "guards": 23573,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 95999,
+        "peak": 193967,
+        "ticks": 23572
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 30466,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 157371,
+        "peak": 203908,
+        "ticks": 30465
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8226,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 129107,
+        "peak": 160872,
+        "ticks": 8225
+      },
+      {
+        "events": {},
+        "guards": 7998,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 91263,
+        "peak": 136591,
+        "ticks": 7997
+      },
+      {
+        "events": {},
+        "guards": 27231,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 106644,
+        "peak": 146159,
+        "ticks": 27230
+      }
+    ],
+    "label": "c122-guards-s1-07",
+    "results": "6c007ec1a1cd575339b430b06ea3ea1cfea3fdb615633924cc1af4d34400113d",
+    "run": "m3-c122-guards-s1-07-20261231T000316827635Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 30,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "dea7d778da0ea635ee8dde965cf3eeda18966634e9cb42ad1806375e0bad17e9",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 160224,
+      "mirror_wins": 0,
+      "peak": 203908,
+      "ticks": 190614,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8379,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 131851,
+        "peak": 176562,
+        "ticks": 8378
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27048,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 148996,
+        "peak": 200142,
+        "ticks": 27047
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8215,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 130300,
+        "peak": 174092,
+        "ticks": 8214
+      },
+      {
+        "events": {},
+        "guards": 11420,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 139157,
+        "peak": 203920,
+        "ticks": 11419
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7003,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 126456,
+        "peak": 178215,
+        "ticks": 7002
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9319,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125073,
+        "peak": 199125,
+        "ticks": 9318
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7789,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 128545,
+        "peak": 192052,
+        "ticks": 7788
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22732,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 124107,
+        "peak": 189170,
+        "ticks": 22731
+      },
+      {
+        "events": {},
+        "guards": 21934,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 156698,
+        "peak": 197306,
+        "ticks": 21933
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7908,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 119733,
+        "peak": 162654,
+        "ticks": 7907
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 28704,
+        "key": "SY087",
+        "outcome": "loss",
+        "p99": 93758,
+        "peak": 136515,
+        "ticks": 28703
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25946,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 78978,
+        "peak": 112934,
+        "ticks": 25945
+      }
+    ],
+    "label": "c122-guards-s1-08",
+    "results": "57a3c5bec854a6a827b0da2dea28055e10f35890a8695162865d7166f00213ff",
+    "run": "m3-c122-guards-s1-08-20261231T000553649381Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 32,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "d02cb3911aa60b7f4a420b21710a9e1984657716936d80f80255fb36a4c35e2e",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 156698,
+      "mirror_wins": 0,
+      "peak": 203920,
+      "ticks": 186385,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9008,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 159634,
+        "peak": 218838,
+        "ticks": 9007
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30486,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 164374,
+        "peak": 208759,
+        "ticks": 30485
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 18014,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 131191,
+        "peak": 189746,
+        "ticks": 18013
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8644,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 145776,
+        "peak": 201355,
+        "ticks": 8643
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7411,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 121512,
+        "peak": 178783,
+        "ticks": 7410
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9734,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125255,
+        "peak": 214988,
+        "ticks": 9733
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9951,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 140073,
+        "peak": 176667,
+        "ticks": 9950
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20906,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 113489,
+        "peak": 196340,
+        "ticks": 20905
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 24122,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 148444,
+        "peak": 213586,
+        "ticks": 24121
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7870,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 132163,
+        "peak": 173216,
+        "ticks": 7869
+      },
+      {
+        "events": {},
+        "guards": 11754,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 89051,
+        "peak": 140575,
+        "ticks": 11753
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20114,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 63196,
+        "peak": 102083,
+        "ticks": 20113
+      }
+    ],
+    "label": "c122-guards-s1-09",
+    "results": "cb0df2be6d66f11fa0f2f4d70e01556ad9589285ecbfedba816f7d75a78d3263",
+    "run": "m3-c122-guards-s1-09-20261231T000848600254Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 34,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "247a9c00026dcbf2fea8d40803dc1906bd73298e68ea20499ee88e8d5fe54225",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 164374,
+      "mirror_wins": 0,
+      "peak": 218838,
+      "ticks": 178002,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9254,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 149386,
+        "peak": 222813,
+        "ticks": 9253
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29932,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 154698,
+        "peak": 204176,
+        "ticks": 29931
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12224,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 131014,
+        "peak": 192207,
+        "ticks": 12223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31216,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 169131,
+        "peak": 240180,
+        "ticks": 31215
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10483,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 122158,
+        "peak": 172763,
+        "ticks": 10482
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9958,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 125212,
+        "peak": 209885,
+        "ticks": 9957
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11424,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 128223,
+        "peak": 193034,
+        "ticks": 11423
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 25426,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 110647,
+        "peak": 195911,
+        "ticks": 25425
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18541,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 165504,
+        "peak": 212030,
+        "ticks": 18540
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8458,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 127943,
+        "peak": 174545,
+        "ticks": 8457
+      },
+      {
+        "events": {},
+        "guards": 7497,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 109103,
+        "peak": 147666,
+        "ticks": 7496
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8410,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 80924,
+        "peak": 111122,
+        "ticks": 8409
+      }
+    ],
+    "label": "c122-guards-s1-10",
+    "results": "7db519a241601529cc7f988b0836f26ec64c3116d64032b584589e1a427fbad5",
+    "run": "m3-c122-guards-s1-10-20261231T001125507264Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 36,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "afb0a18fab27b7c900907f61a008a3862487a1ed4b8d618ccb244b215a3439fd",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 169131,
+      "mirror_wins": 0,
+      "peak": 240180,
+      "ticks": 182811,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9254,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 149386,
+        "peak": 222813,
+        "ticks": 9253
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29932,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 154698,
+        "peak": 204176,
+        "ticks": 29931
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12224,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 131014,
+        "peak": 192207,
+        "ticks": 12223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31216,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 169131,
+        "peak": 240180,
+        "ticks": 31215
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8558,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 139839,
+        "peak": 182185,
+        "ticks": 8557
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8896,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131860,
+        "peak": 217319,
+        "ticks": 8895
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12598,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 128131,
+        "peak": 201804,
+        "ticks": 12597
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 26888,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 109911,
+        "peak": 210167,
+        "ticks": 26887
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11626,
+        "key": "SY049",
+        "outcome": "win",
+        "p99": 160603,
+        "peak": 208604,
+        "ticks": 11625
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7705,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 131257,
+        "peak": 177922,
+        "ticks": 7704
+      },
+      {
+        "events": {},
+        "guards": 8038,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 111845,
+        "peak": 150952,
+        "ticks": 8037
+      },
+      {
+        "events": {},
+        "guards": 19835,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 72894,
+        "peak": 110588,
+        "ticks": 19834
+      }
+    ],
+    "label": "c122-guards-s1-11",
+    "results": "71c4a96b3d83e31335091f02ff6d487ec8b931a46c21a2955710462cb8acc47c",
+    "run": "m3-c122-guards-s1-11-20261231T001415371425Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 37,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "9c39d16581f8b1c712c8a3d33f6d33bdbba17eeb3809bf9db55f49d265cbbacf",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 169131,
+      "mirror_wins": 0,
+      "peak": 240180,
+      "ticks": 186758,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9254,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 149386,
+        "peak": 222813,
+        "ticks": 9253
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29932,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 154698,
+        "peak": 204176,
+        "ticks": 29931
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12224,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 131012,
+        "peak": 192207,
+        "ticks": 12223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31216,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 169131,
+        "peak": 240180,
+        "ticks": 31215
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9014,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 143567,
+        "peak": 209157,
+        "ticks": 9013
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8896,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131860,
+        "peak": 217319,
+        "ticks": 8895
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8629,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 122011,
+        "peak": 192046,
+        "ticks": 8628
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10128,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 123218,
+        "peak": 197594,
+        "ticks": 10127
+      },
+      {
+        "events": {},
+        "guards": 18509,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 162161,
+        "peak": 211515,
+        "ticks": 18508
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8122,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125173,
+        "peak": 183887,
+        "ticks": 8121
+      },
+      {
+        "events": {},
+        "guards": 11188,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 101585,
+        "peak": 150006,
+        "ticks": 11187
+      },
+      {
+        "events": {},
+        "guards": 19835,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 72894,
+        "peak": 110588,
+        "ticks": 19834
+      }
+    ],
+    "label": "c122-guards-s1-12",
+    "results": "5240664eb9a8d3493e300418890f36346c311a0896fbce0ce315e1af895e6240",
+    "run": "m3-c122-guards-s1-12-20261231T001707523408Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 39,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "ef9916fd960713c8d951530299a4017e3d021545063aad3f25fc00deb9e90792",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 169131,
+      "mirror_wins": 0,
+      "peak": 240180,
+      "ticks": 176935,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10248,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 145172,
+        "peak": 205987,
+        "ticks": 10247
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9024,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 154068,
+        "peak": 207795,
+        "ticks": 9023
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 15229,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 124480,
+        "peak": 185609,
+        "ticks": 15228
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31216,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 169131,
+        "peak": 240180,
+        "ticks": 31215
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9014,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 143567,
+        "peak": 209157,
+        "ticks": 9013
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8896,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131860,
+        "peak": 217319,
+        "ticks": 8895
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8629,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 122011,
+        "peak": 192046,
+        "ticks": 8628
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10128,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 123218,
+        "peak": 197594,
+        "ticks": 10127
+      },
+      {
+        "events": {},
+        "guards": 18509,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 162161,
+        "peak": 211515,
+        "ticks": 18508
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8122,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125173,
+        "peak": 183887,
+        "ticks": 8121
+      },
+      {
+        "events": {},
+        "guards": 10622,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 101092,
+        "peak": 160474,
+        "ticks": 10621
+      },
+      {
+        "events": {},
+        "guards": 19835,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 72894,
+        "peak": 110588,
+        "ticks": 19834
+      }
+    ],
+    "label": "c122-guards-s1-13",
+    "results": "2525d7c2cbdcd46e063a64520aa89adf14d7b2d590dda2ca25959aaafb0a6b01",
+    "run": "m3-c122-guards-s1-13-20261231T002015725410Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 40,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "deeb3ea19e124de525e8d0cd51bcec044ffde1a3334305befb686eda6f499ac0",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 169131,
+      "mirror_wins": 0,
+      "peak": 240180,
+      "ticks": 159460,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7849,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 136929,
+        "peak": 204805,
+        "ticks": 7848
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30166,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 172561,
+        "peak": 212176,
+        "ticks": 30165
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9540,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 158727,
+        "peak": 204996,
+        "ticks": 9539
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30362,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 152443,
+        "peak": 208864,
+        "ticks": 30361
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9014,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 143567,
+        "peak": 209157,
+        "ticks": 9013
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9016,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 126476,
+        "peak": 214658,
+        "ticks": 9015
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8629,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 122011,
+        "peak": 192046,
+        "ticks": 8628
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10128,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 123218,
+        "peak": 197594,
+        "ticks": 10127
+      },
+      {
+        "events": {},
+        "guards": 18509,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 162161,
+        "peak": 211515,
+        "ticks": 18508
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8122,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125173,
+        "peak": 183887,
+        "ticks": 8121
+      },
+      {
+        "events": {},
+        "guards": 10622,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 101092,
+        "peak": 160474,
+        "ticks": 10621
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10284,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 93909,
+        "peak": 124906,
+        "ticks": 10283
+      }
+    ],
+    "label": "c122-guards-s1-14",
+    "results": "da21fbf46dd1c226645aab18d2021f179541008f3068853c6302908235233666",
+    "run": "m3-c122-guards-s1-14-20261231T002320035868Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 41,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "634e5236a421dd8361dd36c63a3d364e7aa85d71b4eb33f679704f9c65146d50",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 172561,
+      "mirror_wins": 0,
+      "peak": 214658,
+      "ticks": 162229,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8393,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 152682,
+        "peak": 223004,
+        "ticks": 8392
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30346,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 155773,
+        "peak": 205620,
+        "ticks": 30345
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8455,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 137624,
+        "peak": 217909,
+        "ticks": 8454
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10875,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 142930,
+        "peak": 211125,
+        "ticks": 10874
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9014,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 143567,
+        "peak": 209157,
+        "ticks": 9013
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8583,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 132572,
+        "peak": 214270,
+        "ticks": 8582
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8629,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 122011,
+        "peak": 192046,
+        "ticks": 8628
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20536,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 119948,
+        "peak": 204385,
+        "ticks": 20535
+      },
+      {
+        "events": {},
+        "guards": 18509,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 162161,
+        "peak": 211515,
+        "ticks": 18508
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8122,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125173,
+        "peak": 183887,
+        "ticks": 8121
+      },
+      {
+        "events": {},
+        "guards": 10622,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 101092,
+        "peak": 160474,
+        "ticks": 10621
+      },
+      {
+        "events": {},
+        "guards": 23386,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 73059,
+        "peak": 133916,
+        "ticks": 23385
+      }
+    ],
+    "label": "c122-guards-s1-15",
+    "results": "0aea92ad3eb81bfcf3ba2056ef01d9019699452f24f97eb463fae874af89aa63",
+    "run": "m3-c122-guards-s1-15-20261231T002559876826Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 42,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "2b011b78111c5c4a9aa62fc81c1b2c68e751b220bb64cbd0e088c2ad3970d274",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 162161,
+      "mirror_wins": 0,
+      "peak": 223004,
+      "ticks": 165458,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7588,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 145236,
+        "peak": 219187,
+        "ticks": 7587
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 31319,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 174271,
+        "peak": 220482,
+        "ticks": 31318
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8174,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 151545,
+        "peak": 212058,
+        "ticks": 8173
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 32366,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 169946,
+        "peak": 225741,
+        "ticks": 32365
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8384,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 125337,
+        "peak": 209700,
+        "ticks": 8383
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9995,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 137985,
+        "peak": 219084,
+        "ticks": 9994
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9730,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 123174,
+        "peak": 216320,
+        "ticks": 9729
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9290,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 126228,
+        "peak": 213235,
+        "ticks": 9289
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19056,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 166664,
+        "peak": 201440,
+        "ticks": 19055
+      },
+      {
+        "events": {},
+        "guards": 10299,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 134423,
+        "peak": 193194,
+        "ticks": 10298
+      },
+      {
+        "events": {},
+        "guards": 10694,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 107469,
+        "peak": 150048,
+        "ticks": 10693
+      },
+      {
+        "events": {},
+        "guards": 7632,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 90518,
+        "peak": 157309,
+        "ticks": 7631
+      }
+    ],
+    "label": "c122-guards-s1-16",
+    "results": "16726eb8d0f9d5ef4fe4c2589aadc360fbb63f2080094ce152950040d35c35e5",
+    "run": "m3-c122-guards-s1-16-20261231T002850257845Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 44,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "f5462ab9baa04a5b138f371bd64cb3199ce5c769f6533caafc91f00de2fe7abe",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 174271,
+      "mirror_wins": 0,
+      "peak": 225741,
+      "ticks": 164515,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11081,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 174959,
+        "peak": 218456,
+        "ticks": 11080
+      },
+      {
+        "events": {},
+        "guards": 15416,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 177577,
+        "peak": 221371,
+        "ticks": 15415
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "SY005",
+        "outcome": "timeout",
+        "p99": 153026,
+        "peak": 240619,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9416,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 154274,
+        "peak": 215867,
+        "ticks": 9415
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8873,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 137797,
+        "peak": 178895,
+        "ticks": 8872
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8018,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 138839,
+        "peak": 221676,
+        "ticks": 8017
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10470,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 138984,
+        "peak": 205278,
+        "ticks": 10469
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 31065,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 103074,
+        "peak": 218299,
+        "ticks": 31064
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21707,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 167226,
+        "peak": 204369,
+        "ticks": 21706
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8041,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 131447,
+        "peak": 175926,
+        "ticks": 8040
+      },
+      {
+        "events": {},
+        "guards": 8103,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 112492,
+        "peak": 156342,
+        "ticks": 8102
+      },
+      {
+        "events": {},
+        "guards": 7755,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 97177,
+        "peak": 156248,
+        "ticks": 7754
+      }
+    ],
+    "label": "c122-guards-s1-17",
+    "results": "d00139c8bc7d5c6c20d39975a62a593f6d17c21a5c58d5ababa6c6e268090e7e",
+    "run": "m3-c122-guards-s1-17-20261231T003132949502Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 46,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "9083ca65ebeaec99847e3c98dbb290464ed16a25e7bdb7b27f10c212003d9e92",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 177577,
+      "mirror_wins": 0,
+      "peak": 240619,
+      "ticks": 179934,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9700,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 164291,
+        "peak": 211093,
+        "ticks": 9699
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30195,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 164707,
+        "peak": 224789,
+        "ticks": 30194
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 18468,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 154420,
+        "peak": 231785,
+        "ticks": 18467
+      },
+      {
+        "events": {},
+        "guards": 15771,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 160870,
+        "peak": 223008,
+        "ticks": 15770
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9262,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 157222,
+        "peak": 197676,
+        "ticks": 9261
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11099,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 129634,
+        "peak": 219256,
+        "ticks": 11098
+      },
+      {
+        "events": {},
+        "guards": 11028,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 126868,
+        "peak": 210186,
+        "ticks": 11027
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10695,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 131334,
+        "peak": 218118,
+        "ticks": 10694
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 16656,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 176745,
+        "peak": 208921,
+        "ticks": 16655
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9247,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 130882,
+        "peak": 164054,
+        "ticks": 9246
+      },
+      {
+        "events": {},
+        "guards": 9252,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 106901,
+        "peak": 152924,
+        "ticks": 9251
+      },
+      {
+        "events": {},
+        "guards": 8203,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 97359,
+        "peak": 133355,
+        "ticks": 8202
+      }
+    ],
+    "label": "c122-guards-s1-18",
+    "results": "ac40c6b7cacb8f2e7ea4341bfb724ec060686b4bdbeaf55703d3990bc955eed1",
+    "run": "m3-c122-guards-s1-18-20261231T003427547728Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 50,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "d0bd28055fdc8de7bb29c15b770e7c2eced78f8ff1b49aa58890c36524e9f5be",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 176745,
+      "mirror_wins": 0,
+      "peak": 231785,
+      "ticks": 159564,
+      "total": 12,
+      "wins": 10
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9254,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 149386,
+        "peak": 222813,
+        "ticks": 9253
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29932,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 154698,
+        "peak": 204176,
+        "ticks": 29931
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12224,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 131014,
+        "peak": 192207,
+        "ticks": 12223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31216,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 169131,
+        "peak": 240180,
+        "ticks": 31215
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9014,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 143567,
+        "peak": 209157,
+        "ticks": 9013
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8896,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 131860,
+        "peak": 217319,
+        "ticks": 8895
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8500,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 118954,
+        "peak": 202567,
+        "ticks": 8499
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10128,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 123218,
+        "peak": 197594,
+        "ticks": 10127
+      },
+      {
+        "events": {},
+        "guards": 18509,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 162161,
+        "peak": 211515,
+        "ticks": 18508
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8122,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125173,
+        "peak": 183887,
+        "ticks": 8121
+      },
+      {
+        "events": {},
+        "guards": 10776,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 103167,
+        "peak": 153065,
+        "ticks": 10775
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9695,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 99443,
+        "peak": 143992,
+        "ticks": 9694
+      }
+    ],
+    "label": "c122-guards-s1-19",
+    "results": "06f9ce160759fc0777e46f105c7d2691e229c4bea1dba25667871f235d44be8f",
+    "run": "m3-c122-guards-s1-19-20261231T003714329277Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 2,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "959b5c1556addd3f5b026d0e087127e52507c59d6a0cdf2a0638b7bb81d2a55d",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 169131,
+      "mirror_wins": 0,
+      "peak": 240180,
+      "ticks": 166254,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8113,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 132329,
+        "peak": 196121,
+        "ticks": 8112
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 37197,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 140081,
+        "peak": 196450,
+        "ticks": 37196
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11382,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 143278,
+        "peak": 207865,
+        "ticks": 11381
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22845,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 136946,
+        "peak": 208361,
+        "ticks": 22844
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12075,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 168506,
+        "peak": 215425,
+        "ticks": 12074
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8717,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 124843,
+        "peak": 205600,
+        "ticks": 8716
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8004,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 128454,
+        "peak": 175308,
+        "ticks": 8003
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21691,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 104644,
+        "peak": 198634,
+        "ticks": 21690
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11762,
+        "key": "SY049",
+        "outcome": "win",
+        "p99": 151889,
+        "peak": 208113,
+        "ticks": 11761
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8339,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 124050,
+        "peak": 169686,
+        "ticks": 8338
+      },
+      {
+        "events": {},
+        "guards": 7253,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 110998,
+        "peak": 141515,
+        "ticks": 7252
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8764,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 80091,
+        "peak": 160172,
+        "ticks": 8763
+      }
+    ],
+    "label": "c122-guards-s1-20",
+    "results": "e859c511e7d2e0ac724ad5d45fca5dcba30458fb12288a2e0dfcb01c3e77e5af",
+    "run": "m3-c122-guards-s1-20-20261231T003957811645Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "EARLY_REFINERIES": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "82bcd86783fc0e9c4718ee95df1b7e48eeb0c33e7318821cb19f72035016aaf2",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 168506,
+      "mirror_wins": 0,
+      "peak": 215425,
+      "ticks": 166130,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8637,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 157631,
+        "peak": 209572,
+        "ticks": 8636
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24750,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 122301,
+        "peak": 184350,
+        "ticks": 24749
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8986,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 151068,
+        "peak": 195656,
+        "ticks": 8985
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23811,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 124278,
+        "peak": 188142,
+        "ticks": 23810
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 29585,
+        "key": "SY037",
+        "outcome": "loss",
+        "p99": 107296,
+        "peak": 161981,
+        "ticks": 29584
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 28766,
+        "key": "SY038",
+        "outcome": "loss",
+        "p99": 89949,
+        "peak": 195093,
+        "ticks": 28765
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9246,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 106401,
+        "peak": 170816,
+        "ticks": 9245
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22908,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 94124,
+        "peak": 181559,
+        "ticks": 22907
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 33300,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 117308,
+        "peak": 195729,
+        "ticks": 33299
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 26432,
+        "key": "SY050",
+        "outcome": "loss",
+        "p99": 97163,
+        "peak": 133334,
+        "ticks": 26431
+      },
+      {
+        "events": {},
+        "guards": 9546,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 84796,
+        "peak": 133475,
+        "ticks": 9545
+      },
+      {
+        "events": {},
+        "guards": 19354,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 66048,
+        "peak": 107778,
+        "ticks": 19353
+      }
+    ],
+    "label": "c122-guards-s1-21",
+    "results": "391989031d656cc51ac2b5ff2c034d6c979234e5f5a1a1e6d6405b2c78f623df",
+    "run": "m3-c122-guards-s1-21-20261231T004225715446Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "EARLY_REFINERIES": 3,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "2f6ad5b500d1f8b00698644e84919537551d03c85853254ecd04fa7bceb8da81",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 8,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 157631,
+      "mirror_wins": 0,
+      "peak": 209572,
+      "ticks": 245309,
+      "total": 12,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8563,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 142462,
+        "peak": 234454,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 9914,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 155372,
+        "peak": 201434,
+        "ticks": 9913
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 18012,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 126470,
+        "peak": 213948,
+        "ticks": 18011
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 14081,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 149962,
+        "peak": 201169,
+        "ticks": 14080
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7706,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 128819,
+        "peak": 172477,
+        "ticks": 7705
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9404,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 130697,
+        "peak": 207528,
+        "ticks": 9403
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9443,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 118073,
+        "peak": 198311,
+        "ticks": 9442
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9731,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 123054,
+        "peak": 200675,
+        "ticks": 9730
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 23256,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 137301,
+        "peak": 202703,
+        "ticks": 23255
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9230,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 129919,
+        "peak": 180852,
+        "ticks": 9229
+      },
+      {
+        "events": {},
+        "guards": 6605,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 115142,
+        "peak": 158113,
+        "ticks": 6604
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10475,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 92956,
+        "peak": 137802,
+        "ticks": 10474
+      }
+    ],
+    "label": "c122-guards-s1-22",
+    "results": "257d2d7928716439ecb4091a7ae2d10e863d343770d79b1d777570b7e1e06299",
+    "run": "m3-c122-guards-s1-22-20261231T004611789350Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48,
+        "SUPPRESSION": 25
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "314fcd510b3e36ddc9d412b3186df6f0d7360dd051423c6dd44059f8e1656063",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 11
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 155372,
+      "mirror_wins": 0,
+      "peak": 234454,
+      "ticks": 136408,
+      "total": 12,
+      "wins": 11
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8436,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 151727,
+        "peak": 218515,
+        "ticks": 8435
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30482,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 156004,
+        "peak": 217281,
+        "ticks": 30481
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8570,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 143052,
+        "peak": 210391,
+        "ticks": 8569
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12690,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 142121,
+        "peak": 218138,
+        "ticks": 12689
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7780,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 129843,
+        "peak": 167812,
+        "ticks": 7779
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7901,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 130860,
+        "peak": 212265,
+        "ticks": 7900
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10362,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 117165,
+        "peak": 201944,
+        "ticks": 10361
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10391,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 121796,
+        "peak": 200965,
+        "ticks": 10390
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 19129,
+        "key": "SY049",
+        "outcome": "win",
+        "p99": 143223,
+        "peak": 207501,
+        "ticks": 19128
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9115,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 119542,
+        "peak": 174412,
+        "ticks": 9114
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8937,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 104987,
+        "peak": 153692,
+        "ticks": 8936
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22281,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 91766,
+        "peak": 123893,
+        "ticks": 22280
+      }
+    ],
+    "label": "c122-guards-s1-23",
+    "results": "2bd895a7fea0eaeab9da8e0eb174d033a384c4dd511be597b9b5e22dc76e25d7",
+    "run": "m3-c122-guards-s1-23-20261231T004837511219Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48,
+        "SUPPRESSION": 49
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "0015a89590d889912eb36a813dfde41399af55171dcc3e48ff3ed855d4e81fb0",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 156004,
+      "mirror_wins": 0,
+      "peak": 218515,
+      "ticks": 156062,
+      "total": 12,
+      "wins": 10
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8047,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 139522,
+        "peak": 187552,
+        "ticks": 8046
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28787,
+        "key": "SY004",
+        "outcome": "loss",
+        "p99": 163448,
+        "peak": 203867,
+        "ticks": 28786
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8761,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 138583,
+        "peak": 205193,
+        "ticks": 8760
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25367,
+        "key": "SY006",
+        "outcome": "loss",
+        "p99": 162675,
+        "peak": 204528,
+        "ticks": 25366
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9372,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 137364,
+        "peak": 169016,
+        "ticks": 9371
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10779,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 129525,
+        "peak": 211116,
+        "ticks": 10778
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 13426,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 116756,
+        "peak": 200558,
+        "ticks": 13425
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 14237,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 117802,
+        "peak": 202812,
+        "ticks": 14236
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24392,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 160131,
+        "peak": 205259,
+        "ticks": 24391
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7951,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 130243,
+        "peak": 177132,
+        "ticks": 7950
+      },
+      {
+        "events": {},
+        "guards": 8099,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 108176,
+        "peak": 151671,
+        "ticks": 8098
+      },
+      {
+        "events": {},
+        "guards": 25839,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 101583,
+        "peak": 145509,
+        "ticks": 25838
+      }
+    ],
+    "label": "c122-guards-s1-24",
+    "results": "dbf93642a89eb56304efa2636abdb50a5212061ce190e09258266c35f8fb2b25",
+    "run": "m3-c122-guards-s1-24-20261231T005124204819Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRE_TEAM": 4,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "e9f4155b496347b00a40d598c7401304ef04d3f38650cf0741e690c3c38ee21f",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 163448,
+      "mirror_wins": 0,
+      "peak": 211116,
+      "ticks": 185045,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7793,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 148915,
+        "peak": 212578,
+        "ticks": 7792
+      },
+      {
+        "events": {},
+        "guards": 9326,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 149979,
+        "peak": 202568,
+        "ticks": 9325
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9446,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 154792,
+        "peak": 199330,
+        "ticks": 9445
+      },
+      {
+        "events": {},
+        "guards": 11814,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 144686,
+        "peak": 206780,
+        "ticks": 11813
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7872,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 127046,
+        "peak": 182411,
+        "ticks": 7871
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9061,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 140384,
+        "peak": 209960,
+        "ticks": 9060
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9012,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 117121,
+        "peak": 201066,
+        "ticks": 9011
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 25687,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 105084,
+        "peak": 203197,
+        "ticks": 25686
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 21988,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 160705,
+        "peak": 208594,
+        "ticks": 21987
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8005,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 125235,
+        "peak": 175150,
+        "ticks": 8004
+      },
+      {
+        "events": {},
+        "guards": 7654,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 112125,
+        "peak": 155271,
+        "ticks": 7653
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11292,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 94342,
+        "peak": 163990,
+        "ticks": 11291
+      }
+    ],
+    "label": "c122-guards-s1-25",
+    "results": "b291cb37edec719da6a426753052e0a64b4e396617f29e9c82af1566f4f674ae",
+    "run": "m3-c122-guards-s1-25-20261231T005449092896Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRE_TEAM": 10,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48
+      },
+      "stage": 1,
+      "variant": 25
+    },
+    "sha256": "e9a78e95e2b2665d7b21cb0a0554b1d6a70e64289ca29408af9ceac9eb8ad58b",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 160705,
+      "mirror_wins": 0,
+      "peak": 212578,
+      "ticks": 138938,
+      "total": 12,
+      "wins": 10
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8996,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 165135,
+        "peak": 228360,
+        "ticks": 8995
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9246,
+        "key": "SY002",
+        "outcome": "win",
+        "p99": 152173,
+        "peak": 209944,
+        "ticks": 9245
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6425,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 100278,
+        "peak": 130044,
+        "ticks": 6424
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6239,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 108542,
+        "peak": 142472,
+        "ticks": 6238
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6728,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 111401,
+        "peak": 148699,
+        "ticks": 6727
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6911,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 109282,
+        "peak": 144187,
+        "ticks": 6910
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 13960,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 142430,
+        "peak": 202448,
+        "ticks": 13959
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8463,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 140242,
+        "peak": 204803,
+        "ticks": 8462
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11887,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 162719,
+        "peak": 207498,
+        "ticks": 11886
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8919,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 148207,
+        "peak": 178704,
+        "ticks": 8918
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12745,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 134825,
+        "peak": 203836,
+        "ticks": 12744
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8711,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 145543,
+        "peak": 192078,
+        "ticks": 8710
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7590,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 115121,
+        "peak": 166980,
+        "ticks": 7589
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7432,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 133799,
+        "peak": 172760,
+        "ticks": 7431
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6661,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 139175,
+        "peak": 191939,
+        "ticks": 6660
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6804,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 144762,
+        "peak": 196140,
+        "ticks": 6803
+      },
+      {
+        "events": {},
+        "guards": 8441,
+        "key": "SY085",
+        "outcome": "win",
+        "p99": 106234,
+        "peak": 143396,
+        "ticks": 8440
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7767,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 107848,
+        "peak": 152310,
+        "ticks": 7766
+      },
+      {
+        "events": {},
+        "guards": 7511,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 119108,
+        "peak": 180424,
+        "ticks": 7510
+      },
+      {
+        "events": {},
+        "guards": 8607,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 94556,
+        "peak": 152927,
+        "ticks": 8606
+      }
+    ],
+    "label": "c122-guards-s2-22",
+    "results": "ecb0e623b45ac47259315f4b22901e1e8b26e041e42036dad839259d2aa6f5ee",
+    "run": "m3-c122-guards-s2-22-20261231T005704615751Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48,
+        "SUPPRESSION": 25
+      },
+      "stage": 2,
+      "variant": 22
+    },
+    "sha256": "314fcd510b3e36ddc9d412b3186df6f0d7360dd051423c6dd44059f8e1656063",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "win": 20
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 165135,
+      "mirror_wins": 0,
+      "peak": 228360,
+      "ticks": 170023,
+      "total": 20,
+      "wins": 20
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8288,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 144666,
+        "peak": 218600,
+        "ticks": 8287
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21493,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 160343,
+        "peak": 217971,
+        "ticks": 21492
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6205,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 102286,
+        "peak": 131081,
+        "ticks": 6204
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6504,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 109918,
+        "peak": 146201,
+        "ticks": 6503
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6775,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 108056,
+        "peak": 146525,
+        "ticks": 6774
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6839,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 109003,
+        "peak": 147867,
+        "ticks": 6838
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7811,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 123188,
+        "peak": 201426,
+        "ticks": 7810
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9894,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 134063,
+        "peak": 205014,
+        "ticks": 9893
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9350,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 154367,
+        "peak": 206194,
+        "ticks": 9349
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9054,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 134158,
+        "peak": 178184,
+        "ticks": 9053
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9385,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 149158,
+        "peak": 210222,
+        "ticks": 9384
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7923,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 153106,
+        "peak": 204623,
+        "ticks": 7922
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8048,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 114480,
+        "peak": 143423,
+        "ticks": 8047
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7235,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 136123,
+        "peak": 174760,
+        "ticks": 7234
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7136,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 142071,
+        "peak": 186442,
+        "ticks": 7135
+      },
+      {
+        "events": {},
+        "guards": 7917,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 136544,
+        "peak": 204893,
+        "ticks": 7916
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25739,
+        "key": "SY085",
+        "outcome": "loss",
+        "p99": 104037,
+        "peak": 154586,
+        "ticks": 25738
+      },
+      {
+        "events": {},
+        "guards": 8134,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 104321,
+        "peak": 146436,
+        "ticks": 8133
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8360,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 110411,
+        "peak": 169187,
+        "ticks": 8359
+      },
+      {
+        "events": {},
+        "guards": 8840,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 95105,
+        "peak": 134435,
+        "ticks": 8839
+      }
+    ],
+    "label": "c122-guards-s2-25",
+    "results": "f6ade77d1163335d12f88aadf50b83e24fb51a411c2ce2c24fe741e12064ed00",
+    "run": "m3-c122-guards-s2-25-20261231T005926144709Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRE_TEAM": 10,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48
+      },
+      "stage": 2,
+      "variant": 25
+    },
+    "sha256": "e9a78e95e2b2665d7b21cb0a0554b1d6a70e64289ca29408af9ceac9eb8ad58b",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 18
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 160343,
+      "mirror_wins": 0,
+      "peak": 218600,
+      "ticks": 190910,
+      "total": 20,
+      "wins": 18
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7245,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 124011,
+        "peak": 170574,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 32364,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 157613,
+        "peak": 207629,
+        "ticks": 32363
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5938,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 100705,
+        "peak": 146782,
+        "ticks": 5937
+      },
+      {
+        "events": {},
+        "guards": 5708,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 97619,
+        "peak": 132167,
+        "ticks": 5707
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6291,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 105012,
+        "peak": 131366,
+        "ticks": 6290
+      },
+      {
+        "events": {},
+        "guards": 5955,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 96521,
+        "peak": 129363,
+        "ticks": 5954
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8390,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 131647,
+        "peak": 203173,
+        "ticks": 8389
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8854,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 123203,
+        "peak": 188780,
+        "ticks": 8853
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9067,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 126930,
+        "peak": 179237,
+        "ticks": 9066
+      },
+      {
+        "events": {},
+        "guards": 7651,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 125946,
+        "peak": 169827,
+        "ticks": 7650
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8889,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 141240,
+        "peak": 182535,
+        "ticks": 8888
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7468,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 138672,
+        "peak": 188110,
+        "ticks": 7467
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6816,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 102868,
+        "peak": 137910,
+        "ticks": 6815
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6450,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 121073,
+        "peak": 156840,
+        "ticks": 6449
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6434,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 119214,
+        "peak": 157247,
+        "ticks": 6433
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6429,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 125197,
+        "peak": 180908,
+        "ticks": 6428
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24040,
+        "key": "SY085",
+        "outcome": "loss",
+        "p99": 73447,
+        "peak": 128652,
+        "ticks": 24039
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7828,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 87014,
+        "peak": 143763,
+        "ticks": 7827
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6634,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 105256,
+        "peak": 142156,
+        "ticks": 6633
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7421,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 84889,
+        "peak": 133855,
+        "ticks": 7420
+      }
+    ],
+    "label": "c122-guards-s2-05",
+    "results": "5a4569419beaf2d57461cb607551ac0e57b23573489344ca580f3cdb2b25e8d0",
+    "run": "m3-c122-guards-s2-05-20261231T010209087494Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 26,
+        "INFILTRATE": 48
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "ff6e13bf8a7dda68043f629e22ea975dd4f0b16873eaab4bc3dcde8e2daa84d6",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 18
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 157613,
+      "mirror_wins": 0,
+      "peak": 207629,
+      "ticks": 185852,
+      "total": 20,
+      "wins": 18
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9436,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 140359,
+        "peak": 193772,
+        "ticks": 9435
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31777,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 167847,
+        "peak": 202112,
+        "ticks": 31776
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5944,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 101263,
+        "peak": 138180,
+        "ticks": 5943
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5919,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 99625,
+        "peak": 125225,
+        "ticks": 5918
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6607,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 101792,
+        "peak": 132862,
+        "ticks": 6606
+      },
+      {
+        "events": {},
+        "guards": 6313,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 99076,
+        "peak": 132414,
+        "ticks": 6312
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7168,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 118159,
+        "peak": 164614,
+        "ticks": 7167
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7398,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 133044,
+        "peak": 217240,
+        "ticks": 7397
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7374,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 132040,
+        "peak": 176423,
+        "ticks": 7373
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7078,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 135039,
+        "peak": 184494,
+        "ticks": 7077
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 13720,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 161887,
+        "peak": 194150,
+        "ticks": 13719
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7173,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 138239,
+        "peak": 189882,
+        "ticks": 7172
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6832,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 105579,
+        "peak": 134755,
+        "ticks": 6831
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6771,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 118757,
+        "peak": 159650,
+        "ticks": 6770
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6718,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 126975,
+        "peak": 179561,
+        "ticks": 6717
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6376,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 128481,
+        "peak": 176356,
+        "ticks": 6375
+      },
+      {
+        "events": {},
+        "guards": 9785,
+        "key": "SY085",
+        "outcome": "win",
+        "p99": 82886,
+        "peak": 130253,
+        "ticks": 9784
+      },
+      {
+        "events": {},
+        "guards": 7540,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 109712,
+        "peak": 150512,
+        "ticks": 7539
+      },
+      {
+        "events": {},
+        "guards": 10215,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 94070,
+        "peak": 130058,
+        "ticks": 10214
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8691,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 84782,
+        "peak": 135416,
+        "ticks": 8690
+      }
+    ],
+    "label": "c122-guards-s2-06",
+    "results": "49299490532e1c59c585c1066d18f395a37100767a5b2dbb75338882f1fd838b",
+    "run": "m3-c122-guards-s2-06-20261231T010451277164Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 28,
+        "INFILTRATE": 48
+      },
+      "stage": 2,
+      "variant": 6
+    },
+    "sha256": "6c3cc92845b34d70b32eed95d36600be85464c886958ac1eb04571ce9a59d548",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 19
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 167847,
+      "mirror_wins": 0,
+      "peak": 217240,
+      "ticks": 178815,
+      "total": 20,
+      "wins": 19
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8335,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 137103,
+        "peak": 199487,
+        "ticks": 8334
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 25557,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 166081,
+        "peak": 208022,
+        "ticks": 25556
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6246,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 98901,
+        "peak": 131748,
+        "ticks": 6245
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7024,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 108307,
+        "peak": 147016,
+        "ticks": 7023
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6451,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 111402,
+        "peak": 153231,
+        "ticks": 6450
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6761,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 111225,
+        "peak": 155719,
+        "ticks": 6760
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11132,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 151888,
+        "peak": 198462,
+        "ticks": 11131
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10791,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 132215,
+        "peak": 210792,
+        "ticks": 10790
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8436,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 155604,
+        "peak": 217725,
+        "ticks": 8435
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10311,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 141155,
+        "peak": 194593,
+        "ticks": 10310
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9463,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 147060,
+        "peak": 210309,
+        "ticks": 9462
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7655,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 152482,
+        "peak": 191683,
+        "ticks": 7654
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8126,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 114838,
+        "peak": 143423,
+        "ticks": 8125
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7141,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 138507,
+        "peak": 174611,
+        "ticks": 7140
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8133,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 137466,
+        "peak": 193539,
+        "ticks": 8132
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6875,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 148009,
+        "peak": 195240,
+        "ticks": 6874
+      },
+      {
+        "events": {},
+        "guards": 11775,
+        "key": "SY085",
+        "outcome": "win",
+        "p99": 93058,
+        "peak": 157856,
+        "ticks": 11774
+      },
+      {
+        "events": {},
+        "guards": 23209,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 97800,
+        "peak": 146183,
+        "ticks": 23208
+      },
+      {
+        "events": {},
+        "guards": 7420,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 117445,
+        "peak": 171379,
+        "ticks": 7419
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9145,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 104156,
+        "peak": 132380,
+        "ticks": 9144
+      }
+    ],
+    "label": "c122-guards-s2-23",
+    "results": "b7467ad0994b01d7e0b3ec6db0cc598901c62173756e497f7c3fc92e38292901",
+    "run": "m3-c122-guards-s2-23-20261231T010713924911Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48,
+        "SUPPRESSION": 49
+      },
+      "stage": 2,
+      "variant": 23
+    },
+    "sha256": "0015a89590d889912eb36a813dfde41399af55171dcc3e48ff3ed855d4e81fb0",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 19
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 166081,
+      "mirror_wins": 0,
+      "peak": 217725,
+      "ticks": 199966,
+      "total": 20,
+      "wins": 19
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 2",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8046,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 160576,
+        "peak": 212363,
+        "ticks": 8045
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31083,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 159827,
+        "peak": 231282,
+        "ticks": 31082
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6903,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 103354,
+        "peak": 159856,
+        "ticks": 6902
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6935,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 111029,
+        "peak": 165730,
+        "ticks": 6934
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7028,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 115723,
+        "peak": 177529,
+        "ticks": 7027
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7337,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 113165,
+        "peak": 173986,
+        "ticks": 7336
+      },
+      {
+        "events": {},
+        "guards": 10863,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 146224,
+        "peak": 208255,
+        "ticks": 10862
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9331,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 147920,
+        "peak": 226164,
+        "ticks": 9330
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10400,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 162641,
+        "peak": 208558,
+        "ticks": 10399
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9877,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 143038,
+        "peak": 193126,
+        "ticks": 9876
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8926,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 166233,
+        "peak": 217938,
+        "ticks": 8925
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 20737,
+        "key": "SY054",
+        "outcome": "loss",
+        "p99": 159428,
+        "peak": 193250,
+        "ticks": 20736
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8367,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 117655,
+        "peak": 163444,
+        "ticks": 8366
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8984,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 138605,
+        "peak": 178861,
+        "ticks": 8983
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7354,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 148127,
+        "peak": 208625,
+        "ticks": 7353
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6889,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 160694,
+        "peak": 221505,
+        "ticks": 6888
+      },
+      {
+        "events": {},
+        "guards": 7851,
+        "key": "SY085",
+        "outcome": "win",
+        "p99": 116571,
+        "peak": 161060,
+        "ticks": 7850
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7779,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 107452,
+        "peak": 153692,
+        "ticks": 7778
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7209,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 128374,
+        "peak": 171664,
+        "ticks": 7208
+      },
+      {
+        "events": {},
+        "guards": 9711,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 104714,
+        "peak": 144997,
+        "ticks": 9710
+      }
+    ],
+    "label": "c122-guards-s2-18",
+    "results": "4e9462d1054ea6e28f25a1f83fdbe4630d60821ac40abf6ee4addb9eb36a2735",
+    "run": "m3-c122-guards-s2-18-20261231T011002915773Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 50,
+        "INFILTRATE": 48
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "d0bd28055fdc8de7bb29c15b770e7c2eced78f8ff1b49aa58890c36524e9f5be",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 2,
+            "win": 18
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 166233,
+      "mirror_wins": 0,
+      "peak": 231282,
+      "ticks": 201590,
+      "total": 20,
+      "wins": 18
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 3",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8996,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 165135,
+        "peak": 228360,
+        "ticks": 8995
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9246,
+        "key": "SY002",
+        "outcome": "win",
+        "p99": 152173,
+        "peak": 209944,
+        "ticks": 9245
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8563,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 142462,
+        "peak": 234454,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 9914,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 155372,
+        "peak": 201434,
+        "ticks": 9913
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 18012,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 126470,
+        "peak": 213948,
+        "ticks": 18011
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 14081,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 149962,
+        "peak": 201169,
+        "ticks": 14080
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6425,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 100278,
+        "peak": 130044,
+        "ticks": 6424
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6239,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 108542,
+        "peak": 142472,
+        "ticks": 6238
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6173,
+        "key": "SY015",
+        "outcome": "win",
+        "p99": 104106,
+        "peak": 135740,
+        "ticks": 6172
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6442,
+        "key": "SY016",
+        "outcome": "win",
+        "p99": 103720,
+        "peak": 140768,
+        "ticks": 6441
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6401,
+        "key": "SY017",
+        "outcome": "win",
+        "p99": 100583,
+        "peak": 128795,
+        "ticks": 6400
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6494,
+        "key": "SY018",
+        "outcome": "win",
+        "p99": 108472,
+        "peak": 143081,
+        "ticks": 6493
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6728,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 111401,
+        "peak": 148699,
+        "ticks": 6727
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6911,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 109282,
+        "peak": 144187,
+        "ticks": 6910
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6431,
+        "key": "SY027",
+        "outcome": "win",
+        "p99": 103895,
+        "peak": 143348,
+        "ticks": 6430
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6453,
+        "key": "SY028",
+        "outcome": "win",
+        "p99": 105891,
+        "peak": 147757,
+        "ticks": 6452
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6485,
+        "key": "SY029",
+        "outcome": "win",
+        "p99": 102291,
+        "peak": 133161,
+        "ticks": 6484
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6962,
+        "key": "SY030",
+        "outcome": "win",
+        "p99": 110463,
+        "peak": 141218,
+        "ticks": 6961
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7706,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 128819,
+        "peak": 172477,
+        "ticks": 7705
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9404,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 130697,
+        "peak": 207528,
+        "ticks": 9403
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9443,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 118073,
+        "peak": 198311,
+        "ticks": 9442
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9731,
+        "key": "SY040",
+        "outcome": "win",
+        "p99": 123054,
+        "peak": 200675,
+        "ticks": 9730
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 13960,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 142430,
+        "peak": 202448,
+        "ticks": 13959
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8463,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 140242,
+        "peak": 204803,
+        "ticks": 8462
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 2
+        },
+        "guards": 23256,
+        "key": "SY049",
+        "outcome": "loss",
+        "p99": 137301,
+        "peak": 202703,
+        "ticks": 23255
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9230,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 129919,
+        "peak": 180852,
+        "ticks": 9229
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 11887,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 162719,
+        "peak": 207498,
+        "ticks": 11886
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8919,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 148207,
+        "peak": 178704,
+        "ticks": 8918
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12745,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 134825,
+        "peak": 203836,
+        "ticks": 12744
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8711,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 145543,
+        "peak": 192078,
+        "ticks": 8710
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7590,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 115121,
+        "peak": 166980,
+        "ticks": 7589
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7432,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 133799,
+        "peak": 172760,
+        "ticks": 7431
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7297,
+        "key": "SY063",
+        "outcome": "win",
+        "p99": 117357,
+        "peak": 142678,
+        "ticks": 7296
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6932,
+        "key": "SY064",
+        "outcome": "win",
+        "p99": 148917,
+        "peak": 203720,
+        "ticks": 6931
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7472,
+        "key": "SY065",
+        "outcome": "win",
+        "p99": 107429,
+        "peak": 136036,
+        "ticks": 7471
+      },
+      {
+        "events": {},
+        "guards": 6720,
+        "key": "SY066",
+        "outcome": "win",
+        "p99": 140221,
+        "peak": 182507,
+        "ticks": 6719
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6661,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 139175,
+        "peak": 191939,
+        "ticks": 6660
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6804,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 144762,
+        "peak": 196140,
+        "ticks": 6803
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6227,
+        "key": "SY075",
+        "outcome": "win",
+        "p99": 141776,
+        "peak": 194774,
+        "ticks": 6226
+      },
+      {
+        "events": {},
+        "guards": 6163,
+        "key": "SY076",
+        "outcome": "win",
+        "p99": 153790,
+        "peak": 194955,
+        "ticks": 6162
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6901,
+        "key": "SY077",
+        "outcome": "win",
+        "p99": 139406,
+        "peak": 173847,
+        "ticks": 6900
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 16723,
+        "key": "SY078",
+        "outcome": "win",
+        "p99": 104155,
+        "peak": 194994,
+        "ticks": 16722
+      },
+      {
+        "events": {},
+        "guards": 8441,
+        "key": "SY085",
+        "outcome": "win",
+        "p99": 106234,
+        "peak": 143396,
+        "ticks": 8440
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7767,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 107848,
+        "peak": 152310,
+        "ticks": 7766
+      },
+      {
+        "events": {},
+        "guards": 6605,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 115142,
+        "peak": 158113,
+        "ticks": 6604
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10475,
+        "key": "SY088",
+        "outcome": "win",
+        "p99": 92956,
+        "peak": 137802,
+        "ticks": 10474
+      },
+      {
+        "events": {},
+        "guards": 7511,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 119108,
+        "peak": 180424,
+        "ticks": 7510
+      },
+      {
+        "events": {},
+        "guards": 8607,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 94556,
+        "peak": 152927,
+        "ticks": 8606
+      }
+    ],
+    "label": "c122-guards-s3-22",
+    "results": "8b2543a974024a3a24bea31d6b28da912e920f4129f6e778280820b07cd95ace",
+    "run": "m3-c122-guards-s3-22-20261231T011254080566Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 38,
+        "INFILTRATE": 48,
+        "SUPPRESSION": 25
+      },
+      "stage": 3,
+      "variant": 22
+    },
+    "sha256": "314fcd510b3e36ddc9d412b3186df6f0d7360dd051423c6dd44059f8e1656063",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 1,
+            "win": 47
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 165135,
+      "mirror_wins": 0,
+      "peak": 234454,
+      "ticks": 422691,
+      "total": 48,
+      "wins": 47
+    }
+  },
+  {
+    "change": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions. Stage 3",
+    "details": [
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 9436,
+        "key": "SY001",
+        "outcome": "win",
+        "p99": 140359,
+        "peak": 193772,
+        "ticks": 9435
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31777,
+        "key": "SY002",
+        "outcome": "loss",
+        "p99": 167847,
+        "peak": 202112,
+        "ticks": 31776
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 12346,
+        "key": "SY003",
+        "outcome": "win",
+        "p99": 180582,
+        "peak": 225435,
+        "ticks": 12345
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7974,
+        "key": "SY004",
+        "outcome": "win",
+        "p99": 134117,
+        "peak": 186162,
+        "ticks": 7973
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7828,
+        "key": "SY005",
+        "outcome": "win",
+        "p99": 137373,
+        "peak": 205845,
+        "ticks": 7827
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 10151,
+        "key": "SY006",
+        "outcome": "win",
+        "p99": 132935,
+        "peak": 173547,
+        "ticks": 10150
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5944,
+        "key": "SY013",
+        "outcome": "win",
+        "p99": 101263,
+        "peak": 138180,
+        "ticks": 5943
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5919,
+        "key": "SY014",
+        "outcome": "win",
+        "p99": 99625,
+        "peak": 125225,
+        "ticks": 5918
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 5890,
+        "key": "SY015",
+        "outcome": "win",
+        "p99": 98473,
+        "peak": 142484,
+        "ticks": 5889
+      },
+      {
+        "events": {},
+        "guards": 5875,
+        "key": "SY016",
+        "outcome": "win",
+        "p99": 96315,
+        "peak": 129634,
+        "ticks": 5874
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6495,
+        "key": "SY017",
+        "outcome": "win",
+        "p99": 100094,
+        "peak": 149577,
+        "ticks": 6494
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6157,
+        "key": "SY018",
+        "outcome": "win",
+        "p99": 98276,
+        "peak": 134938,
+        "ticks": 6156
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6607,
+        "key": "SY025",
+        "outcome": "win",
+        "p99": 101792,
+        "peak": 132862,
+        "ticks": 6606
+      },
+      {
+        "events": {},
+        "guards": 6313,
+        "key": "SY026",
+        "outcome": "win",
+        "p99": 99076,
+        "peak": 132414,
+        "ticks": 6312
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6486,
+        "key": "SY027",
+        "outcome": "win",
+        "p99": 96116,
+        "peak": 122345,
+        "ticks": 6485
+      },
+      {
+        "events": {},
+        "guards": 5977,
+        "key": "SY028",
+        "outcome": "win",
+        "p99": 101078,
+        "peak": 136935,
+        "ticks": 5976
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6275,
+        "key": "SY029",
+        "outcome": "win",
+        "p99": 98733,
+        "peak": 129344,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 6363,
+        "key": "SY030",
+        "outcome": "win",
+        "p99": 102030,
+        "peak": 137207,
+        "ticks": 6362
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8780,
+        "key": "SY037",
+        "outcome": "win",
+        "p99": 129501,
+        "peak": 175438,
+        "ticks": 8779
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7868,
+        "key": "SY038",
+        "outcome": "win",
+        "p99": 126618,
+        "peak": 180567,
+        "ticks": 7867
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8501,
+        "key": "SY039",
+        "outcome": "win",
+        "p99": 113462,
+        "peak": 159073,
+        "ticks": 8500
+      },
+      {
+        "events": {
+          "acquired": 1,
+          "regroup": 1
+        },
+        "guards": 26226,
+        "key": "SY040",
+        "outcome": "loss",
+        "p99": 124184,
+        "peak": 177705,
+        "ticks": 26225
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7168,
+        "key": "SY041",
+        "outcome": "win",
+        "p99": 118159,
+        "peak": 164614,
+        "ticks": 7167
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7398,
+        "key": "SY042",
+        "outcome": "win",
+        "p99": 133044,
+        "peak": 217240,
+        "ticks": 7397
+      },
+      {
+        "events": {},
+        "guards": 16883,
+        "key": "SY049",
+        "outcome": "win",
+        "p99": 133383,
+        "peak": 193825,
+        "ticks": 16882
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8366,
+        "key": "SY050",
+        "outcome": "win",
+        "p99": 128556,
+        "peak": 165855,
+        "ticks": 8365
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7374,
+        "key": "SY051",
+        "outcome": "win",
+        "p99": 132040,
+        "peak": 176423,
+        "ticks": 7373
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7078,
+        "key": "SY052",
+        "outcome": "win",
+        "p99": 135039,
+        "peak": 184494,
+        "ticks": 7077
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 13720,
+        "key": "SY053",
+        "outcome": "win",
+        "p99": 161887,
+        "peak": 194150,
+        "ticks": 13719
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 7173,
+        "key": "SY054",
+        "outcome": "win",
+        "p99": 138239,
+        "peak": 189882,
+        "ticks": 7172
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6832,
+        "key": "SY061",
+        "outcome": "win",
+        "p99": 105579,
+        "peak": 134755,
+        "ticks": 6831
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6771,
+        "key": "SY062",
+        "outcome": "win",
+        "p99": 118757,
+        "peak": 159650,
+        "ticks": 6770
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6893,
+        "key": "SY063",
+        "outcome": "win",
+        "p99": 105804,
+        "peak": 130702,
+        "ticks": 6892
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6746,
+        "key": "SY064",
+        "outcome": "win",
+        "p99": 142429,
+        "peak": 181096,
+        "ticks": 6745
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6930,
+        "key": "SY065",
+        "outcome": "win",
+        "p99": 99388,
+        "peak": 124521,
+        "ticks": 6929
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6518,
+        "key": "SY066",
+        "outcome": "win",
+        "p99": 128562,
+        "peak": 157148,
+        "ticks": 6517
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6718,
+        "key": "SY073",
+        "outcome": "win",
+        "p99": 126975,
+        "peak": 179561,
+        "ticks": 6717
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6376,
+        "key": "SY074",
+        "outcome": "win",
+        "p99": 128481,
+        "peak": 176356,
+        "ticks": 6375
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6328,
+        "key": "SY075",
+        "outcome": "win",
+        "p99": 131313,
+        "peak": 174081,
+        "ticks": 6327
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6027,
+        "key": "SY076",
+        "outcome": "win",
+        "p99": 121565,
+        "peak": 185265,
+        "ticks": 6026
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 6328,
+        "key": "SY077",
+        "outcome": "win",
+        "p99": 116922,
+        "peak": 155657,
+        "ticks": 6327
+      },
+      {
+        "events": {},
+        "guards": 6174,
+        "key": "SY078",
+        "outcome": "win",
+        "p99": 128060,
+        "peak": 180852,
+        "ticks": 6173
+      },
+      {
+        "events": {},
+        "guards": 9785,
+        "key": "SY085",
+        "outcome": "win",
+        "p99": 82886,
+        "peak": 130253,
+        "ticks": 9784
+      },
+      {
+        "events": {},
+        "guards": 7540,
+        "key": "SY086",
+        "outcome": "win",
+        "p99": 109712,
+        "peak": 150512,
+        "ticks": 7539
+      },
+      {
+        "events": {},
+        "guards": 8119,
+        "key": "SY087",
+        "outcome": "win",
+        "p99": 91154,
+        "peak": 132077,
+        "ticks": 8118
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20467,
+        "key": "SY088",
+        "outcome": "loss",
+        "p99": 80090,
+        "peak": 130806,
+        "ticks": 20466
+      },
+      {
+        "events": {},
+        "guards": 10215,
+        "key": "SY089",
+        "outcome": "win",
+        "p99": 94070,
+        "peak": 130058,
+        "ticks": 10214
+      },
+      {
+        "events": {
+          "acquired": 1
+        },
+        "guards": 8691,
+        "key": "SY090",
+        "outcome": "win",
+        "p99": 84782,
+        "peak": 135416,
+        "ticks": 8690
+      }
+    ],
+    "label": "c122-guards-s3-06",
+    "results": "1d17967038399a8062289099af8cbdb0f6a8be22d5e6a16a1b5747ca95adf5e0",
+    "run": "m3-c122-guards-s3-06-20261231T011910795455Z",
+    "settings": {
+      "design": "cdfa7b5884d4b3b52c08034ffb33eee3fda5620bd1bfd37ec632a5bdb54fb21a",
+      "settings": {
+        "BRAWL": 1,
+        "ENGINEERS": 2,
+        "FIRST_SQUAD": 28,
+        "INFILTRATE": 48
+      },
+      "stage": 3,
+      "variant": 6
+    },
+    "sha256": "6c3cc92845b34d70b32eed95d36600be85464c886958ac1eb04571ce9a59d548",
+    "summary": {
+      "counts": {
+        "SY": {
+          "vera": {
+            "loss": 3,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 180582,
+      "mirror_wins": 0,
+      "peak": 225435,
+      "ticks": 423758,
+      "total": 48,
+      "wins": 45
+    }
+  }
+]

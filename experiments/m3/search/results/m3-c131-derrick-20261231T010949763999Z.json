@@ -1,0 +1,645 @@
+{
+  "design": {
+    "base": {
+      "CONSCRIPT_OIL": 1,
+      "OIL_AFTER": 0
+    },
+    "groups": "YS",
+    "label": "c131-derrick",
+    "perfect_tiebreak": true,
+    "question": "Does a visible neutral derrick on the approach warrant an engineer from Yuri's production queue against conscripts? Hold the main force at the C126 settings and vary only the timing of that expense. Recheck paired controls without the asset and all 48 final positions.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "1,2,3,4,5,6"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,3,4,5,6,13,14,37,38,49,50,73,74"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {
+        "CONSCRIPT_OIL": 0
+      },
+      {
+        "CONSCRIPT_OIL": 2
+      },
+      {},
+      {
+        "OIL_AFTER": 10
+      },
+      {
+        "OIL_AFTER": 11
+      },
+      {
+        "OIL_AFTER": 12
+      },
+      {
+        "OIL_AFTER": 13
+      },
+      {
+        "OIL_AFTER": 14
+      },
+      {
+        "OIL_AFTER": 15
+      },
+      {
+        "OIL_AFTER": 16
+      },
+      {
+        "OIL_AFTER": 17
+      },
+      {
+        "OIL_AFTER": 18
+      },
+      {
+        "OIL_AFTER": 19
+      },
+      {
+        "OIL_AFTER": 20
+      },
+      {
+        "OIL_AFTER": 21
+      },
+      {
+        "OIL_AFTER": 22
+      },
+      {
+        "OIL_AFTER": 23
+      },
+      {
+        "OIL_AFTER": 24
+      },
+      {
+        "OIL_AFTER": 25
+      },
+      {
+        "OIL_AFTER": 26
+      },
+      {
+        "OIL_AFTER": 28
+      },
+      {
+        "OIL_AFTER": 30
+      },
+      {
+        "OIL_AFTER": 32
+      },
+      {
+        "OIL_AFTER": 36
+      },
+      {
+        "OIL_AFTER": 40
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        17,
+        13,
+        2,
+        11,
+        12
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 17,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 24
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-18-20261231T014204980727Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            52039
+          ],
+          "sha": "d6674c28ee7a73c9dc3a650a765352e756beea00fdc452e67c85f3d7d57496d9"
+        },
+        {
+          "index": 13,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-14-20261231T013436631081Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            52221
+          ],
+          "sha": "77b6e89a5b198281b34b1c55252d5f3ec4c187a32fdd13826bd03045d6e767fd"
+        },
+        {
+          "index": 2,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-03-20261231T011400867702Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            57492
+          ],
+          "sha": "202f1f5006d89da08f0610360695b235e486a4a33efec34f9cf461a1709c3063"
+        },
+        {
+          "index": 11,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-12-20261231T013122735196Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            58503
+          ],
+          "sha": "2e03ddd9ebc3fc960a51db98ad7074df44dc014e37e23126188eac814142e2d1"
+        },
+        {
+          "index": 12,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 19
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-13-20261231T013309003683Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            58503
+          ],
+          "sha": "bc6673ec60a1c1b5f4455d81ec84c89684f488f850b2b2f13d6313a0832be002"
+        },
+        {
+          "index": 9,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-10-20261231T012730689366Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            70748
+          ],
+          "sha": "6771757eba64c64a396395a4db90d03d1a1611e746746c64490ccc972fa665e6"
+        },
+        {
+          "index": 7,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 14
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-08-20261231T012357752262Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            39397
+          ],
+          "sha": "c621ec1bc25741175d40bb2bd853c8a79083c68ef1e6652428a71a05745f70b3"
+        },
+        {
+          "index": 8,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-09-20261231T012540864951Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            39529
+          ],
+          "sha": "a67a80dbcaeca93cab4663e32c615484d92d80f6af9b4ea32fb2894f0bbcf353"
+        },
+        {
+          "index": 22,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 32
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-23-20261231T015051244948Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40553
+          ],
+          "sha": "bc71a796be33d7aea7ae8606799b826ad8ca21b14fb554581fe30818b9c45356"
+        },
+        {
+          "index": 10,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 17
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-11-20261231T012923892759Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40727
+          ],
+          "sha": "447e4cac9992ea788cc3a05807d70e8195ac0a70dea60f1910b84018878de598"
+        },
+        {
+          "index": 20,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-21-20261231T014735267269Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40819
+          ],
+          "sha": "1ff5d1b6ce31781dc9276292c3ba413c4eafe37fb8095685f583fd1fb29dc2ee"
+        },
+        {
+          "index": 0,
+          "params": {
+            "CONSCRIPT_OIL": 0,
+            "OIL_AFTER": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-01-20261231T011002721372Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40909
+          ],
+          "sha": "3e7941731e6353518b89740f5281236f685dff47a6eb56815e9b7d5d9ff82e79"
+        },
+        {
+          "index": 1,
+          "params": {
+            "CONSCRIPT_OIL": 2,
+            "OIL_AFTER": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-02-20261231T011148964127Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40909
+          ],
+          "sha": "2ab82037432825d8639f82db8ea17cd9c52cc9184dfab3949b62397476950186"
+        },
+        {
+          "index": 14,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 21
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-15-20261231T013625029044Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            41094
+          ],
+          "sha": "ca166d2dcc110ec41ed7537862779bd8e2d84a59a48d0643fbbc74d5902fd13d"
+        },
+        {
+          "index": 23,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 36
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-24-20261231T015232414436Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            43463
+          ],
+          "sha": "cc252a99ee4738480d0bff1a785688f39bda746520de177b6d3a69e6781d0332"
+        },
+        {
+          "index": 21,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 30
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-22-20261231T014915856344Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            44174
+          ],
+          "sha": "1a9e34c953f216a5b242e60bdf1fdf6d84f434cbf1af8c8db2d3b1246dbb821f"
+        },
+        {
+          "index": 4,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-05-20261231T011738029136Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            28478
+          ],
+          "sha": "393a6ade74da4ed1434d5d0d21d48544d39b2a227d1a4b8929d2ecb8a1fc6b72"
+        },
+        {
+          "index": 16,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 23
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-17-20261231T014026093878Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29073
+          ],
+          "sha": "33568b49af13706973dc9c5fcb91d4209da86590391dfea197910662bff82795"
+        },
+        {
+          "index": 18,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-19-20261231T014347828871Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29106
+          ],
+          "sha": "e953fd137b86c0eed13bf1d4cd2604f4de12d6745ca5e74a6fc120433fba4e35"
+        },
+        {
+          "index": 19,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 26
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-20-20261231T014541379512Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29219
+          ],
+          "sha": "01a78a7e1e04ff6c9356a88bce8d27339deccf45c35f276ac0569d04e0d4a41b"
+        },
+        {
+          "index": 15,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-16-20261231T013815916701Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29290
+          ],
+          "sha": "5f8171cb974950e4ba35ae21b90bbb3e0b3d2fc4c2f0a52551325a5e25b50900"
+        },
+        {
+          "index": 3,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 10
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-04-20261231T011521653031Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29599
+          ],
+          "sha": "29a2fe28a5815473ae04947584f9f14d311a97b02832db35e97be3f9b9ca2192"
+        },
+        {
+          "index": 24,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 40
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-25-20261231T015413739660Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            32393
+          ],
+          "sha": "9135e5cace3344104a10587afdf9d26194094021be512694333cfb2f9aa0746b"
+        },
+        {
+          "index": 5,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-06-20261231T011934918381Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            33661
+          ],
+          "sha": "294ee2bb66d671a3c136e923b2d63ebd5bd1780b819519a8ad182d5a3d547836"
+        },
+        {
+          "index": 6,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 13
+          },
+          "prior_perfect": true,
+          "run": "m3-c131-derrick-s1-07-20261231T012157374730Z",
+          "score": [
+            0,
+            -3,
+            0,
+            29135
+          ],
+          "sha": "7fd083c2f3656b6aa530a0aba6e7c9098473defbf8738223961649c43d0c095a"
+        }
+      ]
+    },
+    {
+      "advance": [
+        17,
+        13
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 17,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 24
+          },
+          "prior_perfect": false,
+          "run": "m3-c131-derrick-s2-18-20261231T015556636578Z",
+          "score": [
+            0,
+            -13,
+            -6,
+            114515
+          ],
+          "sha": "d6674c28ee7a73c9dc3a650a765352e756beea00fdc452e67c85f3d7d57496d9"
+        },
+        {
+          "index": 13,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c131-derrick-s2-14-20261231T015806313462Z",
+          "score": [
+            0,
+            -13,
+            -6,
+            114697
+          ],
+          "sha": "77b6e89a5b198281b34b1c55252d5f3ec4c187a32fdd13826bd03045d6e767fd"
+        },
+        {
+          "index": 2,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c131-derrick-s2-03-20261231T020004343053Z",
+          "score": [
+            0,
+            -13,
+            -6,
+            119968
+          ],
+          "sha": "202f1f5006d89da08f0610360695b235e486a4a33efec34f9cf461a1709c3063"
+        },
+        {
+          "index": 11,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c131-derrick-s2-12-20261231T020158056192Z",
+          "score": [
+            0,
+            -13,
+            -6,
+            120979
+          ],
+          "sha": "2e03ddd9ebc3fc960a51db98ad7074df44dc014e37e23126188eac814142e2d1"
+        },
+        {
+          "index": 12,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 19
+          },
+          "prior_perfect": false,
+          "run": "m3-c131-derrick-s2-13-20261231T020356744643Z",
+          "score": [
+            0,
+            -13,
+            -6,
+            120979
+          ],
+          "sha": "bc6673ec60a1c1b5f4455d81ec84c89684f488f850b2b2f13d6313a0832be002"
+        }
+      ]
+    },
+    {
+      "advance": [
+        17
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 17,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 24
+          },
+          "prior_perfect": false,
+          "run": "m3-c131-derrick-s3-18-20261231T020547714851Z",
+          "score": [
+            0,
+            -43,
+            -19,
+            337270
+          ],
+          "sha": "d6674c28ee7a73c9dc3a650a765352e756beea00fdc452e67c85f3d7d57496d9"
+        },
+        {
+          "index": 13,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 20
+          },
+          "prior_perfect": false,
+          "run": "m3-c131-derrick-s3-14-20261231T021121432173Z",
+          "score": [
+            0,
+            -43,
+            -19,
+            337452
+          ],
+          "sha": "77b6e89a5b198281b34b1c55252d5f3ec4c187a32fdd13826bd03045d6e767fd"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c131-derrick-20261231T010949763999Z"
+}

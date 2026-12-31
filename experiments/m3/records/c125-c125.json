@@ -1,0 +1,4190 @@
+[
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95636,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81044,
+        "peak": 131069,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93141,
+        "peak": 128646,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-01",
+    "results": "1b7338080c39c0ae40a69a88d5e219bb7dfa83bbc90357a0827ce596e32994ec",
+    "run": "m3-c125-release-s1-01-20261231T000401709537Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 132
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 66627,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21610,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 81831,
+        "peak": 125224,
+        "ticks": 21609
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21017,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 71565,
+        "peak": 131069,
+        "ticks": 21016
+      },
+      {
+        "events": {},
+        "guards": 11326,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93501,
+        "peak": 122164,
+        "ticks": 11325
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26623,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 74206,
+        "peak": 128646,
+        "ticks": 26622
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-02",
+    "results": "1cff5fde785b118014637d3ab00bc4032ac99787482e7cba71ea481e4ea1a271",
+    "run": "m3-c125-release-s1-02-20261231T000519486473Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 24
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "a18558c29c7287205f5ca425007df6fc34da900c95c4ab20440fadd61009a75b",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 100540,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27271,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 83239,
+        "peak": 125224,
+        "ticks": 27270
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23465,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 74414,
+        "peak": 131069,
+        "ticks": 23464
+      },
+      {
+        "events": {},
+        "guards": 11296,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93501,
+        "peak": 122164,
+        "ticks": 11295
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21465,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 81153,
+        "peak": 128646,
+        "ticks": 21464
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-03",
+    "results": "8493141fd30e49cd85af21e2ff3aa203a6cc8ff398d9275fa598fcaf19dfbd6d",
+    "run": "m3-c125-release-s1-03-20261231T000715633588Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 36
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "c4639e89467e9035e65f4a9a143bec560b671c70b6dc102c9f7431df83ab6baf",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 103461,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27479,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 87430,
+        "peak": 125224,
+        "ticks": 27478
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17615,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80312,
+        "peak": 131069,
+        "ticks": 17614
+      },
+      {
+        "events": {},
+        "guards": 11176,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93591,
+        "peak": 122164,
+        "ticks": 11175
+      },
+      {
+        "events": {},
+        "guards": 9087,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 94243,
+        "peak": 128646,
+        "ticks": 9086
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-04",
+    "results": "cdd8a20bdd0c906e511aacdf77a642d8ff6c99ad0271250cccabff99a054f2ed",
+    "run": "m3-c125-release-s1-04-20261231T000856002940Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 48
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "a56a3237e36e9a9b8f203b575354833acedca61df6838f47401dff0ed4a54189",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 85321,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24358,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 85483,
+        "peak": 125224,
+        "ticks": 24357
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17148,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 85343,
+        "peak": 131069,
+        "ticks": 17147
+      },
+      {
+        "events": {},
+        "guards": 11086,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 11085
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20205,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 79420,
+        "peak": 128646,
+        "ticks": 20204
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-05",
+    "results": "449255e84f4a1aea6a4fc330d9b4b7296ae4810caa48b51b64053f4b69543467",
+    "run": "m3-c125-release-s1-05-20261231T001045891099Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 60
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "807371066222f514fe5e364dd784d5d959f0bacb7ef5d9f1fb450b1139674c35",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 92761,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24501,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 83176,
+        "peak": 125224,
+        "ticks": 24500
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15663,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 86066,
+        "peak": 131069,
+        "ticks": 15662
+      },
+      {
+        "events": {},
+        "guards": 11086,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 11085
+      },
+      {
+        "events": {},
+        "guards": 7674,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 97183,
+        "peak": 128646,
+        "ticks": 7673
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-06",
+    "results": "375159ca2e8992de104746be1543c411cc6214c3a14ee5622ba738d9d1f43107",
+    "run": "m3-c125-release-s1-06-20261231T001219382893Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 72
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "8c5e73af898c0739f4404f0d07a2a549a66fe2b090dc2776e652f6cfa2dad56a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 78888,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 33875,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 92049,
+        "peak": 125224,
+        "ticks": 33874
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18495,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 85243,
+        "peak": 131069,
+        "ticks": 18494
+      },
+      {
+        "events": {},
+        "guards": 11206,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93591,
+        "peak": 122164,
+        "ticks": 11205
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24421,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 83063,
+        "peak": 128646,
+        "ticks": 24420
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-07",
+    "results": "50f9964cab14689b1f52fac88cceb7965d9f74974520726ac6435d0e333acd3e",
+    "run": "m3-c125-release-s1-07-20261231T001348111706Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 84
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "df70f857721247fd252c5c3e767ccef339207579af58a7918a29dba057686246",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 107961,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7355,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95484,
+        "peak": 125224,
+        "ticks": 7354
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21804,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77955,
+        "peak": 131069,
+        "ticks": 21803
+      },
+      {
+        "events": {},
+        "guards": 11206,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93591,
+        "peak": 122164,
+        "ticks": 11205
+      },
+      {
+        "events": {},
+        "guards": 8470,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 95353,
+        "peak": 128646,
+        "ticks": 8469
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-08",
+    "results": "0981d25b8ff06dc2096745880770e5bdce446a5e8b9564e1295c4428db621130",
+    "run": "m3-c125-release-s1-08-20261231T001543280358Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 96
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "158a34882c958a545aa5a33937280d724300680e406d3672e2e1aa569d9b26ce",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 68799,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7355,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95484,
+        "peak": 125224,
+        "ticks": 7354
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23190,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 79135,
+        "peak": 131069,
+        "ticks": 23189
+      },
+      {
+        "events": {},
+        "guards": 11236,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93591,
+        "peak": 122164,
+        "ticks": 11235
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 26618,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76210,
+        "peak": 128646,
+        "ticks": 26617
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-09",
+    "results": "ce8e8213206c8deeed47ea05ed3cf64d8c3c0b7bffd8c9e7daf6c03f6f6b12a8",
+    "run": "m3-c125-release-s1-09-20261231T001700984646Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 108
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "9412194b45498fe1e789fddb25fd7115c996431885afedc30db845d6d24008c7",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 88363,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95636,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17898,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83169,
+        "peak": 131069,
+        "ticks": 17897
+      },
+      {
+        "events": {},
+        "guards": 11236,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93591,
+        "peak": 122164,
+        "ticks": 11235
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20598,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 81243,
+        "peak": 128646,
+        "ticks": 20597
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-10",
+    "results": "e6ebacd02a06e92a441e2358119c73e879e746228098ce235d6ba001792be019",
+    "run": "m3-c125-release-s1-10-20261231T001837683132Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 120
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "b456ebf7df490664d2787cf81461191f4773eaf32ac3bac348fb98bd47bc9889",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 76939,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7683,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 94764,
+        "peak": 125224,
+        "ticks": 7682
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81044,
+        "peak": 131069,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93141,
+        "peak": 128646,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-11",
+    "results": "ef6f957cb8176bc29cc805064e0c36f94e470af027609f18d079284646927227",
+    "run": "m3-c125-release-s1-11-20261231T002010010769Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 144
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "09e8107d62f4bbc159449bf2617779ee8d833c38901ded3dda35fe047a402d06",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 67067,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19385,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 91978,
+        "peak": 125224,
+        "ticks": 19384
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21021,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77831,
+        "peak": 131069,
+        "ticks": 21020
+      },
+      {
+        "events": {},
+        "guards": 11416,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93498,
+        "peak": 122164,
+        "ticks": 11415
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25148,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 75680,
+        "peak": 128646,
+        "ticks": 25147
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-12",
+    "results": "e2a7894fb9985af4ab592f6a2fb5cade45a16f7ceb7c900f5772849f11b17a93",
+    "run": "m3-c125-release-s1-12-20261231T002151013032Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 156
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "8da3803f2c7b352aea20d6937ff6f469b4fa9cd750e9476797eacc11a37a7bec",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 96934,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21507,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 90618,
+        "peak": 125224,
+        "ticks": 21506
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21021,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77831,
+        "peak": 131069,
+        "ticks": 21020
+      },
+      {
+        "events": {},
+        "guards": 11416,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93498,
+        "peak": 122164,
+        "ticks": 11415
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25148,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 75680,
+        "peak": 128646,
+        "ticks": 25147
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-13",
+    "results": "d286156bb19f516260e7504d2f3e9132cb5919cd3fbfdd3add467a8732a3f53e",
+    "run": "m3-c125-release-s1-13-20261231T002358245334Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 168
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "3be96b62e7c2bae4276342c7331a63bca4ef43006184d67ddfce29b14ed5c64f",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 99056,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21507,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 90618,
+        "peak": 125224,
+        "ticks": 21506
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21021,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77831,
+        "peak": 131069,
+        "ticks": 21020
+      },
+      {
+        "events": {},
+        "guards": 10966,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10965
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 27480,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76216,
+        "peak": 128646,
+        "ticks": 27479
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-14",
+    "results": "173cc7d1f0bf9bbff609af5e71c4cd740c6e390385d965e9c8ed903c85d88088",
+    "run": "m3-c125-release-s1-14-20261231T002600505194Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 180
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "766d7050fbeeb473e43b4e5027792ffa78b7c7dd08908dca86bd420e1012ea12",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 100938,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23356,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 77566,
+        "peak": 125224,
+        "ticks": 23355
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19972,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 78921,
+        "peak": 131069,
+        "ticks": 19971
+      },
+      {
+        "events": {},
+        "guards": 11596,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93295,
+        "peak": 122164,
+        "ticks": 11595
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23416,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 80598,
+        "peak": 128646,
+        "ticks": 23415
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-15",
+    "results": "6ef522a878b53780817f57ba6b342d9deeec5c0069dd59cc0f8c002713f37ec8",
+    "run": "m3-c125-release-s1-15-20261231T002815821908Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 192
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "de12dca7b2cccb183f12cc0903b19d318a4e9ced98d6ba0fed263005b046001f",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 98304,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23356,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 77496,
+        "peak": 125224,
+        "ticks": 23355
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19972,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 78921,
+        "peak": 131069,
+        "ticks": 19971
+      },
+      {
+        "events": {},
+        "guards": 10756,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94271,
+        "peak": 122164,
+        "ticks": 10755
+      },
+      {
+        "events": {},
+        "guards": 12202,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 89678,
+        "peak": 128646,
+        "ticks": 12201
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-16",
+    "results": "382849ab14a24f40ed7b50068a00ef256861f986bfe261a593d7030a66e7c5e9",
+    "run": "m3-c125-release-s1-16-20261231T003012702410Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 204
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "4859467f89f1e02b43d3e2411b360a8dd6b93805a1eec22ea05fce9596304b11",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 86250,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7795,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 93760,
+        "peak": 125224,
+        "ticks": 7794
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19972,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 78921,
+        "peak": 131069,
+        "ticks": 19971
+      },
+      {
+        "events": {},
+        "guards": 10756,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94271,
+        "peak": 122164,
+        "ticks": 10755
+      },
+      {
+        "events": {},
+        "guards": 12202,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 89678,
+        "peak": 128646,
+        "ticks": 12201
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-17",
+    "results": "e1276df2ee43f9a93b79868538e8efb88013bb8b2c648ab28c6068c7c7059e1a",
+    "run": "m3-c125-release-s1-17-20261231T003140556900Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 216
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "8f201487e7941296df0cb5049466e74fdc9aee707666daf58ba4008e84f5ed25",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 70689,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7709,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 94764,
+        "peak": 125224,
+        "ticks": 7708
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16738,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77396,
+        "peak": 131069,
+        "ticks": 16737
+      },
+      {
+        "events": {},
+        "guards": 11056,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93807,
+        "peak": 122164,
+        "ticks": 11055
+      },
+      {
+        "events": {},
+        "guards": 8474,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 95367,
+        "peak": 128646,
+        "ticks": 8473
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-18",
+    "results": "29f667dc6d5322377fa8a2e65306b9443dc023d8bd600721b4d66616131bf879",
+    "run": "m3-c125-release-s1-18-20261231T003325478573Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 240
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "0431d4e7696f707a378825d8dd4ecd2aec43dd74366631e996bfbfa392810685",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 63941,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7355,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95484,
+        "peak": 125224,
+        "ticks": 7354
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20774,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80057,
+        "peak": 131069,
+        "ticks": 20773
+      },
+      {
+        "events": {},
+        "guards": 11146,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93807,
+        "peak": 122164,
+        "ticks": 11145
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS053",
+        "outcome": "timeout",
+        "p99": 50587,
+        "peak": 128646,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-19",
+    "results": "9e49f6fe20334993cc9b8ce10bbd22fb3b10bca27db93b524d9b5b11d5791c07",
+    "run": "m3-c125-release-s1-19-20261231T003515835896Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 264
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "1d6d47a6b861126cda6a83d7ae92f857bc1587434b8376c7e694deacb8a5fb17",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 99240,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95982,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19912,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 78891,
+        "peak": 131069,
+        "ticks": 19911
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13276,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 87817,
+        "peak": 122164,
+        "ticks": 13275
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15646,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 79143,
+        "peak": 128646,
+        "ticks": 15645
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-20",
+    "results": "32e907248d8cb166e98c66e02e44f77e74093d9f27b1b2d69576209f6f588c0b",
+    "run": "m3-c125-release-s1-20-20261231T003729199660Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 300
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "18ec83977527544e82fd3dc4078b9815931445e1c2b2278950ef7e78d52c1399",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 76041,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8043,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 92946,
+        "peak": 125224,
+        "ticks": 8042
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103343,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20777,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 75459,
+        "peak": 131069,
+        "ticks": 20776
+      },
+      {
+        "events": {},
+        "guards": 11266,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93501,
+        "peak": 122164,
+        "ticks": 11265
+      },
+      {
+        "events": {},
+        "guards": 7674,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 97183,
+        "peak": 128646,
+        "ticks": 7673
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-21",
+    "results": "2adea54f56af261a6627553a0764bc16676f66d6b55f1caebf615ca40b68aa8b",
+    "run": "m3-c125-release-s1-21-20261231T003914347208Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 12,
+        "STEP": 132
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "642685cd69d8af7839c00a8dd0e729250bb39cdabec04d44804c5be7ba5b373e",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103343,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 67724,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20831,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 76941,
+        "peak": 125224,
+        "ticks": 20830
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20157,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 88786,
+        "peak": 131069,
+        "ticks": 20156
+      },
+      {
+        "events": {},
+        "guards": 11176,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93596,
+        "peak": 122164,
+        "ticks": 11175
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24985,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 74948,
+        "peak": 128646,
+        "ticks": 24984
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-22",
+    "results": "bb095650aab99db8881161f2307b097c2985a62184218d361c275b07158b0e24",
+    "run": "m3-c125-release-s1-22-20261231T004103329430Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 24,
+        "STEP": 132
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "9618ef5f11f060b9d7fe4a5d013b3f391f1f087a5060ecf77cd7b0176a279eef",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 97113,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 9542,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 89166,
+        "peak": 125219,
+        "ticks": 9541
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20775,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 82206,
+        "peak": 131064,
+        "ticks": 20774
+      },
+      {
+        "events": {},
+        "guards": 10696,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94322,
+        "peak": 122164,
+        "ticks": 10695
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS053",
+        "outcome": "timeout",
+        "p99": 58019,
+        "peak": 128646,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-23",
+    "results": "6af6b4e6df6d84a924666db3ee6ff0bca6aa0122d7fd548d95a93014cf858db5",
+    "run": "m3-c125-release-s1-23-20261231T004320663374Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 48,
+        "STEP": 132
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "b1eacfe99505e3c1fe6f0c791155163ec4ab21a087bc4e52d8da2bc30ba524ab",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 100978,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8014,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 93118,
+        "peak": 125218,
+        "ticks": 8013
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103337,
+        "peak": 131843,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 28754,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83378,
+        "peak": 131063,
+        "ticks": 28753
+      },
+      {
+        "events": {},
+        "guards": 11686,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93042,
+        "peak": 122163,
+        "ticks": 11685
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 35657,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 72352,
+        "peak": 128645,
+        "ticks": 35656
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94642,
+        "peak": 125425,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-24",
+    "results": "d502c936c3b4180ab26d7d65a140ed871d8595ecd5699d61200784de7ae7153d",
+    "run": "m3-c125-release-s1-24-20261231T004531271338Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 60,
+        "STEP": 132
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "20ff5a3a8d4b4cd47e3e5414d2e863b0ef4a5708221a87c5bd87d1708f27b921",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103337,
+      "mirror_wins": 0,
+      "peak": 131843,
+      "ticks": 104075,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21196,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 84104,
+        "peak": 125219,
+        "ticks": 21195
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16431,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81821,
+        "peak": 131064,
+        "ticks": 16430
+      },
+      {
+        "events": {},
+        "guards": 11056,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93802,
+        "peak": 122164,
+        "ticks": 11055
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20089,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 80382,
+        "peak": 128641,
+        "ticks": 20088
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125421,
+        "ticks": 10952
+      }
+    ],
+    "label": "c125-release-s1-25",
+    "results": "0d826d33e6eb2bb13ef8b8582739015d67a6baac924f02f40300df4d4032dc6f",
+    "run": "m3-c125-release-s1-25-20261231T004758838439Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 96,
+        "STEP": 132
+      },
+      "stage": 1,
+      "variant": 25
+    },
+    "sha256": "14751a4d90fb550819b3ec7dd6edb08bafcb6b18768d4407602a611ff3b01a68",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 88736,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22386,
+        "key": "AS002",
+        "outcome": "loss",
+        "p99": 80816,
+        "peak": 121328,
+        "ticks": 22385
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 10765,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 93886,
+        "peak": 125111,
+        "ticks": 10764
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 8043,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 92946,
+        "peak": 125224,
+        "ticks": 8042
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103343,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20777,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 75459,
+        "peak": 131069,
+        "ticks": 20776
+      },
+      {
+        "events": {},
+        "guards": 11266,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93501,
+        "peak": 122164,
+        "ticks": 11265
+      },
+      {
+        "events": {},
+        "guards": 7674,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 97183,
+        "peak": 128646,
+        "ticks": 7673
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96841,
+        "peak": 119223,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 6920,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95267,
+        "peak": 118958,
+        "ticks": 6919
+      }
+    ],
+    "label": "c125-release-s2-21",
+    "results": "e2299b818ef6b649d53cd2210d5bfca76127999401ce97d28ef7e750f8333fa9",
+    "run": "m3-c125-release-s2-21-20261231T004938384588Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 12,
+        "STEP": 132
+      },
+      "stage": 2,
+      "variant": 21
+    },
+    "sha256": "642685cd69d8af7839c00a8dd0e729250bb39cdabec04d44804c5be7ba5b373e",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 12
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103343,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 148029,
+      "total": 14,
+      "wins": 12
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {},
+        "guards": 11391,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 97477,
+        "peak": 121593,
+        "ticks": 11390
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 22425,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 90956,
+        "peak": 124308,
+        "ticks": 22424
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7355,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95484,
+        "peak": 125224,
+        "ticks": 7354
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21804,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77955,
+        "peak": 131069,
+        "ticks": 21803
+      },
+      {
+        "events": {},
+        "guards": 11206,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93591,
+        "peak": 122164,
+        "ticks": 11205
+      },
+      {
+        "events": {},
+        "guards": 8470,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 95353,
+        "peak": 128646,
+        "ticks": 8469
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96841,
+        "peak": 119218,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 5918,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 98134,
+        "peak": 118953,
+        "ticks": 5917
+      }
+    ],
+    "label": "c125-release-s2-08",
+    "results": "545607e5e17499fc41883f324eec5e5d9847c12c94dbac9185d75a4e250f793e",
+    "run": "m3-c125-release-s2-08-20261231T005156803535Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 96
+      },
+      "stage": 2,
+      "variant": 8
+    },
+    "sha256": "158a34882c958a545aa5a33937280d724300680e406d3672e2e1aa569d9b26ce",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 12
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 148767,
+      "total": 14,
+      "wins": 12
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {},
+        "guards": 11268,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 93936,
+        "peak": 121096,
+        "ticks": 11267
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 24909,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 83158,
+        "peak": 128397,
+        "ticks": 24908
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7709,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 94764,
+        "peak": 125224,
+        "ticks": 7708
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16738,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77396,
+        "peak": 131069,
+        "ticks": 16737
+      },
+      {
+        "events": {},
+        "guards": 11056,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93807,
+        "peak": 122164,
+        "ticks": 11055
+      },
+      {
+        "events": {},
+        "guards": 8474,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 95367,
+        "peak": 128646,
+        "ticks": 8473
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96841,
+        "peak": 119218,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 6670,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95664,
+        "peak": 118953,
+        "ticks": 6669
+      }
+    ],
+    "label": "c125-release-s2-18",
+    "results": "b0efceb4caf298dc7899c673c95ef07c4679962c013017dd33bd91c537d18568",
+    "run": "m3-c125-release-s2-18-20261231T005431912700Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 240
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "0431d4e7696f707a378825d8dd4ecd2aec43dd74366631e996bfbfa392810685",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 12
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 147022,
+      "total": 14,
+      "wins": 12
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {},
+        "guards": 10944,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 95749,
+        "peak": 121333,
+        "ticks": 10943
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 12111,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 94003,
+        "peak": 126203,
+        "ticks": 12110
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95636,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81044,
+        "peak": 131069,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93141,
+        "peak": 128646,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96841,
+        "peak": 119218,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 6676,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95664,
+        "peak": 118953,
+        "ticks": 6675
+      }
+    ],
+    "label": "c125-release-s2-01",
+    "results": "31ac1c695b6873278d070e2a5bd24d8446bfecda0ccf111f88821c96c1d7dc00",
+    "run": "m3-c125-release-s2-01-20261231T005638024211Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 132
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 136592,
+      "total": 14,
+      "wins": 13
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {},
+        "guards": 10944,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 95749,
+        "peak": 121333,
+        "ticks": 10943
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 29555,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 95195,
+        "peak": 126203,
+        "ticks": 29554
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7683,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 94764,
+        "peak": 125224,
+        "ticks": 7682
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81044,
+        "peak": 131069,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93141,
+        "peak": 128646,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96841,
+        "peak": 119218,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 7148,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 94891,
+        "peak": 118953,
+        "ticks": 7147
+      }
+    ],
+    "label": "c125-release-s2-11",
+    "results": "15a50502a32023af5748b412925938563115b0f964da59babda7e42afdc7c5be",
+    "run": "m3-c125-release-s2-11-20261231T005836230963Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 144
+      },
+      "stage": 2,
+      "variant": 11
+    },
+    "sha256": "09e8107d62f4bbc159449bf2617779ee8d833c38901ded3dda35fe047a402d06",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 12
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 131844,
+      "ticks": 154948,
+      "total": 14,
+      "wins": 12
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {},
+        "guards": 10944,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 95749,
+        "peak": 121333,
+        "ticks": 10943
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 12111,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 94003,
+        "peak": 126203,
+        "ticks": 12110
+      },
+      {
+        "events": {},
+        "guards": 14242,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 91533,
+        "peak": 132852,
+        "ticks": 14241
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 91243,
+        "peak": 134292,
+        "ticks": 9471
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 112797,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73827,
+        "peak": 98518,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6442,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 92806,
+        "peak": 116023,
+        "ticks": 6441
+      },
+      {
+        "events": {},
+        "guards": 6235,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 88047,
+        "peak": 104657,
+        "ticks": 6234
+      },
+      {
+        "events": {},
+        "guards": 6427,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 114195,
+        "ticks": 6426
+      },
+      {
+        "events": {},
+        "guards": 6140,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 81089,
+        "peak": 103871,
+        "ticks": 6139
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76984,
+        "peak": 111835,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94516,
+        "peak": 112121,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 5547,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 100202,
+        "peak": 118129,
+        "ticks": 5546
+      },
+      {
+        "events": {},
+        "guards": 8646,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 93015,
+        "peak": 108858,
+        "ticks": 8645
+      },
+      {
+        "events": {},
+        "guards": 7372,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 98607,
+        "peak": 115262,
+        "ticks": 7371
+      },
+      {
+        "events": {},
+        "guards": 6080,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 95038,
+        "peak": 113158,
+        "ticks": 6079
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85456,
+        "peak": 116976,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78233,
+        "peak": 100771,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91786,
+        "peak": 115517,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77556,
+        "peak": 118233,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95636,
+        "peak": 125224,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81044,
+        "peak": 131069,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94030,
+        "peak": 122164,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93141,
+        "peak": 128646,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96068,
+        "peak": 121338,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81100,
+        "peak": 107241,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 7580,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 97148,
+        "peak": 121990,
+        "ticks": 7579
+      },
+      {
+        "events": {},
+        "guards": 6539,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 99474,
+        "peak": 117074,
+        "ticks": 6538
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96841,
+        "peak": 119218,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 6676,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95664,
+        "peak": 118953,
+        "ticks": 6675
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86536,
+        "peak": 105330,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89676,
+        "peak": 109578,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6029,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 85180,
+        "peak": 104894,
+        "ticks": 6028
+      },
+      {
+        "events": {},
+        "guards": 5808,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 87670,
+        "peak": 107179,
+        "ticks": 5807
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91805,
+        "peak": 113840,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6168,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 83056,
+        "peak": 107263,
+        "ticks": 6167
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82302,
+        "peak": 105971,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87880,
+        "peak": 131010,
+        "ticks": 7658
+      },
+      {
+        "events": {},
+        "guards": 6076,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81804,
+        "peak": 105315,
+        "ticks": 6075
+      },
+      {
+        "events": {},
+        "guards": 6407,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60535,
+        "peak": 96709,
+        "ticks": 6406
+      },
+      {
+        "events": {},
+        "guards": 6541,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 84483,
+        "peak": 107059,
+        "ticks": 6540
+      },
+      {
+        "events": {},
+        "guards": 6090,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 68909,
+        "peak": 102915,
+        "ticks": 6089
+      }
+    ],
+    "label": "c125-release-s3-01",
+    "results": "e2dd97a482ff432a312599da76478075e85f8c1a33e6eddab551dafebc0342ef",
+    "run": "m3-c125-release-s3-01-20261231T010049020949Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 132
+      },
+      "stage": 3,
+      "variant": 1
+    },
+    "sha256": "05a97c27c256adfb2d748bb42e22549d26926f8bde34e5ee49fe57fb9ebedcfa",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 47
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 134292,
+      "ticks": 374123,
+      "total": 48,
+      "wins": 47
+    }
+  },
+  {
+    "change": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10064,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 91665,
+        "peak": 130031,
+        "ticks": 10063
+      },
+      {
+        "events": {},
+        "guards": 11391,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 97477,
+        "peak": 121593,
+        "ticks": 11390
+      },
+      {
+        "events": {},
+        "guards": 8450,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 95768,
+        "peak": 126275,
+        "ticks": 8449
+      },
+      {
+        "events": {},
+        "guards": 22425,
+        "key": "AS004",
+        "outcome": "loss",
+        "p99": 90956,
+        "peak": 124308,
+        "ticks": 22424
+      },
+      {
+        "events": {},
+        "guards": 14242,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 91533,
+        "peak": 132852,
+        "ticks": 14241
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 91243,
+        "peak": 134292,
+        "ticks": 9471
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 112797,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73827,
+        "peak": 98518,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6442,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 92806,
+        "peak": 116023,
+        "ticks": 6441
+      },
+      {
+        "events": {},
+        "guards": 6235,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 88047,
+        "peak": 104657,
+        "ticks": 6234
+      },
+      {
+        "events": {},
+        "guards": 6427,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91893,
+        "peak": 114195,
+        "ticks": 6426
+      },
+      {
+        "events": {},
+        "guards": 6140,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 81089,
+        "peak": 103871,
+        "ticks": 6139
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76984,
+        "peak": 111835,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94516,
+        "peak": 112121,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 5547,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 100202,
+        "peak": 118129,
+        "ticks": 5546
+      },
+      {
+        "events": {},
+        "guards": 8646,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 93015,
+        "peak": 108858,
+        "ticks": 8645
+      },
+      {
+        "events": {},
+        "guards": 7372,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 98607,
+        "peak": 115262,
+        "ticks": 7371
+      },
+      {
+        "events": {},
+        "guards": 6080,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 95038,
+        "peak": 113158,
+        "ticks": 6079
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82256,
+        "peak": 111615,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79737,
+        "peak": 123201,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85456,
+        "peak": 116976,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78233,
+        "peak": 100771,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91786,
+        "peak": 115517,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77556,
+        "peak": 118233,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 7355,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95484,
+        "peak": 125224,
+        "ticks": 7354
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103338,
+        "peak": 131844,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21804,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77955,
+        "peak": 131069,
+        "ticks": 21803
+      },
+      {
+        "events": {},
+        "guards": 11206,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93591,
+        "peak": 122164,
+        "ticks": 11205
+      },
+      {
+        "events": {},
+        "guards": 8470,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 95353,
+        "peak": 128646,
+        "ticks": 8469
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 125426,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96068,
+        "peak": 121338,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81100,
+        "peak": 107241,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 7580,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 97148,
+        "peak": 121990,
+        "ticks": 7579
+      },
+      {
+        "events": {},
+        "guards": 6539,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 99474,
+        "peak": 117074,
+        "ticks": 6538
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96841,
+        "peak": 119218,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 5918,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 98134,
+        "peak": 118953,
+        "ticks": 5917
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86536,
+        "peak": 105330,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89676,
+        "peak": 109578,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6029,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 85180,
+        "peak": 104894,
+        "ticks": 6028
+      },
+      {
+        "events": {},
+        "guards": 5808,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 87670,
+        "peak": 107179,
+        "ticks": 5807
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91805,
+        "peak": 113840,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6168,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 83056,
+        "peak": 107263,
+        "ticks": 6167
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82302,
+        "peak": 105971,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87880,
+        "peak": 131010,
+        "ticks": 7658
+      },
+      {
+        "events": {},
+        "guards": 6076,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81804,
+        "peak": 105315,
+        "ticks": 6075
+      },
+      {
+        "events": {},
+        "guards": 6407,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60535,
+        "peak": 96709,
+        "ticks": 6406
+      },
+      {
+        "events": {},
+        "guards": 6541,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 84483,
+        "peak": 107059,
+        "ticks": 6540
+      },
+      {
+        "events": {},
+        "guards": 6090,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 68909,
+        "peak": 102915,
+        "ticks": 6089
+      }
+    ],
+    "label": "c125-release-s3-08",
+    "results": "856f13d83c514964994bcbb709da953d21d480a5b00df5f85b03708b9b472166",
+    "run": "m3-c125-release-s3-08-20261231T010511014996Z",
+    "settings": {
+      "design": "3fc21832649be8182845b8f1918acc92259c0c4af930243650dd451597634feb",
+      "settings": {
+        "RESUME": 36,
+        "STEP": 96
+      },
+      "stage": 3,
+      "variant": 8
+    },
+    "sha256": "158a34882c958a545aa5a33937280d724300680e406d3672e2e1aa569d9b26ce",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 46
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103338,
+      "mirror_wins": 0,
+      "peak": 134292,
+      "ticks": 386298,
+      "total": 48,
+      "wins": 46
+    }
+  }
+]

@@ -1,0 +1,888 @@
+{
+  "design": {
+    "base": {
+      "MUSTER_GAP": 11,
+      "OPEN_STYLE": 1,
+      "PRIORITY": 1,
+      "TOWN_STYLE": 2,
+      "URBAN_ROUTE": 3,
+      "URBAN_SQUAD": 25
+    },
+    "groups": "YS",
+    "label": "c121-burst",
+    "perfect_tiebreak": true,
+    "question": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "3,4,5,6,39,40,51,52,53,54,89,90"
+      },
+      {
+        "advance": 3,
+        "selection": "1,2,37,38,41,42,49,50,85,86,87,88,3,4,51,52"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "FIRE_MARGIN": 40
+      },
+      {
+        "FIRE_MARGIN": 55
+      },
+      {
+        "FIRE_MARGIN": 65
+      },
+      {
+        "FIRE_MARGIN": 85
+      },
+      {
+        "FIRE_MARGIN": 100
+      },
+      {
+        "FIRE_MARGIN": 125
+      },
+      {
+        "FIRE_MARGIN": 160
+      },
+      {
+        "RUN_UP": 0
+      },
+      {
+        "RUN_UP": 2
+      },
+      {
+        "RUN_UP": 4
+      },
+      {
+        "RUN_UP": 8
+      },
+      {
+        "RUN_UP": 10
+      },
+      {
+        "RUN_UP": 14
+      },
+      {
+        "PRIORITY": 2
+      },
+      {
+        "PRIORITY": 3
+      },
+      {
+        "PRIORITY": 4
+      },
+      {
+        "PRIORITY": 6
+      },
+      {
+        "PRIORITY": 7
+      },
+      {
+        "MUSTER_GAP": 7
+      },
+      {
+        "MUSTER_GAP": 9
+      },
+      {
+        "MUSTER_GAP": 13
+      },
+      {
+        "MUSTER_GAP": 16
+      },
+      {
+        "MUSTER_SHARE": 30
+      },
+      {
+        "MUSTER_SHARE": 60
+      },
+      {
+        "URBAN_SQUAD": 24
+      },
+      {
+        "URBAN_SQUAD": 26
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        22,
+        9,
+        24,
+        23,
+        7,
+        12
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 22,
+          "params": {
+            "MUSTER_GAP": 16,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-23-20261231T005546802629Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            68058
+          ],
+          "sha": "c32c7ba6ee71b4f9aaa0a49e1b531c45cc5aaa675e2b09b542b1617699635f12"
+        },
+        {
+          "index": 9,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 2,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-10-20261231T002050847449Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            58561
+          ],
+          "sha": "fd390ed3f90de54c448355ae86697192763faf10be91235705a88de163898093"
+        },
+        {
+          "index": 24,
+          "params": {
+            "MUSTER_GAP": 11,
+            "MUSTER_SHARE": 60,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-25-20261231T010022377870Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            62048
+          ],
+          "sha": "448ac1f4fcfb5cf04135941ffd94afeb64ea221d2a7cc2663b89c41fae8c6995"
+        },
+        {
+          "index": 23,
+          "params": {
+            "MUSTER_GAP": 11,
+            "MUSTER_SHARE": 30,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-24-20261231T005811211450Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            67421
+          ],
+          "sha": "96481bb0d3739f4bf8696ef1ff4e76f175554dff6b6eada2f74b52a8ac5f8946"
+        },
+        {
+          "index": 7,
+          "params": {
+            "FIRE_MARGIN": 160,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-08-20261231T001601865481Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            70454
+          ],
+          "sha": "479e2fdd664629f58885d4f2bd53cb6e144afb893e383a04a1946430943b2d71"
+        },
+        {
+          "index": 12,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 10,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-13-20261231T002803120146Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            65216
+          ],
+          "sha": "f0ac110a778b22a120bffbe2c223a3dc4bb57246c4418e930101a8e72cda557a"
+        },
+        {
+          "index": 4,
+          "params": {
+            "FIRE_MARGIN": 85,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-05-20261231T000900677173Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            51128
+          ],
+          "sha": "4ccdf07292278a1ec7fa723b97c93470d80f53a13ed22b229dd12f96c504db8f"
+        },
+        {
+          "index": 17,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 6,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-18-20261231T004103414928Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            51189
+          ],
+          "sha": "9832d67b561722c5fdadc26deae824b030fd0e8d3aa72751e59f749dc17862f5"
+        },
+        {
+          "index": 3,
+          "params": {
+            "FIRE_MARGIN": 65,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-04-20261231T000649378969Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            52986
+          ],
+          "sha": "4969d863c362cd3ae2c3888a62fdeb54e11cf4502e2f0d72af28c45cdbd10746"
+        },
+        {
+          "index": 6,
+          "params": {
+            "FIRE_MARGIN": 125,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-07-20261231T001336662410Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            53937
+          ],
+          "sha": "089eb3e20a26d23709e03077fbc4c64f3d69acaf7f5d42b6aded183175e1baf4"
+        },
+        {
+          "index": 5,
+          "params": {
+            "FIRE_MARGIN": 100,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-06-20261231T001118633891Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            53968
+          ],
+          "sha": "2e308e104fa0898e3d11cec345aeabc222c9840e6a5fb9f5feb81253c69c8313"
+        },
+        {
+          "index": 15,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 3,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-16-20261231T003547367262Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            55690
+          ],
+          "sha": "21e546bdbcc0f47bdd4a6970ff99faac68239cb67d5d0e9aaf8c6183396c16af"
+        },
+        {
+          "index": 11,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 8,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-12-20261231T002522024484Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            65597
+          ],
+          "sha": "6c4be4ed859e9490db8698c19fbb9a9631a90ad75fa095743689ac556503bd58"
+        },
+        {
+          "index": 10,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 4,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-11-20261231T002303149705Z",
+          "score": [
+            0,
+            -6,
+            0,
+            51624
+          ],
+          "sha": "8f1fb123e9ea1f860fbe4b16de7af2170c10b349d6e19a94cd100942da02d0b9"
+        },
+        {
+          "index": 16,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 4,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-17-20261231T003832915883Z",
+          "score": [
+            0,
+            -6,
+            0,
+            52141
+          ],
+          "sha": "abaeeaa016c90f5195a2b7df3c377120b735828e95530e2c794dedea73c1afba"
+        },
+        {
+          "index": 0,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-01-20261230T235941984458Z",
+          "score": [
+            0,
+            -6,
+            0,
+            52597
+          ],
+          "sha": "d38c954a37141f200a7eea8430e16b6f002638c65a21999c8886ebbf1c40693b"
+        },
+        {
+          "index": 14,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 2,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-15-20261231T003320163672Z",
+          "score": [
+            0,
+            -6,
+            0,
+            52597
+          ],
+          "sha": "9960b6ceb0b45957d4dca9efc61f024da87a89f6324125b7ac93995d2527bfe1"
+        },
+        {
+          "index": 18,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 7,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-19-20261231T004328920770Z",
+          "score": [
+            0,
+            -6,
+            0,
+            54206
+          ],
+          "sha": "0021da180adc5501a5c1f5b54c19cbfb38e180cec6cf71a18724039d80b9ac87"
+        },
+        {
+          "index": 1,
+          "params": {
+            "FIRE_MARGIN": 40,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-02-20261231T000157022980Z",
+          "score": [
+            0,
+            -6,
+            0,
+            57834
+          ],
+          "sha": "31a8e65050087d21fa136920457ba648fb15832f9dd397174e6795ee4c632755"
+        },
+        {
+          "index": 25,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 24
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-26-20261231T010242875698Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            41626
+          ],
+          "sha": "d1d75cd6c2c6372d17c06140e4af9fc4f8f798ef16c385f14a14060d6dc8c9de"
+        },
+        {
+          "index": 21,
+          "params": {
+            "MUSTER_GAP": 13,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-22-20261231T005207383300Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            44698
+          ],
+          "sha": "9d19e944416c6018e52e2eb7247cec530eaeb9c0d4ca6aaeba8ab2a73fd9e5b7"
+        },
+        {
+          "index": 13,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 14,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-14-20261231T003052189507Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            48521
+          ],
+          "sha": "4a07e54f4f8852565e558c3fa98f35fa0cc4aedf6d35c4bf217a267dc595fcca"
+        },
+        {
+          "index": 2,
+          "params": {
+            "FIRE_MARGIN": 55,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-03-20261231T000401972756Z",
+          "score": [
+            0,
+            -5,
+            0,
+            41167
+          ],
+          "sha": "75c59a8f97e4a40e42916133de235064107f43a599aaf73caaa753da3a5a32e4"
+        },
+        {
+          "index": 19,
+          "params": {
+            "MUSTER_GAP": 7,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-20-20261231T004613604236Z",
+          "score": [
+            0,
+            -5,
+            0,
+            44632
+          ],
+          "sha": "0923cacab06a52b0a309a8bfdff99e226b25cb74eabcfa90472d0daef05988e8"
+        },
+        {
+          "index": 20,
+          "params": {
+            "MUSTER_GAP": 9,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-21-20261231T004851174319Z",
+          "score": [
+            0,
+            -5,
+            0,
+            46182
+          ],
+          "sha": "4514447f20f1e52e87f4347ab99fb69bcb3ec3adb0a2e88d4b94b35f434d3bab"
+        },
+        {
+          "index": 8,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 0,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-09-20261231T001823291852Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            34996
+          ],
+          "sha": "e013279fd6ba249b9c4280bc30cce981cbfca61a63d4cca74de02f5aef7ab4ec"
+        },
+        {
+          "index": 26,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 26
+          },
+          "prior_perfect": true,
+          "run": "m3-c121-burst-s1-27-20261231T010526126037Z",
+          "score": [
+            0,
+            -4,
+            0,
+            32392
+          ],
+          "sha": "a25ee5671cdfc371772fab9741afe6e62dfc028c9cf6c2792eb90da17bd2aa8d"
+        }
+      ]
+    },
+    {
+      "advance": [
+        23,
+        7,
+        24
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 23,
+          "params": {
+            "MUSTER_GAP": 11,
+            "MUSTER_SHARE": 30,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c121-burst-s2-24-20261231T011753812099Z",
+          "score": [
+            0,
+            -14,
+            -6,
+            120266
+          ],
+          "sha": "96481bb0d3739f4bf8696ef1ff4e76f175554dff6b6eada2f74b52a8ac5f8946"
+        },
+        {
+          "index": 7,
+          "params": {
+            "FIRE_MARGIN": 160,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c121-burst-s2-08-20261231T012036859829Z",
+          "score": [
+            0,
+            -13,
+            -5,
+            107487
+          ],
+          "sha": "479e2fdd664629f58885d4f2bd53cb6e144afb893e383a04a1946430943b2d71"
+        },
+        {
+          "index": 24,
+          "params": {
+            "MUSTER_GAP": 11,
+            "MUSTER_SHARE": 60,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c121-burst-s2-25-20261231T011447382593Z",
+          "score": [
+            0,
+            -13,
+            -5,
+            112826
+          ],
+          "sha": "448ac1f4fcfb5cf04135941ffd94afeb64ea221d2a7cc2663b89c41fae8c6995"
+        },
+        {
+          "index": 12,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 10,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c121-burst-s2-13-20261231T012413457317Z",
+          "score": [
+            0,
+            -13,
+            -5,
+            117663
+          ],
+          "sha": "f0ac110a778b22a120bffbe2c223a3dc4bb57246c4418e930101a8e72cda557a"
+        },
+        {
+          "index": 9,
+          "params": {
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "RUN_UP": 2,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c121-burst-s2-10-20261231T011144934668Z",
+          "score": [
+            0,
+            -10,
+            -3,
+            82080
+          ],
+          "sha": "fd390ed3f90de54c448355ae86697192763faf10be91235705a88de163898093"
+        },
+        {
+          "index": 22,
+          "params": {
+            "MUSTER_GAP": 16,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c121-burst-s2-23-20261231T010819643921Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            59868
+          ],
+          "sha": "c32c7ba6ee71b4f9aaa0a49e1b531c45cc5aaa675e2b09b542b1617699635f12"
+        }
+      ]
+    },
+    {
+      "advance": [
+        23
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 23,
+          "params": {
+            "MUSTER_GAP": 11,
+            "MUSTER_SHARE": 30,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c121-burst-s3-24-20261231T012721140809Z",
+          "score": [
+            0,
+            -40,
+            -16,
+            333813
+          ],
+          "sha": "96481bb0d3739f4bf8696ef1ff4e76f175554dff6b6eada2f74b52a8ac5f8946"
+        },
+        {
+          "index": 24,
+          "params": {
+            "MUSTER_GAP": 11,
+            "MUSTER_SHARE": 60,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c121-burst-s3-25-20261231T014056523519Z",
+          "score": [
+            0,
+            -39,
+            -15,
+            321000
+          ],
+          "sha": "448ac1f4fcfb5cf04135941ffd94afeb64ea221d2a7cc2663b89c41fae8c6995"
+        },
+        {
+          "index": 7,
+          "params": {
+            "FIRE_MARGIN": 160,
+            "MUSTER_GAP": 11,
+            "OPEN_STYLE": 1,
+            "PRIORITY": 1,
+            "TOWN_STYLE": 2,
+            "URBAN_ROUTE": 3,
+            "URBAN_SQUAD": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c121-burst-s3-08-20261231T013351531729Z",
+          "score": [
+            0,
+            -39,
+            -15,
+            324311
+          ],
+          "sha": "479e2fdd664629f58885d4f2bd53cb6e144afb893e383a04a1946430943b2d71"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c121-burst-20261230T235933130309Z"
+}

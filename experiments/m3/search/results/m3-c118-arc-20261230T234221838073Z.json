@@ -1,0 +1,898 @@
+{
+  "design": {
+    "base": {
+      "GI_RESERVE": 19,
+      "SCREEN_RADIUS2": 29,
+      "SCREEN_SQUAD": 20,
+      "WELL_RADIUS2": 25,
+      "WELL_REFINERIES": 2,
+      "WELL_SQUAD": 28
+    },
+    "groups": "AS",
+    "label": "c118-arc",
+    "perfect_tiebreak": true,
+    "question": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "37,38,49,50,51,52,53,54"
+      },
+      {
+        "advance": 3,
+        "selection": "1,2,5,6,13,14,25,26,39,40,41,42,51,52,61,62,73,74,85,86"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "OFFSET": 12
+      },
+      {
+        "OFFSET": 18
+      },
+      {
+        "OFFSET": 21
+      },
+      {
+        "OFFSET": 22
+      },
+      {
+        "OFFSET": 23
+      },
+      {
+        "OFFSET": 24
+      },
+      {
+        "OFFSET": 26
+      },
+      {
+        "OFFSET": 27
+      },
+      {
+        "OFFSET": 28
+      },
+      {
+        "OFFSET": 31
+      },
+      {
+        "OFFSET": 35
+      },
+      {
+        "SETBACK": 0
+      },
+      {
+        "SETBACK": 6
+      },
+      {
+        "SETBACK": 9
+      },
+      {
+        "SETBACK": 10
+      },
+      {
+        "SETBACK": 11
+      },
+      {
+        "SETBACK": 13
+      },
+      {
+        "SETBACK": 14
+      },
+      {
+        "SETBACK": 16
+      },
+      {
+        "SETBACK": 19
+      },
+      {
+        "FORM_UP": 4
+      },
+      {
+        "FORM_UP": 6
+      },
+      {
+        "FORM_UP": 8
+      },
+      {
+        "FORM_UP": 10
+      },
+      {
+        "FORM_UP": 12
+      },
+      {
+        "FORM_UP": 15
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        0,
+        2,
+        9,
+        11,
+        12,
+        7
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-01-20261230T234229135736Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            63158
+          ],
+          "sha": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4"
+        },
+        {
+          "index": 2,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 18,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-03-20261230T234546091646Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            65049
+          ],
+          "sha": "c65fccc4d9e28895d201a00ded31c118fd5b0a5ad1d8266104fdf4ff621a3781"
+        },
+        {
+          "index": 9,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 28,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-10-20261231T000319253933Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            70470
+          ],
+          "sha": "c335b090ed6af3a6037c542feab0dcad44126598ea8987c732b81c9e0e0035b7"
+        },
+        {
+          "index": 11,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 35,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-12-20261231T000804668278Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            70829
+          ],
+          "sha": "167f70dd8b6974a0e1f40311c21110833e8cf014cca9a1ba70e5bf88f132252a"
+        },
+        {
+          "index": 12,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 0,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-13-20261231T001022956173Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            70829
+          ],
+          "sha": "3320cd9ac38a9d5903079e09dd5ef4a094d5c68f3b0264729a91aa8f2a6d0851"
+        },
+        {
+          "index": 7,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 26,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-08-20261230T235809040458Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            51705
+          ],
+          "sha": "a91bff62f82aa848fa961a1483d038bb9b7497b90b7fc5ecfc8ee34f3afb6676"
+        },
+        {
+          "index": 24,
+          "params": {
+            "FORM_UP": 10,
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-25-20261231T004308395004Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            49757
+          ],
+          "sha": "75b7ff66539e0ff15f5356b68ccf1fcdc6e0ef0ae00d50f12fbecd36aabf2780"
+        },
+        {
+          "index": 14,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 9,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-15-20261231T001516883885Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            53384
+          ],
+          "sha": "4d6d001d60dc93e3621760d5164af5eafe5ba19657107471895d57b652fe75d1"
+        },
+        {
+          "index": 1,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 12,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-02-20261230T234403593054Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            58911
+          ],
+          "sha": "58bfb08682503ef638ad792283f785cca47eff4cc1e65658112aa254e6b897b2"
+        },
+        {
+          "index": 15,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 10,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-16-20261231T001711573084Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            42982
+          ],
+          "sha": "e621543729a5014bc208ffe7f7e0c954673326de3a9f571b92e6d8507266dfd8"
+        },
+        {
+          "index": 17,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 13,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-18-20261231T002241398447Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            42635
+          ],
+          "sha": "93870f2aa7b001b52f123d680e0bdd8328467da61fb3115d11ea0d4511eb5733"
+        },
+        {
+          "index": 26,
+          "params": {
+            "FORM_UP": 15,
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-27-20261231T004809096843Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            43020
+          ],
+          "sha": "25b2d26432d56765b6fed2ed6d3d1347489532a605c54b7a7ae20d12dbed342a"
+        },
+        {
+          "index": 22,
+          "params": {
+            "FORM_UP": 6,
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-23-20261231T003740527621Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            47056
+          ],
+          "sha": "f72b134ba856ee9d22a8ac1f049b8891e4f68808b293aad9036a7b97f96d2144"
+        },
+        {
+          "index": 13,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 6,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-14-20261231T001242222152Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            49533
+          ],
+          "sha": "9f6b1a48ff3ff45f29558ac1e0012d67af12520b169ead48ed08b83da6c0e5cc"
+        },
+        {
+          "index": 25,
+          "params": {
+            "FORM_UP": 12,
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-26-20261231T004528295679Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            37366
+          ],
+          "sha": "f34e86101c7dc96207a97ab60ba6231cfe539f370b5531af39f02937d08ce578"
+        },
+        {
+          "index": 19,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 16,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-20-20261231T002834866656Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            30133
+          ],
+          "sha": "dc895bff9ac21f4fe08a750f33c6a9250b9dfa0a2b8738414c98a0d57d7c5d1b"
+        },
+        {
+          "index": 6,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 24,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-07-20261230T235524881820Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            36143
+          ],
+          "sha": "02f1f42b75af696d1454bc1b8d09724f3a6e14e185a0b942349d56d3f6f25944"
+        },
+        {
+          "index": 5,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 23,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-06-20261230T235257092126Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            36747
+          ],
+          "sha": "14707adba6623b2f94e9da1d93e4721e28984359c024abab1ecab882de7245d6"
+        },
+        {
+          "index": 23,
+          "params": {
+            "FORM_UP": 8,
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-24-20261231T004029596327Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            37429
+          ],
+          "sha": "b4c76bd4e6e51b049ae861a4c1ea9a19b3f3543f8acab4b7266aa36f5f7280e5"
+        },
+        {
+          "index": 3,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 21,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-04-20261230T234719757902Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            39468
+          ],
+          "sha": "12f6e0255c3bab06e0b8462a8c52aa7e658cb8d3fa195d31da4e136078338a23"
+        },
+        {
+          "index": 16,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 11,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-17-20261231T001955040293Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            43278
+          ],
+          "sha": "2eeddaa882a6dcb59c0f3441a2205ada151aaa904d2a59938d8aeebab136c2d7"
+        },
+        {
+          "index": 18,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 14,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-19-20261231T002517011307Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            23249
+          ],
+          "sha": "08781221274d6e49dc9f893360a5b69457abd5941d9799a416bf043adbf91f1e"
+        },
+        {
+          "index": 21,
+          "params": {
+            "FORM_UP": 4,
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-22-20261231T003410826798Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            23384
+          ],
+          "sha": "e5ef2708b7a46baccac8aaf646cc0a3ef164ff64b32baa639f44f307a6c5e0b9"
+        },
+        {
+          "index": 10,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 31,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-11-20261231T000518085043Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            23735
+          ],
+          "sha": "8ddcefd1317dfd25ef5a7c2cb126fca91cee48c6b8fe3ec758b93f5fce2480b2"
+        },
+        {
+          "index": 20,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 19,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-21-20261231T003118075626Z",
+          "score": [
+            0,
+            -3,
+            0,
+            24475
+          ],
+          "sha": "8df1f01542e30b4d236a4278911047780d28be84c9904f3b21e94fb754988c97"
+        },
+        {
+          "index": 8,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 27,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-09-20261231T000014426993Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            15448
+          ],
+          "sha": "2798913738a079b7c3657ce7e41aba13a7be3b2c2f214d0eb826188b0ae886e1"
+        },
+        {
+          "index": 4,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 22,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c118-arc-s1-05-20261230T234952224068Z",
+          "score": [
+            0,
+            -2,
+            0,
+            19907
+          ],
+          "sha": "d390538f81eaf048a3d5984f9ffc094a8f477681b55924a403a8e979611f5992"
+        }
+      ]
+    },
+    {
+      "advance": [
+        9,
+        0,
+        12
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 9,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 28,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c118-arc-s2-10-20261231T005825339963Z",
+          "score": [
+            0,
+            -19,
+            -9,
+            151166
+          ],
+          "sha": "c335b090ed6af3a6037c542feab0dcad44126598ea8987c732b81c9e0e0035b7"
+        },
+        {
+          "index": 0,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c118-arc-s2-01-20261231T005105385701Z",
+          "score": [
+            0,
+            -19,
+            -9,
+            154392
+          ],
+          "sha": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4"
+        },
+        {
+          "index": 12,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 0,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c118-arc-s2-13-20261231T010507312965Z",
+          "score": [
+            0,
+            -19,
+            -9,
+            157690
+          ],
+          "sha": "3320cd9ac38a9d5903079e09dd5ef4a094d5c68f3b0264729a91aa8f2a6d0851"
+        },
+        {
+          "index": 7,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 26,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c118-arc-s2-08-20261231T010819642816Z",
+          "score": [
+            0,
+            -18,
+            -9,
+            141242
+          ],
+          "sha": "a91bff62f82aa848fa961a1483d038bb9b7497b90b7fc5ecfc8ee34f3afb6676"
+        },
+        {
+          "index": 11,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 35,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c118-arc-s2-12-20261231T010120886621Z",
+          "score": [
+            0,
+            -18,
+            -8,
+            149194
+          ],
+          "sha": "167f70dd8b6974a0e1f40311c21110833e8cf014cca9a1ba70e5bf88f132252a"
+        },
+        {
+          "index": 2,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 18,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c118-arc-s2-03-20261231T005437145756Z",
+          "score": [
+            0,
+            -17,
+            -7,
+            136319
+          ],
+          "sha": "c65fccc4d9e28895d201a00ded31c118fd5b0a5ad1d8266104fdf4ff621a3781"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c118-arc-s3-01-20261231T011929025208Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            355703
+          ],
+          "sha": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4"
+        },
+        {
+          "index": 9,
+          "params": {
+            "GI_RESERVE": 19,
+            "OFFSET": 28,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c118-arc-s3-10-20261231T011146435723Z",
+          "score": [
+            0,
+            -46,
+            -22,
+            349258
+          ],
+          "sha": "c335b090ed6af3a6037c542feab0dcad44126598ea8987c732b81c9e0e0035b7"
+        },
+        {
+          "index": 12,
+          "params": {
+            "GI_RESERVE": 19,
+            "SCREEN_RADIUS2": 29,
+            "SCREEN_SQUAD": 20,
+            "SETBACK": 0,
+            "WELL_RADIUS2": 25,
+            "WELL_REFINERIES": 2,
+            "WELL_SQUAD": 28
+          },
+          "prior_perfect": false,
+          "run": "m3-c118-arc-s3-13-20261231T012645404644Z",
+          "score": [
+            0,
+            -45,
+            -21,
+            352695
+          ],
+          "sha": "3320cd9ac38a9d5903079e09dd5ef4a094d5c68f3b0264729a91aa8f2a6d0851"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c118-arc-20261230T234221838073Z"
+}

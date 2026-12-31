@@ -1,0 +1,588 @@
+{
+  "design": {
+    "base": {
+      "COLUMN_AIM": 1,
+      "FOCUS_FRAMES": 24,
+      "REST": 0
+    },
+    "groups": "SS",
+    "label": "c135-carbine",
+    "perfect_tiebreak": true,
+    "question": "When conscripts face screened armor and no exposed power source, should volleys prioritize the enemy line, armor, defenders or finishable targets? Preserve the normal rifle approach elsewhere. Compare alongside quicker targeting of visible units and orderly reloads.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "37,38,39,40,41,42"
+      },
+      {
+        "advance": 2,
+        "selection": "37,38,39,40,41,42,49,50,51,52"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "COLUMN_AIM": 0
+      },
+      {
+        "COLUMN_AIM": 2
+      },
+      {
+        "COLUMN_AIM": 3
+      },
+      {
+        "COLUMN_AIM": 4
+      },
+      {
+        "COLUMN_AIM": 5
+      },
+      {
+        "COLUMN_AIM": 6
+      },
+      {
+        "COLUMN_AIM": 7
+      },
+      {
+        "REST": 1
+      },
+      {
+        "REST": 2
+      },
+      {
+        "FOCUS_FRAMES": 12,
+        "REST": 2
+      },
+      {
+        "FOCUS_FRAMES": 36,
+        "REST": 1
+      },
+      {
+        "FOCUS_FRAMES": 48
+      },
+      {
+        "RUN_UP": 0
+      },
+      {
+        "RUN_UP": 3
+      },
+      {
+        "RUN_UP": 9
+      },
+      {
+        "RUN_UP": 14
+      },
+      {
+        "FIRE_MARGIN": 110
+      },
+      {
+        "FIRE_MARGIN": 160
+      },
+      {
+        "FIRE_MARGIN": 50
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        4,
+        19,
+        1,
+        5,
+        9
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 4,
+          "params": {
+            "COLUMN_AIM": 4,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-05-20261231T011924921703Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            47521
+          ],
+          "sha": "b325325d219e1b1904a4a7e7dced7ac8db6cbc8d2ae9e96151098ec899e103e3"
+        },
+        {
+          "index": 19,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FIRE_MARGIN": 50,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-20-20261231T015920751463Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            49532
+          ],
+          "sha": "8f5ce5eee40303948f3d63d3975b3d8ffe8dc53c9151a77a32c673e9840d8578"
+        },
+        {
+          "index": 1,
+          "params": {
+            "COLUMN_AIM": 0,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-02-20261231T011123615801Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            68281
+          ],
+          "sha": "cf32c1926010a273aa8ade126e3972a9b5236bdcd5ebb69b55cdc13b5b4bc8bc"
+        },
+        {
+          "index": 5,
+          "params": {
+            "COLUMN_AIM": 5,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-06-20261231T012142539102Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            35493
+          ],
+          "sha": "626bcad6de75fd583fb5d6f485b7d1c599ac2166e0a025e7c6eb72e44d6b21bd"
+        },
+        {
+          "index": 9,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 24,
+            "REST": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-10-20261231T013237071599Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            36246
+          ],
+          "sha": "6b97ec44c6f75185054e26f56d9841e9cf411beba979fcb88b7dbfbb73d733ba"
+        },
+        {
+          "index": 3,
+          "params": {
+            "COLUMN_AIM": 3,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-04-20261231T011701324398Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            36282
+          ],
+          "sha": "fc84083312885a8f4a34245c9063ac10994581a752246ead9a51b4154f3e2d38"
+        },
+        {
+          "index": 13,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 24,
+            "REST": 0,
+            "RUN_UP": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-14-20261231T014331854211Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            37342
+          ],
+          "sha": "ab535a26f77379332eb0501d1b7f52f0b4a8018813e9aac81b288ad2b9526652"
+        },
+        {
+          "index": 2,
+          "params": {
+            "COLUMN_AIM": 2,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-03-20261231T011439913231Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            37493
+          ],
+          "sha": "bb53878e48539e772fb3d7e8a50524248b1bb6ee1ccf4728425edb62b75c24b7"
+        },
+        {
+          "index": 0,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-01-20261231T010843822904Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            37792
+          ],
+          "sha": "3bd2fdec46f4a3129ff20909439f066c0373732372dc85c7d254dc2f3c89f79b"
+        },
+        {
+          "index": 6,
+          "params": {
+            "COLUMN_AIM": 6,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-07-20261231T012401442229Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            38436
+          ],
+          "sha": "971c0b76e661ee17e15a2f303b82301268b5f4494da2215455368103acafb35c"
+        },
+        {
+          "index": 10,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 12,
+            "REST": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-11-20261231T013449716378Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            41068
+          ],
+          "sha": "30323ea6943630fd394d132d64838147dca87d8a0f9805d5767bbc263721a3e5"
+        },
+        {
+          "index": 7,
+          "params": {
+            "COLUMN_AIM": 7,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-08-20261231T012709991310Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            26037
+          ],
+          "sha": "ad6f0aefb3208440eb64d7b7bec2111b3ee592ea661bd2efb043d96dde6dea42"
+        },
+        {
+          "index": 18,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FIRE_MARGIN": 160,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-19-20261231T015700384431Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            26823
+          ],
+          "sha": "6bdf5aaf1cfadd1a067098778676e30ea3c9a837e6a113208647ba52328f2500"
+        },
+        {
+          "index": 14,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 24,
+            "REST": 0,
+            "RUN_UP": 3
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-15-20261231T014618755222Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            28880
+          ],
+          "sha": "94a37d0e5928cfb2402c677718270bd0a2f19c23840d1cb2dcb82bd6d5ed76c4"
+        },
+        {
+          "index": 17,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FIRE_MARGIN": 110,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-18-20261231T015449397941Z",
+          "score": [
+            0,
+            -3,
+            0,
+            29931
+          ],
+          "sha": "4ad84ad584f7346084a1429961468c95ce562e3a716955a7ef38b24449ee5572"
+        },
+        {
+          "index": 8,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 24,
+            "REST": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-09-20261231T012948628422Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            17819
+          ],
+          "sha": "a0087ad53fd34006e467870a16572558ef25a2218f2df5df5d2c5f9b5791f338"
+        },
+        {
+          "index": 11,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 36,
+            "REST": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-12-20261231T013733349697Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            22797
+          ],
+          "sha": "559b59457316d528444c3103a101d109d57c180c432e197c8cbcb1eef1318ce3"
+        },
+        {
+          "index": 15,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 24,
+            "REST": 0,
+            "RUN_UP": 9
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-16-20261231T014844729706Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17411
+          ],
+          "sha": "128a9d365c7ad54b0c56170a5ccd9504e9124cd9ca7491fb0c1f700d2e1ed30d"
+        },
+        {
+          "index": 12,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 48,
+            "REST": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-13-20261231T014032367457Z",
+          "score": [
+            0,
+            -1,
+            0,
+            9251
+          ],
+          "sha": "6b8cbee66d1c1e43c6f2c3dfef5dc2a437d8c2fb0cea28dac0735f1d41eaee4a"
+        },
+        {
+          "index": 16,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 24,
+            "REST": 0,
+            "RUN_UP": 14
+          },
+          "prior_perfect": true,
+          "run": "m3-c135-carbine-s1-17-20261231T015120750439Z",
+          "score": [
+            0,
+            -1,
+            0,
+            18141
+          ],
+          "sha": "1ba9f094b80df8a7e1e6a0ff1f2a50a372645d3f9bc178f12677b8c9895c6c67"
+        }
+      ]
+    },
+    {
+      "advance": [
+        1,
+        9
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 1,
+          "params": {
+            "COLUMN_AIM": 0,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c135-carbine-s2-02-20261231T020636249422Z",
+          "score": [
+            0,
+            -8,
+            -4,
+            116293
+          ],
+          "sha": "cf32c1926010a273aa8ade126e3972a9b5236bdcd5ebb69b55cdc13b5b4bc8bc"
+        },
+        {
+          "index": 9,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 24,
+            "REST": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c135-carbine-s2-10-20261231T021313254668Z",
+          "score": [
+            0,
+            -8,
+            -3,
+            72808
+          ],
+          "sha": "6b97ec44c6f75185054e26f56d9841e9cf411beba979fcb88b7dbfbb73d733ba"
+        },
+        {
+          "index": 4,
+          "params": {
+            "COLUMN_AIM": 4,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c135-carbine-s2-05-20261231T020109855987Z",
+          "score": [
+            0,
+            -8,
+            -3,
+            74664
+          ],
+          "sha": "b325325d219e1b1904a4a7e7dced7ac8db6cbc8d2ae9e96151098ec899e103e3"
+        },
+        {
+          "index": 19,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FIRE_MARGIN": 50,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c135-carbine-s2-20-20261231T020406899644Z",
+          "score": [
+            0,
+            -8,
+            -3,
+            76078
+          ],
+          "sha": "8f5ce5eee40303948f3d63d3975b3d8ffe8dc53c9151a77a32c673e9840d8578"
+        },
+        {
+          "index": 5,
+          "params": {
+            "COLUMN_AIM": 5,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c135-carbine-s2-06-20261231T021017253467Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            62270
+          ],
+          "sha": "626bcad6de75fd583fb5d6f485b7d1c599ac2166e0a025e7c6eb72e44d6b21bd"
+        }
+      ]
+    },
+    {
+      "advance": [
+        1
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 1,
+          "params": {
+            "COLUMN_AIM": 0,
+            "FOCUS_FRAMES": 24,
+            "REST": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c135-carbine-s3-02-20261231T021627664179Z",
+          "score": [
+            0,
+            -45,
+            -22,
+            466772
+          ],
+          "sha": "cf32c1926010a273aa8ade126e3972a9b5236bdcd5ebb69b55cdc13b5b4bc8bc"
+        },
+        {
+          "index": 9,
+          "params": {
+            "COLUMN_AIM": 1,
+            "FOCUS_FRAMES": 24,
+            "REST": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c135-carbine-s3-10-20261231T022621924299Z",
+          "score": [
+            0,
+            -45,
+            -21,
+            423287
+          ],
+          "sha": "6b97ec44c6f75185054e26f56d9841e9cf411beba979fcb88b7dbfbb73d733ba"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c135-carbine-20261231T010835592973Z"
+}

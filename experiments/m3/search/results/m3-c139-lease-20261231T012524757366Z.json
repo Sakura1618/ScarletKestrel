@@ -1,0 +1,552 @@
+{
+  "design": {
+    "base": {
+      "CONSCRIPT_OIL": 1,
+      "OIL_AFTER": 0
+    },
+    "groups": "SS",
+    "label": "c139-lease",
+    "perfect_tiebreak": true,
+    "question": "Compare an early ordinary engineer for a visible oil derrick with a delayed investment or using only an engineer already present. Hold C124's screening response, mining and other build timings fixed. Retest both sides and complete formations.",
+    "stages": [
+      {
+        "advance": 4,
+        "selection": "1,2,3,4,5,6"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,3,4,5,6,13,14,37,38,39,40,49,50"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {
+        "CONSCRIPT_OIL": 0
+      },
+      {
+        "CONSCRIPT_OIL": 2
+      },
+      {},
+      {
+        "OIL_AFTER": 15
+      },
+      {
+        "OIL_AFTER": 16
+      },
+      {
+        "OIL_AFTER": 17
+      },
+      {
+        "OIL_AFTER": 18
+      },
+      {
+        "OIL_AFTER": 19
+      },
+      {
+        "OIL_AFTER": 20
+      },
+      {
+        "OIL_AFTER": 21
+      },
+      {
+        "OIL_AFTER": 22
+      },
+      {
+        "OIL_AFTER": 23
+      },
+      {
+        "OIL_AFTER": 24
+      },
+      {
+        "OIL_AFTER": 25
+      },
+      {
+        "OIL_AFTER": 26
+      },
+      {
+        "OIL_AFTER": 28
+      },
+      {
+        "OIL_AFTER": 30
+      },
+      {
+        "OIL_AFTER": 32
+      },
+      {
+        "OIL_AFTER": 36
+      },
+      {
+        "OIL_AFTER": 40
+      },
+      {
+        "OIL_AFTER": 48
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        20,
+        2,
+        14,
+        13
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 20,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-21-20261231T020233951523Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            74822
+          ],
+          "sha": "a17459581864530234a75f1714116fbf16de938720fc97aaba87f403aded021a"
+        },
+        {
+          "index": 2,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-03-20261231T012956846868Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            75910
+          ],
+          "sha": "f6ce15988b7e721849ef097a8e1197e24005bf680ed3e9d7c74d7d5201924bfc"
+        },
+        {
+          "index": 14,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 26
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-15-20261231T015209132872Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            76440
+          ],
+          "sha": "01f34e4bb4d67667d2f635c3fb06a2e8c2767fd5dce9da7d15c71071af295019"
+        },
+        {
+          "index": 13,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-14-20261231T015038442503Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            78254
+          ],
+          "sha": "0a77977a71b89eff6405420417a573a1e52e45b1e3ffba6bafe963bba4e541b3"
+        },
+        {
+          "index": 8,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-09-20261231T014118958077Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            82453
+          ],
+          "sha": "f9c3c43ffbda744aafddce51d19ddc867e7ac9a92105af050b6438f0e55bcdac"
+        },
+        {
+          "index": 7,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 19
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-08-20261231T013916463387Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            83979
+          ],
+          "sha": "a72e2a521f9fea10666cbd284457d4492dc91d3f3e038db3acdd6f9b39a5db95"
+        },
+        {
+          "index": 4,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-05-20261231T013340655245Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            87024
+          ],
+          "sha": "f630cd7ea3271bea0f7f0861bae6c99595390122a921d0f27f6053604bcee67f"
+        },
+        {
+          "index": 16,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 30
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-17-20261231T015540689078Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            60320
+          ],
+          "sha": "078e953106a780084b22dfb27fc156909253b984eac84999d05773a3758ea551"
+        },
+        {
+          "index": 11,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 23
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-12-20261231T014709283081Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            64237
+          ],
+          "sha": "6b47d48ccb6e57397e196fc5c0c7e0c43ee424c668d3e25203fcd8dd01b3f6a4"
+        },
+        {
+          "index": 19,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 40
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-20-20261231T020059111933Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            66171
+          ],
+          "sha": "20bbce279959dc59c961403421056c863c9a86c9545a1719877b15858a0a13e4"
+        },
+        {
+          "index": 0,
+          "params": {
+            "CONSCRIPT_OIL": 0,
+            "OIL_AFTER": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-01-20261231T012538212720Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "003431dab4cec97caaf6c18bbd8ab1a58a163653d3143367f281c117ce152a3b"
+        },
+        {
+          "index": 1,
+          "params": {
+            "CONSCRIPT_OIL": 2,
+            "OIL_AFTER": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-02-20261231T012725930298Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "e28915cdb6e923448fb5c70fe22ff3f12359e35c9478b8ebca0951ae6d99b007"
+        },
+        {
+          "index": 3,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-04-20261231T013149217558Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67620
+          ],
+          "sha": "9918735967975e52d691989f4761e77bf29d9c6f0e163848a0164da63d7e062a"
+        },
+        {
+          "index": 17,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 32
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-18-20261231T015755418387Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            43591
+          ],
+          "sha": "ff12cc327d2e788615022864137aec03a88b40e2e31cbfa439a8385c9500e0e6"
+        },
+        {
+          "index": 9,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 21
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-10-20261231T014320124406Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            48501
+          ],
+          "sha": "4b5071f0e2d04a51c9c582f19eca9c899e61866b0ad1e2223e01c9ec0807ab70"
+        },
+        {
+          "index": 6,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-07-20261231T013725919949Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            50972
+          ],
+          "sha": "cc43937fbad47f7c682c36516254cd773489af9b51380db3f235391cd0ff4e05"
+        },
+        {
+          "index": 10,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-11-20261231T014509419788Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            51763
+          ],
+          "sha": "53062b38bf63c33319aede05ccb8ea2f3d779d38d10dce70e85111f3a87a056a"
+        },
+        {
+          "index": 12,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 24
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-13-20261231T014854339592Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            52453
+          ],
+          "sha": "bfd6a889e711fa8f98dfca47664993136496975097726b04d9962c249a4c485d"
+        },
+        {
+          "index": 15,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-16-20261231T015338512840Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            52542
+          ],
+          "sha": "18e5dde218349306ff1ae1ced0c3659510ea4eebad6f838d8b7b2bdb6a972ce8"
+        },
+        {
+          "index": 5,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 17
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-06-20261231T013518481416Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            53522
+          ],
+          "sha": "7d8bb43cf96894361bbec7759c4fa108302a367fb3eac791674035b19f78a866"
+        },
+        {
+          "index": 18,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 36
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s1-19-20261231T015909525618Z",
+          "score": [
+            0,
+            -3,
+            0,
+            35879
+          ],
+          "sha": "96cafbd545a84f3ccf95b44095652b6cb04423eb4a09f01b439c25597c93444d"
+        }
+      ]
+    },
+    {
+      "advance": [
+        20,
+        2
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 20,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s2-21-20261231T020406971990Z",
+          "score": [
+            0,
+            -12,
+            -6,
+            157018
+          ],
+          "sha": "a17459581864530234a75f1714116fbf16de938720fc97aaba87f403aded021a"
+        },
+        {
+          "index": 2,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s2-03-20261231T020714080455Z",
+          "score": [
+            0,
+            -12,
+            -6,
+            158106
+          ],
+          "sha": "f6ce15988b7e721849ef097a8e1197e24005bf680ed3e9d7c74d7d5201924bfc"
+        },
+        {
+          "index": 14,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 26
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s2-15-20261231T021028558968Z",
+          "score": [
+            0,
+            -12,
+            -6,
+            158636
+          ],
+          "sha": "01f34e4bb4d67667d2f635c3fb06a2e8c2767fd5dce9da7d15c71071af295019"
+        },
+        {
+          "index": 13,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c139-lease-s2-14-20261231T021337094989Z",
+          "score": [
+            0,
+            -12,
+            -6,
+            160450
+          ],
+          "sha": "0a77977a71b89eff6405420417a573a1e52e45b1e3ffba6bafe963bba4e541b3"
+        }
+      ]
+    },
+    {
+      "advance": [
+        20
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 20,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 48
+          },
+          "prior_perfect": false,
+          "run": "m3-c139-lease-s3-21-20261231T021704673170Z",
+          "score": [
+            0,
+            -46,
+            -23,
+            474094
+          ],
+          "sha": "a17459581864530234a75f1714116fbf16de938720fc97aaba87f403aded021a"
+        },
+        {
+          "index": 2,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c139-lease-s3-03-20261231T022358016732Z",
+          "score": [
+            0,
+            -46,
+            -23,
+            475182
+          ],
+          "sha": "f6ce15988b7e721849ef097a8e1197e24005bf680ed3e9d7c74d7d5201924bfc"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c139-lease-20261231T012524757366Z"
+}

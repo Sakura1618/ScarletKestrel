@@ -1,0 +1,740 @@
+{
+  "design": {
+    "base": {
+      "BRAWL": 1,
+      "ENGINEERS": 2,
+      "FIRST_SQUAD": 38,
+      "INFILTRATE": 48
+    },
+    "groups": "SY",
+    "label": "c122-guards",
+    "perfect_tiebreak": true,
+    "question": "How early can Soviet infantry take the initiative against a visible Brute or Initiate line without outrunning the engineers? Hold paid reinforcement at two after 48 orders. Change one departure, economic or fire-control setting at a time and compare both spawn directions.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "3,4,5,6,37,38,39,40,49,50,87,88"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,13,14,25,26,41,42,51,52,53,54,61,62,73,74,85,86,89,90"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "FIRST_SQUAD": 18
+      },
+      {
+        "FIRST_SQUAD": 22
+      },
+      {
+        "FIRST_SQUAD": 24
+      },
+      {
+        "FIRST_SQUAD": 26
+      },
+      {
+        "FIRST_SQUAD": 28
+      },
+      {
+        "FIRST_SQUAD": 30
+      },
+      {
+        "FIRST_SQUAD": 32
+      },
+      {
+        "FIRST_SQUAD": 34
+      },
+      {
+        "FIRST_SQUAD": 36
+      },
+      {
+        "FIRST_SQUAD": 37
+      },
+      {
+        "FIRST_SQUAD": 39
+      },
+      {
+        "FIRST_SQUAD": 40
+      },
+      {
+        "FIRST_SQUAD": 41
+      },
+      {
+        "FIRST_SQUAD": 42
+      },
+      {
+        "FIRST_SQUAD": 44
+      },
+      {
+        "FIRST_SQUAD": 46
+      },
+      {
+        "FIRST_SQUAD": 50
+      },
+      {
+        "BRAWL": 2
+      },
+      {
+        "EARLY_REFINERIES": 1
+      },
+      {
+        "EARLY_REFINERIES": 3
+      },
+      {
+        "SUPPRESSION": 25
+      },
+      {
+        "SUPPRESSION": 49
+      },
+      {
+        "FIRE_TEAM": 4
+      },
+      {
+        "FIRE_TEAM": 10
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        21,
+        24,
+        4,
+        5,
+        22,
+        17
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 21,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48,
+            "SUPPRESSION": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-22-20261231T004611789350Z",
+          "score": [
+            0,
+            -11,
+            -5,
+            113153
+          ],
+          "sha": "314fcd510b3e36ddc9d412b3186df6f0d7360dd051423c6dd44059f8e1656063"
+        },
+        {
+          "index": 24,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRE_TEAM": 10,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-25-20261231T005449092896Z",
+          "score": [
+            0,
+            -10,
+            -4,
+            91265
+          ],
+          "sha": "e9a78e95e2b2665d7b21cb0a0554b1d6a70e64289ca29408af9ceac9eb8ad58b"
+        },
+        {
+          "index": 4,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 26,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-05-20261230T235835126713Z",
+          "score": [
+            0,
+            -10,
+            -4,
+            95203
+          ],
+          "sha": "ff6e13bf8a7dda68043f629e22ea975dd4f0b16873eaab4bc3dcde8e2daa84d6"
+        },
+        {
+          "index": 5,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 28,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-06-20261231T000100437322Z",
+          "score": [
+            0,
+            -10,
+            -4,
+            96806
+          ],
+          "sha": "6c3cc92845b34d70b32eed95d36600be85464c886958ac1eb04571ce9a59d548"
+        },
+        {
+          "index": 22,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48,
+            "SUPPRESSION": 49
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-23-20261231T004837511219Z",
+          "score": [
+            0,
+            -10,
+            -4,
+            103301
+          ],
+          "sha": "0015a89590d889912eb36a813dfde41399af55171dcc3e48ff3ed855d4e81fb0"
+        },
+        {
+          "index": 17,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 50,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-18-20261231T003427547728Z",
+          "score": [
+            0,
+            -10,
+            -4,
+            112715
+          ],
+          "sha": "d0bd28055fdc8de7bb29c15b770e7c2eced78f8ff1b49aa58890c36524e9f5be"
+        },
+        {
+          "index": 15,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 44,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-16-20261231T002850257845Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            81777
+          ],
+          "sha": "f5462ab9baa04a5b138f371bd64cb3199ce5c769f6533caafc91f00de2fe7abe"
+        },
+        {
+          "index": 13,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 41,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-14-20261231T002320035868Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            83195
+          ],
+          "sha": "634e5236a421dd8361dd36c63a3d364e7aa85d71b4eb33f679704f9c65146d50"
+        },
+        {
+          "index": 19,
+          "params": {
+            "BRAWL": 1,
+            "EARLY_REFINERIES": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-20-20261231T003957811645Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            84400
+          ],
+          "sha": "82bcd86783fc0e9c4718ee95df1b7e48eeb0c33e7318821cb19f72035016aaf2"
+        },
+        {
+          "index": 18,
+          "params": {
+            "BRAWL": 2,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-19-20261231T003714329277Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            86600
+          ],
+          "sha": "959b5c1556addd3f5b026d0e087127e52507c59d6a0cdf2a0638b7bb81d2a55d"
+        },
+        {
+          "index": 16,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 46,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-17-20261231T003132949502Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            87164
+          ],
+          "sha": "9083ca65ebeaec99847e3c98dbb290464ed16a25e7bdb7b27f10c212003d9e92"
+        },
+        {
+          "index": 12,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 40,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-13-20261231T002015725410Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            89903
+          ],
+          "sha": "deeb3ea19e124de525e8d0cd51bcec044ffde1a3334305befb686eda6f499ac0"
+        },
+        {
+          "index": 14,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 42,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-15-20261231T002559876826Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            96070
+          ],
+          "sha": "2b011b78111c5c4a9aa62fc81c1b2c68e751b220bb64cbd0e088c2ad3970d274"
+        },
+        {
+          "index": 3,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 24,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-04-20261230T235620883307Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            62505
+          ],
+          "sha": "779275e17fb86a4c49169afa08517e3733c1871644ac10e6324efc9cf6c69345"
+        },
+        {
+          "index": 6,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 30,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-07-20261231T000316827635Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            75145
+          ],
+          "sha": "dea7d778da0ea635ee8dde965cf3eeda18966634e9cb42ad1806375e0bad17e9"
+        },
+        {
+          "index": 0,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-01-20261230T234752713597Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            76022
+          ],
+          "sha": "b97fa3d291242ac16e38a2edf04343d0545d073bb09722ff5008b0f43d46917b"
+        },
+        {
+          "index": 11,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 39,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-12-20261231T001707523408Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            77447
+          ],
+          "sha": "ef9916fd960713c8d951530299a4017e3d021545063aad3f25fc00deb9e90792"
+        },
+        {
+          "index": 9,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 36,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-10-20261231T001125507264Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            77700
+          ],
+          "sha": "afb0a18fab27b7c900907f61a008a3862487a1ed4b8d618ccb244b215a3439fd"
+        },
+        {
+          "index": 10,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 37,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-11-20261231T001415371425Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            78891
+          ],
+          "sha": "9c39d16581f8b1c712c8a3d33f6d33bdbba17eeb3809bf9db55f49d265cbbacf"
+        },
+        {
+          "index": 23,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRE_TEAM": 4,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-24-20261231T005124204819Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            80664
+          ],
+          "sha": "e9f4155b496347b00a40d598c7401304ef04d3f38650cf0741e690c3c38ee21f"
+        },
+        {
+          "index": 8,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 34,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-09-20261231T000848600254Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            82378
+          ],
+          "sha": "247a9c00026dcbf2fea8d40803dc1906bd73298e68ea20499ee88e8d5fe54225"
+        },
+        {
+          "index": 1,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 18,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-02-20261230T235031322282Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            92803
+          ],
+          "sha": "659219e1dae7cb93adaecd5b914cfda54d60d7e955bdf65f556e7b08035413e8"
+        },
+        {
+          "index": 7,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 32,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-08-20261231T000553649381Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            60026
+          ],
+          "sha": "d02cb3911aa60b7f4a420b21710a9e1984657716936d80f80255fb36a4c35e2e"
+        },
+        {
+          "index": 2,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 22,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-03-20261230T235323071105Z",
+          "score": [
+            0,
+            -6,
+            0,
+            46764
+          ],
+          "sha": "a2e62321e71ed7116eb6e9677812714ab257709feec05678b34b0d53cebe81d7"
+        },
+        {
+          "index": 20,
+          "params": {
+            "BRAWL": 1,
+            "EARLY_REFINERIES": 3,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": true,
+          "run": "m3-c122-guards-s1-21-20261231T004225715446Z",
+          "score": [
+            0,
+            -4,
+            0,
+            36411
+          ],
+          "sha": "2f6ad5b500d1f8b00698644e84919537551d03c85853254ecd04fa7bceb8da81"
+        }
+      ]
+    },
+    {
+      "advance": [
+        21,
+        5
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 21,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48,
+            "SUPPRESSION": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c122-guards-s2-22-20261231T005704615751Z",
+          "score": [
+            0,
+            -20,
+            -10,
+            170023
+          ],
+          "sha": "314fcd510b3e36ddc9d412b3186df6f0d7360dd051423c6dd44059f8e1656063"
+        },
+        {
+          "index": 5,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 28,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": false,
+          "run": "m3-c122-guards-s2-06-20261231T010451277164Z",
+          "score": [
+            0,
+            -19,
+            -9,
+            147039
+          ],
+          "sha": "6c3cc92845b34d70b32eed95d36600be85464c886958ac1eb04571ce9a59d548"
+        },
+        {
+          "index": 22,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48,
+            "SUPPRESSION": 49
+          },
+          "prior_perfect": false,
+          "run": "m3-c122-guards-s2-23-20261231T010713924911Z",
+          "score": [
+            0,
+            -19,
+            -9,
+            174410
+          ],
+          "sha": "0015a89590d889912eb36a813dfde41399af55171dcc3e48ff3ed855d4e81fb0"
+        },
+        {
+          "index": 4,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 26,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": false,
+          "run": "m3-c122-guards-s2-05-20261231T010209087494Z",
+          "score": [
+            0,
+            -18,
+            -8,
+            129450
+          ],
+          "sha": "ff6e13bf8a7dda68043f629e22ea975dd4f0b16873eaab4bc3dcde8e2daa84d6"
+        },
+        {
+          "index": 24,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRE_TEAM": 10,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": false,
+          "run": "m3-c122-guards-s2-25-20261231T005926144709Z",
+          "score": [
+            0,
+            -18,
+            -8,
+            143680
+          ],
+          "sha": "e9a78e95e2b2665d7b21cb0a0554b1d6a70e64289ca29408af9ceac9eb8ad58b"
+        },
+        {
+          "index": 17,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 50,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": false,
+          "run": "m3-c122-guards-s2-18-20261231T011002915773Z",
+          "score": [
+            0,
+            -18,
+            -8,
+            149772
+          ],
+          "sha": "d0bd28055fdc8de7bb29c15b770e7c2eced78f8ff1b49aa58890c36524e9f5be"
+        }
+      ]
+    },
+    {
+      "advance": [
+        21
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 21,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 38,
+            "INFILTRATE": 48,
+            "SUPPRESSION": 25
+          },
+          "prior_perfect": false,
+          "run": "m3-c122-guards-s3-22-20261231T011254080566Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            399436
+          ],
+          "sha": "314fcd510b3e36ddc9d412b3186df6f0d7360dd051423c6dd44059f8e1656063"
+        },
+        {
+          "index": 5,
+          "params": {
+            "BRAWL": 1,
+            "ENGINEERS": 2,
+            "FIRST_SQUAD": 28,
+            "INFILTRATE": 48
+          },
+          "prior_perfect": false,
+          "run": "m3-c122-guards-s3-06-20261231T011910795455Z",
+          "score": [
+            0,
+            -45,
+            -21,
+            345291
+          ],
+          "sha": "6c3cc92845b34d70b32eed95d36600be85464c886958ac1eb04571ce9a59d548"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c122-guards-20261230T234743838321Z"
+}

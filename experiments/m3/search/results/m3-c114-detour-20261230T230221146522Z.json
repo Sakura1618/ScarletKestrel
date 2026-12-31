@@ -1,0 +1,737 @@
+{
+  "design": {
+    "base": {
+      "CONSCRIPT_OIL": 1,
+      "RUSH_SQUAD": 28,
+      "SOVIET_WHEEL": 0,
+      "STALL_DELAY": 0
+    },
+    "groups": "SS",
+    "label": "c114-detour",
+    "perfect_tiebreak": true,
+    "question": "How should a Soviet attack approach observed defenses? Compare the initial turn, backoff, alternative arcs and progress limits with the same income and dog-screen policy. Keep the yard for conventional production in this group.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "37,38,39,40,41,42,51,52"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,3,4,5,6,37,38,39,40,41,42,49,50,51,52,53,54,73,74,87,88"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "WIDTH": 9
+      },
+      {
+        "WIDTH": 12
+      },
+      {
+        "WIDTH": 15
+      },
+      {
+        "WIDTH": 21
+      },
+      {
+        "WIDTH": 24
+      },
+      {
+        "WIDTH": 28
+      },
+      {
+        "WIDTH": 32
+      },
+      {
+        "BACK": 0
+      },
+      {
+        "BACK": 10
+      },
+      {
+        "BACK": 14
+      },
+      {
+        "BACK": 19
+      },
+      {
+        "BACK": 16,
+        "WIDTH": 24
+      },
+      {
+        "BACK": 14,
+        "WIDTH": 12
+      },
+      {
+        "BAND": 2
+      },
+      {
+        "BAND": 10
+      },
+      {
+        "SOVIET_WHEEL": 1
+      },
+      {
+        "SOVIET_WHEEL": 2
+      },
+      {
+        "SOVIET_WHEEL": 3
+      },
+      {
+        "FREE_FIRE": 1,
+        "SOVIET_WHEEL": 1
+      },
+      {
+        "FREE_FIRE": 1,
+        "SOVIET_WHEEL": 2
+      },
+      {
+        "STALL_DELAY": 150
+      },
+      {
+        "STALL_DELAY": 420
+      },
+      {
+        "STALL_DELAY": 576
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        14,
+        0,
+        23,
+        15,
+        22,
+        1
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 14,
+          "params": {
+            "BAND": 2,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-15-20261230T233959505950Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            69372
+          ],
+          "sha": "1b9aeb4928739f9ae302fe661ea3ef9650f3c756f3876a9445115a978a4043d9"
+        },
+        {
+          "index": 0,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-01-20261230T230228251908Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            95952
+          ],
+          "sha": "f374cc77375be795f740802af1c6cc3eb8153e7b56a8de1b98ff1894cabb145c"
+        },
+        {
+          "index": 23,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 576
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-24-20261231T000405836620Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            95952
+          ],
+          "sha": "ec53b8558c3e709ac4365df9af78144aa5a8f3d5ed8f700c3c25ec0e3f70fb76"
+        },
+        {
+          "index": 15,
+          "params": {
+            "BAND": 10,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-16-20261230T234149481752Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            96098
+          ],
+          "sha": "9e6d5e53a51c4d55eba8fccef9ef170adaa961fc80ff98c036a95dbbbd5a321e"
+        },
+        {
+          "index": 22,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 420
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-23-20261231T000127288739Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            63403
+          ],
+          "sha": "e4c6c2878b9c30ed82dba74cc1b36865911fb2a847872a77c7f3783739359023"
+        },
+        {
+          "index": 1,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 9
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-02-20261230T230448442952Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            63988
+          ],
+          "sha": "d1c54aa85cd618aed2b69cb2f39c2259151090f498a1da383a30076cc67384fb"
+        },
+        {
+          "index": 8,
+          "params": {
+            "BACK": 0,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-09-20261230T232350327871Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            41067
+          ],
+          "sha": "7ffa3dd56bbfb2b06c5868372037a89636b04aabb9a3d02b362d5da9858a8895"
+        },
+        {
+          "index": 17,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 2,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-18-20261230T234646496331Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            45019
+          ],
+          "sha": "ac009c62caa7bd74a23015758e1e44bfaf10f69ebe3843cd2545420700b5edf9"
+        },
+        {
+          "index": 18,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 3,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-19-20261230T234914730893Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            52406
+          ],
+          "sha": "8c32e39e0bffc5025efcc0e2a4f7c2dd8bfc4b7c289fedd428393d48f306c82e"
+        },
+        {
+          "index": 21,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 150
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-22-20261230T235825740673Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            58364
+          ],
+          "sha": "f75080860d843ac1e166868c755de7cea1a525b308edc61ae52c742b14139548"
+        },
+        {
+          "index": 20,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "FREE_FIRE": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 2,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-21-20261230T235531753941Z",
+          "score": [
+            0,
+            -4,
+            0,
+            50469
+          ],
+          "sha": "0fe1427740ddc2942ce9f0640fbf35d269cf56d3d2b375ed595b12b393152a92"
+        },
+        {
+          "index": 6,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-07-20261230T231825188668Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            31122
+          ],
+          "sha": "7ec2e0cdc2cb855ab4e8a994d421dec6a59a7c04ea7f2923dbffde042afbde97"
+        },
+        {
+          "index": 7,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 32
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-08-20261230T232108827105Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            31122
+          ],
+          "sha": "e15eb940e96fa6ed35f60e188b18caa6fca5d8ba746dd691d7493cf73d75cc79"
+        },
+        {
+          "index": 12,
+          "params": {
+            "BACK": 16,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 24
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-13-20261230T233507508296Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            31122
+          ],
+          "sha": "c4cb498f9fc27f53454f21f57d50d20771be65cb373854b433f2df579f00cbeb"
+        },
+        {
+          "index": 11,
+          "params": {
+            "BACK": 19,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-12-20261230T233223693252Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            39726
+          ],
+          "sha": "867cafa3af7e03c2fb345d2a46b6d837a23260179b4bfb12923292188a177184"
+        },
+        {
+          "index": 9,
+          "params": {
+            "BACK": 10,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-10-20261230T232605609597Z",
+          "score": [
+            0,
+            -3,
+            0,
+            61357
+          ],
+          "sha": "1c4d5b98c3f961e4d320855307703f62a1c3a98898473361b520f0b6dddcc6fc"
+        },
+        {
+          "index": 13,
+          "params": {
+            "BACK": 14,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-14-20261230T233726289786Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            18632
+          ],
+          "sha": "81650281436d8c75d90b966986ff821b6ece7e08979cf71e4014757ef2b4970f"
+        },
+        {
+          "index": 3,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-04-20261230T231009955149Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            22979
+          ],
+          "sha": "d98af9ff7e7d1f58ac7b035466afa9581d7e0da29b18dee8086f1b362ae1e86f"
+        },
+        {
+          "index": 5,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 24
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-06-20261230T231555492564Z",
+          "score": [
+            0,
+            -2,
+            0,
+            19997
+          ],
+          "sha": "a7f4e24d200ad572a8a017aa35cf627b27e135df83e88b858917e7490a8a950d"
+        },
+        {
+          "index": 10,
+          "params": {
+            "BACK": 14,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-11-20261230T232929940310Z",
+          "score": [
+            0,
+            -2,
+            0,
+            21527
+          ],
+          "sha": "5e29d24579f33393a35c52eebbd5787ab6cb167ddb8834a496b489bb7c4fd3ed"
+        },
+        {
+          "index": 4,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 21
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-05-20261230T231317252831Z",
+          "score": [
+            0,
+            -2,
+            0,
+            22540
+          ],
+          "sha": "f93a0f7a3b937ab18f0b36dcbd03812d871f40269995b526f4840ae79d996a58"
+        },
+        {
+          "index": 16,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 1,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-17-20261230T234411045079Z",
+          "score": [
+            0,
+            -2,
+            0,
+            27080
+          ],
+          "sha": "a15a02c98007fcc08c1d3ec2960f3d6f2a513f8817bc10aaa39b05df2ef402df"
+        },
+        {
+          "index": 19,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "FREE_FIRE": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 1,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-20-20261230T235221450582Z",
+          "score": [
+            0,
+            -2,
+            0,
+            27080
+          ],
+          "sha": "99fa8c327bd655ed62e77843b320c46e54c7ca33f5011ee148d5dc8d64d78ff0"
+        },
+        {
+          "index": 2,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c114-detour-s1-03-20261230T230657489577Z",
+          "score": [
+            0,
+            -2,
+            0,
+            28398
+          ],
+          "sha": "0e58e7eb9c49c07a4ceb89eda9df8128d956cb8fec626ae641925abe2a4432d0"
+        }
+      ]
+    },
+    {
+      "advance": [
+        14,
+        15
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 14,
+          "params": {
+            "BAND": 2,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c114-detour-s2-15-20261231T000656465528Z",
+          "score": [
+            0,
+            -16,
+            -6,
+            208980
+          ],
+          "sha": "1b9aeb4928739f9ae302fe661ea3ef9650f3c756f3876a9445115a978a4043d9"
+        },
+        {
+          "index": 15,
+          "params": {
+            "BAND": 10,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c114-detour-s2-16-20261231T002643746243Z",
+          "score": [
+            0,
+            -16,
+            -6,
+            217036
+          ],
+          "sha": "9e6d5e53a51c4d55eba8fccef9ef170adaa961fc80ff98c036a95dbbbd5a321e"
+        },
+        {
+          "index": 0,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c114-detour-s2-01-20261231T001246128702Z",
+          "score": [
+            0,
+            -16,
+            -6,
+            241706
+          ],
+          "sha": "f374cc77375be795f740802af1c6cc3eb8153e7b56a8de1b98ff1894cabb145c"
+        },
+        {
+          "index": 1,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0,
+            "WIDTH": 9
+          },
+          "prior_perfect": false,
+          "run": "m3-c114-detour-s2-02-20261231T004057009949Z",
+          "score": [
+            0,
+            -15,
+            -5,
+            205475
+          ],
+          "sha": "d1c54aa85cd618aed2b69cb2f39c2259151090f498a1da383a30076cc67384fb"
+        },
+        {
+          "index": 23,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 576
+          },
+          "prior_perfect": false,
+          "run": "m3-c114-detour-s2-24-20261231T001940815292Z",
+          "score": [
+            0,
+            -15,
+            -5,
+            227722
+          ],
+          "sha": "ec53b8558c3e709ac4365df9af78144aa5a8f3d5ed8f700c3c25ec0e3f70fb76"
+        },
+        {
+          "index": 22,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 420
+          },
+          "prior_perfect": false,
+          "run": "m3-c114-detour-s2-23-20261231T003325317620Z",
+          "score": [
+            0,
+            -14,
+            -4,
+            195268
+          ],
+          "sha": "e4c6c2878b9c30ed82dba74cc1b36865911fb2a847872a77c7f3783739359023"
+        }
+      ]
+    },
+    {
+      "advance": [
+        14
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 14,
+          "params": {
+            "BAND": 2,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c114-detour-s3-15-20261231T004844156307Z",
+          "score": [
+            0,
+            -42,
+            -19,
+            425381
+          ],
+          "sha": "1b9aeb4928739f9ae302fe661ea3ef9650f3c756f3876a9445115a978a4043d9"
+        },
+        {
+          "index": 15,
+          "params": {
+            "BAND": 10,
+            "CONSCRIPT_OIL": 1,
+            "RUSH_SQUAD": 28,
+            "SOVIET_WHEEL": 0,
+            "STALL_DELAY": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c114-detour-s3-16-20261231T005852385106Z",
+          "score": [
+            0,
+            -42,
+            -19,
+            433437
+          ],
+          "sha": "9e6d5e53a51c4d55eba8fccef9ef170adaa961fc80ff98c036a95dbbbd5a321e"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c114-detour-20261230T230221146522Z"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "batch": "m3-c138-matrix-20261231T010839145786Z",
+    "healthy": true,
+    "results": "16e8a0afd6b5df42135bc39170ca9585debd58af916df5f9069b01485fc95dae",
+    "total": 864,
+    "with_shipyard": [
+      {
+        "attack_requests": 100,
+        "dock": "GAYARD",
+        "guest": "71358656b5f140b3011b62b1e4e49fbd72b695649d31d1f446333259de9dd93e",
+        "key": "AA081",
+        "outcome": "win",
+        "own_launches": {
+          "HORNET": 3
+        },
+        "placement": 16448,
+        "positions": 10,
+        "rearming_samples": 0,
+        "stdout": "4a05247158321cdeced6f1e444cccee7e5b86fb2c0134e49b4f67069e6daa4e4",
+        "ticks": 31264,
+        "vessels": {
+          "CARRIER": 1
+        }
+      },
+      {
+        "attack_requests": 23,
+        "dock": "GAYARD",
+        "guest": "71358656b5f140b3011b62b1e4e49fbd72b695649d31d1f446333259de9dd93e",
+        "key": "AS079",
+        "outcome": "win",
+        "own_launches": {
+          "HORNET": 3
+        },
+        "placement": 16886,
+        "positions": 10,
+        "rearming_samples": 0,
+        "stdout": "0386cce0e2e12ad8ed0aab06dbd07e57ea668b64e5654bab90f97675db3f8ef0",
+        "ticks": 25826,
+        "vessels": {
+          "CARRIER": 1
+        }
+      },
+      {
+        "attack_requests": 22,
+        "dock": "GAYARD",
+        "guest": "71358656b5f140b3011b62b1e4e49fbd72b695649d31d1f446333259de9dd93e",
+        "key": "AS081",
+        "outcome": "win",
+        "own_launches": {
+          "HORNET": 3
+        },
+        "placement": 18032,
+        "positions": 8,
+        "rearming_samples": 0,
+        "stdout": "130bb5ea24f4003eb06635b6eef8e0c9ea9fb1dbc1785424438d98a7a6661479",
+        "ticks": 26748,
+        "vessels": {
+          "CARRIER": 1
+        }
+      },
+      {
+        "attack_requests": 0,
+        "dock": "GAYARD",
+        "guest": "71358656b5f140b3011b62b1e4e49fbd72b695649d31d1f446333259de9dd93e",
+        "key": "AS082",
+        "outcome": "win",
+        "own_launches": {},
+        "placement": 16502,
+        "positions": 4,
+        "rearming_samples": 0,
+        "stdout": "7668dc1069aab4cfc58f08c7d52eb92561448563be90edf564993993ccc130ca",
+        "ticks": 20695,
+        "vessels": {
+          "CARRIER": 1
+        }
+      },
+      {
+        "attack_requests": 28,
+        "dock": "NAYARD",
+        "guest": "71358656b5f140b3011b62b1e4e49fbd72b695649d31d1f446333259de9dd93e",
+        "key": "SS081",
+        "outcome": "win",
+        "own_launches": {
+          "DMISL": 28
+        },
+        "placement": 21080,
+        "positions": 11,
+        "rearming_samples": 0,
+        "stdout": "6317d89c3a6a89604d1645a4beb69731abfac882b6a31d55dde304cacec3fba5",
+        "ticks": 29109,
+        "vessels": {
+          "DRED": 1
+        }
+      },
+      {
+        "attack_requests": 59,
+        "dock": "YAYARD",
+        "guest": "71358656b5f140b3011b62b1e4e49fbd72b695649d31d1f446333259de9dd93e",
+        "key": "YS079",
+        "outcome": "win",
+        "own_launches": {
+          "CMISL": 60
+        },
+        "placement": 16262,
+        "positions": 17,
+        "rearming_samples": 0,
+        "stdout": "2580a2848ef7097af217eab52c9ffc89e295ec7016e56f8591a8328e0cbdb5c5",
+        "ticks": 25537,
+        "vessels": {
+          "BSUB": 1
+        }
+      },
+      {
+        "attack_requests": 0,
+        "dock": "YAYARD",
+        "guest": "71358656b5f140b3011b62b1e4e49fbd72b695649d31d1f446333259de9dd93e",
+        "key": "YS080",
+        "outcome": "win",
+        "own_launches": {},
+        "placement": 18290,
+        "positions": 1,
+        "rearming_samples": 0,
+        "stdout": "f7d06fee893b1765787f8f7f5cbedb723d368a560d0c1f748582670ec5f34658",
+        "ticks": 20286,
+        "vessels": {
+          "BSUB": 1
+        }
+      },
+      {
+        "attack_requests": 0,
+        "dock": "YAYARD",
+        "guest": "71358656b5f140b3011b62b1e4e49fbd72b695649d31d1f446333259de9dd93e",
+        "key": "YS082",
+        "outcome": "win",
+        "own_launches": {},
+        "placement": 17516,
+        "positions": 0,
+        "rearming_samples": 0,
+        "stdout": "099c11e9d8cf0e064fc04a799d0761ceae8e36ffa3e61a8cdc7fcf1870d56586",
+        "ticks": 19821,
+        "vessels": {}
+      }
+    ]
+  }
+]

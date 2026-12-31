@@ -1,0 +1,7805 @@
+[
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-01",
+    "results": "9bbc1235c2e4e8b669646970a448bf8a77aded442bc26aa97f8c9113497b714c",
+    "run": "m3-c128-energy-s1-01-20261231T002008383278Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "003431dab4cec97caaf6c18bbd8ab1a58a163653d3143367f281c117ce152a3b",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24391,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 92204,
+        "peak": 176685,
+        "ticks": 24390
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 9218,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 124136,
+        "peak": 183837,
+        "ticks": 9217
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {},
+        "guards": 9951,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 116075,
+        "peak": 164979,
+        "ticks": 9950
+      }
+    ],
+    "label": "c128-energy-s1-02",
+    "results": "f6f13faf3ea62fba05ed708318ef52530ba85d499f2f909a00a7ef49460c9110",
+    "run": "m3-c128-energy-s1-02-20261231T002215637244Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 6
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "f4b979c51174b5873cb3766c327aa6a09778d3bfa2b3be2143d0cfcfb42c85bd",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124136,
+      "mirror_wins": 0,
+      "peak": 183837,
+      "ticks": 83951,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 153394,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97973,
+        "peak": 173998,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90899,
+        "peak": 156047,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77605,
+        "peak": 177184,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99386,
+        "peak": 129514,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95572,
+        "peak": 149664,
+        "ticks": 11865
+      }
+    ],
+    "label": "c127-screen-s1-01",
+    "results": "9875547ccdb330b59745721f8f510add99706aa6bda331690be80a0ec4148efb",
+    "run": "m3-c127-screen-s1-01-20261231T002319553086Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 28,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "003431dab4cec97caaf6c18bbd8ab1a58a163653d3143367f281c117ce152a3b",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104223,
+      "mirror_wins": 0,
+      "peak": 177184,
+      "ticks": 106775,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17582,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 100896,
+        "peak": 180768,
+        "ticks": 17581
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 15830,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 109495,
+        "peak": 179687,
+        "ticks": 15829
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19089,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 102216,
+        "peak": 171088,
+        "ticks": 19088
+      }
+    ],
+    "label": "c128-energy-s1-03",
+    "results": "518c9a668a323e907b8e093bd3e0d792deb403d93e1d58383d4b9b7db66ad16d",
+    "run": "m3-c128-energy-s1-03-20261231T002412370616Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 9
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "76603121829008495f7d05ff530c1d8b8f6e22a4d5e03b07f8dc9ebec8e11576",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 109495,
+      "mirror_wins": 0,
+      "peak": 180768,
+      "ticks": 92892,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 35292,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 97497,
+        "peak": 145048,
+        "ticks": 35291
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17934,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71813,
+        "peak": 163326,
+        "ticks": 17933
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20294,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 87190,
+        "peak": 153711,
+        "ticks": 20293
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19253,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 69421,
+        "peak": 169864,
+        "ticks": 19252
+      },
+      {
+        "events": {},
+        "guards": 14920,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 96932,
+        "peak": 122102,
+        "ticks": 14919
+      },
+      {
+        "events": {},
+        "guards": 10890,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 93951,
+        "peak": 160667,
+        "ticks": 10889
+      }
+    ],
+    "label": "c127-screen-s1-02",
+    "results": "4c01db89c9ecf86da8351cb334a4cd31218a02700486eef41276efec497e8f09",
+    "run": "m3-c127-screen-s1-02-20261231T002516405715Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 22,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "13c81d4c4b2f2bac4837efd061812b22d734604b9c1719c29f9ac9f0637ca08c",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97497,
+      "mirror_wins": 0,
+      "peak": 169864,
+      "ticks": 118577,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-04",
+    "results": "f336094f01b9057a1e50101f61bee7ea4ece5906589e231b50c3847419d350ad",
+    "run": "m3-c128-energy-s1-04-20261231T002629992117Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 11
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "a397c0aaefda6b717bfef2125af1428fcd6cdf1eb20284f1ea87457c17ff0e97",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15441,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 103420,
+        "peak": 145287,
+        "ticks": 15440
+      },
+      {
+        "events": {},
+        "guards": 19747,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 68343,
+        "peak": 168684,
+        "ticks": 19746
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14897,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 89485,
+        "peak": 182053,
+        "ticks": 14896
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20410,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 69035,
+        "peak": 166478,
+        "ticks": 20409
+      },
+      {
+        "events": {},
+        "guards": 20333,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 93670,
+        "peak": 121514,
+        "ticks": 20332
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22897,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 74594,
+        "peak": 159893,
+        "ticks": 22896
+      }
+    ],
+    "label": "c127-screen-s1-03",
+    "results": "2ff6bc3877f6a678de5074259527f707c7c36f868df1441f0839566e3173856c",
+    "run": "m3-c127-screen-s1-03-20261231T002718990998Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 23,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "74c99ac4f81fc0eb2fd84d081f2460671fb4e0fd796f2a861c14b3bba872da73",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103420,
+      "mirror_wins": 0,
+      "peak": 182053,
+      "ticks": 113719,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-05",
+    "results": "87345c3bf63243e60ca024c855053b9b823865a3ad6befaa23df6e99a0ca16a0",
+    "run": "m3-c128-energy-s1-05-20261231T002832703489Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 12
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "72d803add169c1a2122b9ecb0b6e7873a5d593179428281f5d9e00f48f875ead",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10045,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 110705,
+        "peak": 139800,
+        "ticks": 10044
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19807,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 70880,
+        "peak": 165614,
+        "ticks": 19806
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17528,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 94769,
+        "peak": 158202,
+        "ticks": 17527
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15745,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 75461,
+        "peak": 183467,
+        "ticks": 15744
+      },
+      {
+        "events": {},
+        "guards": 9400,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97290,
+        "peak": 120334,
+        "ticks": 9399
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26248,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 81941,
+        "peak": 154491,
+        "ticks": 26247
+      }
+    ],
+    "label": "c127-screen-s1-04",
+    "results": "00b0521cd680641021df8b9778bbaeaa66b8576f84e13445887afbe3a5c1b0de",
+    "run": "m3-c127-screen-s1-04-20261231T002917605444Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 24,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "b98eb81c0cdd0f7f9c95a001aa485e1313b9b18c2466c92b649917b33a5dc33a",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110705,
+      "mirror_wins": 0,
+      "peak": 183467,
+      "ticks": 98767,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-06",
+    "results": "0335e42f92c7dc75e5d3c8a5dc3bf2f6bd6a3a59dc3c2a32624011ce18098913",
+    "run": "m3-c128-energy-s1-06-20261231T003039842548Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 13
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "cf909b8d7f89074762e181472c3cbaab5a97be928c9028665f0a4d7293555df2",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13626,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 95995,
+        "peak": 148661,
+        "ticks": 13625
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21250,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 68437,
+        "peak": 166504,
+        "ticks": 21249
+      },
+      {
+        "events": {},
+        "guards": 21915,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 93501,
+        "peak": 162868,
+        "ticks": 21914
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22389,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 75913,
+        "peak": 170530,
+        "ticks": 22388
+      },
+      {
+        "events": {},
+        "guards": 15980,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 93453,
+        "peak": 124689,
+        "ticks": 15979
+      },
+      {
+        "events": {},
+        "guards": 12532,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 90273,
+        "peak": 158277,
+        "ticks": 12531
+      }
+    ],
+    "label": "c127-screen-s1-05",
+    "results": "c6150d00b52c4a3e6d106a3cca5b5dd047111627bc138cb652c13a2c5fd44f99",
+    "run": "m3-c127-screen-s1-05-20261231T003127723696Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 25,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "f21ecd911ccdcd20cd550e23a553fe2a0b1e9f0a232083cc7c2a6fa07dc5fb18",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95995,
+      "mirror_wins": 0,
+      "peak": 170530,
+      "ticks": 107686,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-07",
+    "results": "1212404785aa0ff9f43e0a4178b11efc19fc864c34c0e1b3283964c932771ff8",
+    "run": "m3-c128-energy-s1-07-20261231T003231644987Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 14
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "c6be530c4aaac29d4d128cb30bc3d3bccc0eb8ec851e7ab213dbb40e3484c649",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15070,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 103197,
+        "peak": 155083,
+        "ticks": 15069
+      },
+      {
+        "events": {},
+        "guards": 15224,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 81252,
+        "peak": 179800,
+        "ticks": 15223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 30838,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 78779,
+        "peak": 160455,
+        "ticks": 30837
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15931,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 73094,
+        "peak": 184152,
+        "ticks": 15930
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23261,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 75964,
+        "peak": 123391,
+        "ticks": 23260
+      },
+      {
+        "events": {},
+        "guards": 10551,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 92850,
+        "peak": 170107,
+        "ticks": 10550
+      }
+    ],
+    "label": "c127-screen-s1-06",
+    "results": "bbccb2496bb8e5f37eba1b5aaa0e4394ba5186d15045e8d77a45fd8bf6f0a595",
+    "run": "m3-c127-screen-s1-06-20261231T003324914884Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 26,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "457e06a7db24d393870ed4c1c8f58f34af9ac32446676e661569e477d50b270d",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103197,
+      "mirror_wins": 0,
+      "peak": 184152,
+      "ticks": 110869,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-08",
+    "results": "9188f820fc7fbc955ce18651bcd3d150f401d843e4ab52de9668ca00c1666515",
+    "run": "m3-c128-energy-s1-08-20261231T003432307892Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 15
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "010b184184b29a6ffb85df3853a80ced987034ced74da63dfe2539d9d2379b32",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16786,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 97196,
+        "peak": 143731,
+        "ticks": 16785
+      },
+      {
+        "events": {},
+        "guards": 10537,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 93615,
+        "peak": 183550,
+        "ticks": 10536
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19992,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 94133,
+        "peak": 157888,
+        "ticks": 19991
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18147,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 75225,
+        "peak": 170437,
+        "ticks": 18146
+      },
+      {
+        "events": {},
+        "guards": 11704,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 96602,
+        "peak": 129309,
+        "ticks": 11703
+      },
+      {
+        "events": {},
+        "guards": 12098,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 90183,
+        "peak": 164262,
+        "ticks": 12097
+      }
+    ],
+    "label": "c127-screen-s1-07",
+    "results": "c4b75a9629f40f8e2fd9837d5c7e118a549a3b276a340c38e15ed79caf814059",
+    "run": "m3-c127-screen-s1-07-20261231T003538683447Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 27,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "b5d8124daeece99312a92e5ef82242f3a3b12df5e6f4ce162494554d6075e360",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97196,
+      "mirror_wins": 0,
+      "peak": 183550,
+      "ticks": 89258,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-09",
+    "results": "9c49c85a859251d8f821f8c5e00e62cd3d1e0c527426e403743ee6dd27f42515",
+    "run": "m3-c128-energy-s1-09-20261231T003654335085Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 17
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "1ca3c7169b5972366da703ef8fe679bac52b4d00ed15d212ea294300afd6a03c",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20252,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 92470,
+        "peak": 148933,
+        "ticks": 20251
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22174,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 70178,
+        "peak": 170589,
+        "ticks": 22173
+      },
+      {
+        "events": {},
+        "guards": 13876,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 108045,
+        "peak": 155361,
+        "ticks": 13875
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17078,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 74611,
+        "peak": 186231,
+        "ticks": 17077
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15666,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 72955,
+        "peak": 144488,
+        "ticks": 15665
+      },
+      {
+        "events": {},
+        "guards": 10001,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 100087,
+        "peak": 149971,
+        "ticks": 10000
+      }
+    ],
+    "label": "c127-screen-s1-08",
+    "results": "4a83913f8d72e55b5f39cb016464dc9a06701c9b81ea4d76b1dc361c421423c7",
+    "run": "m3-c127-screen-s1-08-20261231T003729303330Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 29,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "a7687548f1577878c402add98ef6cae3e4e3a924e0cd4fcc9558e211ba72f681",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108045,
+      "mirror_wins": 0,
+      "peak": 186231,
+      "ticks": 99041,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-10",
+    "results": "aca87bc18b7a6e957090c9769febfd113bd3a84e1f9712936ec9db46421080a9",
+    "run": "m3-c128-energy-s1-10-20261231T003904718646Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 18
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "239c980391b71298ff16cdacd96bbae82abc5c6ad5555c019b6b81c74b79adb3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20800,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 85934,
+        "peak": 156079,
+        "ticks": 20799
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19554,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 74753,
+        "peak": 163490,
+        "ticks": 19553
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 29012,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 74665,
+        "peak": 181710,
+        "ticks": 29011
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19963,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 75360,
+        "peak": 185651,
+        "ticks": 19962
+      },
+      {
+        "events": {},
+        "guards": 16729,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 96390,
+        "peak": 136417,
+        "ticks": 16728
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 30260,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 77868,
+        "peak": 149427,
+        "ticks": 30259
+      }
+    ],
+    "label": "c127-screen-s1-09",
+    "results": "af5beba5194fde3b71337b6ef685f9dcb5d3bcc5cc30e96039c6621d18826587",
+    "run": "m3-c127-screen-s1-09-20261231T003919207624Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 30,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "8458dabad8ca6d5af5a55b61494ec59a249b1f9ec403dbcaa03b93e8fb2c7470",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96390,
+      "mirror_wins": 0,
+      "peak": 185651,
+      "ticks": 136312,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-11",
+    "results": "8643b3ad6712cd567157d922fb2fe379985cfe5ea2269dc624cf639882fa46b0",
+    "run": "m3-c128-energy-s1-11-20261231T004113218219Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 19
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "830a81deb63bf5312684aa4871e8a754e895600f7e7c1c4928016c7463381024",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 20470,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 74011,
+        "peak": 161640,
+        "ticks": 20469
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22876,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72616,
+        "peak": 171628,
+        "ticks": 22875
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19869,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90366,
+        "peak": 183009,
+        "ticks": 19868
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17921,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 76022,
+        "peak": 188076,
+        "ticks": 17920
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26725,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 88336,
+        "peak": 138113,
+        "ticks": 26724
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21713,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 73300,
+        "peak": 173993,
+        "ticks": 21712
+      }
+    ],
+    "label": "c127-screen-s1-10",
+    "results": "4131dc4ac9bfb2fa10e2ba9398f396f3da49d161cb99e76dab36714ffcbe4839",
+    "run": "m3-c127-screen-s1-10-20261231T004153255924Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 31,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "6a5d15d9d82b4dd5c464f4d9fdca50ca911d37e47182b5df1debd100757a737f",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90366,
+      "mirror_wins": 0,
+      "peak": 188076,
+      "ticks": 129568,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-12",
+    "results": "150da811ff5849d03898c5c017a9d0fedabbf45f7bbc509cf49c6f0471ea883c",
+    "run": "m3-c128-energy-s1-12-20261231T004329525707Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 20
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "946f90d91be44e08e88651cdd7c3f4e0044154e07e644f5310237614bc2b5fb9",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21180,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 89995,
+        "peak": 164419,
+        "ticks": 21179
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22494,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72125,
+        "peak": 175488,
+        "ticks": 22493
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21796,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90302,
+        "peak": 187133,
+        "ticks": 21795
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23285,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 69969,
+        "peak": 178289,
+        "ticks": 23284
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19526,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 81991,
+        "peak": 129278,
+        "ticks": 19525
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20507,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 77838,
+        "peak": 180731,
+        "ticks": 20506
+      }
+    ],
+    "label": "c127-screen-s1-11",
+    "results": "09e759e6a819d36eca300a4554b5e14720c0e07d4903aef5bfb4dad5d2f5df91",
+    "run": "m3-c127-screen-s1-11-20261231T004411212354Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 32,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "facd1d1fb1bbaa42bbdb4a443d683df4c2b03ad1d4d4a80a0fffb34dc5e0a3f3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90302,
+      "mirror_wins": 0,
+      "peak": 187133,
+      "ticks": 128782,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15955,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 103886,
+        "peak": 148929,
+        "ticks": 15954
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 13916,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 117079,
+        "peak": 175624,
+        "ticks": 13915
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 12869,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 91281,
+        "peak": 168788,
+        "ticks": 12868
+      }
+    ],
+    "label": "c128-energy-s1-13",
+    "results": "3222a5b4fe2022c97726a1eb238510071241173fad8017f7ba7a97905644cb49",
+    "run": "m3-c128-energy-s1-13-20261231T004550394179Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 22
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "24958d09a2f14a1fc39e6968f61b7ecb6515a1fb89b7176751a3cc9261b02eaf",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 117079,
+      "mirror_wins": 0,
+      "peak": 175624,
+      "ticks": 83131,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 14642,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 112603,
+        "peak": 159976,
+        "ticks": 14641
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23607,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72894,
+        "peak": 173442,
+        "ticks": 23606
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22903,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 80051,
+        "peak": 187946,
+        "ticks": 22902
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22623,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 74145,
+        "peak": 193694,
+        "ticks": 22622
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18767,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 82315,
+        "peak": 139085,
+        "ticks": 18766
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23971,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 78264,
+        "peak": 169469,
+        "ticks": 23970
+      }
+    ],
+    "label": "c127-screen-s1-12",
+    "results": "1b07fc445eb12bb01126dc4a205121b2bac6290ca3f6d9b4b79a74f171b4187a",
+    "run": "m3-c127-screen-s1-12-20261231T004631017086Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 33,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "e3c3147a4218c66cf6b699bfe7f2ea0ebb20ba33b49395407c823b5cfffbb6a3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 112603,
+      "mirror_wins": 0,
+      "peak": 193694,
+      "ticks": 126507,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15389,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 106590,
+        "peak": 160650,
+        "ticks": 15388
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20821,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 89978,
+        "peak": 167587,
+        "ticks": 20820
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16988,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 103902,
+        "peak": 152774,
+        "ticks": 16987
+      }
+    ],
+    "label": "c128-energy-s1-14",
+    "results": "821ebcd2e6bc413212a04f350289cd594a9039c3632acb58da298d9d21549ba2",
+    "run": "m3-c128-energy-s1-14-20261231T004804624231Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 25
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "6b5d7426bf28e1d1890e6627ea96f6078b113aff44d767d91793d37c9f5344cf",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106590,
+      "mirror_wins": 0,
+      "peak": 167587,
+      "ticks": 93589,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21870,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 85913,
+        "peak": 172452,
+        "ticks": 21869
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28934,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 81008,
+        "peak": 191892,
+        "ticks": 28933
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19430,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90310,
+        "peak": 187458,
+        "ticks": 19429
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18066,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 72556,
+        "peak": 184130,
+        "ticks": 18065
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23670,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 90064,
+        "peak": 132198,
+        "ticks": 23669
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19878,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 78380,
+        "peak": 168358,
+        "ticks": 19877
+      }
+    ],
+    "label": "c127-screen-s1-13",
+    "results": "a6094c30a32dd4dbeee8ac884ef8c6294ff08b9ae1717f5224f5d7f5e0c7acc0",
+    "run": "m3-c127-screen-s1-13-20261231T004853000314Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 34,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "9e66938e5cc084d01086e89509ea5483ec48ebbf3f9cd26c9acd59cdc8ed7d36",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90310,
+      "mirror_wins": 0,
+      "peak": 191892,
+      "ticks": 131842,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17349,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 102526,
+        "peak": 157764,
+        "ticks": 17348
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16544,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 106096,
+        "peak": 179900,
+        "ticks": 16543
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20340,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 100315,
+        "peak": 168416,
+        "ticks": 20339
+      }
+    ],
+    "label": "c128-energy-s1-15",
+    "results": "30061aa253005c8feed5a32e402f1787e0fd68472d17d6491c007c49ba41b1f1",
+    "run": "m3-c128-energy-s1-15-20261231T005035365197Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 28
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "cb49f2bafc2d24f8c73455dbf8145009cefd2dfa7f49126839bf5155cc4f5277",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106096,
+      "mirror_wins": 0,
+      "peak": 179900,
+      "ticks": 94624,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 35703,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 78497,
+        "peak": 165584,
+        "ticks": 35702
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22709,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 88918,
+        "peak": 187771,
+        "ticks": 22708
+      },
+      {
+        "events": {},
+        "guards": 11372,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 114558,
+        "peak": 190920,
+        "ticks": 11371
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18090,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 73538,
+        "peak": 185638,
+        "ticks": 18089
+      },
+      {
+        "events": {},
+        "guards": 27135,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 78647,
+        "peak": 127381,
+        "ticks": 27134
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17843,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 79031,
+        "peak": 165980,
+        "ticks": 17842
+      }
+    ],
+    "label": "c127-screen-s1-14",
+    "results": "09482b02359de7f3c7aef4b51764405ebfed3dc94548e6cb209e0a2e7e0f3592",
+    "run": "m3-c127-screen-s1-14-20261231T005135921481Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 35,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "b6e5a89e584f4e536ebd3fa94044eb772b21fdd72c7f87f405524fee28cb71b2",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114558,
+      "mirror_wins": 0,
+      "peak": 190920,
+      "ticks": 132846,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24391,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 92204,
+        "peak": 176685,
+        "ticks": 24390
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 9218,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 124136,
+        "peak": 183837,
+        "ticks": 9217
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {},
+        "guards": 9951,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 116075,
+        "peak": 164979,
+        "ticks": 9950
+      }
+    ],
+    "label": "c128-energy-s1-16",
+    "results": "c3b019086a8c4999f8faed1c345a9ad2cc45e0e6d48eb47ba89f4f5ee5c2600a",
+    "run": "m3-c128-energy-s1-16-20261231T005304822478Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 6,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "0d2ba501cfc49a21066a742f42e4c25fbe5dd1e83c287412f75eee0bf7b4486c",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124136,
+      "mirror_wins": 0,
+      "peak": 183837,
+      "ticks": 83951,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22868,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 86023,
+        "peak": 168382,
+        "ticks": 22867
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25504,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 73169,
+        "peak": 173770,
+        "ticks": 25503
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17259,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 100195,
+        "peak": 182949,
+        "ticks": 17258
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15867,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 75968,
+        "peak": 195095,
+        "ticks": 15866
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28880,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 83176,
+        "peak": 134781,
+        "ticks": 28879
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19087,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 78523,
+        "peak": 161038,
+        "ticks": 19086
+      }
+    ],
+    "label": "c127-screen-s1-15",
+    "results": "163c68cab55bbc5f8596ad624c11e13abfa64468a2f6e3dbb7d810205ddae421",
+    "run": "m3-c127-screen-s1-15-20261231T005413238699Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 36,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "564a09b2c510897233ca052712dd7300678b8244a8497518c507fa7a0044c29f",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100195,
+      "mirror_wins": 0,
+      "peak": 195095,
+      "ticks": 129459,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14772,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 97220,
+        "peak": 166551,
+        "ticks": 14771
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15945,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 96715,
+        "peak": 193846,
+        "ticks": 15944
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13560,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 92268,
+        "peak": 180918,
+        "ticks": 13559
+      }
+    ],
+    "label": "c128-energy-s1-17",
+    "results": "116452c0baf2706755b6f5b2e765eaeaead6cf8a2f85b1b86337845825118a18",
+    "run": "m3-c128-energy-s1-17-20261231T005519691132Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 10,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "5de62434cc1f277681dbb4adfd84b0ac71fb747772cb3b5841da5e2a93f81af8",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105465,
+      "mirror_wins": 0,
+      "peak": 193846,
+      "ticks": 84668,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19872,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 83568,
+        "peak": 162044,
+        "ticks": 19871
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20132,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 86073,
+        "peak": 187153,
+        "ticks": 20131
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21532,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 100921,
+        "peak": 180117,
+        "ticks": 21531
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20632,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 72016,
+        "peak": 189724,
+        "ticks": 20631
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16979,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 79787,
+        "peak": 139826,
+        "ticks": 16978
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24899,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 75268,
+        "peak": 164093,
+        "ticks": 24898
+      }
+    ],
+    "label": "c127-screen-s1-16",
+    "results": "f50e558539febcc1398cabef376674db457fb1254135aaaea8978d2763cc10b7",
+    "run": "m3-c127-screen-s1-16-20261231T005633776910Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 37,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "26019d8fbc848a26466d9208d526bda33bfd8e9f2d48d46bd368d78d861e2f76",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100921,
+      "mirror_wins": 0,
+      "peak": 189724,
+      "ticks": 124040,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15289,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 102487,
+        "peak": 172189,
+        "ticks": 15288
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18359,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 89279,
+        "peak": 189887,
+        "ticks": 18358
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21212,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 97741,
+        "peak": 175169,
+        "ticks": 21211
+      }
+    ],
+    "label": "c128-energy-s1-18",
+    "results": "2b51bb179278acd0501275ea7ec9de23159bee3eeeb57157984838d78fb444d6",
+    "run": "m3-c128-energy-s1-18-20261231T005712947674Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 12,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "f7b76ef119fa6ed31f4bd6c6fcf1827602646f87732439ff3e3919d43619defe",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105465,
+      "mirror_wins": 0,
+      "peak": 189887,
+      "ticks": 95251,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22630,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 97346,
+        "peak": 159660,
+        "ticks": 22629
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19879,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 78396,
+        "peak": 190702,
+        "ticks": 19878
+      },
+      {
+        "events": {},
+        "guards": 17250,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 101455,
+        "peak": 184029,
+        "ticks": 17249
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17477,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78386,
+        "peak": 178116,
+        "ticks": 17476
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17821,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 75681,
+        "peak": 134261,
+        "ticks": 17820
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 27979,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 71337,
+        "peak": 167877,
+        "ticks": 27978
+      }
+    ],
+    "label": "c127-screen-s1-17",
+    "results": "2cf3f2c5a39aeb5e96d00bd2fd7cd93e2c1b0b4f1884cae237a52532648e69a6",
+    "run": "m3-c127-screen-s1-17-20261231T005832913401Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 38,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "179b11e360016889e417dd7a4292f08c1bd1872ebe00432a2c365ed3777bb636",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101455,
+      "mirror_wins": 0,
+      "peak": 190702,
+      "ticks": 123030,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 14584,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 108885,
+        "peak": 160784,
+        "ticks": 14583
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19356,
+        "key": "SS004",
+        "outcome": "loss",
+        "p99": 97435,
+        "peak": 176878,
+        "ticks": 19355
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 12726,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 101355,
+        "peak": 172751,
+        "ticks": 12725
+      }
+    ],
+    "label": "c128-energy-s1-19",
+    "results": "9bec663eda77fecb5ec89f5ea0d90773505a41e786e0fe1bf4d1369e10d82e03",
+    "run": "m3-c128-energy-s1-19-20261231T005930209140Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 14,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "d0225e38959fc9514058c0e1fc4281f56db1059540a4c05e190633429122ff94",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108885,
+      "mirror_wins": 0,
+      "peak": 176878,
+      "ticks": 87057,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21060,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 70942,
+        "peak": 159475,
+        "ticks": 21059
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24100,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 79489,
+        "peak": 175499,
+        "ticks": 24099
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24688,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 95861,
+        "peak": 194322,
+        "ticks": 24687
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18566,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78877,
+        "peak": 179209,
+        "ticks": 18565
+      },
+      {
+        "events": {},
+        "guards": 10682,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 98343,
+        "peak": 136468,
+        "ticks": 10681
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18537,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 79768,
+        "peak": 171124,
+        "ticks": 18536
+      }
+    ],
+    "label": "c127-screen-s1-18",
+    "results": "cb24ee285cd69056791dd3cc644af0f7c22896421cb4494415cd17b08480ebed",
+    "run": "m3-c127-screen-s1-18-20261231T010044864312Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 39,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "436178d37ca1c5c76ca0e546778f8441f28e30228fcc12bc5ca4e73fc0a7390b",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98343,
+      "mirror_wins": 0,
+      "peak": 194322,
+      "ticks": 117627,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-20",
+    "results": "7f198964e54924712e5d4b90635f7399947952486c83f738e7645cc7bd0e73e4",
+    "run": "m3-c128-energy-s1-20-20261231T010144016546Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 15,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "c7c7d814c932e74a79b3526cba88957345805726754ed48429a9df24593276c9",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 84740,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17848,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 76857,
+        "peak": 165259,
+        "ticks": 17847
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 38077,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 72035,
+        "peak": 182755,
+        "ticks": 38076
+      },
+      {
+        "events": {},
+        "guards": 36097,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 95960,
+        "peak": 181886,
+        "ticks": 36096
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14705,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 83256,
+        "peak": 187915,
+        "ticks": 14704
+      },
+      {
+        "events": {},
+        "guards": 21952,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 84363,
+        "peak": 133219,
+        "ticks": 21951
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19950,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 79696,
+        "peak": 174982,
+        "ticks": 19949
+      }
+    ],
+    "label": "c127-screen-s1-19",
+    "results": "50a35e82df0371ada568405c772f1634e91184a646c5b4e7b480953fa20a6928",
+    "run": "m3-c127-screen-s1-19-20261231T010242540697Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 40,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "c3546a3cbb3f6127fc017335524b0967f62a585bbdd4e0af00b14d5254ec8aa0",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95960,
+      "mirror_wins": 0,
+      "peak": 187915,
+      "ticks": 148623,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 13156,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 113279,
+        "peak": 178968,
+        "ticks": 13155
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-21",
+    "results": "28f5892bed4b58b6409deb0c3a1ad30630ce8f8ab8d0344e7af7966e86d651d5",
+    "run": "m3-c128-energy-s1-21-20261231T010337335869Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 17,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "1dc576505b87400810b65aff0d16afa7dcf318be525ce7cf53a24666be0922d2",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113279,
+      "mirror_wins": 0,
+      "peak": 178968,
+      "ticks": 83890,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16465,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 81406,
+        "peak": 166359,
+        "ticks": 16464
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15919,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 85629,
+        "peak": 182894,
+        "ticks": 15918
+      },
+      {
+        "events": {},
+        "guards": 15506,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 100152,
+        "peak": 180261,
+        "ticks": 15505
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21859,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 76133,
+        "peak": 180872,
+        "ticks": 21858
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17088,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 79597,
+        "peak": 144643,
+        "ticks": 17087
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16477,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 88344,
+        "peak": 180169,
+        "ticks": 16476
+      }
+    ],
+    "label": "c127-screen-s1-20",
+    "results": "7b115a0ef35e0a385106f26f4a57fe90d1837a8069f0c1de2d2d65cef4620cef",
+    "run": "m3-c127-screen-s1-20-20261231T010514840649Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 42,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "cfd31b417b3dbe3949f32647e07317fba3d94017e3a9ca325118b71c3be6324e",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100152,
+      "mirror_wins": 0,
+      "peak": 182894,
+      "ticks": 103308,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 13156,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 113279,
+        "peak": 178968,
+        "ticks": 13155
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-22",
+    "results": "553078b4a202e3ea1790ab008320d08c89e255b9e2abc2e2aa9a491f60561648",
+    "run": "m3-c128-energy-s1-22-20261231T010530774445Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 18,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "1c4c6fd91b0821f88fa87d7efab581c1211e199b14ce1e9d90d2af7b7e1a501d",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113279,
+      "mirror_wins": 0,
+      "peak": 178968,
+      "ticks": 83890,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20918,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 88009,
+        "peak": 167623,
+        "ticks": 20917
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18703,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 82778,
+        "peak": 205049,
+        "ticks": 18702
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21873,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 83946,
+        "peak": 188905,
+        "ticks": 21872
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14354,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 82142,
+        "peak": 186626,
+        "ticks": 14353
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 25581,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 77690,
+        "peak": 134052,
+        "ticks": 25580
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15438,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 95348,
+        "peak": 185235,
+        "ticks": 15437
+      }
+    ],
+    "label": "c127-screen-s1-21",
+    "results": "814607ca3a0e320cd77850e3f612bc52e3ff0965d95010e652b7444ca3b3f0a0",
+    "run": "m3-c127-screen-s1-21-20261231T010700343037Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 45,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "4dab27c4e21db71e1a147818e523b3e892adc9e4b5bd78ac628f244975d978fa",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95348,
+      "mirror_wins": 0,
+      "peak": 205049,
+      "ticks": 116861,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 13156,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 113279,
+        "peak": 178968,
+        "ticks": 13155
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-23",
+    "results": "69ffa78b0a9b7183ca5b9caece93c7ad17a7ceed69c6ef39863c10adc2cda9a4",
+    "run": "m3-c128-energy-s1-23-20261231T010728986490Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 20,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "1982eb3bc52db2046a6cd0ccf7960e0be7842b165d5d091aabb98aa8b5604cc5",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113279,
+      "mirror_wins": 0,
+      "peak": 178968,
+      "ticks": 83890,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 21542,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 83767,
+        "peak": 161838,
+        "ticks": 21541
+      },
+      {
+        "events": {},
+        "guards": 21472,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 82508,
+        "peak": 179332,
+        "ticks": 21471
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21600,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 84734,
+        "peak": 182452,
+        "ticks": 21599
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17907,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 85142,
+        "peak": 191590,
+        "ticks": 17906
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18572,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 76634,
+        "peak": 139884,
+        "ticks": 18571
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18811,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 86858,
+        "peak": 183996,
+        "ticks": 18810
+      }
+    ],
+    "label": "c127-screen-s1-22",
+    "results": "fdc62f556ad0bc6238f374186e78f7180f8c49d0a8ad17c41ad0870b80c8822f",
+    "run": "m3-c127-screen-s1-22-20261231T010906363894Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 48,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "a0f42680aa939878f61677e5f46ecdd06559f8be3bfbf0c2be8bb354be477a69",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 86858,
+      "mirror_wins": 0,
+      "peak": 191590,
+      "ticks": 119898,
+      "total": 6,
+      "wins": 0
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 13156,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 113279,
+        "peak": 178968,
+        "ticks": 13155
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      }
+    ],
+    "label": "c128-energy-s1-24",
+    "results": "845c703e2af5d44f38170c7cc809e1fb4e2e1f2ca1ec834e27c2565a25eee7db",
+    "run": "m3-c128-energy-s1-24-20261231T010923319295Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 24,
+        "TURN": 16
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "33928cb06ef65a0019cc9c2c12345568b1b9faf764a05eba706023fcc848cda4",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113279,
+      "mirror_wins": 0,
+      "peak": 178968,
+      "ticks": 83890,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20833,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 84974,
+        "peak": 179709,
+        "ticks": 20832
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20848,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 84119,
+        "peak": 186230,
+        "ticks": 20847
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19929,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 85533,
+        "peak": 182864,
+        "ticks": 19928
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15611,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 79136,
+        "peak": 188730,
+        "ticks": 15610
+      },
+      {
+        "events": {},
+        "guards": 12310,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 101119,
+        "peak": 139361,
+        "ticks": 12309
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23060,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 91666,
+        "peak": 185079,
+        "ticks": 23059
+      }
+    ],
+    "label": "c127-screen-s1-23",
+    "results": "05e7c5124a25486bd36aa13f8ec291adfffb65aea011b13a385325d474e061c0",
+    "run": "m3-c127-screen-s1-23-20261231T011128618726Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 52,
+        "SCREEN_MODE": 2
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "665c5fc5240a0a1a158b4efa54067559564d94fdf224ca2fcaf86397b16e413e",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 1
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101119,
+      "mirror_wins": 0,
+      "peak": 188730,
+      "ticks": 112585,
+      "total": 6,
+      "wins": 1
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24391,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 92204,
+        "peak": 176685,
+        "ticks": 24390
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 9218,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 124136,
+        "peak": 183837,
+        "ticks": 9217
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {},
+        "guards": 9951,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 116075,
+        "peak": 164979,
+        "ticks": 9950
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 153394,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97973,
+        "peak": 173998,
+        "ticks": 11621
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114317,
+        "peak": 143969,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93508,
+        "peak": 144414,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83215,
+        "peak": 148367,
+        "ticks": 8141
+      }
+    ],
+    "label": "c128-energy-s2-02",
+    "results": "5a1874b498dd178457fefbfd86f29073ad6a9abb9148d4b8496c7c9019e4f6e9",
+    "run": "m3-c128-energy-s2-02-20261231T011132887425Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 6
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "f4b979c51174b5873cb3766c327aa6a09778d3bfa2b3be2143d0cfcfb42c85bd",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 11
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124136,
+      "mirror_wins": 0,
+      "peak": 183837,
+      "ticks": 166644,
+      "total": 12,
+      "wins": 11
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 153394,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97973,
+        "peak": 173998,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90899,
+        "peak": 156047,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77605,
+        "peak": 177184,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99386,
+        "peak": 129514,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95572,
+        "peak": 149664,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114317,
+        "peak": 143969,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 96805,
+        "peak": 149078,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102479,
+        "peak": 150105,
+        "ticks": 8574
+      }
+    ],
+    "label": "c127-screen-s2-01",
+    "results": "0de86718400f6178790e117111d30c4268eecd1416b3fac56775462e700a1497",
+    "run": "m3-c127-screen-s2-01-20261231T011439528106Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 28,
+        "SCREEN_MODE": 2
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "003431dab4cec97caaf6c18bbd8ab1a58a163653d3143367f281c117ce152a3b",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 2,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114317,
+      "mirror_wins": 0,
+      "peak": 177184,
+      "ticks": 154787,
+      "total": 10,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24391,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 92204,
+        "peak": 176685,
+        "ticks": 24390
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 9218,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 124136,
+        "peak": 183837,
+        "ticks": 9217
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {},
+        "guards": 9951,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 116075,
+        "peak": 164979,
+        "ticks": 9950
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 153394,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97973,
+        "peak": 173998,
+        "ticks": 11621
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114317,
+        "peak": 143969,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93508,
+        "peak": 144414,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83215,
+        "peak": 148367,
+        "ticks": 8141
+      }
+    ],
+    "label": "c128-energy-s2-16",
+    "results": "846d1b9f937c266adadbcbd99436ce80f152731044ed18f3d1cc04dcd016a48c",
+    "run": "m3-c128-energy-s2-16-20261231T011500799208Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 6,
+        "TURN": 16
+      },
+      "stage": 2,
+      "variant": 16
+    },
+    "sha256": "0d2ba501cfc49a21066a742f42e4c25fbe5dd1e83c287412f75eee0bf7b4486c",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 11
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124136,
+      "mirror_wins": 0,
+      "peak": 183837,
+      "ticks": 166644,
+      "total": 12,
+      "wins": 11
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16786,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 97196,
+        "peak": 143731,
+        "ticks": 16785
+      },
+      {
+        "events": {},
+        "guards": 10537,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 93615,
+        "peak": 183550,
+        "ticks": 10536
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19992,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 94133,
+        "peak": 157888,
+        "ticks": 19991
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18147,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 75225,
+        "peak": 170437,
+        "ticks": 18146
+      },
+      {
+        "events": {},
+        "guards": 11704,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 96602,
+        "peak": 129309,
+        "ticks": 11703
+      },
+      {
+        "events": {},
+        "guards": 12098,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 90183,
+        "peak": 164262,
+        "ticks": 12097
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21200,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 94117,
+        "peak": 142926,
+        "ticks": 21199
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20312,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 90552,
+        "peak": 132772,
+        "ticks": 20311
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102479,
+        "peak": 150105,
+        "ticks": 8574
+      }
+    ],
+    "label": "c127-screen-s2-07",
+    "results": "56ff43c78376f2876e4a8577ab62fe5c3d353d3f354d513dd8c652861615fd14",
+    "run": "m3-c127-screen-s2-07-20261231T011825279913Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 27,
+        "SCREEN_MODE": 2
+      },
+      "stage": 2,
+      "variant": 7
+    },
+    "sha256": "b5d8124daeece99312a92e5ef82242f3a3b12df5e6f4ce162494554d6075e360",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104799,
+      "mirror_wins": 0,
+      "peak": 183550,
+      "ticks": 148565,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 13156,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 113279,
+        "peak": 178968,
+        "ticks": 13155
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 153394,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97973,
+        "peak": 173998,
+        "ticks": 11621
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114317,
+        "peak": 143969,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93508,
+        "peak": 144414,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83215,
+        "peak": 148367,
+        "ticks": 8141
+      }
+    ],
+    "label": "c128-energy-s2-21",
+    "results": "95a19b9f5de90c05ddd5fc90acfdc122132f2a3cef069b6303709191a1223ec2",
+    "run": "m3-c128-energy-s2-21-20261231T011910887493Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 17,
+        "TURN": 16
+      },
+      "stage": 2,
+      "variant": 21
+    },
+    "sha256": "1dc576505b87400810b65aff0d16afa7dcf318be525ce7cf53a24666be0922d2",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 11
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114317,
+      "mirror_wins": 0,
+      "peak": 178968,
+      "ticks": 166583,
+      "total": 12,
+      "wins": 11
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13626,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 95995,
+        "peak": 148661,
+        "ticks": 13625
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21250,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 68437,
+        "peak": 166504,
+        "ticks": 21249
+      },
+      {
+        "events": {},
+        "guards": 21915,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 93501,
+        "peak": 162868,
+        "ticks": 21914
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22389,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 75913,
+        "peak": 170530,
+        "ticks": 22388
+      },
+      {
+        "events": {},
+        "guards": 15980,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 93453,
+        "peak": 124689,
+        "ticks": 15979
+      },
+      {
+        "events": {},
+        "guards": 12532,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 90273,
+        "peak": 158277,
+        "ticks": 12531
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15028,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 101622,
+        "peak": 144183,
+        "ticks": 15027
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24151,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 94855,
+        "peak": 136953,
+        "ticks": 24150
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102479,
+        "peak": 150105,
+        "ticks": 8574
+      }
+    ],
+    "label": "c127-screen-s2-05",
+    "results": "a98944683bc01e4378370dd1c40f5f731006a27837dee32404db789e3b284f0c",
+    "run": "m3-c127-screen-s2-05-20261231T012100813880Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 25,
+        "SCREEN_MODE": 2
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "f21ecd911ccdcd20cd550e23a553fe2a0b1e9f0a232083cc7c2a6fa07dc5fb18",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104799,
+      "mirror_wins": 0,
+      "peak": 170530,
+      "ticks": 164660,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 13156,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 113279,
+        "peak": 178968,
+        "ticks": 13155
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 153394,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97973,
+        "peak": 173998,
+        "ticks": 11621
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114317,
+        "peak": 143969,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93508,
+        "peak": 144414,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83215,
+        "peak": 148367,
+        "ticks": 8141
+      }
+    ],
+    "label": "c128-energy-s2-22",
+    "results": "f931da5e7a9aea58ddb792d9b72f0842a2c246c154cedd7df6c431e233a26b68",
+    "run": "m3-c128-energy-s2-22-20261231T012303301733Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 18,
+        "TURN": 16
+      },
+      "stage": 2,
+      "variant": 22
+    },
+    "sha256": "1c4c6fd91b0821f88fa87d7efab581c1211e199b14ce1e9d90d2af7b7e1a501d",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 11
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114317,
+      "mirror_wins": 0,
+      "peak": 178968,
+      "ticks": 166583,
+      "total": 12,
+      "wins": 11
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 35292,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 97497,
+        "peak": 145048,
+        "ticks": 35291
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17934,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71813,
+        "peak": 163326,
+        "ticks": 17933
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20294,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 87190,
+        "peak": 153711,
+        "ticks": 20293
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19253,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 69421,
+        "peak": 169864,
+        "ticks": 19252
+      },
+      {
+        "events": {},
+        "guards": 14920,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 96932,
+        "peak": 122102,
+        "ticks": 14919
+      },
+      {
+        "events": {},
+        "guards": 10890,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 93951,
+        "peak": 160667,
+        "ticks": 10889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19416,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 104386,
+        "peak": 139329,
+        "ticks": 19415
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104788,
+        "peak": 135327,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 13197,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98981,
+        "peak": 130285,
+        "ticks": 13196
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102468,
+        "peak": 150094,
+        "ticks": 8574
+      }
+    ],
+    "label": "c127-screen-s2-02",
+    "results": "8769f5b5673ec160a819f7897d71b56b14fad1da8e8a2f9c916bb8098e339f45",
+    "run": "m3-c127-screen-s2-02-20261231T012410865085Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 22,
+        "SCREEN_MODE": 2
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "13c81d4c4b2f2bac4837efd061812b22d734604b9c1719c29f9ac9f0637ca08c",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 5,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104788,
+      "mirror_wins": 0,
+      "peak": 169864,
+      "ticks": 168985,
+      "total": 10,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24391,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 92204,
+        "peak": 176685,
+        "ticks": 24390
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 9218,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 124136,
+        "peak": 183837,
+        "ticks": 9217
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {},
+        "guards": 9951,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 116075,
+        "peak": 164979,
+        "ticks": 9950
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 89630,
+        "peak": 152151,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75232,
+        "peak": 149797,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88348,
+        "peak": 157460,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86078,
+        "peak": 132446,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88214,
+        "peak": 154646,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88459,
+        "peak": 152816,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97048,
+        "peak": 156690,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 92653,
+        "peak": 142023,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 97777,
+        "peak": 150589,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80314,
+        "peak": 140982,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87476,
+        "peak": 152261,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85496,
+        "peak": 145123,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 153394,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97973,
+        "peak": 173998,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90899,
+        "peak": 156047,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77605,
+        "peak": 177184,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99386,
+        "peak": 129514,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95572,
+        "peak": 149664,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114317,
+        "peak": 143969,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 96805,
+        "peak": 149078,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102479,
+        "peak": 150105,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 103800,
+        "peak": 140658,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 105917,
+        "peak": 143296,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97352,
+        "peak": 135179,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114020,
+        "peak": 151755,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 98482,
+        "peak": 132535,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 95802,
+        "peak": 157503,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 106858,
+        "peak": 145383,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103449,
+        "peak": 162066,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93508,
+        "peak": 144414,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83215,
+        "peak": 148367,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 87725,
+        "peak": 137674,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 90572,
+        "peak": 152386,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 94664,
+        "peak": 148485,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102206,
+        "peak": 133534,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94569,
+        "peak": 163471,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66418,
+        "peak": 109923,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 101851,
+        "peak": 154930,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 97768,
+        "peak": 139074,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101340,
+        "peak": 161903,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 96959,
+        "peak": 153794,
+        "ticks": 8020
+      }
+    ],
+    "label": "c128-energy-s3-02",
+    "results": "6a1455afd788385c526ddd8a13c8619dfe042afdf5b2604fdc6dbd8d12ba445f",
+    "run": "m3-c128-energy-s3-02-20261231T012701968673Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 16,
+        "TURN": 6
+      },
+      "stage": 3,
+      "variant": 2
+    },
+    "sha256": "f4b979c51174b5873cb3766c327aa6a09778d3bfa2b3be2143d0cfcfb42c85bd",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124136,
+      "mirror_wins": 0,
+      "peak": 183837,
+      "ticks": 521717,
+      "total": 48,
+      "wins": 45
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10045,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 110705,
+        "peak": 139800,
+        "ticks": 10044
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19807,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 70880,
+        "peak": 165614,
+        "ticks": 19806
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17528,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 94769,
+        "peak": 158202,
+        "ticks": 17527
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15745,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 75461,
+        "peak": 183467,
+        "ticks": 15744
+      },
+      {
+        "events": {},
+        "guards": 9400,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97290,
+        "peak": 120334,
+        "ticks": 9399
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26248,
+        "key": "SS042",
+        "outcome": "loss",
+        "p99": 81941,
+        "peak": 154491,
+        "ticks": 26247
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15511,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 92075,
+        "peak": 144437,
+        "ticks": 15510
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21319,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 97438,
+        "peak": 137294,
+        "ticks": 21318
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102479,
+        "peak": 150105,
+        "ticks": 8574
+      }
+    ],
+    "label": "c127-screen-s2-04",
+    "results": "d7815e8e8d65e35f7c06ea4e42ae415d227ba5275e6c51b9db3e95cfad32d21a",
+    "run": "m3-c127-screen-s2-04-20261231T012726403989Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 24,
+        "SCREEN_MODE": 2
+      },
+      "stage": 2,
+      "variant": 4
+    },
+    "sha256": "b98eb81c0cdd0f7f9c95a001aa485e1313b9b18c2466c92b649917b33a5dc33a",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110705,
+      "mirror_wins": 0,
+      "peak": 183467,
+      "ticks": 153392,
+      "total": 10,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20252,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 92470,
+        "peak": 148933,
+        "ticks": 20251
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22174,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 70178,
+        "peak": 170589,
+        "ticks": 22173
+      },
+      {
+        "events": {},
+        "guards": 13876,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 108045,
+        "peak": 155361,
+        "ticks": 13875
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17078,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 74611,
+        "peak": 186231,
+        "ticks": 17077
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15666,
+        "key": "SS041",
+        "outcome": "loss",
+        "p99": 72955,
+        "peak": 144488,
+        "ticks": 15665
+      },
+      {
+        "events": {},
+        "guards": 10001,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 100087,
+        "peak": 149971,
+        "ticks": 10000
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19589,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 97345,
+        "peak": 152070,
+        "ticks": 19588
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24648,
+        "key": "SS051",
+        "outcome": "loss",
+        "p99": 90415,
+        "peak": 132836,
+        "ticks": 24647
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102479,
+        "peak": 150105,
+        "ticks": 8574
+      }
+    ],
+    "label": "c127-screen-s2-08",
+    "results": "afc2e0afa901c76fd2905e260126cf7e09dbebc366c84988c0c5cc1e0f33a093",
+    "run": "m3-c127-screen-s2-08-20261231T013034088535Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 29,
+        "SCREEN_MODE": 2
+      },
+      "stage": 2,
+      "variant": 8
+    },
+    "sha256": "a7687548f1577878c402add98ef6cae3e4e3a924e0cd4fcc9558e211ba72f681",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108045,
+      "mirror_wins": 0,
+      "peak": 186231,
+      "ticks": 161073,
+      "total": 10,
+      "wins": 4
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112850,
+        "peak": 160138,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116059,
+        "peak": 180230,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99863,
+        "peak": 165829,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 89630,
+        "peak": 152151,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75232,
+        "peak": 149797,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88348,
+        "peak": 157460,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86078,
+        "peak": 132446,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88214,
+        "peak": 154646,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88459,
+        "peak": 152816,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97048,
+        "peak": 156690,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 92653,
+        "peak": 142023,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 97777,
+        "peak": 150589,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80314,
+        "peak": 140982,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87476,
+        "peak": 152261,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85496,
+        "peak": 145123,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 153394,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97973,
+        "peak": 173998,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90899,
+        "peak": 156047,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77605,
+        "peak": 177184,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99386,
+        "peak": 129514,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95572,
+        "peak": 149664,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114317,
+        "peak": 143969,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 96805,
+        "peak": 149078,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102479,
+        "peak": 150105,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 103800,
+        "peak": 140658,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 105917,
+        "peak": 143296,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97352,
+        "peak": 135179,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114020,
+        "peak": 151755,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 98482,
+        "peak": 132535,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 95802,
+        "peak": 157503,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 106858,
+        "peak": 145383,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103449,
+        "peak": 162066,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93508,
+        "peak": 144414,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83215,
+        "peak": 148367,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 87725,
+        "peak": 137674,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 90572,
+        "peak": 152386,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 94664,
+        "peak": 148485,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102206,
+        "peak": 133534,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94569,
+        "peak": 163471,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66418,
+        "peak": 109923,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 101851,
+        "peak": 154930,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 97768,
+        "peak": 139074,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101340,
+        "peak": 161903,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 96959,
+        "peak": 153794,
+        "ticks": 8020
+      }
+    ],
+    "label": "c127-screen-s3-01",
+    "results": "50aad7908057fc2d49a9433894417ac1fd5a8d9af29edb34d27ee018ef18b57a",
+    "run": "m3-c127-screen-s3-01-20261231T013341586028Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 28,
+        "SCREEN_MODE": 2
+      },
+      "stage": 3,
+      "variant": 1
+    },
+    "sha256": "003431dab4cec97caaf6c18bbd8ab1a58a163653d3143367f281c117ce152a3b",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116059,
+      "mirror_wins": 0,
+      "peak": 180230,
+      "ticks": 522506,
+      "total": 48,
+      "wins": 45
+    }
+  },
+  {
+    "change": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104245,
+        "peak": 158288,
+        "ticks": 12096
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24391,
+        "key": "SS002",
+        "outcome": "loss",
+        "p99": 92204,
+        "peak": 176685,
+        "ticks": 24390
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105465,
+        "peak": 153084,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 9218,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 124136,
+        "peak": 183837,
+        "ticks": 9217
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92505,
+        "peak": 154146,
+        "ticks": 17571
+      },
+      {
+        "events": {},
+        "guards": 9951,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 116075,
+        "peak": 164979,
+        "ticks": 9950
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 89630,
+        "peak": 152151,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75232,
+        "peak": 149797,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88348,
+        "peak": 157460,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86078,
+        "peak": 132446,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88214,
+        "peak": 154646,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88459,
+        "peak": 152816,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97048,
+        "peak": 156690,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 92653,
+        "peak": 142023,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 97777,
+        "peak": 150589,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80314,
+        "peak": 140982,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87476,
+        "peak": 152261,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85496,
+        "peak": 145123,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 32550,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 104223,
+        "peak": 153394,
+        "ticks": 32549
+      },
+      {
+        "events": {},
+        "guards": 11622,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97973,
+        "peak": 173998,
+        "ticks": 11621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24106,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 90899,
+        "peak": 156047,
+        "ticks": 24105
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14390,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 77605,
+        "peak": 177184,
+        "ticks": 14389
+      },
+      {
+        "events": {},
+        "guards": 12247,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 99386,
+        "peak": 129514,
+        "ticks": 12246
+      },
+      {
+        "events": {},
+        "guards": 11866,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95572,
+        "peak": 149664,
+        "ticks": 11865
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114317,
+        "peak": 143969,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104799,
+        "peak": 135338,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 18879,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 96805,
+        "peak": 149078,
+        "ticks": 18878
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102479,
+        "peak": 150105,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 103800,
+        "peak": 140658,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 105917,
+        "peak": 143296,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97352,
+        "peak": 135179,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114020,
+        "peak": 151755,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 98482,
+        "peak": 132535,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 95802,
+        "peak": 157503,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 106858,
+        "peak": 145383,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103449,
+        "peak": 162066,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93508,
+        "peak": 144414,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83215,
+        "peak": 148367,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 87725,
+        "peak": 137674,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 90572,
+        "peak": 152386,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 94664,
+        "peak": 148485,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102206,
+        "peak": 133534,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94569,
+        "peak": 163471,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66418,
+        "peak": 109923,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 101851,
+        "peak": 154930,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 97768,
+        "peak": 139074,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101340,
+        "peak": 161903,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 96959,
+        "peak": 153794,
+        "ticks": 8020
+      }
+    ],
+    "label": "c128-energy-s3-16",
+    "results": "5bdcdd99282ce12de3242e123da673e79ac2b7dda58e0af1c8cb36db74719f19",
+    "run": "m3-c128-energy-s3-16-20261231T013749138721Z",
+    "settings": {
+      "design": "024f0bbca5e6375afd46af34a644c3e691e9076599d858d2acc97867464f0c8a",
+      "settings": {
+        "DEPTH": 6,
+        "TURN": 16
+      },
+      "stage": 3,
+      "variant": 16
+    },
+    "sha256": "0d2ba501cfc49a21066a742f42e4c25fbe5dd1e83c287412f75eee0bf7b4486c",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 3,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 124136,
+      "mirror_wins": 0,
+      "peak": 183837,
+      "ticks": 521717,
+      "total": 48,
+      "wins": 45
+    }
+  },
+  {
+    "change": "When hostile outposts have already been observed but the power source is not in sight, how much should the rifle column wait for reinforcements? Leave the open deployment, scout count, conventional mines and turning geometry unchanged. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12097,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 104234,
+        "peak": 158277,
+        "ticks": 12096
+      },
+      {
+        "events": {},
+        "guards": 13102,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 112839,
+        "peak": 160127,
+        "ticks": 13101
+      },
+      {
+        "events": {},
+        "guards": 10728,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 105454,
+        "peak": 153073,
+        "ticks": 10727
+      },
+      {
+        "events": {},
+        "guards": 14006,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 116048,
+        "peak": 180219,
+        "ticks": 14005
+      },
+      {
+        "events": {},
+        "guards": 17572,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 92494,
+        "peak": 154135,
+        "ticks": 17571
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17241,
+        "key": "SS006",
+        "outcome": "loss",
+        "p99": 99852,
+        "peak": 165818,
+        "ticks": 17240
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 89619,
+        "peak": 152140,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75221,
+        "peak": 149786,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88337,
+        "peak": 157449,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86067,
+        "peak": 132435,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88203,
+        "peak": 154635,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88448,
+        "peak": 152805,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97037,
+        "peak": 156679,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 92642,
+        "peak": 142012,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 97766,
+        "peak": 150578,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80303,
+        "peak": 140971,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87465,
+        "peak": 152250,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85485,
+        "peak": 145112,
+        "ticks": 8061
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 35292,
+        "key": "SS037",
+        "outcome": "loss",
+        "p99": 97497,
+        "peak": 145048,
+        "ticks": 35291
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17934,
+        "key": "SS038",
+        "outcome": "loss",
+        "p99": 71813,
+        "peak": 163326,
+        "ticks": 17933
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20294,
+        "key": "SS039",
+        "outcome": "loss",
+        "p99": 87190,
+        "peak": 153711,
+        "ticks": 20293
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19253,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 69421,
+        "peak": 169864,
+        "ticks": 19252
+      },
+      {
+        "events": {},
+        "guards": 14920,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 96932,
+        "peak": 122102,
+        "ticks": 14919
+      },
+      {
+        "events": {},
+        "guards": 10890,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 93951,
+        "peak": 160667,
+        "ticks": 10889
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19416,
+        "key": "SS049",
+        "outcome": "loss",
+        "p99": 104386,
+        "peak": 139329,
+        "ticks": 19415
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 104788,
+        "peak": 135327,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 13197,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98981,
+        "peak": 130285,
+        "ticks": 13196
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102468,
+        "peak": 150094,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 103789,
+        "peak": 140647,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 105906,
+        "peak": 143285,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97341,
+        "peak": 135168,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114009,
+        "peak": 151744,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 98471,
+        "peak": 132524,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 95791,
+        "peak": 157492,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 106847,
+        "peak": 145372,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103438,
+        "peak": 162055,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93497,
+        "peak": 144403,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83204,
+        "peak": 148356,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 87714,
+        "peak": 137663,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 90561,
+        "peak": 152375,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 94653,
+        "peak": 148474,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102195,
+        "peak": 133523,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94558,
+        "peak": 163460,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66407,
+        "peak": 109912,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 101840,
+        "peak": 154919,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 97757,
+        "peak": 139063,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101329,
+        "peak": 161892,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 96948,
+        "peak": 153783,
+        "ticks": 8020
+      }
+    ],
+    "label": "c127-screen-s3-02",
+    "results": "d94cbd8de0e60fb07abfabf23990d655e3fc3e5feeacff393a6f90bfec89e059",
+    "run": "m3-c127-screen-s3-02-20261231T014111108569Z",
+    "settings": {
+      "design": "af1ae1e08b3721e74e06e3006d8e398df80af9b241d4bf70814d417203387580",
+      "settings": {
+        "COVERED_GROUP": 22,
+        "SCREEN_MODE": 2
+      },
+      "stage": 3,
+      "variant": 2
+    },
+    "sha256": "13c81d4c4b2f2bac4837efd061812b22d734604b9c1719c29f9ac9f0637ca08c",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 6,
+            "win": 42
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116048,
+      "mirror_wins": 0,
+      "peak": 180219,
+      "ticks": 536704,
+      "total": 48,
+      "wins": 42
+    }
+  }
+]

@@ -1,0 +1,609 @@
+{
+  "design": {
+    "base": {
+      "DEPTH": 16,
+      "TURN": 16
+    },
+    "groups": "SS",
+    "label": "c128-energy",
+    "perfect_tiebreak": true,
+    "question": "Vary only the flank selected when an exposed enemy power plant or barracks is already in sight. Test both starts in the affected pairs, add clean controls and finally retest all eight development boards. Any winner must be restricted to the Soviet infantry response.",
+    "stages": [
+      {
+        "advance": 4,
+        "selection": "1,2,3,4,5,6"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,3,4,5,6,37,38,49,50,73,74"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "TURN": 6
+      },
+      {
+        "TURN": 9
+      },
+      {
+        "TURN": 11
+      },
+      {
+        "TURN": 12
+      },
+      {
+        "TURN": 13
+      },
+      {
+        "TURN": 14
+      },
+      {
+        "TURN": 15
+      },
+      {
+        "TURN": 17
+      },
+      {
+        "TURN": 18
+      },
+      {
+        "TURN": 19
+      },
+      {
+        "TURN": 20
+      },
+      {
+        "TURN": 22
+      },
+      {
+        "TURN": 25
+      },
+      {
+        "TURN": 28
+      },
+      {
+        "DEPTH": 6
+      },
+      {
+        "DEPTH": 10
+      },
+      {
+        "DEPTH": 12
+      },
+      {
+        "DEPTH": 14
+      },
+      {
+        "DEPTH": 15
+      },
+      {
+        "DEPTH": 17
+      },
+      {
+        "DEPTH": 18
+      },
+      {
+        "DEPTH": 20
+      },
+      {
+        "DEPTH": 24
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        1,
+        15,
+        20,
+        21
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 1,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 6
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-02-20261231T002215637244Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            59561
+          ],
+          "sha": "f4b979c51174b5873cb3766c327aa6a09778d3bfa2b3be2143d0cfcfb42c85bd"
+        },
+        {
+          "index": 15,
+          "params": {
+            "DEPTH": 6,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-16-20261231T005304822478Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            59561
+          ],
+          "sha": "0d2ba501cfc49a21066a742f42e4c25fbe5dd1e83c287412f75eee0bf7b4486c"
+        },
+        {
+          "index": 20,
+          "params": {
+            "DEPTH": 17,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-21-20261231T010337335869Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            66650
+          ],
+          "sha": "1dc576505b87400810b65aff0d16afa7dcf318be525ce7cf53a24666be0922d2"
+        },
+        {
+          "index": 21,
+          "params": {
+            "DEPTH": 18,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-22-20261231T010530774445Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            66650
+          ],
+          "sha": "1c4c6fd91b0821f88fa87d7efab581c1211e199b14ce1e9d90d2af7b7e1a501d"
+        },
+        {
+          "index": 22,
+          "params": {
+            "DEPTH": 20,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-23-20261231T010728986490Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            66650
+          ],
+          "sha": "1982eb3bc52db2046a6cd0ccf7960e0be7842b165d5d091aabb98aa8b5604cc5"
+        },
+        {
+          "index": 23,
+          "params": {
+            "DEPTH": 24,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-24-20261231T010923319295Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            66650
+          ],
+          "sha": "33928cb06ef65a0019cc9c2c12345568b1b9faf764a05eba706023fcc848cda4"
+        },
+        {
+          "index": 0,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-01-20261231T002008383278Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "003431dab4cec97caaf6c18bbd8ab1a58a163653d3143367f281c117ce152a3b"
+        },
+        {
+          "index": 3,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 11
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-04-20261231T002629992117Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "a397c0aaefda6b717bfef2125af1428fcd6cdf1eb20284f1ea87457c17ff0e97"
+        },
+        {
+          "index": 4,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 12
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-05-20261231T002832703489Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "72d803add169c1a2122b9ecb0b6e7873a5d593179428281f5d9e00f48f875ead"
+        },
+        {
+          "index": 5,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 13
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-06-20261231T003039842548Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "cf909b8d7f89074762e181472c3cbaab5a97be928c9028665f0a4d7293555df2"
+        },
+        {
+          "index": 6,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 14
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-07-20261231T003231644987Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "c6be530c4aaac29d4d128cb30bc3d3bccc0eb8ec851e7ab213dbb40e3484c649"
+        },
+        {
+          "index": 7,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 15
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-08-20261231T003432307892Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "010b184184b29a6ffb85df3853a80ced987034ced74da63dfe2539d9d2379b32"
+        },
+        {
+          "index": 8,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 17
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-09-20261231T003654335085Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "1ca3c7169b5972366da703ef8fe679bac52b4d00ed15d212ea294300afd6a03c"
+        },
+        {
+          "index": 9,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-10-20261231T003904718646Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "239c980391b71298ff16cdacd96bbae82abc5c6ad5555c019b6b81c74b79adb3"
+        },
+        {
+          "index": 10,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 19
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-11-20261231T004113218219Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "830a81deb63bf5312684aa4871e8a754e895600f7e7c1c4928016c7463381024"
+        },
+        {
+          "index": 11,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 20
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-12-20261231T004329525707Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "946f90d91be44e08e88651cdd7c3f4e0044154e07e644f5310237614bc2b5fb9"
+        },
+        {
+          "index": 19,
+          "params": {
+            "DEPTH": 15,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-20-20261231T010144016546Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            67500
+          ],
+          "sha": "c7c7d814c932e74a79b3526cba88957345805726754ed48429a9df24593276c9"
+        },
+        {
+          "index": 12,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-13-20261231T004550394179Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            54309
+          ],
+          "sha": "24958d09a2f14a1fc39e6968f61b7ecb6515a1fb89b7176751a3cc9261b02eaf"
+        },
+        {
+          "index": 2,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 9
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-03-20261231T002412370616Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            56223
+          ],
+          "sha": "76603121829008495f7d05ff530c1d8b8f6e22a4d5e03b07f8dc9ebec8e11576"
+        },
+        {
+          "index": 13,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-14-20261231T004804624231Z",
+          "score": [
+            0,
+            -3,
+            0,
+            40394
+          ],
+          "sha": "6b5d7426bf28e1d1890e6627ea96f6078b113aff44d767d91793d37c9f5344cf"
+        },
+        {
+          "index": 14,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-15-20261231T005035365197Z",
+          "score": [
+            0,
+            -3,
+            0,
+            40394
+          ],
+          "sha": "cb49f2bafc2d24f8c73455dbf8145009cefd2dfa7f49126839bf5155cc4f5277"
+        },
+        {
+          "index": 16,
+          "params": {
+            "DEPTH": 10,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-17-20261231T005519691132Z",
+          "score": [
+            0,
+            -3,
+            0,
+            40394
+          ],
+          "sha": "5de62434cc1f277681dbb4adfd84b0ac71fb747772cb3b5841da5e2a93f81af8"
+        },
+        {
+          "index": 17,
+          "params": {
+            "DEPTH": 12,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-18-20261231T005712947674Z",
+          "score": [
+            0,
+            -3,
+            0,
+            40394
+          ],
+          "sha": "f7b76ef119fa6ed31f4bd6c6fcf1827602646f87732439ff3e3919d43619defe"
+        },
+        {
+          "index": 18,
+          "params": {
+            "DEPTH": 14,
+            "TURN": 16
+          },
+          "prior_perfect": true,
+          "run": "m3-c128-energy-s1-19-20261231T005930209140Z",
+          "score": [
+            0,
+            -3,
+            0,
+            40394
+          ],
+          "sha": "d0225e38959fc9514058c0e1fc4281f56db1059540a4c05e190633429122ff94"
+        }
+      ]
+    },
+    {
+      "advance": [
+        1,
+        15
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 1,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 6
+          },
+          "prior_perfect": false,
+          "run": "m3-c128-energy-s2-02-20261231T011132887425Z",
+          "score": [
+            0,
+            -11,
+            -5,
+            142254
+          ],
+          "sha": "f4b979c51174b5873cb3766c327aa6a09778d3bfa2b3be2143d0cfcfb42c85bd"
+        },
+        {
+          "index": 15,
+          "params": {
+            "DEPTH": 6,
+            "TURN": 16
+          },
+          "prior_perfect": false,
+          "run": "m3-c128-energy-s2-16-20261231T011500799208Z",
+          "score": [
+            0,
+            -11,
+            -5,
+            142254
+          ],
+          "sha": "0d2ba501cfc49a21066a742f42e4c25fbe5dd1e83c287412f75eee0bf7b4486c"
+        },
+        {
+          "index": 20,
+          "params": {
+            "DEPTH": 17,
+            "TURN": 16
+          },
+          "prior_perfect": false,
+          "run": "m3-c128-energy-s2-21-20261231T011910887493Z",
+          "score": [
+            0,
+            -11,
+            -5,
+            149343
+          ],
+          "sha": "1dc576505b87400810b65aff0d16afa7dcf318be525ce7cf53a24666be0922d2"
+        },
+        {
+          "index": 21,
+          "params": {
+            "DEPTH": 18,
+            "TURN": 16
+          },
+          "prior_perfect": false,
+          "run": "m3-c128-energy-s2-22-20261231T012303301733Z",
+          "score": [
+            0,
+            -11,
+            -5,
+            149343
+          ],
+          "sha": "1c4c6fd91b0821f88fa87d7efab581c1211e199b14ce1e9d90d2af7b7e1a501d"
+        }
+      ]
+    },
+    {
+      "advance": [
+        1
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 1,
+          "params": {
+            "DEPTH": 16,
+            "TURN": 6
+          },
+          "prior_perfect": false,
+          "run": "m3-c128-energy-s3-02-20261231T012701968673Z",
+          "score": [
+            0,
+            -45,
+            -22,
+            458833
+          ],
+          "sha": "f4b979c51174b5873cb3766c327aa6a09778d3bfa2b3be2143d0cfcfb42c85bd"
+        },
+        {
+          "index": 15,
+          "params": {
+            "DEPTH": 6,
+            "TURN": 16
+          },
+          "prior_perfect": false,
+          "run": "m3-c128-energy-s3-16-20261231T013749138721Z",
+          "score": [
+            0,
+            -45,
+            -22,
+            458833
+          ],
+          "sha": "0d2ba501cfc49a21066a742f42e4c25fbe5dd1e83c287412f75eee0bf7b4486c"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c128-energy-20261231T001959558903Z"
+}

@@ -1,0 +1,6012 @@
+[
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95644,
+        "peak": 125232,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103346,
+        "peak": 131852,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81052,
+        "peak": 131077,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94038,
+        "peak": 122172,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93149,
+        "peak": 128654,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94651,
+        "peak": 125434,
+        "ticks": 10952
+      }
+    ],
+    "label": "c118-arc-s1-01",
+    "results": "c07070101bf30c716c2481a1f0a17316de056ed6c40ed5ed71d8f30bf12a4e5c",
+    "run": "m3-c118-arc-s1-01-20261230T234229135736Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103346,
+      "mirror_wins": 0,
+      "peak": 131852,
+      "ticks": 82109,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7748,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 81475,
+        "peak": 111622,
+        "ticks": 7747
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22464,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 60146,
+        "peak": 106419,
+        "ticks": 22463
+      },
+      {
+        "events": {},
+        "guards": 10760,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 83770,
+        "peak": 121370,
+        "ticks": 10759
+      },
+      {
+        "events": {},
+        "guards": 9860,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 80850,
+        "peak": 115959,
+        "ticks": 9859
+      },
+      {
+        "events": {},
+        "guards": 8943,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 87608,
+        "peak": 121393,
+        "ticks": 8942
+      },
+      {
+        "events": {},
+        "guards": 10906,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 83609,
+        "peak": 119409,
+        "ticks": 10905
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21320,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 73408,
+        "peak": 121196,
+        "ticks": 21319
+      },
+      {
+        "events": {},
+        "guards": 10700,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 79360,
+        "peak": 112581,
+        "ticks": 10699
+      }
+    ],
+    "label": "c118-arc-s1-02",
+    "results": "6ead15b9da27800d0623205ec4c6bf061bd49b1f80fb9b502b352b9889cfc7c3",
+    "run": "m3-c118-arc-s1-02-20261230T234403593054Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 12,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "58bfb08682503ef638ad792283f785cca47eff4cc1e65658112aa254e6b897b2",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87608,
+      "mirror_wins": 0,
+      "peak": 121393,
+      "ticks": 102693,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7175,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82259,
+        "peak": 111623,
+        "ticks": 7174
+      },
+      {
+        "events": {},
+        "guards": 8065,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 73162,
+        "peak": 108920,
+        "ticks": 8064
+      },
+      {
+        "events": {},
+        "guards": 6984,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 89566,
+        "peak": 127047,
+        "ticks": 6983
+      },
+      {
+        "events": {},
+        "guards": 11300,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 78092,
+        "peak": 116373,
+        "ticks": 11299
+      },
+      {
+        "events": {},
+        "guards": 8340,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 90025,
+        "peak": 123641,
+        "ticks": 8339
+      },
+      {
+        "events": {},
+        "guards": 11926,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 89072,
+        "peak": 118658,
+        "ticks": 11925
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18378,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 80024,
+        "peak": 123328,
+        "ticks": 18377
+      },
+      {
+        "events": {},
+        "guards": 11266,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 77276,
+        "peak": 110662,
+        "ticks": 11265
+      }
+    ],
+    "label": "c118-arc-s1-03",
+    "results": "16988a13cb15d4f4cca65799a997284a15cafb98ea64cf6c9f11484a65fb8f01",
+    "run": "m3-c118-arc-s1-03-20261230T234546091646Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 18,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "c65fccc4d9e28895d201a00ded31c118fd5b0a5ad1d8266104fdf4ff621a3781",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 90025,
+      "mirror_wins": 0,
+      "peak": 127047,
+      "ticks": 83426,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8800,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 80147,
+        "peak": 111623,
+        "ticks": 8799
+      },
+      {
+        "events": {},
+        "guards": 8050,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 76435,
+        "peak": 97597,
+        "ticks": 8049
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24507,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 81099,
+        "peak": 125232,
+        "ticks": 24506
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21284,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 69416,
+        "peak": 121508,
+        "ticks": 21283
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21412,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 78787,
+        "peak": 130555,
+        "ticks": 21411
+      },
+      {
+        "events": {},
+        "guards": 11746,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94041,
+        "peak": 122104,
+        "ticks": 11745
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26706,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76498,
+        "peak": 126308,
+        "ticks": 26705
+      },
+      {
+        "events": {},
+        "guards": 10876,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 78288,
+        "peak": 110662,
+        "ticks": 10875
+      }
+    ],
+    "label": "c118-arc-s1-04",
+    "results": "5d63d1112aa50ff86f10e60a5d6f3fc68ae3748708225d3c19a31c764bae8ad9",
+    "run": "m3-c118-arc-s1-04-20261230T234719757902Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 21,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "12f6e0255c3bab06e0b8462a8c52aa7e658cb8d3fa195d31da4e136078338a23",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94041,
+      "mirror_wins": 0,
+      "peak": 130555,
+      "ticks": 133373,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19185,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 65295,
+        "peak": 112552,
+        "ticks": 19184
+      },
+      {
+        "events": {},
+        "guards": 8343,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 74824,
+        "peak": 104834,
+        "ticks": 8342
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24507,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 81099,
+        "peak": 125232,
+        "ticks": 24506
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15956,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 85895,
+        "peak": 118683,
+        "ticks": 15955
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22098,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 84836,
+        "peak": 130555,
+        "ticks": 22097
+      },
+      {
+        "events": {},
+        "guards": 11566,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94038,
+        "peak": 122104,
+        "ticks": 11565
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28518,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 60599,
+        "peak": 128125,
+        "ticks": 28517
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19173,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 80352,
+        "peak": 111422,
+        "ticks": 19172
+      }
+    ],
+    "label": "c118-arc-s1-05",
+    "results": "dc121015ae3eb5e727f3969560be3e549ad71916c64a99118bb13841390ff387",
+    "run": "m3-c118-arc-s1-05-20261230T234952224068Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 22,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "d390538f81eaf048a3d5984f9ffc094a8f477681b55924a403a8e979611f5992",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94038,
+      "mirror_wins": 0,
+      "peak": 130555,
+      "ticks": 149338,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10072,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 79275,
+        "peak": 111623,
+        "ticks": 10071
+      },
+      {
+        "events": {},
+        "guards": 8090,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 76398,
+        "peak": 105862,
+        "ticks": 8089
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24507,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 81099,
+        "peak": 125232,
+        "ticks": 24506
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18838,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 73161,
+        "peak": 118683,
+        "ticks": 18837
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 22098,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 84836,
+        "peak": 130555,
+        "ticks": 22097
+      },
+      {
+        "events": {},
+        "guards": 11566,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94038,
+        "peak": 122104,
+        "ticks": 11565
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28518,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 60599,
+        "peak": 128125,
+        "ticks": 28517
+      },
+      {
+        "events": {},
+        "guards": 7023,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 91381,
+        "peak": 111765,
+        "ticks": 7022
+      }
+    ],
+    "label": "c118-arc-s1-06",
+    "results": "0aab88f8ead12555b04b56f293471fea876432358d0ad432753b6737f555037e",
+    "run": "m3-c118-arc-s1-06-20261230T235257092126Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 23,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "14707adba6623b2f94e9da1d93e4721e28984359c024abab1ecab882de7245d6",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94038,
+      "mirror_wins": 0,
+      "peak": 130555,
+      "ticks": 130704,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8590,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 80940,
+        "peak": 111623,
+        "ticks": 8589
+      },
+      {
+        "events": {},
+        "guards": 8510,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 76344,
+        "peak": 111166,
+        "ticks": 8509
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS049",
+        "outcome": "timeout",
+        "p99": 51976,
+        "peak": 125232,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18062,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 87145,
+        "peak": 132467,
+        "ticks": 18061
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19728,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 86441,
+        "peak": 131077,
+        "ticks": 19727
+      },
+      {
+        "events": {},
+        "guards": 11806,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94279,
+        "peak": 122104,
+        "ticks": 11805
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24329,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 80031,
+        "peak": 128654,
+        "ticks": 24328
+      },
+      {
+        "events": {},
+        "guards": 7241,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94700,
+        "peak": 115745,
+        "ticks": 7240
+      }
+    ],
+    "label": "c118-arc-s1-07",
+    "results": "e988adab3d8579b6f30f04f2a0013a791f94bcfd42de2910dbe95844534726cf",
+    "run": "m3-c118-arc-s1-07-20261230T235524881820Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 24,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "02f1f42b75af696d1454bc1b8d09724f3a6e14e185a0b942349d56d3f6f25944",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "timeout": 1,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94700,
+      "mirror_wins": 0,
+      "peak": 132467,
+      "ticks": 138259,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 9399,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 69676,
+        "peak": 99107,
+        "ticks": 9398
+      },
+      {
+        "events": {},
+        "guards": 7672,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 99525,
+        "peak": 132057,
+        "ticks": 7671
+      },
+      {
+        "events": {},
+        "guards": 7786,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103912,
+        "peak": 131886,
+        "ticks": 7785
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19793,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83735,
+        "peak": 128050,
+        "ticks": 19792
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22335,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 75432,
+        "peak": 131365,
+        "ticks": 22334
+      },
+      {
+        "events": {},
+        "guards": 8723,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 99870,
+        "peak": 126967,
+        "ticks": 8722
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94651,
+        "peak": 125434,
+        "ticks": 10952
+      }
+    ],
+    "label": "c118-arc-s1-08",
+    "results": "ef8b0ed84ba489fff5d211e11c0bdb319f806e3a34f17c860349611c792c0739",
+    "run": "m3-c118-arc-s1-08-20261230T235809040458Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 26,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "a91bff62f82aa848fa961a1483d038bb9b7497b90b7fc5ecfc8ee34f3afb6676",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103912,
+      "mirror_wins": 0,
+      "peak": 132057,
+      "ticks": 93831,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 8272,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 85128,
+        "peak": 105776,
+        "ticks": 8271
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21959,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 82472,
+        "peak": 131999,
+        "ticks": 21958
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23367,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 88927,
+        "peak": 131879,
+        "ticks": 23366
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 26218,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80418,
+        "peak": 128050,
+        "ticks": 26217
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20834,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 81803,
+        "peak": 134222,
+        "ticks": 20833
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 26842,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 81325,
+        "peak": 126967,
+        "ticks": 26841
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 19574,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 83531,
+        "peak": 127280,
+        "ticks": 19573
+      }
+    ],
+    "label": "c118-arc-s1-09",
+    "results": "312f350bb17ebd72d8dcd0bdb38b7f3b33cf01db1f162f2ba7918dbb3bda1f0b",
+    "run": "m3-c118-arc-s1-09-20261231T000014426993Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 27,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "2798913738a079b7c3657ce7e41aba13a7be3b2c2f214d0eb826188b0ae886e1",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 6,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94423,
+      "mirror_wins": 0,
+      "peak": 134222,
+      "ticks": 154236,
+      "total": 8,
+      "wins": 2
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 8615,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 78999,
+        "peak": 124768,
+        "ticks": 8614
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19594,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 81872,
+        "peak": 129187,
+        "ticks": 19593
+      },
+      {
+        "events": {},
+        "guards": 11420,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 82989,
+        "peak": 116192,
+        "ticks": 11419
+      },
+      {
+        "events": {},
+        "guards": 7761,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 101351,
+        "peak": 128050,
+        "ticks": 7760
+      },
+      {
+        "events": {},
+        "guards": 10366,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93810,
+        "peak": 117517,
+        "ticks": 10365
+      },
+      {
+        "events": {},
+        "guards": 14231,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 86957,
+        "peak": 126967,
+        "ticks": 14230
+      },
+      {
+        "events": {},
+        "guards": 10906,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 85012,
+        "peak": 114179,
+        "ticks": 10905
+      }
+    ],
+    "label": "c118-arc-s1-10",
+    "results": "809575c3a446fa3a29d9bdc9b8d5f73b8c371e749b0ab99ed9f271bb17a2babf",
+    "run": "m3-c118-arc-s1-10-20261231T000319253933Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 28,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "c335b090ed6af3a6037c542feab0dcad44126598ea8987c732b81c9e0e0035b7",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101351,
+      "mirror_wins": 0,
+      "peak": 129187,
+      "ticks": 90063,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 8363,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 82788,
+        "peak": 126101,
+        "ticks": 8362
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20047,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 83810,
+        "peak": 129187,
+        "ticks": 20046
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21558,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 74533,
+        "peak": 131988,
+        "ticks": 21557
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23338,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 78219,
+        "peak": 128050,
+        "ticks": 23337
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17876,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 89928,
+        "peak": 130995,
+        "ticks": 17875
+      },
+      {
+        "events": {},
+        "guards": 8197,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 101470,
+        "peak": 126967,
+        "ticks": 8196
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22078,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 76729,
+        "peak": 125426,
+        "ticks": 22077
+      }
+    ],
+    "label": "c118-arc-s1-11",
+    "results": "2081b0fd72b03532ce0271363717f1dc6b4f969ce9986c64db811b341c0bd558",
+    "run": "m3-c118-arc-s1-11-20261231T000518085043Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 31,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "8ddcefd1317dfd25ef5a7c2cb126fca91cee48c6b8fe3ec758b93f5fce2480b2",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101470,
+      "mirror_wins": 0,
+      "peak": 131988,
+      "ticks": 128627,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 13552,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 75499,
+        "peak": 117523,
+        "ticks": 13551
+      },
+      {
+        "events": {},
+        "guards": 9860,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 86208,
+        "peak": 118604,
+        "ticks": 9859
+      },
+      {
+        "events": {},
+        "guards": 11420,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 82989,
+        "peak": 116192,
+        "ticks": 11419
+      },
+      {
+        "events": {},
+        "guards": 7554,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 98410,
+        "peak": 127305,
+        "ticks": 7553
+      },
+      {
+        "events": {},
+        "guards": 10366,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93810,
+        "peak": 117517,
+        "ticks": 10365
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS053",
+        "outcome": "timeout",
+        "p99": 45819,
+        "peak": 126220,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 10906,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 85012,
+        "peak": 114179,
+        "ticks": 10905
+      }
+    ],
+    "label": "c118-arc-s1-12",
+    "results": "acd37fc7fb602e1bc8a3371af8d81e1f50c61bed2f68feedc7eebfcd9ec82269",
+    "run": "m3-c118-arc-s1-12-20261231T000804668278Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 35,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "167f70dd8b6974a0e1f40311c21110833e8cf014cca9a1ba70e5bf88f132252a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "timeout": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98410,
+      "mirror_wins": 0,
+      "peak": 127305,
+      "ticks": 110829,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 13552,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 75499,
+        "peak": 117523,
+        "ticks": 13551
+      },
+      {
+        "events": {},
+        "guards": 9860,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 86208,
+        "peak": 118604,
+        "ticks": 9859
+      },
+      {
+        "events": {},
+        "guards": 11420,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 82989,
+        "peak": 116192,
+        "ticks": 11419
+      },
+      {
+        "events": {},
+        "guards": 7554,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 98410,
+        "peak": 127305,
+        "ticks": 7553
+      },
+      {
+        "events": {},
+        "guards": 10366,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93810,
+        "peak": 117517,
+        "ticks": 10365
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS053",
+        "outcome": "timeout",
+        "p99": 45819,
+        "peak": 126220,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 10906,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 85012,
+        "peak": 114179,
+        "ticks": 10905
+      }
+    ],
+    "label": "c118-arc-s1-13",
+    "results": "0ed20a9874bb8158505eacc704b085f86a50e6d571a238b166db90c50400669a",
+    "run": "m3-c118-arc-s1-13-20261231T001022956173Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 0,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "3320cd9ac38a9d5903079e09dd5ef4a094d5c68f3b0264729a91aa8f2a6d0851",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "timeout": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98410,
+      "mirror_wins": 0,
+      "peak": 127305,
+      "ticks": 110829,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 13552,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 75499,
+        "peak": 117523,
+        "ticks": 13551
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19792,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 86762,
+        "peak": 126933,
+        "ticks": 19791
+      },
+      {
+        "events": {},
+        "guards": 7176,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 87145,
+        "peak": 116373,
+        "ticks": 7175
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20445,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 87210,
+        "peak": 131077,
+        "ticks": 20444
+      },
+      {
+        "events": {},
+        "guards": 10366,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93810,
+        "peak": 117517,
+        "ticks": 10365
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24351,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 81945,
+        "peak": 128654,
+        "ticks": 24350
+      },
+      {
+        "events": {},
+        "guards": 11266,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 77276,
+        "peak": 110662,
+        "ticks": 11265
+      }
+    ],
+    "label": "c118-arc-s1-14",
+    "results": "46a4a01607bd2ee4ad7d16a413951ff52c69b8f3f9218b26b1ec020ba850433a",
+    "run": "m3-c118-arc-s1-14-20261231T001242222152Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 6,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "9f6b1a48ff3ff45f29558ac1e0012d67af12520b169ead48ed08b83da6c0e5cc",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94423,
+      "mirror_wins": 0,
+      "peak": 131077,
+      "ticks": 114118,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 8968,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79466,
+        "peak": 113802,
+        "ticks": 8967
+      },
+      {
+        "events": {},
+        "guards": 9540,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 89967,
+        "peak": 125232,
+        "ticks": 9539
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20353,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 74384,
+        "peak": 121508,
+        "ticks": 20352
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18870,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 79756,
+        "peak": 131077,
+        "ticks": 18869
+      },
+      {
+        "events": {},
+        "guards": 11116,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94038,
+        "peak": 122172,
+        "ticks": 11115
+      },
+      {
+        "events": {},
+        "guards": 8162,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 96853,
+        "peak": 128654,
+        "ticks": 8161
+      },
+      {
+        "events": {},
+        "guards": 8426,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 86406,
+        "peak": 112943,
+        "ticks": 8425
+      }
+    ],
+    "label": "c118-arc-s1-15",
+    "results": "a2310605619d484b16121cb9d930565d3dd2f591abb03accc91a74efabff546f",
+    "run": "m3-c118-arc-s1-15-20261231T001516883885Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 9,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "4d6d001d60dc93e3621760d5164af5eafe5ba19657107471895d57b652fe75d1",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96853,
+      "mirror_wins": 0,
+      "peak": 131077,
+      "ticks": 92605,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 8474,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 73934,
+        "peak": 107806,
+        "ticks": 8473
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24041,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 77240,
+        "peak": 125232,
+        "ticks": 24040
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17001,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 80430,
+        "peak": 118683,
+        "ticks": 17000
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20213,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 79816,
+        "peak": 131077,
+        "ticks": 20212
+      },
+      {
+        "events": {},
+        "guards": 12436,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 90576,
+        "peak": 122172,
+        "ticks": 12435
+      },
+      {
+        "events": {},
+        "guards": 7876,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 96853,
+        "peak": 128654,
+        "ticks": 7875
+      },
+      {
+        "events": {},
+        "guards": 7023,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 91381,
+        "peak": 111765,
+        "ticks": 7022
+      }
+    ],
+    "label": "c118-arc-s1-16",
+    "results": "41c60ca6de4a8e409849d154f8ed2887dd630788855c4c530617609dfeaed072",
+    "run": "m3-c118-arc-s1-16-20261231T001711573084Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 10,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "e621543729a5014bc208ffe7f7e0c954673326de3a9f571b92e6d8507266dfd8",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96853,
+      "mirror_wins": 0,
+      "peak": 131077,
+      "ticks": 104234,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16824,
+        "key": "AS037",
+        "outcome": "loss",
+        "p99": 64189,
+        "peak": 111623,
+        "ticks": 16823
+      },
+      {
+        "events": {},
+        "guards": 13552,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 75499,
+        "peak": 117523,
+        "ticks": 13551
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21610,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 82134,
+        "peak": 125232,
+        "ticks": 21609
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19240,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 85533,
+        "peak": 131272,
+        "ticks": 19239
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22262,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 71372,
+        "peak": 131077,
+        "ticks": 22261
+      },
+      {
+        "events": {},
+        "guards": 12616,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 90406,
+        "peak": 122172,
+        "ticks": 12615
+      },
+      {
+        "events": {},
+        "guards": 8893,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 94530,
+        "peak": 128654,
+        "ticks": 8892
+      },
+      {
+        "events": {},
+        "guards": 8221,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94173,
+        "peak": 115745,
+        "ticks": 8220
+      }
+    ],
+    "label": "c118-arc-s1-17",
+    "results": "6b17eae99bf6c22d32e380b71c90109d0f1f4f09d71a9228c19c5b2018a98d4c",
+    "run": "m3-c118-arc-s1-17-20261231T001955040293Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 11,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "2eeddaa882a6dcb59c0f3441a2205ada151aaa904d2a59938d8aeebab136c2d7",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94530,
+      "mirror_wins": 0,
+      "peak": 131272,
+      "ticks": 123210,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 8093,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79817,
+        "peak": 106342,
+        "ticks": 8092
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21707,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 75248,
+        "peak": 125232,
+        "ticks": 21706
+      },
+      {
+        "events": {},
+        "guards": 8390,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103807,
+        "peak": 131886,
+        "ticks": 8389
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20319,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 79028,
+        "peak": 131077,
+        "ticks": 20318
+      },
+      {
+        "events": {},
+        "guards": 11956,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93405,
+        "peak": 122138,
+        "ticks": 11955
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23785,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 82665,
+        "peak": 126967,
+        "ticks": 23784
+      },
+      {
+        "events": {},
+        "guards": 7023,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 99511,
+        "peak": 124566,
+        "ticks": 7022
+      }
+    ],
+    "label": "c118-arc-s1-18",
+    "results": "ab1cf0da1168e99da63417af4a3429865d6dedcc0ef7694ce1baca57c3538ee1",
+    "run": "m3-c118-arc-s1-18-20261231T002241398447Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 13,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "93870f2aa7b001b52f123d680e0bdd8328467da61fb3115d11ea0d4511eb5733",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103807,
+      "mirror_wins": 0,
+      "peak": 131886,
+      "ticks": 108443,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 8192,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 82795,
+        "peak": 102661,
+        "ticks": 8191
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21100,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 83279,
+        "peak": 125232,
+        "ticks": 21099
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20168,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 78559,
+        "peak": 132794,
+        "ticks": 20167
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19509,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 79347,
+        "peak": 128050,
+        "ticks": 19508
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18656,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 86325,
+        "peak": 131365,
+        "ticks": 18655
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24527,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 84816,
+        "peak": 126967,
+        "ticks": 24526
+      },
+      {
+        "events": {},
+        "guards": 7882,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 95683,
+        "peak": 124256,
+        "ticks": 7881
+      }
+    ],
+    "label": "c118-arc-s1-19",
+    "results": "038e40963fea03938f5353ba94852c2f350c1974f40d81b3a4446926364b3035",
+    "run": "m3-c118-arc-s1-19-20261231T002517011307Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 14,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "08781221274d6e49dc9f893360a5b69457abd5941d9799a416bf043adbf91f1e",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95683,
+      "mirror_wins": 0,
+      "peak": 132794,
+      "ticks": 127204,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 7711,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 84936,
+        "peak": 120151,
+        "ticks": 7710
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16968,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 81940,
+        "peak": 125934,
+        "ticks": 16967
+      },
+      {
+        "events": {},
+        "guards": 7537,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 102823,
+        "peak": 132015,
+        "ticks": 7536
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22437,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 80249,
+        "peak": 128050,
+        "ticks": 22436
+      },
+      {
+        "events": {},
+        "guards": 7711,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 103290,
+        "peak": 130995,
+        "ticks": 7710
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22805,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 74023,
+        "peak": 126967,
+        "ticks": 22804
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19105,
+        "key": "AS054",
+        "outcome": "loss",
+        "p99": 80685,
+        "peak": 120399,
+        "ticks": 19104
+      }
+    ],
+    "label": "c118-arc-s1-20",
+    "results": "617c50377b1cdb1de6ff57c780815523791a48c46b74ea596ccfb21603e4b4d3",
+    "run": "m3-c118-arc-s1-20-20261231T002834866656Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 16,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "dc895bff9ac21f4fe08a750f33c6a9250b9dfa0a2b8738414c98a0d57d7c5d1b",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103290,
+      "mirror_wins": 0,
+      "peak": 132015,
+      "ticks": 111444,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15793,
+        "key": "AS038",
+        "outcome": "loss",
+        "p99": 74892,
+        "peak": 124829,
+        "ticks": 15792
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23373,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 83113,
+        "peak": 125509,
+        "ticks": 23372
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17477,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 83019,
+        "peak": 131219,
+        "ticks": 17476
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21178,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 78104,
+        "peak": 127570,
+        "ticks": 21177
+      },
+      {
+        "events": {},
+        "guards": 8739,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 101618,
+        "peak": 134433,
+        "ticks": 8738
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24780,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 84707,
+        "peak": 126967,
+        "ticks": 24779
+      },
+      {
+        "events": {},
+        "guards": 8561,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94090,
+        "peak": 120218,
+        "ticks": 8560
+      }
+    ],
+    "label": "c118-arc-s1-21",
+    "results": "5e10de51f6aeab7173525121917159e1ac7d6cf0f9631261f7ce60455c74e8a4",
+    "run": "m3-c118-arc-s1-21-20261231T003118075626Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 19,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "8df1f01542e30b4d236a4278911047780d28be84c9904f3b21e94fb754988c97",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101618,
+      "mirror_wins": 0,
+      "peak": 134433,
+      "ticks": 127071,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 27978,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 74826,
+        "peak": 125232,
+        "ticks": 27977
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16186,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 85895,
+        "peak": 131988,
+        "ticks": 16185
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20550,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83369,
+        "peak": 131077,
+        "ticks": 20549
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS052",
+        "outcome": "timeout",
+        "p99": 58306,
+        "peak": 122172,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27410,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 76440,
+        "peak": 128654,
+        "ticks": 27409
+      },
+      {
+        "events": {},
+        "guards": 7903,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 97169,
+        "peak": 124188,
+        "ticks": 7902
+      }
+    ],
+    "label": "c118-arc-s1-22",
+    "results": "4f0248da220da87271a9282246689aedbe96f67d4df99e91ac9d764053b131f1",
+    "run": "m3-c118-arc-s1-22-20261231T003410826798Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "FORM_UP": 4,
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "e5ef2708b7a46baccac8aaf646cc0a3ef164ff64b32baa639f44f307a6c5e0b9",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97169,
+      "mirror_wins": 0,
+      "peak": 131988,
+      "ticks": 155504,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19417,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 76852,
+        "peak": 125232,
+        "ticks": 19416
+      },
+      {
+        "events": {},
+        "guards": 9418,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 102201,
+        "peak": 132692,
+        "ticks": 9417
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18231,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 84004,
+        "peak": 131077,
+        "ticks": 18230
+      },
+      {
+        "events": {},
+        "guards": 13726,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 88498,
+        "peak": 122172,
+        "ticks": 13725
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22764,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 74853,
+        "peak": 128654,
+        "ticks": 22763
+      },
+      {
+        "events": {},
+        "guards": 8433,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 97631,
+        "peak": 124154,
+        "ticks": 8432
+      }
+    ],
+    "label": "c118-arc-s1-23",
+    "results": "740623b911410cb96bae90253c8fad2ad26d8db50cbc270c8e98b397b42a267a",
+    "run": "m3-c118-arc-s1-23-20261231T003740527621Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "FORM_UP": 6,
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "f72b134ba856ee9d22a8ac1f049b8891e4f68808b293aad9036a7b97f96d2144",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 102201,
+      "mirror_wins": 0,
+      "peak": 132692,
+      "ticks": 107465,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25837,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 83224,
+        "peak": 125232,
+        "ticks": 25836
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14144,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 98483,
+        "peak": 131886,
+        "ticks": 14143
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21916,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 73821,
+        "peak": 131077,
+        "ticks": 21915
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94038,
+        "peak": 122172,
+        "ticks": 10995
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20450,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 77208,
+        "peak": 128654,
+        "ticks": 20449
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94651,
+        "peak": 125434,
+        "ticks": 10952
+      }
+    ],
+    "label": "c118-arc-s1-24",
+    "results": "3e0b9625cb313f099773758c05229def2072004e1502c4f2b2d6890361d50adc",
+    "run": "m3-c118-arc-s1-24-20261231T004029596327Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "FORM_UP": 8,
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "b4c76bd4e6e51b049ae861a4c1ea9a19b3f3543f8acab4b7266aa36f5f7280e5",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98483,
+      "mirror_wins": 0,
+      "peak": 131886,
+      "ticks": 119772,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95967,
+        "peak": 125232,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103346,
+        "peak": 131852,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20380,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 84705,
+        "peak": 131077,
+        "ticks": 20379
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94038,
+        "peak": 122172,
+        "ticks": 10995
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19947,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 81966,
+        "peak": 128654,
+        "ticks": 19946
+      },
+      {
+        "events": {},
+        "guards": 7023,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 100326,
+        "peak": 124566,
+        "ticks": 7022
+      }
+    ],
+    "label": "c118-arc-s1-25",
+    "results": "26b8a2a7eed49e125ab7a28caf0f2e78e50bed30a2736c3deba7ed09875d15c7",
+    "run": "m3-c118-arc-s1-25-20261231T004308395004Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "FORM_UP": 10,
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 25
+    },
+    "sha256": "75b7ff66539e0ff15f5356b68ccf1fcdc6e0ef0ae00d50f12fbecd36aabf2780",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103346,
+      "mirror_wins": 0,
+      "peak": 131852,
+      "ticks": 90082,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 24697,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 84559,
+        "peak": 125232,
+        "ticks": 24696
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15135,
+        "key": "AS050",
+        "outcome": "loss",
+        "p99": 96917,
+        "peak": 131852,
+        "ticks": 15134
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19620,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 85748,
+        "peak": 131077,
+        "ticks": 19619
+      },
+      {
+        "events": {},
+        "guards": 11876,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 93051,
+        "peak": 122172,
+        "ticks": 11875
+      },
+      {
+        "events": {},
+        "guards": 12472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 88266,
+        "peak": 128654,
+        "ticks": 12471
+      },
+      {
+        "events": {},
+        "guards": 9414,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 97537,
+        "peak": 124566,
+        "ticks": 9413
+      }
+    ],
+    "label": "c118-arc-s1-26",
+    "results": "41d32f1dac2a30aaccf43330dc6c3c3797f9a5a3c7343303bd76d53c57146ad8",
+    "run": "m3-c118-arc-s1-26-20261231T004528295679Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "FORM_UP": 12,
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 26
+    },
+    "sha256": "f34e86101c7dc96207a97ab60ba6231cfe539f370b5531af39f02937d08ce578",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 97537,
+      "mirror_wins": 0,
+      "peak": 131852,
+      "ticks": 108690,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21900,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 80372,
+        "peak": 125232,
+        "ticks": 21899
+      },
+      {
+        "events": {},
+        "guards": 7714,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 104380,
+        "peak": 131852,
+        "ticks": 7713
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22390,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 77996,
+        "peak": 131077,
+        "ticks": 22389
+      },
+      {
+        "events": {},
+        "guards": 12586,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 89927,
+        "peak": 122172,
+        "ticks": 12585
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23259,
+        "key": "AS053",
+        "outcome": "loss",
+        "p99": 74463,
+        "peak": 128654,
+        "ticks": 23258
+      },
+      {
+        "events": {},
+        "guards": 7241,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 100959,
+        "peak": 126535,
+        "ticks": 7240
+      }
+    ],
+    "label": "c118-arc-s1-27",
+    "results": "30b15c722666fa77ff0abe8a017fff9d5f2c9615078d2b62a1bf76909e4df524",
+    "run": "m3-c118-arc-s1-27-20261231T004809096843Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "FORM_UP": 15,
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 27
+    },
+    "sha256": "25b2d26432d56765b6fed2ed6d3d1347489532a605c54b7a7ae20d12dbed342a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104380,
+      "mirror_wins": 0,
+      "peak": 131852,
+      "ticks": 110566,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 112805,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73835,
+        "peak": 98526,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76992,
+        "peak": 111843,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94524,
+        "peak": 112129,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85464,
+        "peak": 116984,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78241,
+        "peak": 100779,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91794,
+        "peak": 115525,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77564,
+        "peak": 118241,
+        "ticks": 9701
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81052,
+        "peak": 131077,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94038,
+        "peak": 122172,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96076,
+        "peak": 121346,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81108,
+        "peak": 107249,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86544,
+        "peak": 105338,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89684,
+        "peak": 109586,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82310,
+        "peak": 105979,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87888,
+        "peak": 131018,
+        "ticks": 7658
+      }
+    ],
+    "label": "c118-arc-s2-01",
+    "results": "a20d62e871393ba693a6e32ee09f463c916ef7ff10a726141fb7b8195afdd9e9",
+    "run": "m3-c118-arc-s2-01-20261231T005105385701Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 19
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 173343,
+      "total": 20,
+      "wins": 19
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6301,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 88830,
+        "peak": 111184,
+        "ticks": 6300
+      },
+      {
+        "events": {},
+        "guards": 5832,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 88463,
+        "peak": 107063,
+        "ticks": 5831
+      },
+      {
+        "events": {},
+        "guards": 5979,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 72591,
+        "peak": 111590,
+        "ticks": 5978
+      },
+      {
+        "events": {},
+        "guards": 5377,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 92148,
+        "peak": 112129,
+        "ticks": 5376
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85819,
+        "peak": 116984,
+        "ticks": 7334
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15353,
+        "key": "AS040",
+        "outcome": "loss",
+        "p99": 71016,
+        "peak": 95126,
+        "ticks": 15352
+      },
+      {
+        "events": {},
+        "guards": 7457,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 92015,
+        "peak": 115525,
+        "ticks": 7456
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22304,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 59387,
+        "peak": 102337,
+        "ticks": 22303
+      },
+      {
+        "events": {},
+        "guards": 8340,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 90025,
+        "peak": 123641,
+        "ticks": 8339
+      },
+      {
+        "events": {},
+        "guards": 11926,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 89072,
+        "peak": 118658,
+        "ticks": 11925
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96438,
+        "peak": 124888,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6890,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 80363,
+        "peak": 110112,
+        "ticks": 6889
+      },
+      {
+        "events": {},
+        "guards": 5979,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 92735,
+        "peak": 110893,
+        "ticks": 5978
+      },
+      {
+        "events": {},
+        "guards": 6193,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 80239,
+        "peak": 109005,
+        "ticks": 6192
+      },
+      {
+        "events": {},
+        "guards": 6452,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 86702,
+        "peak": 106847,
+        "ticks": 6451
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 27056,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 70697,
+        "peak": 106022,
+        "ticks": 27055
+      }
+    ],
+    "label": "c118-arc-s2-03",
+    "results": "93f14e4571683f3d325d5ca5e837313e17aadde256c770fc7d0843a05582b0b3",
+    "run": "m3-c118-arc-s2-03-20261231T005437145756Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 18,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 3
+    },
+    "sha256": "c65fccc4d9e28895d201a00ded31c118fd5b0a5ad1d8266104fdf4ff621a3781",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 3,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 201029,
+      "total": 20,
+      "wins": 17
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6285,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91898,
+        "peak": 114178,
+        "ticks": 6284
+      },
+      {
+        "events": {},
+        "guards": 5236,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 92958,
+        "peak": 109744,
+        "ticks": 5235
+      },
+      {
+        "events": {},
+        "guards": 6142,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76881,
+        "peak": 115140,
+        "ticks": 6141
+      },
+      {
+        "events": {},
+        "guards": 5597,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94551,
+        "peak": 112129,
+        "ticks": 5596
+      },
+      {
+        "events": {},
+        "guards": 8118,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 88079,
+        "peak": 116955,
+        "ticks": 8117
+      },
+      {
+        "events": {},
+        "guards": 7821,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 83681,
+        "peak": 116633,
+        "ticks": 7820
+      },
+      {
+        "events": {},
+        "guards": 7814,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 95392,
+        "peak": 115180,
+        "ticks": 7813
+      },
+      {
+        "events": {},
+        "guards": 8188,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 84395,
+        "peak": 126039,
+        "ticks": 8187
+      },
+      {
+        "events": {},
+        "guards": 7761,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 101351,
+        "peak": 128050,
+        "ticks": 7760
+      },
+      {
+        "events": {},
+        "guards": 10366,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93810,
+        "peak": 117517,
+        "ticks": 10365
+      },
+      {
+        "events": {},
+        "guards": 6180,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 95845,
+        "peak": 120538,
+        "ticks": 6179
+      },
+      {
+        "events": {},
+        "guards": 6519,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 82649,
+        "peak": 104937,
+        "ticks": 6518
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86544,
+        "peak": 105338,
+        "ticks": 5719
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10888,
+        "key": "AS074",
+        "outcome": "loss",
+        "p99": 98623,
+        "peak": 128677,
+        "ticks": 10887
+      },
+      {
+        "events": {},
+        "guards": 6099,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 83292,
+        "peak": 105979,
+        "ticks": 6098
+      },
+      {
+        "events": {},
+        "guards": 7356,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 88157,
+        "peak": 131018,
+        "ticks": 7355
+      }
+    ],
+    "label": "c118-arc-s2-10",
+    "results": "09d17b7f2526c47d8c0ec071983d7556df0698247f4fa16b6af893b54bdf5d59",
+    "run": "m3-c118-arc-s2-10-20261231T005825339963Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 28,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 10
+    },
+    "sha256": "c335b090ed6af3a6037c542feab0dcad44126598ea8987c732b81c9e0e0035b7",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 19
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 162053,
+      "total": 20,
+      "wins": 19
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6461,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 83150,
+        "peak": 106179,
+        "ticks": 6460
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73835,
+        "peak": 98526,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6084,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 71663,
+        "peak": 101568,
+        "ticks": 6083
+      },
+      {
+        "events": {},
+        "guards": 7427,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 80215,
+        "peak": 110775,
+        "ticks": 7426
+      },
+      {
+        "events": {},
+        "guards": 8118,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 88079,
+        "peak": 116955,
+        "ticks": 8117
+      },
+      {
+        "events": {},
+        "guards": 11746,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 75019,
+        "peak": 118367,
+        "ticks": 11745
+      },
+      {
+        "events": {},
+        "guards": 7814,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 95392,
+        "peak": 115180,
+        "ticks": 7813
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24898,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 64417,
+        "peak": 109735,
+        "ticks": 24897
+      },
+      {
+        "events": {},
+        "guards": 7554,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 98410,
+        "peak": 127305,
+        "ticks": 7553
+      },
+      {
+        "events": {},
+        "guards": 10366,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93810,
+        "peak": 117517,
+        "ticks": 10365
+      },
+      {
+        "events": {},
+        "guards": 6181,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 93607,
+        "peak": 113787,
+        "ticks": 6180
+      },
+      {
+        "events": {},
+        "guards": 6519,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 82649,
+        "peak": 104937,
+        "ticks": 6518
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86544,
+        "peak": 105338,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6661,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 99542,
+        "peak": 117814,
+        "ticks": 6660
+      },
+      {
+        "events": {},
+        "guards": 6452,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 86702,
+        "peak": 106847,
+        "ticks": 6451
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 27056,
+        "key": "AS086",
+        "outcome": "loss",
+        "p99": 70697,
+        "peak": 106022,
+        "ticks": 27055
+      }
+    ],
+    "label": "c118-arc-s2-12",
+    "results": "ae5b702a0f7a09cce90b3f420044bae6a7ea1da498e7d1ceb41fd56a9c4e943c",
+    "run": "m3-c118-arc-s2-12-20261231T010120886621Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 35,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 12
+    },
+    "sha256": "167f70dd8b6974a0e1f40311c21110833e8cf014cca9a1ba70e5bf88f132252a",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 18
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 201146,
+      "total": 20,
+      "wins": 18
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6344,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 93573,
+        "peak": 116766,
+        "ticks": 6343
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73835,
+        "peak": 98526,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6084,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 71663,
+        "peak": 101568,
+        "ticks": 6083
+      },
+      {
+        "events": {},
+        "guards": 7427,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 80215,
+        "peak": 110775,
+        "ticks": 7426
+      },
+      {
+        "events": {},
+        "guards": 8118,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 88079,
+        "peak": 116955,
+        "ticks": 8117
+      },
+      {
+        "events": {},
+        "guards": 11746,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 75019,
+        "peak": 118367,
+        "ticks": 11745
+      },
+      {
+        "events": {},
+        "guards": 7814,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 95392,
+        "peak": 115180,
+        "ticks": 7813
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24898,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 64417,
+        "peak": 109735,
+        "ticks": 24897
+      },
+      {
+        "events": {},
+        "guards": 7554,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 98410,
+        "peak": 127305,
+        "ticks": 7553
+      },
+      {
+        "events": {},
+        "guards": 10366,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93810,
+        "peak": 117517,
+        "ticks": 10365
+      },
+      {
+        "events": {},
+        "guards": 6750,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96195,
+        "peak": 122865,
+        "ticks": 6749
+      },
+      {
+        "events": {},
+        "guards": 6027,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 82624,
+        "peak": 110112,
+        "ticks": 6026
+      },
+      {
+        "events": {},
+        "guards": 7588,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 82253,
+        "peak": 103565,
+        "ticks": 7587
+      },
+      {
+        "events": {},
+        "guards": 7157,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 79646,
+        "peak": 109005,
+        "ticks": 7156
+      },
+      {
+        "events": {},
+        "guards": 6323,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 83102,
+        "peak": 106631,
+        "ticks": 6322
+      },
+      {
+        "events": {},
+        "guards": 6302,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 91827,
+        "peak": 131018,
+        "ticks": 6301
+      }
+    ],
+    "label": "c118-arc-s2-13",
+    "results": "2aadd7259102bec14aa5d292f8cd2ad0e568e16ced28ef021d44a26c23953e50",
+    "run": "m3-c118-arc-s2-13-20261231T010507312965Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 0,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 13
+    },
+    "sha256": "3320cd9ac38a9d5903079e09dd5ef4a094d5c68f3b0264729a91aa8f2a6d0851",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 19
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 182587,
+      "total": 20,
+      "wins": 19
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6405,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 114270,
+        "ticks": 6404
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73835,
+        "peak": 98526,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 5932,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76992,
+        "peak": 113192,
+        "ticks": 5931
+      },
+      {
+        "events": {},
+        "guards": 5486,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94551,
+        "peak": 112129,
+        "ticks": 5485
+      },
+      {
+        "events": {},
+        "guards": 8118,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 88079,
+        "peak": 116955,
+        "ticks": 8117
+      },
+      {
+        "events": {},
+        "guards": 8043,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 81868,
+        "peak": 114100,
+        "ticks": 8042
+      },
+      {
+        "events": {},
+        "guards": 7814,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 95392,
+        "peak": 115180,
+        "ticks": 7813
+      },
+      {
+        "events": {},
+        "guards": 8816,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 78972,
+        "peak": 99224,
+        "ticks": 8815
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19793,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 83735,
+        "peak": 128050,
+        "ticks": 19792
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22335,
+        "key": "AS052",
+        "outcome": "loss",
+        "p99": 75432,
+        "peak": 131365,
+        "ticks": 22334
+      },
+      {
+        "events": {},
+        "guards": 6353,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 95446,
+        "peak": 120538,
+        "ticks": 6352
+      },
+      {
+        "events": {},
+        "guards": 5918,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 84014,
+        "peak": 107933,
+        "ticks": 5917
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86544,
+        "peak": 105338,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89684,
+        "peak": 109586,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82310,
+        "peak": 105979,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87888,
+        "peak": 131018,
+        "ticks": 7658
+      }
+    ],
+    "label": "c118-arc-s2-08",
+    "results": "2a6f73c5424e2ae4aac00ff29fbb36ade0b63051114593feaa85d25ab2cfab5c",
+    "run": "m3-c118-arc-s2-08-20261231T010819642816Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 26,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 2,
+      "variant": 8
+    },
+    "sha256": "a91bff62f82aa848fa961a1483d038bb9b7497b90b7fc5ecfc8ee34f3afb6676",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 18
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 183368,
+      "total": 20,
+      "wins": 18
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 8265,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 104117,
+        "peak": 144689,
+        "ticks": 8264
+      },
+      {
+        "events": {},
+        "guards": 11566,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 92885,
+        "peak": 139335,
+        "ticks": 11565
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6285,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91898,
+        "peak": 114178,
+        "ticks": 6284
+      },
+      {
+        "events": {},
+        "guards": 5236,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 92958,
+        "peak": 109744,
+        "ticks": 5235
+      },
+      {
+        "events": {},
+        "guards": 6337,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 93644,
+        "peak": 113739,
+        "ticks": 6336
+      },
+      {
+        "events": {},
+        "guards": 6265,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 79655,
+        "peak": 100346,
+        "ticks": 6264
+      },
+      {
+        "events": {},
+        "guards": 6444,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 112612,
+        "ticks": 6443
+      },
+      {
+        "events": {},
+        "guards": 5287,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 95327,
+        "peak": 114566,
+        "ticks": 5286
+      },
+      {
+        "events": {},
+        "guards": 6142,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76881,
+        "peak": 115140,
+        "ticks": 6141
+      },
+      {
+        "events": {},
+        "guards": 5597,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94551,
+        "peak": 112129,
+        "ticks": 5596
+      },
+      {
+        "events": {},
+        "guards": 5473,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 101539,
+        "peak": 121419,
+        "ticks": 5472
+      },
+      {
+        "events": {},
+        "guards": 6714,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 94145,
+        "peak": 110032,
+        "ticks": 6713
+      },
+      {
+        "events": {},
+        "guards": 5768,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 100200,
+        "peak": 115270,
+        "ticks": 5767
+      },
+      {
+        "events": {},
+        "guards": 6382,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 94623,
+        "peak": 112257,
+        "ticks": 6381
+      },
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 8615,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 78999,
+        "peak": 124768,
+        "ticks": 8614
+      },
+      {
+        "events": {},
+        "guards": 8118,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 88079,
+        "peak": 116955,
+        "ticks": 8117
+      },
+      {
+        "events": {},
+        "guards": 7821,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 83681,
+        "peak": 116633,
+        "ticks": 7820
+      },
+      {
+        "events": {},
+        "guards": 7814,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 95392,
+        "peak": 115180,
+        "ticks": 7813
+      },
+      {
+        "events": {},
+        "guards": 8188,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 84395,
+        "peak": 126039,
+        "ticks": 8187
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19594,
+        "key": "AS049",
+        "outcome": "loss",
+        "p99": 81872,
+        "peak": 129187,
+        "ticks": 19593
+      },
+      {
+        "events": {},
+        "guards": 11420,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 82989,
+        "peak": 116192,
+        "ticks": 11419
+      },
+      {
+        "events": {},
+        "guards": 7761,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 101351,
+        "peak": 128050,
+        "ticks": 7760
+      },
+      {
+        "events": {},
+        "guards": 10366,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93810,
+        "peak": 117517,
+        "ticks": 10365
+      },
+      {
+        "events": {},
+        "guards": 14231,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 86957,
+        "peak": 126967,
+        "ticks": 14230
+      },
+      {
+        "events": {},
+        "guards": 10906,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 85012,
+        "peak": 114179,
+        "ticks": 10905
+      },
+      {
+        "events": {},
+        "guards": 6180,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 95845,
+        "peak": 120538,
+        "ticks": 6179
+      },
+      {
+        "events": {},
+        "guards": 6519,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 82649,
+        "peak": 104937,
+        "ticks": 6518
+      },
+      {
+        "events": {},
+        "guards": 7520,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 97156,
+        "peak": 121998,
+        "ticks": 7519
+      },
+      {
+        "events": {},
+        "guards": 6539,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 99482,
+        "peak": 117082,
+        "ticks": 6538
+      },
+      {
+        "events": {},
+        "guards": 6398,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 94863,
+        "peak": 118444,
+        "ticks": 6397
+      },
+      {
+        "events": {},
+        "guards": 6680,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 100640,
+        "peak": 119222,
+        "ticks": 6679
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86544,
+        "peak": 105338,
+        "ticks": 5719
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 10888,
+        "key": "AS074",
+        "outcome": "loss",
+        "p99": 98623,
+        "peak": 128677,
+        "ticks": 10887
+      },
+      {
+        "events": {},
+        "guards": 6029,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 85188,
+        "peak": 104902,
+        "ticks": 6028
+      },
+      {
+        "events": {},
+        "guards": 7136,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 97277,
+        "peak": 115428,
+        "ticks": 7135
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91813,
+        "peak": 113848,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6566,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 93300,
+        "peak": 124878,
+        "ticks": 6565
+      },
+      {
+        "events": {},
+        "guards": 6099,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 83292,
+        "peak": 105979,
+        "ticks": 6098
+      },
+      {
+        "events": {},
+        "guards": 7356,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 88157,
+        "peak": 131018,
+        "ticks": 7355
+      },
+      {
+        "events": {},
+        "guards": 6235,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81807,
+        "peak": 105323,
+        "ticks": 6234
+      },
+      {
+        "events": {},
+        "guards": 6164,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 63489,
+        "peak": 98666,
+        "ticks": 6163
+      },
+      {
+        "events": {},
+        "guards": 5568,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 86302,
+        "peak": 107067,
+        "ticks": 5567
+      },
+      {
+        "events": {},
+        "guards": 6141,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 66575,
+        "peak": 91532,
+        "ticks": 6140
+      }
+    ],
+    "label": "c118-arc-s3-10",
+    "results": "a8701d6f4922d53c8f03a316dbffbd94081e34f129ae86ac2bf13d903102a839",
+    "run": "m3-c118-arc-s3-10-20261231T011146435723Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "OFFSET": 28,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 3,
+      "variant": 10
+    },
+    "sha256": "c335b090ed6af3a6037c542feab0dcad44126598ea8987c732b81c9e0e0035b7",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "win": 46
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 379738,
+      "total": 48,
+      "wins": 46
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 8265,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 104117,
+        "peak": 144689,
+        "ticks": 8264
+      },
+      {
+        "events": {},
+        "guards": 11566,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 92885,
+        "peak": 139335,
+        "ticks": 11565
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6424,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 112805,
+        "ticks": 6423
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73835,
+        "peak": 98526,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6442,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 92814,
+        "peak": 116031,
+        "ticks": 6441
+      },
+      {
+        "events": {},
+        "guards": 6235,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 88055,
+        "peak": 104665,
+        "ticks": 6234
+      },
+      {
+        "events": {},
+        "guards": 6427,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 91901,
+        "peak": 114203,
+        "ticks": 6426
+      },
+      {
+        "events": {},
+        "guards": 6140,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 81097,
+        "peak": 103879,
+        "ticks": 6139
+      },
+      {
+        "events": {},
+        "guards": 5575,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 76992,
+        "peak": 111843,
+        "ticks": 5574
+      },
+      {
+        "events": {},
+        "guards": 5798,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 94524,
+        "peak": 112129,
+        "ticks": 5797
+      },
+      {
+        "events": {},
+        "guards": 5547,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 100210,
+        "peak": 118137,
+        "ticks": 5546
+      },
+      {
+        "events": {},
+        "guards": 8646,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 93023,
+        "peak": 108866,
+        "ticks": 8645
+      },
+      {
+        "events": {},
+        "guards": 7372,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 98615,
+        "peak": 115270,
+        "ticks": 7371
+      },
+      {
+        "events": {},
+        "guards": 6080,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 95046,
+        "peak": 113166,
+        "ticks": 6079
+      },
+      {
+        "events": {},
+        "guards": 7065,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 82264,
+        "peak": 111623,
+        "ticks": 7064
+      },
+      {
+        "events": {},
+        "guards": 8419,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 79745,
+        "peak": 123209,
+        "ticks": 8418
+      },
+      {
+        "events": {},
+        "guards": 7703,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 85464,
+        "peak": 116984,
+        "ticks": 7702
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 78241,
+        "peak": 100779,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8037,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 91794,
+        "peak": 115525,
+        "ticks": 8036
+      },
+      {
+        "events": {},
+        "guards": 9702,
+        "key": "AS042",
+        "outcome": "win",
+        "p99": 77564,
+        "peak": 118241,
+        "ticks": 9701
+      },
+      {
+        "events": {},
+        "guards": 7243,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 95644,
+        "peak": 125232,
+        "ticks": 7242
+      },
+      {
+        "events": {},
+        "guards": 9017,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 103346,
+        "peak": 131852,
+        "ticks": 9016
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18952,
+        "key": "AS051",
+        "outcome": "loss",
+        "p99": 81052,
+        "peak": 131077,
+        "ticks": 18951
+      },
+      {
+        "events": {},
+        "guards": 10996,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 94038,
+        "peak": 122172,
+        "ticks": 10995
+      },
+      {
+        "events": {},
+        "guards": 9472,
+        "key": "AS053",
+        "outcome": "win",
+        "p99": 93149,
+        "peak": 128654,
+        "ticks": 9471
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 10953,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 94651,
+        "peak": 125434,
+        "ticks": 10952
+      },
+      {
+        "events": {},
+        "guards": 6341,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96076,
+        "peak": 121346,
+        "ticks": 6340
+      },
+      {
+        "events": {},
+        "guards": 7242,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 81108,
+        "peak": 107249,
+        "ticks": 7241
+      },
+      {
+        "events": {},
+        "guards": 7580,
+        "key": "AS063",
+        "outcome": "win",
+        "p99": 97156,
+        "peak": 121998,
+        "ticks": 7579
+      },
+      {
+        "events": {},
+        "guards": 6539,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 99482,
+        "peak": 117082,
+        "ticks": 6538
+      },
+      {
+        "events": {},
+        "guards": 6244,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 96849,
+        "peak": 119226,
+        "ticks": 6243
+      },
+      {
+        "events": {},
+        "guards": 6676,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 95672,
+        "peak": 118961,
+        "ticks": 6675
+      },
+      {
+        "events": {},
+        "guards": 5720,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 86544,
+        "peak": 105338,
+        "ticks": 5719
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 89684,
+        "peak": 109586,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 6029,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 85188,
+        "peak": 104902,
+        "ticks": 6028
+      },
+      {
+        "events": {},
+        "guards": 5808,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 87678,
+        "peak": 107187,
+        "ticks": 5807
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91813,
+        "peak": 113848,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6168,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 83064,
+        "peak": 107271,
+        "ticks": 6167
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 82310,
+        "peak": 105979,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 7659,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 87888,
+        "peak": 131018,
+        "ticks": 7658
+      },
+      {
+        "events": {},
+        "guards": 6076,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81812,
+        "peak": 105323,
+        "ticks": 6075
+      },
+      {
+        "events": {},
+        "guards": 6407,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 60543,
+        "peak": 96717,
+        "ticks": 6406
+      },
+      {
+        "events": {},
+        "guards": 6541,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 84491,
+        "peak": 107067,
+        "ticks": 6540
+      },
+      {
+        "events": {},
+        "guards": 6090,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 68917,
+        "peak": 102923,
+        "ticks": 6089
+      }
+    ],
+    "label": "c118-arc-s3-01",
+    "results": "67c3d602262302e5dcf603f130dda7e8b6e4a9d49e7580a4c12550072f673a68",
+    "run": "m3-c118-arc-s3-01-20261231T011929025208Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 3,
+      "variant": 1
+    },
+    "sha256": "98f0fa27d77987fc2f2364d7568aa5ff47acece296732cb4c7d04ff127cda8d4",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 1,
+            "win": 47
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 374654,
+      "total": 48,
+      "wins": 47
+    }
+  },
+  {
+    "change": "After a visible Soviet infantry line and no engineer commitment, vary only the lateral clearance, setback and regroup count before the GI turn. Hold the paid two-mine well response fixed. Compare a demanding paired set first and repeat all 48 for the leaders. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 8488,
+        "key": "AS001",
+        "outcome": "win",
+        "p99": 106058,
+        "peak": 144815,
+        "ticks": 8487
+      },
+      {
+        "events": {},
+        "guards": 11051,
+        "key": "AS002",
+        "outcome": "win",
+        "p99": 91771,
+        "peak": 135756,
+        "ticks": 11050
+      },
+      {
+        "events": {},
+        "guards": 8265,
+        "key": "AS003",
+        "outcome": "win",
+        "p99": 104117,
+        "peak": 144689,
+        "ticks": 8264
+      },
+      {
+        "events": {},
+        "guards": 11566,
+        "key": "AS004",
+        "outcome": "win",
+        "p99": 92885,
+        "peak": 139335,
+        "ticks": 11565
+      },
+      {
+        "events": {},
+        "guards": 15202,
+        "key": "AS005",
+        "outcome": "win",
+        "p99": 96502,
+        "peak": 143462,
+        "ticks": 15201
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "AS006",
+        "outcome": "win",
+        "p99": 92446,
+        "peak": 126770,
+        "ticks": 11241
+      },
+      {
+        "events": {},
+        "guards": 6344,
+        "key": "AS013",
+        "outcome": "win",
+        "p99": 93573,
+        "peak": 116766,
+        "ticks": 6343
+      },
+      {
+        "events": {},
+        "guards": 6126,
+        "key": "AS014",
+        "outcome": "win",
+        "p99": 73835,
+        "peak": 98526,
+        "ticks": 6125
+      },
+      {
+        "events": {},
+        "guards": 6324,
+        "key": "AS015",
+        "outcome": "win",
+        "p99": 99766,
+        "peak": 116714,
+        "ticks": 6323
+      },
+      {
+        "events": {},
+        "guards": 6051,
+        "key": "AS016",
+        "outcome": "win",
+        "p99": 91909,
+        "peak": 108591,
+        "ticks": 6050
+      },
+      {
+        "events": {},
+        "guards": 6371,
+        "key": "AS017",
+        "outcome": "win",
+        "p99": 96658,
+        "peak": 115918,
+        "ticks": 6370
+      },
+      {
+        "events": {},
+        "guards": 6140,
+        "key": "AS018",
+        "outcome": "win",
+        "p99": 81097,
+        "peak": 103879,
+        "ticks": 6139
+      },
+      {
+        "events": {},
+        "guards": 6084,
+        "key": "AS025",
+        "outcome": "win",
+        "p99": 71663,
+        "peak": 101568,
+        "ticks": 6083
+      },
+      {
+        "events": {},
+        "guards": 7427,
+        "key": "AS026",
+        "outcome": "win",
+        "p99": 80215,
+        "peak": 110775,
+        "ticks": 7426
+      },
+      {
+        "events": {},
+        "guards": 5376,
+        "key": "AS027",
+        "outcome": "win",
+        "p99": 94335,
+        "peak": 114907,
+        "ticks": 5375
+      },
+      {
+        "events": {},
+        "guards": 6584,
+        "key": "AS028",
+        "outcome": "win",
+        "p99": 85148,
+        "peak": 107742,
+        "ticks": 6583
+      },
+      {
+        "events": {},
+        "guards": 5946,
+        "key": "AS029",
+        "outcome": "win",
+        "p99": 93890,
+        "peak": 114929,
+        "ticks": 5945
+      },
+      {
+        "events": {},
+        "guards": 9050,
+        "key": "AS030",
+        "outcome": "win",
+        "p99": 79884,
+        "peak": 110055,
+        "ticks": 9049
+      },
+      {
+        "events": {},
+        "guards": 7178,
+        "key": "AS037",
+        "outcome": "win",
+        "p99": 94423,
+        "peak": 114434,
+        "ticks": 7177
+      },
+      {
+        "events": {},
+        "guards": 13552,
+        "key": "AS038",
+        "outcome": "win",
+        "p99": 75499,
+        "peak": 117523,
+        "ticks": 13551
+      },
+      {
+        "events": {},
+        "guards": 8118,
+        "key": "AS039",
+        "outcome": "win",
+        "p99": 88079,
+        "peak": 116955,
+        "ticks": 8117
+      },
+      {
+        "events": {},
+        "guards": 11746,
+        "key": "AS040",
+        "outcome": "win",
+        "p99": 75019,
+        "peak": 118367,
+        "ticks": 11745
+      },
+      {
+        "events": {},
+        "guards": 7814,
+        "key": "AS041",
+        "outcome": "win",
+        "p99": 95392,
+        "peak": 115180,
+        "ticks": 7813
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24898,
+        "key": "AS042",
+        "outcome": "loss",
+        "p99": 64417,
+        "peak": 109735,
+        "ticks": 24897
+      },
+      {
+        "events": {},
+        "guards": 9860,
+        "key": "AS049",
+        "outcome": "win",
+        "p99": 86208,
+        "peak": 118604,
+        "ticks": 9859
+      },
+      {
+        "events": {},
+        "guards": 11420,
+        "key": "AS050",
+        "outcome": "win",
+        "p99": 82989,
+        "peak": 116192,
+        "ticks": 11419
+      },
+      {
+        "events": {},
+        "guards": 7554,
+        "key": "AS051",
+        "outcome": "win",
+        "p99": 98410,
+        "peak": 127305,
+        "ticks": 7553
+      },
+      {
+        "events": {},
+        "guards": 10366,
+        "key": "AS052",
+        "outcome": "win",
+        "p99": 93810,
+        "peak": 117517,
+        "ticks": 10365
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "AS053",
+        "outcome": "timeout",
+        "p99": 45819,
+        "peak": 126220,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 10906,
+        "key": "AS054",
+        "outcome": "win",
+        "p99": 85012,
+        "peak": 114179,
+        "ticks": 10905
+      },
+      {
+        "events": {},
+        "guards": 6750,
+        "key": "AS061",
+        "outcome": "win",
+        "p99": 96195,
+        "peak": 122865,
+        "ticks": 6749
+      },
+      {
+        "events": {},
+        "guards": 6027,
+        "key": "AS062",
+        "outcome": "win",
+        "p99": 82624,
+        "peak": 110112,
+        "ticks": 6026
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23278,
+        "key": "AS063",
+        "outcome": "loss",
+        "p99": 95304,
+        "peak": 122769,
+        "ticks": 23277
+      },
+      {
+        "events": {},
+        "guards": 6056,
+        "key": "AS064",
+        "outcome": "win",
+        "p99": 97070,
+        "peak": 118600,
+        "ticks": 6055
+      },
+      {
+        "events": {},
+        "guards": 7400,
+        "key": "AS065",
+        "outcome": "win",
+        "p99": 95433,
+        "peak": 118447,
+        "ticks": 7399
+      },
+      {
+        "events": {},
+        "guards": 6028,
+        "key": "AS066",
+        "outcome": "win",
+        "p99": 97305,
+        "peak": 118961,
+        "ticks": 6027
+      },
+      {
+        "events": {},
+        "guards": 7588,
+        "key": "AS073",
+        "outcome": "win",
+        "p99": 82253,
+        "peak": 103565,
+        "ticks": 7587
+      },
+      {
+        "events": {},
+        "guards": 7157,
+        "key": "AS074",
+        "outcome": "win",
+        "p99": 79646,
+        "peak": 109005,
+        "ticks": 7156
+      },
+      {
+        "events": {},
+        "guards": 8060,
+        "key": "AS075",
+        "outcome": "win",
+        "p99": 78069,
+        "peak": 102318,
+        "ticks": 8059
+      },
+      {
+        "events": {},
+        "guards": 5807,
+        "key": "AS076",
+        "outcome": "win",
+        "p99": 83351,
+        "peak": 106054,
+        "ticks": 5806
+      },
+      {
+        "events": {},
+        "guards": 6292,
+        "key": "AS077",
+        "outcome": "win",
+        "p99": 91813,
+        "peak": 113848,
+        "ticks": 6291
+      },
+      {
+        "events": {},
+        "guards": 6112,
+        "key": "AS078",
+        "outcome": "win",
+        "p99": 80295,
+        "peak": 104732,
+        "ticks": 6111
+      },
+      {
+        "events": {},
+        "guards": 6323,
+        "key": "AS085",
+        "outcome": "win",
+        "p99": 83102,
+        "peak": 106631,
+        "ticks": 6322
+      },
+      {
+        "events": {},
+        "guards": 6302,
+        "key": "AS086",
+        "outcome": "win",
+        "p99": 91827,
+        "peak": 131018,
+        "ticks": 6301
+      },
+      {
+        "events": {},
+        "guards": 6434,
+        "key": "AS087",
+        "outcome": "win",
+        "p99": 81673,
+        "peak": 105323,
+        "ticks": 6433
+      },
+      {
+        "events": {},
+        "guards": 6035,
+        "key": "AS088",
+        "outcome": "win",
+        "p99": 68787,
+        "peak": 104088,
+        "ticks": 6034
+      },
+      {
+        "events": {},
+        "guards": 6109,
+        "key": "AS089",
+        "outcome": "win",
+        "p99": 85128,
+        "peak": 107067,
+        "ticks": 6108
+      },
+      {
+        "events": {},
+        "guards": 6109,
+        "key": "AS090",
+        "outcome": "win",
+        "p99": 69386,
+        "peak": 108796,
+        "ticks": 6108
+      }
+    ],
+    "label": "c118-arc-s3-13",
+    "results": "3532ce42df66121338b3c1d7fefb4d63bfd0a1fd2939e67ea62b6191a97183d2",
+    "run": "m3-c118-arc-s3-13-20261231T012645404644Z",
+    "settings": {
+      "design": "67930534e29686b9e30e82723f6adab0c718945ea029b42e190d93264032f000",
+      "settings": {
+        "GI_RESERVE": 19,
+        "SCREEN_RADIUS2": 29,
+        "SCREEN_SQUAD": 20,
+        "SETBACK": 0,
+        "WELL_RADIUS2": 25,
+        "WELL_REFINERIES": 2,
+        "WELL_SQUAD": 28
+      },
+      "stage": 3,
+      "variant": 13
+    },
+    "sha256": "3320cd9ac38a9d5903079e09dd5ef4a094d5c68f3b0264729a91aa8f2a6d0851",
+    "summary": {
+      "counts": {
+        "AS": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 45
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106058,
+      "mirror_wins": 0,
+      "peak": 144815,
+      "ticks": 440869,
+      "total": 48,
+      "wins": 45
+    }
+  }
+]

@@ -1,0 +1,6994 @@
+[
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14773,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 87845,
+        "peak": 180676,
+        "ticks": 14772
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 11302,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 153330,
+        "ticks": 11301
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21102,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76328,
+        "peak": 176581,
+        "ticks": 21101
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108072,
+        "peak": 164595,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94584,
+        "peak": 146912,
+        "ticks": 19770
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 62918,
+        "peak": 166780,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139042,
+        "peak": 173065,
+        "ticks": 7389
+      }
+    ],
+    "label": "c121-burst-s1-01",
+    "results": "f21e479a6f1da719747db10508db68b7af2a1dfdb142aeaf5a528e9b7270c96d",
+    "run": "m3-c121-burst-s1-01-20261230T235941984458Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "d38c954a37141f200a7eea8430e16b6f002638c65a21999c8886ebbf1c40693b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139042,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 169069,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14579,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 92320,
+        "peak": 180672,
+        "ticks": 14578
+      },
+      {
+        "events": {},
+        "guards": 10089,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95476,
+        "peak": 143922,
+        "ticks": 10088
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15532,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 99127,
+        "peak": 152951,
+        "ticks": 15531
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18577,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 81712,
+        "peak": 190002,
+        "ticks": 18576
+      },
+      {
+        "events": {},
+        "guards": 7641,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 129606,
+        "peak": 172169,
+        "ticks": 7640
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18987,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 82469,
+        "peak": 176581,
+        "ticks": 18986
+      },
+      {
+        "events": {},
+        "guards": 8550,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135427,
+        "peak": 174319,
+        "ticks": 8549
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19795,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 94036,
+        "peak": 171041,
+        "ticks": 19794
+      },
+      {
+        "events": {},
+        "guards": 8638,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108919,
+        "peak": 164595,
+        "ticks": 8637
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21762,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 100672,
+        "peak": 146912,
+        "ticks": 21761
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 19197,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 63210,
+        "peak": 166912,
+        "ticks": 19196
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 138556,
+        "peak": 173065,
+        "ticks": 7389
+      }
+    ],
+    "label": "c121-burst-s1-02",
+    "results": "778600ec8a7f90c30430266610921b472804d845ce3b6b98ae0add6256b1afce",
+    "run": "m3-c121-burst-s1-02-20261231T000157022980Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "FIRE_MARGIN": 40,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "31a8e65050087d21fa136920457ba648fb15832f9dd397174e6795ee4c632755",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138556,
+      "mirror_wins": 0,
+      "peak": 190002,
+      "ticks": 170725,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15683,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 91339,
+        "peak": 180656,
+        "ticks": 15682
+      },
+      {
+        "events": {},
+        "guards": 8710,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 98961,
+        "peak": 143084,
+        "ticks": 8709
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18592,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 87085,
+        "peak": 153520,
+        "ticks": 18591
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19091,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 87531,
+        "peak": 190002,
+        "ticks": 19090
+      },
+      {
+        "events": {},
+        "guards": 8121,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 128165,
+        "peak": 172169,
+        "ticks": 8120
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18502,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 82355,
+        "peak": 176581,
+        "ticks": 18501
+      },
+      {
+        "events": {},
+        "guards": 8770,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 134479,
+        "peak": 174319,
+        "ticks": 8769
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21698,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 95868,
+        "peak": 171041,
+        "ticks": 21697
+      },
+      {
+        "events": {},
+        "guards": 8622,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108881,
+        "peak": 164595,
+        "ticks": 8621
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18097,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 108071,
+        "peak": 146912,
+        "ticks": 18096
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 27730,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 65146,
+        "peak": 166877,
+        "ticks": 27729
+      },
+      {
+        "events": {},
+        "guards": 6949,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 140495,
+        "peak": 173065,
+        "ticks": 6948
+      }
+    ],
+    "label": "c121-burst-s1-03",
+    "results": "8b1931d7bfd1d1bd316d6aafb824e6cbbbe4375518c186b5b31abbaea86c257e",
+    "run": "m3-c121-burst-s1-03-20261231T000401972756Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "FIRE_MARGIN": 55,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "75c59a8f97e4a40e42916133de235064107f43a599aaf73caaa753da3a5a32e4",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 140495,
+      "mirror_wins": 0,
+      "peak": 190002,
+      "ticks": 180553,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15238,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 85034,
+        "peak": 180676,
+        "ticks": 15237
+      },
+      {
+        "events": {},
+        "guards": 8633,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 98395,
+        "peak": 143215,
+        "ticks": 8632
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15883,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 97853,
+        "peak": 153520,
+        "ticks": 15882
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15950,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 91872,
+        "peak": 190002,
+        "ticks": 15949
+      },
+      {
+        "events": {},
+        "guards": 7480,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 130452,
+        "peak": 172169,
+        "ticks": 7479
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20438,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 79442,
+        "peak": 176581,
+        "ticks": 20437
+      },
+      {
+        "events": {},
+        "guards": 8470,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135419,
+        "peak": 174319,
+        "ticks": 8469
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11027,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 113393,
+        "peak": 171041,
+        "ticks": 11026
+      },
+      {
+        "events": {},
+        "guards": 8984,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108104,
+        "peak": 164595,
+        "ticks": 8983
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18993,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 99036,
+        "peak": 146912,
+        "ticks": 18992
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 32289,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 58014,
+        "peak": 166796,
+        "ticks": 32288
+      },
+      {
+        "events": {},
+        "guards": 8398,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 134213,
+        "peak": 173065,
+        "ticks": 8397
+      }
+    ],
+    "label": "c121-burst-s1-04",
+    "results": "81ab4e18fbb0074b964f40b12cd6541d939d9619326bf54b9617d5099939241d",
+    "run": "m3-c121-burst-s1-04-20261231T000649378969Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "FIRE_MARGIN": 65,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "4969d863c362cd3ae2c3888a62fdeb54e11cf4502e2f0d72af28c45cdbd10746",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135419,
+      "mirror_wins": 0,
+      "peak": 190002,
+      "ticks": 171771,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13739,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 100755,
+        "peak": 180676,
+        "ticks": 13738
+      },
+      {
+        "events": {},
+        "guards": 8858,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 94155,
+        "peak": 153584,
+        "ticks": 8857
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13132,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 104511,
+        "peak": 152478,
+        "ticks": 13131
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15520,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 91443,
+        "peak": 191492,
+        "ticks": 15519
+      },
+      {
+        "events": {},
+        "guards": 7730,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 128888,
+        "peak": 172169,
+        "ticks": 7729
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 26367,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 70394,
+        "peak": 176581,
+        "ticks": 26366
+      },
+      {
+        "events": {},
+        "guards": 8646,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 134928,
+        "peak": 174319,
+        "ticks": 8645
+      },
+      {
+        "events": {},
+        "guards": 9918,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 115241,
+        "peak": 171041,
+        "ticks": 9917
+      },
+      {
+        "events": {},
+        "guards": 8592,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 109288,
+        "peak": 164595,
+        "ticks": 8591
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19259,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94153,
+        "peak": 146912,
+        "ticks": 19258
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 22214,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 59895,
+        "peak": 170755,
+        "ticks": 22213
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139549,
+        "peak": 173065,
+        "ticks": 7389
+      }
+    ],
+    "label": "c121-burst-s1-05",
+    "results": "633fee46afb54ae22bb710628acc4b0c0b24e0e1d73df9cbbf4e6f398a6d712d",
+    "run": "m3-c121-burst-s1-05-20261231T000900677173Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "FIRE_MARGIN": 85,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "4ccdf07292278a1ec7fa723b97c93470d80f53a13ed22b229dd12f96c504db8f",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139549,
+      "mirror_wins": 0,
+      "peak": 191492,
+      "ticks": 161353,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16174,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 92655,
+        "peak": 180676,
+        "ticks": 16173
+      },
+      {
+        "events": {},
+        "guards": 8829,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 96123,
+        "peak": 153389,
+        "ticks": 8828
+      },
+      {
+        "events": {},
+        "guards": 11242,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 110294,
+        "peak": 151914,
+        "ticks": 11241
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18074,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 82304,
+        "peak": 193106,
+        "ticks": 18073
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 124730,
+        "peak": 172146,
+        "ticks": 8655
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21344,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 75235,
+        "peak": 178717,
+        "ticks": 21343
+      },
+      {
+        "events": {},
+        "guards": 8677,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8676
+      },
+      {
+        "events": {},
+        "guards": 9289,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 118611,
+        "peak": 171041,
+        "ticks": 9288
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13301,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 101661,
+        "peak": 164595,
+        "ticks": 13300
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18467,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 99190,
+        "peak": 146912,
+        "ticks": 18466
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18565,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 58028,
+        "peak": 169989,
+        "ticks": 18564
+      },
+      {
+        "events": {},
+        "guards": 7281,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139367,
+        "peak": 173065,
+        "ticks": 7280
+      }
+    ],
+    "label": "c121-burst-s1-06",
+    "results": "eb6dc043b77d57c0075b3eebab9ec241a1bb834f78001a65210a2341fcbbd27c",
+    "run": "m3-c121-burst-s1-06-20261231T001118633891Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "FIRE_MARGIN": 100,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "2e308e104fa0898e3d11cec345aeabc222c9840e6a5fb9f5feb81253c69c8313",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139367,
+      "mirror_wins": 0,
+      "peak": 193106,
+      "ticks": 159887,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19517,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 78447,
+        "peak": 180689,
+        "ticks": 19516
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19942,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 90494,
+        "peak": 152749,
+        "ticks": 19941
+      },
+      {
+        "events": {},
+        "guards": 10432,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 109629,
+        "peak": 157498,
+        "ticks": 10431
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17836,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 82286,
+        "peak": 195783,
+        "ticks": 17835
+      },
+      {
+        "events": {},
+        "guards": 7887,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 129606,
+        "peak": 172146,
+        "ticks": 7886
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20513,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76488,
+        "peak": 178717,
+        "ticks": 20512
+      },
+      {
+        "events": {},
+        "guards": 8787,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135039,
+        "peak": 174303,
+        "ticks": 8786
+      },
+      {
+        "events": {},
+        "guards": 11060,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 112179,
+        "peak": 171041,
+        "ticks": 11059
+      },
+      {
+        "events": {},
+        "guards": 8719,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108104,
+        "peak": 164595,
+        "ticks": 8718
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20863,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 88692,
+        "peak": 146912,
+        "ticks": 20862
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17554,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 55731,
+        "peak": 171180,
+        "ticks": 17553
+      },
+      {
+        "events": {},
+        "guards": 7058,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139739,
+        "peak": 173065,
+        "ticks": 7057
+      }
+    ],
+    "label": "c121-burst-s1-07",
+    "results": "4033abbfc058e11cb5ff906a2a0ff93b03a37429716fc46a57c3a8e9c859420a",
+    "run": "m3-c121-burst-s1-07-20261231T001336662410Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "FIRE_MARGIN": 125,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "089eb3e20a26d23709e03077fbc4c64f3d69acaf7f5d42b6aded183175e1baf4",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139739,
+      "mirror_wins": 0,
+      "peak": 195783,
+      "ticks": 170156,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14361,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 86821,
+        "peak": 180673,
+        "ticks": 14360
+      },
+      {
+        "events": {},
+        "guards": 8715,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 97948,
+        "peak": 156266,
+        "ticks": 8714
+      },
+      {
+        "events": {},
+        "guards": 13972,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 102456,
+        "peak": 152475,
+        "ticks": 13971
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19578,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 80320,
+        "peak": 196497,
+        "ticks": 19577
+      },
+      {
+        "events": {},
+        "guards": 7644,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 129641,
+        "peak": 172146,
+        "ticks": 7643
+      },
+      {
+        "events": {},
+        "guards": 14453,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 87694,
+        "peak": 171795,
+        "ticks": 14452
+      },
+      {
+        "events": {},
+        "guards": 8708,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135923,
+        "peak": 174856,
+        "ticks": 8707
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS052",
+        "outcome": "timeout",
+        "p99": 72990,
+        "peak": 171041,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 9182,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108916,
+        "peak": 164579,
+        "ticks": 9181
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19690,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 91324,
+        "peak": 146912,
+        "ticks": 19689
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20882,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 55308,
+        "peak": 170007,
+        "ticks": 20881
+      },
+      {
+        "events": {},
+        "guards": 7787,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139049,
+        "peak": 173065,
+        "ticks": 7786
+      }
+    ],
+    "label": "c121-burst-s1-08",
+    "results": "c72fb7a8623214155e3d2e83aa840e94913ae3eec694806f876c445e83e563fa",
+    "run": "m3-c121-burst-s1-08-20261231T001601865481Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "FIRE_MARGIN": 160,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "479e2fdd664629f58885d4f2bd53cb6e144afb893e383a04a1946430943b2d71",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "timeout": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139049,
+      "mirror_wins": 0,
+      "peak": 196497,
+      "ticks": 184961,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13463,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 103912,
+        "peak": 170349,
+        "ticks": 13462
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13678,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 83510,
+        "peak": 158755,
+        "ticks": 13677
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13084,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 99127,
+        "peak": 154664,
+        "ticks": 13083
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17370,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 80379,
+        "peak": 175434,
+        "ticks": 17369
+      },
+      {
+        "events": {},
+        "guards": 8482,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 122744,
+        "peak": 163373,
+        "ticks": 8481
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23109,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 72355,
+        "peak": 173812,
+        "ticks": 23108
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13133,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 104008,
+        "peak": 167271,
+        "ticks": 13132
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17570,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90640,
+        "peak": 163947,
+        "ticks": 17569
+      },
+      {
+        "events": {},
+        "guards": 7850,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 114932,
+        "peak": 163845,
+        "ticks": 7849
+      },
+      {
+        "events": {},
+        "guards": 8895,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 115932,
+        "peak": 145581,
+        "ticks": 8894
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20357,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 53137,
+        "peak": 167380,
+        "ticks": 20356
+      },
+      {
+        "events": {},
+        "guards": 9773,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 129937,
+        "peak": 172062,
+        "ticks": 9772
+      }
+    ],
+    "label": "c121-burst-s1-09",
+    "results": "2f8ba855aa037a171858ba8a475211d73c6472deaf6ff72fcb47928ea287ff2a",
+    "run": "m3-c121-burst-s1-09-20261231T001823291852Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 0,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "e013279fd6ba249b9c4280bc30cce981cbfca61a63d4cca74de02f5aef7ab4ec",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 129937,
+      "mirror_wins": 0,
+      "peak": 175434,
+      "ticks": 166752,
+      "total": 12,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13961,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 96289,
+        "peak": 172264,
+        "ticks": 13960
+      },
+      {
+        "events": {},
+        "guards": 8191,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 102936,
+        "peak": 161109,
+        "ticks": 8190
+      },
+      {
+        "events": {},
+        "guards": 10402,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 111005,
+        "peak": 151042,
+        "ticks": 10401
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17286,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 81305,
+        "peak": 177539,
+        "ticks": 17285
+      },
+      {
+        "events": {},
+        "guards": 7176,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 157725,
+        "ticks": 7175
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17941,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 74129,
+        "peak": 173521,
+        "ticks": 17940
+      },
+      {
+        "events": {},
+        "guards": 8331,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135551,
+        "peak": 168107,
+        "ticks": 8330
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17287,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 101344,
+        "peak": 163947,
+        "ticks": 17286
+      },
+      {
+        "events": {},
+        "guards": 8275,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 110319,
+        "peak": 160913,
+        "ticks": 8274
+      },
+      {
+        "events": {},
+        "guards": 9681,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 112882,
+        "peak": 145118,
+        "ticks": 9680
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 14470,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 64484,
+        "peak": 162332,
+        "ticks": 14469
+      },
+      {
+        "events": {},
+        "guards": 6512,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139791,
+        "peak": 172062,
+        "ticks": 6511
+      }
+    ],
+    "label": "c121-burst-s1-10",
+    "results": "0b519cdf732986513b5e50342a25b3318bbc8486036318d7ad6283b2b6442d5b",
+    "run": "m3-c121-burst-s1-10-20261231T002050847449Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 2,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "fd390ed3f90de54c448355ae86697192763faf10be91235705a88de163898093",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139791,
+      "mirror_wins": 0,
+      "peak": 177539,
+      "ticks": 139501,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14440,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 87621,
+        "peak": 178239,
+        "ticks": 14439
+      },
+      {
+        "events": {},
+        "guards": 8343,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100119,
+        "peak": 152005,
+        "ticks": 8342
+      },
+      {
+        "events": {},
+        "guards": 11722,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103935,
+        "peak": 154903,
+        "ticks": 11721
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15249,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 94054,
+        "peak": 185228,
+        "ticks": 15248
+      },
+      {
+        "events": {},
+        "guards": 7549,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 120407,
+        "peak": 161441,
+        "ticks": 7548
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18479,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 69842,
+        "peak": 178841,
+        "ticks": 18478
+      },
+      {
+        "events": {},
+        "guards": 8320,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 136710,
+        "peak": 170783,
+        "ticks": 8319
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19915,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 103225,
+        "peak": 165730,
+        "ticks": 19914
+      },
+      {
+        "events": {},
+        "guards": 8195,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 122141,
+        "peak": 163537,
+        "ticks": 8194
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17311,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 96619,
+        "peak": 145097,
+        "ticks": 17310
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22927,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 53141,
+        "peak": 163856,
+        "ticks": 22926
+      },
+      {
+        "events": {},
+        "guards": 7501,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 138155,
+        "peak": 172062,
+        "ticks": 7500
+      }
+    ],
+    "label": "c121-burst-s1-11",
+    "results": "24d6ab87d7bee882eee1e2aaac710eb48e709378837c3ef0c4e0aa58b690be69",
+    "run": "m3-c121-burst-s1-11-20261231T002303149705Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 4,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "8f1fb123e9ea1f860fbe4b16de7af2170c10b349d6e19a94cd100942da02d0b9",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138155,
+      "mirror_wins": 0,
+      "peak": 185228,
+      "ticks": 159939,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14483,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 86781,
+        "peak": 180288,
+        "ticks": 14482
+      },
+      {
+        "events": {},
+        "guards": 13372,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 97151,
+        "peak": 154122,
+        "ticks": 13371
+      },
+      {
+        "events": {},
+        "guards": 16222,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 92988,
+        "peak": 154386,
+        "ticks": 16221
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18404,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 90100,
+        "peak": 187648,
+        "ticks": 18403
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19216,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 84470,
+        "peak": 177790,
+        "ticks": 19215
+      },
+      {
+        "events": {},
+        "guards": 9082,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 105612,
+        "peak": 193101,
+        "ticks": 9081
+      },
+      {
+        "events": {},
+        "guards": 9876,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 131989,
+        "peak": 175260,
+        "ticks": 9875
+      },
+      {
+        "events": {},
+        "guards": 8714,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 118618,
+        "peak": 171544,
+        "ticks": 8713
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15778,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 108919,
+        "peak": 170242,
+        "ticks": 15777
+      },
+      {
+        "events": {},
+        "guards": 8337,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 119895,
+        "peak": 155137,
+        "ticks": 8336
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 30503,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 63938,
+        "peak": 171014,
+        "ticks": 30502
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 21741,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 60268,
+        "peak": 173604,
+        "ticks": 21740
+      }
+    ],
+    "label": "c121-burst-s1-12",
+    "results": "8d0ac38c120605a2ee4207b9dacc7e8861ac979c141a7d47218028fe4a5dddc5",
+    "run": "m3-c121-burst-s1-12-20261231T002522024484Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 8,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "6c4be4ed859e9490db8698c19fbb9a9631a90ad75fa095743689ac556503bd58",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 131989,
+      "mirror_wins": 0,
+      "peak": 193101,
+      "ticks": 185716,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18841,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83851,
+        "peak": 179594,
+        "ticks": 18840
+      },
+      {
+        "events": {},
+        "guards": 9279,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100284,
+        "peak": 171822,
+        "ticks": 9278
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23097,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 90498,
+        "peak": 164227,
+        "ticks": 23096
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15281,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 92305,
+        "peak": 186197,
+        "ticks": 15280
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17330,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 84557,
+        "peak": 175402,
+        "ticks": 17329
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16544,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 89370,
+        "peak": 195822,
+        "ticks": 16543
+      },
+      {
+        "events": {},
+        "guards": 9961,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135272,
+        "peak": 175435,
+        "ticks": 9960
+      },
+      {
+        "events": {},
+        "guards": 10213,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 116558,
+        "peak": 171489,
+        "ticks": 10212
+      },
+      {
+        "events": {},
+        "guards": 8679,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 109865,
+        "peak": 169651,
+        "ticks": 8678
+      },
+      {
+        "events": {},
+        "guards": 9760,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 115097,
+        "peak": 157921,
+        "ticks": 9759
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21315,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 56553,
+        "peak": 168270,
+        "ticks": 21314
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 30838,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 71192,
+        "peak": 173881,
+        "ticks": 30837
+      }
+    ],
+    "label": "c121-burst-s1-13",
+    "results": "4c6cd4180ce9129090f737f73945b76959c34c59729ee1d02e21f038642c5ccd",
+    "run": "m3-c121-burst-s1-13-20261231T002803120146Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 10,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "f0ac110a778b22a120bffbe2c223a3dc4bb57246c4418e930101a8e72cda557a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135272,
+      "mirror_wins": 0,
+      "peak": 195822,
+      "ticks": 191126,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16725,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 81047,
+        "peak": 187896,
+        "ticks": 16724
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19554,
+        "key": "YS004",
+        "outcome": "loss",
+        "p99": 97156,
+        "peak": 147930,
+        "ticks": 19553
+      },
+      {
+        "events": {},
+        "guards": 11392,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 109818,
+        "peak": 161119,
+        "ticks": 11391
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16116,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 81939,
+        "peak": 185166,
+        "ticks": 16115
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17588,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 67110,
+        "peak": 167593,
+        "ticks": 17587
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17560,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 73682,
+        "peak": 193096,
+        "ticks": 17559
+      },
+      {
+        "events": {},
+        "guards": 9003,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 139707,
+        "peak": 181166,
+        "ticks": 9002
+      },
+      {
+        "events": {},
+        "guards": 10056,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 130870,
+        "peak": 173379,
+        "ticks": 10055
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23847,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 94498,
+        "peak": 176873,
+        "ticks": 23846
+      },
+      {
+        "events": {},
+        "guards": 10136,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 110578,
+        "peak": 160653,
+        "ticks": 10135
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20713,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 58302,
+        "peak": 178746,
+        "ticks": 20712
+      },
+      {
+        "events": {},
+        "guards": 7939,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 137585,
+        "peak": 174614,
+        "ticks": 7938
+      }
+    ],
+    "label": "c121-burst-s1-14",
+    "results": "ac490c2188509505a3e04788fa7163ccd599aa0f9799b56bc4ca6ff38edd08b5",
+    "run": "m3-c121-burst-s1-14-20261231T003052189507Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 14,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "4a07e54f4f8852565e558c3fa98f35fa0cc4aedf6d35c4bf217a267dc595fcca",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139707,
+      "mirror_wins": 0,
+      "peak": 193096,
+      "ticks": 180617,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14773,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 87845,
+        "peak": 180676,
+        "ticks": 14772
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 11302,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 153330,
+        "ticks": 11301
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21339,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 75996,
+        "peak": 176581,
+        "ticks": 21338
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108072,
+        "peak": 164595,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94584,
+        "peak": 146912,
+        "ticks": 19770
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 62918,
+        "peak": 166780,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139042,
+        "peak": 173065,
+        "ticks": 7389
+      }
+    ],
+    "label": "c121-burst-s1-15",
+    "results": "5d3a851c00520ee8c0b918e829910016ddf680b6b5c456025b4504af23e85449",
+    "run": "m3-c121-burst-s1-15-20261231T003320163672Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 2,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "9960b6ceb0b45957d4dca9efc61f024da87a89f6324125b7ac93995d2527bfe1",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139042,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 169306,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14246,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 88181,
+        "peak": 180676,
+        "ticks": 14245
+      },
+      {
+        "events": {},
+        "guards": 9105,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95133,
+        "peak": 142423,
+        "ticks": 9104
+      },
+      {
+        "events": {},
+        "guards": 11812,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 153330,
+        "ticks": 11811
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23224,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 78964,
+        "peak": 176581,
+        "ticks": 23223
+      },
+      {
+        "events": {},
+        "guards": 8807,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 134474,
+        "peak": 174319,
+        "ticks": 8806
+      },
+      {
+        "events": {},
+        "guards": 10895,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 113311,
+        "peak": 171041,
+        "ticks": 10894
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13834,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 98498,
+        "peak": 164595,
+        "ticks": 13833
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19687,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 99575,
+        "peak": 146912,
+        "ticks": 19686
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 62918,
+        "peak": 166780,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7832,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 138286,
+        "peak": 173065,
+        "ticks": 7831
+      }
+    ],
+    "label": "c121-burst-s1-16",
+    "results": "1c00db7cfc0afa03846ddf12f45697c0d070102b793352c455e2213274dcef9d",
+    "run": "m3-c121-burst-s1-16-20261231T003547367262Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 3,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "21e546bdbcc0f47bdd4a6970ff99faac68239cb67d5d0e9aaf8c6183396c16af",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138286,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 164799,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18004,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83741,
+        "peak": 179981,
+        "ticks": 18003
+      },
+      {
+        "events": {},
+        "guards": 8451,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 101669,
+        "peak": 138415,
+        "ticks": 8450
+      },
+      {
+        "events": {},
+        "guards": 10552,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 111755,
+        "peak": 154559,
+        "ticks": 10551
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18821,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 87785,
+        "peak": 200367,
+        "ticks": 18820
+      },
+      {
+        "events": {},
+        "guards": 8355,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 124854,
+        "peak": 171240,
+        "ticks": 8354
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16569,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 77654,
+        "peak": 177135,
+        "ticks": 16568
+      },
+      {
+        "events": {},
+        "guards": 8693,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174873,
+        "ticks": 8692
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19948,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 101336,
+        "peak": 171116,
+        "ticks": 19947
+      },
+      {
+        "events": {},
+        "guards": 9147,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108737,
+        "peak": 165649,
+        "ticks": 9146
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18564,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 92979,
+        "peak": 147312,
+        "ticks": 18563
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 25087,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 59064,
+        "peak": 166780,
+        "ticks": 25086
+      },
+      {
+        "events": {},
+        "guards": 6949,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139042,
+        "peak": 173065,
+        "ticks": 6948
+      }
+    ],
+    "label": "c121-burst-s1-17",
+    "results": "15ea5adeef9ca69f670b068579b8d0060444d9a94e0aa5a693da9394fa5a989a",
+    "run": "m3-c121-burst-s1-17-20261231T003832915883Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 4,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "abaeeaa016c90f5195a2b7df3c377120b735828e95530e2c794dedea73c1afba",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139042,
+      "mirror_wins": 0,
+      "peak": 200367,
+      "ticks": 169128,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13634,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 102736,
+        "peak": 180297,
+        "ticks": 13633
+      },
+      {
+        "events": {},
+        "guards": 9069,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 94113,
+        "peak": 142423,
+        "ticks": 9068
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15181,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 102623,
+        "peak": 153330,
+        "ticks": 15180
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17970,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 83219,
+        "peak": 185884,
+        "ticks": 17969
+      },
+      {
+        "events": {},
+        "guards": 7606,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 129606,
+        "peak": 172169,
+        "ticks": 7605
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21550,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76488,
+        "peak": 176581,
+        "ticks": 21549
+      },
+      {
+        "events": {},
+        "guards": 8498,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135272,
+        "peak": 174319,
+        "ticks": 8497
+      },
+      {
+        "events": {},
+        "guards": 9408,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 118615,
+        "peak": 171041,
+        "ticks": 9407
+      },
+      {
+        "events": {},
+        "guards": 8990,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108072,
+        "peak": 164595,
+        "ticks": 8989
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19691,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 102849,
+        "peak": 146912,
+        "ticks": 19690
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18474,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 64220,
+        "peak": 172669,
+        "ticks": 18473
+      },
+      {
+        "events": {},
+        "guards": 7624,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 133800,
+        "peak": 174438,
+        "ticks": 7623
+      }
+    ],
+    "label": "c121-burst-s1-18",
+    "results": "62c2a2dadb3088aa9e35231837edde0a98e8a3e708984ce5ed34923aa681dc6b",
+    "run": "m3-c121-burst-s1-18-20261231T004103414928Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 6,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "9832d67b561722c5fdadc26deae824b030fd0e8d3aa72751e59f749dc17862f5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135272,
+      "mirror_wins": 0,
+      "peak": 185884,
+      "ticks": 157683,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14773,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 87845,
+        "peak": 180676,
+        "ticks": 14772
+      },
+      {
+        "events": {},
+        "guards": 8651,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 96420,
+        "peak": 142423,
+        "ticks": 8650
+      },
+      {
+        "events": {},
+        "guards": 13462,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 102927,
+        "peak": 153330,
+        "ticks": 13461
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16063,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 80602,
+        "peak": 176581,
+        "ticks": 16062
+      },
+      {
+        "events": {},
+        "guards": 8598,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8597
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 12949,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 114452,
+        "peak": 171041,
+        "ticks": 12948
+      },
+      {
+        "events": {},
+        "guards": 8866,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108072,
+        "peak": 164595,
+        "ticks": 8865
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94584,
+        "peak": 146912,
+        "ticks": 19770
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 62918,
+        "peak": 166780,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139042,
+        "peak": 173065,
+        "ticks": 7389
+      }
+    ],
+    "label": "c121-burst-s1-19",
+    "results": "9a7c684a6f5f5851e58d078daf7bbb0e645a507f6a864eef02c026c3f53d400a",
+    "run": "m3-c121-burst-s1-19-20261231T004328920770Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 7,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "0021da180adc5501a5c1f5b54c19cbfb38e180cec6cf71a18724039d80b9ac87",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139042,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 155880,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16100,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 94245,
+        "peak": 168835,
+        "ticks": 16099
+      },
+      {
+        "events": {},
+        "guards": 8687,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100036,
+        "peak": 144008,
+        "ticks": 8686
+      },
+      {
+        "events": {},
+        "guards": 10942,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 107226,
+        "peak": 155116,
+        "ticks": 10941
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15514,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 85286,
+        "peak": 203433,
+        "ticks": 15513
+      },
+      {
+        "events": {},
+        "guards": 8416,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 109367,
+        "peak": 165616,
+        "ticks": 8415
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17253,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 75718,
+        "peak": 183162,
+        "ticks": 17252
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13188,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 87577,
+        "peak": 167952,
+        "ticks": 13187
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20322,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 96954,
+        "peak": 166299,
+        "ticks": 20321
+      },
+      {
+        "events": {},
+        "guards": 8602,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 112908,
+        "peak": 168533,
+        "ticks": 8601
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20788,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 98390,
+        "peak": 148333,
+        "ticks": 20787
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 16659,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 71306,
+        "peak": 165177,
+        "ticks": 16658
+      },
+      {
+        "events": {},
+        "guards": 7990,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 130060,
+        "peak": 170735,
+        "ticks": 7989
+      }
+    ],
+    "label": "c121-burst-s1-20",
+    "results": "d0bc5fd61a69d25245a84bf7bb7330facfe9d340c2879ba71672ece16579967e",
+    "run": "m3-c121-burst-s1-20-20261231T004613604236Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 7,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "0923cacab06a52b0a309a8bfdff99e226b25cb74eabcfa90472d0daef05988e8",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 130060,
+      "mirror_wins": 0,
+      "peak": 203433,
+      "ticks": 164449,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17484,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 84837,
+        "peak": 182761,
+        "ticks": 17483
+      },
+      {
+        "events": {},
+        "guards": 8491,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 102121,
+        "peak": 143023,
+        "ticks": 8490
+      },
+      {
+        "events": {},
+        "guards": 10792,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 108166,
+        "peak": 155232,
+        "ticks": 10791
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18622,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 87626,
+        "peak": 189959,
+        "ticks": 18621
+      },
+      {
+        "events": {},
+        "guards": 10204,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 100268,
+        "peak": 172705,
+        "ticks": 10203
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19526,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 84037,
+        "peak": 191954,
+        "ticks": 19525
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22384,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 83761,
+        "peak": 180746,
+        "ticks": 22383
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21523,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 94801,
+        "peak": 152982,
+        "ticks": 21522
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS053",
+        "outcome": "timeout",
+        "p99": 62595,
+        "peak": 164231,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 9310,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 116380,
+        "peak": 154483,
+        "ticks": 9309
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13272,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 64220,
+        "peak": 159999,
+        "ticks": 13271
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 138286,
+        "peak": 173573,
+        "ticks": 7389
+      }
+    ],
+    "label": "c121-burst-s1-21",
+    "results": "a562be4aed2c53c6170af27ade3677b270111cf3a913f5bf78b2ed51e55618c0",
+    "run": "m3-c121-burst-s1-21-20261231T004851174319Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 9,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "4514447f20f1e52e87f4347ab99fb69bcb3ec3adb0a2e88d4b94b35f434d3bab",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "timeout": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138286,
+      "mirror_wins": 0,
+      "peak": 191954,
+      "ticks": 198987,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14727,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 84931,
+        "peak": 181701,
+        "ticks": 14726
+      },
+      {
+        "events": {},
+        "guards": 8757,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 102484,
+        "peak": 163426,
+        "ticks": 8756
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS005",
+        "outcome": "timeout",
+        "p99": 58486,
+        "peak": 159871,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20234,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 83980,
+        "peak": 193310,
+        "ticks": 20233
+      },
+      {
+        "events": {},
+        "guards": 7726,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 122887,
+        "peak": 171376,
+        "ticks": 7725
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22630,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76836,
+        "peak": 181165,
+        "ticks": 22629
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21234,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 95249,
+        "peak": 163943,
+        "ticks": 21233
+      },
+      {
+        "events": {},
+        "guards": 8495,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 109746,
+        "peak": 171413,
+        "ticks": 8494
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11090,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 112486,
+        "peak": 156452,
+        "ticks": 11089
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 32311,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 66217,
+        "peak": 164843,
+        "ticks": 32310
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 33569,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 65387,
+        "peak": 165072,
+        "ticks": 33568
+      }
+    ],
+    "label": "c121-burst-s1-22",
+    "results": "671f9366e541b42d3c84cfb3c348f1095701fdff50af92ff32d1779417a21c4a",
+    "run": "m3-c121-burst-s1-22-20261231T005207383300Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 13,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "9d19e944416c6018e52e2eb7247cec530eaeb9c0d4ca6aaeba8ab2a73fd9e5b7",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "timeout": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135233,
+      "mirror_wins": 0,
+      "peak": 193310,
+      "ticks": 229397,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13782,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 99948,
+        "peak": 182362,
+        "ticks": 13781
+      },
+      {
+        "events": {},
+        "guards": 9140,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 98638,
+        "peak": 155785,
+        "ticks": 9139
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16012,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 94545,
+        "peak": 161694,
+        "ticks": 16011
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19385,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 83588,
+        "peak": 172793,
+        "ticks": 19384
+      },
+      {
+        "events": {},
+        "guards": 8020,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131582,
+        "peak": 168517,
+        "ticks": 8019
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27512,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 74804,
+        "peak": 172558,
+        "ticks": 27511
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18508,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 79553,
+        "peak": 160204,
+        "ticks": 18507
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18109,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 98237,
+        "peak": 167977,
+        "ticks": 18108
+      },
+      {
+        "events": {},
+        "guards": 8631,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 110660,
+        "peak": 161431,
+        "ticks": 8630
+      },
+      {
+        "events": {},
+        "guards": 11159,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 113535,
+        "peak": 151419,
+        "ticks": 11158
+      },
+      {
+        "events": {},
+        "guards": 8041,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 117012,
+        "peak": 166538,
+        "ticks": 8040
+      },
+      {
+        "events": {},
+        "guards": 7062,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139042,
+        "peak": 175850,
+        "ticks": 7061
+      }
+    ],
+    "label": "c121-burst-s1-23",
+    "results": "427cc38a02a501a8e72321b219d3946208c23c1dd99ede40b564f9d5987596cc",
+    "run": "m3-c121-burst-s1-23-20261231T005546802629Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 16,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "c32c7ba6ee71b4f9aaa0a49e1b531c45cc5aaa675e2b09b542b1617699635f12",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139042,
+      "mirror_wins": 0,
+      "peak": 182362,
+      "ticks": 165349,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13907,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 91988,
+        "peak": 183548,
+        "ticks": 13906
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 11302,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 153330,
+        "ticks": 11301
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21102,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76328,
+        "peak": 176581,
+        "ticks": 21101
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8276,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 109865,
+        "peak": 166496,
+        "ticks": 8275
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94584,
+        "peak": 146912,
+        "ticks": 19770
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15643,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 61668,
+        "peak": 168010,
+        "ticks": 15642
+      },
+      {
+        "events": {},
+        "guards": 7295,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139768,
+        "peak": 173315,
+        "ticks": 7294
+      }
+    ],
+    "label": "c121-burst-s1-24",
+    "results": "58529a7cd45ce058b188415fbf89a8bf5ab983b79d843aecee639132f8ada1f4",
+    "run": "m3-c121-burst-s1-24-20261231T005811211450Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "MUSTER_SHARE": 30,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "96481bb0d3739f4bf8696ef1ff4e76f175554dff6b6eada2f74b52a8ac5f8946",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139768,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 165128,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17324,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 80280,
+        "peak": 182156,
+        "ticks": 17323
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 11302,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 153330,
+        "ticks": 11301
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21102,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76328,
+        "peak": 176581,
+        "ticks": 21101
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108072,
+        "peak": 164595,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94584,
+        "peak": 146912,
+        "ticks": 19770
+      },
+      {
+        "events": {},
+        "guards": 8602,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 116525,
+        "peak": 177779,
+        "ticks": 8601
+      },
+      {
+        "events": {},
+        "guards": 8240,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 132427,
+        "peak": 172604,
+        "ticks": 8239
+      }
+    ],
+    "label": "c121-burst-s1-25",
+    "results": "9fdd489136582a2aa675f8e0a602fc2cd193f4260c6ae2c9c2950b93269a060b",
+    "run": "m3-c121-burst-s1-25-20261231T010022377870Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "MUSTER_SHARE": 60,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 25
+    },
+    "sha256": "448ac1f4fcfb5cf04135941ffd94afeb64ea221d2a7cc2663b89c41fae8c6995",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135233,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 163172,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8679,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 123981,
+        "peak": 168410,
+        "ticks": 8678
+      },
+      {
+        "events": {},
+        "guards": 8824,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100915,
+        "peak": 158043,
+        "ticks": 8823
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 29102,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 81750,
+        "peak": 151142,
+        "ticks": 29101
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15910,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 87970,
+        "peak": 174647,
+        "ticks": 15909
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18217,
+        "key": "YS039",
+        "outcome": "loss",
+        "p99": 77592,
+        "peak": 156488,
+        "ticks": 18216
+      },
+      {
+        "events": {},
+        "guards": 19406,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 77065,
+        "peak": 180958,
+        "ticks": 19405
+      },
+      {
+        "events": {},
+        "guards": 9513,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 132694,
+        "peak": 179348,
+        "ticks": 9512
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17742,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 98513,
+        "peak": 164535,
+        "ticks": 17741
+      },
+      {
+        "events": {},
+        "guards": 7774,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 111368,
+        "peak": 164301,
+        "ticks": 7773
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20607,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94153,
+        "peak": 147395,
+        "ticks": 20606
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24084,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 62104,
+        "peak": 156988,
+        "ticks": 24083
+      },
+      {
+        "events": {},
+        "guards": 6841,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 138289,
+        "peak": 172205,
+        "ticks": 6840
+      }
+    ],
+    "label": "c121-burst-s1-26",
+    "results": "ecd4af85529f77402772ad8c7f04b074b837239b6cd9509360de64d56c5a036b",
+    "run": "m3-c121-burst-s1-26-20261231T010242875698Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 24
+      },
+      "stage": 1,
+      "variant": 26
+    },
+    "sha256": "d1d75cd6c2c6372d17c06140e4af9fc4f8f798ef16c385f14a14060d6dc8c9de",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138289,
+      "mirror_wins": 0,
+      "peak": 180958,
+      "ticks": 186687,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15444,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 101284,
+        "peak": 173670,
+        "ticks": 15443
+      },
+      {
+        "events": {},
+        "guards": 8371,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 105209,
+        "peak": 140013,
+        "ticks": 8370
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22431,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 85017,
+        "peak": 163078,
+        "ticks": 22430
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18888,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 80271,
+        "peak": 193650,
+        "ticks": 18887
+      },
+      {
+        "events": {},
+        "guards": 7612,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 121986,
+        "peak": 168132,
+        "ticks": 7611
+      },
+      {
+        "events": {},
+        "guards": 26522,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 87073,
+        "peak": 190144,
+        "ticks": 26521
+      },
+      {
+        "events": {},
+        "guards": 9243,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 132995,
+        "peak": 176276,
+        "ticks": 9242
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21771,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 111627,
+        "peak": 167163,
+        "ticks": 21770
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15607,
+        "key": "YS053",
+        "outcome": "loss",
+        "p99": 109456,
+        "peak": 163017,
+        "ticks": 15606
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18397,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 101944,
+        "peak": 157499,
+        "ticks": 18396
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21091,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 63355,
+        "peak": 177145,
+        "ticks": 21090
+      },
+      {
+        "events": {},
+        "guards": 7170,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 137603,
+        "peak": 171754,
+        "ticks": 7169
+      }
+    ],
+    "label": "c121-burst-s1-27",
+    "results": "143f82d41af9ee33b7484bc298a734e94752be176e328bd803d3cf8ac6dd86e8",
+    "run": "m3-c121-burst-s1-27-20261231T010526126037Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 26
+      },
+      "stage": 1,
+      "variant": 27
+    },
+    "sha256": "a25ee5671cdfc371772fab9741afe6e62dfc028c9cf6c2792eb90da17bd2aa8d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 137603,
+      "mirror_wins": 0,
+      "peak": 193650,
+      "ticks": 192535,
+      "total": 12,
+      "wins": 4
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20321,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 102949,
+        "peak": 178666,
+        "ticks": 20320
+      },
+      {
+        "events": {},
+        "guards": 8115,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 101870,
+        "peak": 141174,
+        "ticks": 8114
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13782,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 99948,
+        "peak": 182362,
+        "ticks": 13781
+      },
+      {
+        "events": {},
+        "guards": 9140,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 98638,
+        "peak": 155785,
+        "ticks": 9139
+      },
+      {
+        "events": {},
+        "guards": 7806,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 128694,
+        "peak": 181291,
+        "ticks": 7805
+      },
+      {
+        "events": {},
+        "guards": 9866,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 93685,
+        "peak": 171433,
+        "ticks": 9865
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14283,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 102840,
+        "peak": 160663,
+        "ticks": 14282
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27678,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 98639,
+        "peak": 155769,
+        "ticks": 27677
+      },
+      {
+        "events": {},
+        "guards": 7394,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 122098,
+        "peak": 168953,
+        "ticks": 7393
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17740,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 109067,
+        "peak": 157763,
+        "ticks": 17739
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18508,
+        "key": "YS051",
+        "outcome": "loss",
+        "p99": 79553,
+        "peak": 160204,
+        "ticks": 18507
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18109,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 98237,
+        "peak": 167977,
+        "ticks": 18108
+      },
+      {
+        "events": {},
+        "guards": 9927,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 122367,
+        "peak": 162144,
+        "ticks": 9926
+      },
+      {
+        "events": {},
+        "guards": 7627,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 103794,
+        "peak": 156400,
+        "ticks": 7626
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17347,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 63570,
+        "peak": 146945,
+        "ticks": 17346
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27335,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 78654,
+        "peak": 156659,
+        "ticks": 27334
+      }
+    ],
+    "label": "c121-burst-s2-23",
+    "results": "3bb195583b34f0eff63bbe4d728b459c38820076ea2df576522ca7d69c3e57b2",
+    "run": "m3-c121-burst-s2-23-20261231T010819643921Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 16,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 2,
+      "variant": 23
+    },
+    "sha256": "c32c7ba6ee71b4f9aaa0a49e1b531c45cc5aaa675e2b09b542b1617699635f12",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 128694,
+      "mirror_wins": 0,
+      "peak": 182362,
+      "ticks": 234962,
+      "total": 16,
+      "wins": 7
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8853,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 123482,
+        "peak": 165662,
+        "ticks": 8852
+      },
+      {
+        "events": {},
+        "guards": 8490,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 102897,
+        "peak": 142909,
+        "ticks": 8489
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13961,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 96289,
+        "peak": 172264,
+        "ticks": 13960
+      },
+      {
+        "events": {},
+        "guards": 8191,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 102936,
+        "peak": 161109,
+        "ticks": 8190
+      },
+      {
+        "events": {},
+        "guards": 7056,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 121445,
+        "peak": 161178,
+        "ticks": 7055
+      },
+      {
+        "events": {},
+        "guards": 8616,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 93433,
+        "peak": 164529,
+        "ticks": 8615
+      },
+      {
+        "events": {},
+        "guards": 8620,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 125463,
+        "peak": 165970,
+        "ticks": 8619
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23404,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 84908,
+        "peak": 157486,
+        "ticks": 23403
+      },
+      {
+        "events": {},
+        "guards": 8401,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 114635,
+        "peak": 159525,
+        "ticks": 8400
+      },
+      {
+        "events": {},
+        "guards": 8662,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 114324,
+        "peak": 158499,
+        "ticks": 8661
+      },
+      {
+        "events": {},
+        "guards": 8331,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135551,
+        "peak": 168107,
+        "ticks": 8330
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17287,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 101344,
+        "peak": 163947,
+        "ticks": 17286
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 25546,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 55901,
+        "peak": 169039,
+        "ticks": 25545
+      },
+      {
+        "events": {},
+        "guards": 6870,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 109218,
+        "peak": 153985,
+        "ticks": 6869
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 26828,
+        "key": "YS087",
+        "outcome": "loss",
+        "p99": 76141,
+        "peak": 157806,
+        "ticks": 26827
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21131,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 71359,
+        "peak": 153570,
+        "ticks": 21130
+      }
+    ],
+    "label": "c121-burst-s2-10",
+    "results": "2b30d072a9d031b7dcde03e8fc12a1883fe9ebf3ca1bba31b6e01d157a79d8b9",
+    "run": "m3-c121-burst-s2-10-20261231T011144934668Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 2,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 2,
+      "variant": 10
+    },
+    "sha256": "fd390ed3f90de54c448355ae86697192763faf10be91235705a88de163898093",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135551,
+      "mirror_wins": 0,
+      "peak": 172264,
+      "ticks": 210231,
+      "total": 16,
+      "wins": 10
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 110418,
+        "peak": 170360,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 102060,
+        "peak": 157685,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17324,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 80280,
+        "peak": 182156,
+        "ticks": 17323
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 117269,
+        "peak": 168471,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 91934,
+        "peak": 170951,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 124673,
+        "peak": 168113,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 116579,
+        "peak": 159944,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 118790,
+        "peak": 154948,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 109934,
+        "peak": 158499,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 26882,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 72111,
+        "peak": 175217,
+        "ticks": 26881
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 106581,
+        "peak": 138772,
+        "ticks": 7295
+      },
+      {
+        "events": {},
+        "guards": 8104,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 119859,
+        "peak": 164404,
+        "ticks": 8103
+      },
+      {
+        "events": {},
+        "guards": 6701,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 126938,
+        "peak": 153570,
+        "ticks": 6700
+      }
+    ],
+    "label": "c121-burst-s2-25",
+    "results": "591d21be3b8104709953b1612aada791756bf598d2fd962d242df0cd8b41ede1",
+    "run": "m3-c121-burst-s2-25-20261231T011447382593Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "MUSTER_SHARE": 60,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 2,
+      "variant": 25
+    },
+    "sha256": "448ac1f4fcfb5cf04135941ffd94afeb64ea221d2a7cc2663b89c41fae8c6995",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135233,
+      "mirror_wins": 0,
+      "peak": 182156,
+      "ticks": 179737,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 110418,
+        "peak": 170360,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 102060,
+        "peak": 157685,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13907,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 91988,
+        "peak": 183548,
+        "ticks": 13906
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 117269,
+        "peak": 168471,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 91934,
+        "peak": 170951,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 124673,
+        "peak": 168113,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 116579,
+        "peak": 159944,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 118790,
+        "peak": 154948,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 109934,
+        "peak": 158499,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8459,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 126563,
+        "peak": 168531,
+        "ticks": 8458
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 106581,
+        "peak": 138772,
+        "ticks": 7295
+      },
+      {
+        "events": {},
+        "guards": 7086,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 123494,
+        "peak": 159691,
+        "ticks": 7085
+      },
+      {
+        "events": {},
+        "guards": 6701,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 126938,
+        "peak": 153570,
+        "ticks": 6700
+      }
+    ],
+    "label": "c121-burst-s2-24",
+    "results": "1fafe5761a18da3767320d7b3ce841b6dc8d25119e1b5bf9683c8ebc0b1980a5",
+    "run": "m3-c121-burst-s2-24-20261231T011753812099Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "MUSTER_SHARE": 30,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 2,
+      "variant": 24
+    },
+    "sha256": "96481bb0d3739f4bf8696ef1ff4e76f175554dff6b6eada2f74b52a8ac5f8946",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 14
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135233,
+      "mirror_wins": 0,
+      "peak": 183548,
+      "ticks": 156879,
+      "total": 16,
+      "wins": 14
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11272,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 118336,
+        "peak": 171404,
+        "ticks": 11271
+      },
+      {
+        "events": {},
+        "guards": 7830,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 117496,
+        "peak": 156639,
+        "ticks": 7829
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14361,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 86821,
+        "peak": 180673,
+        "ticks": 14360
+      },
+      {
+        "events": {},
+        "guards": 8715,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 97948,
+        "peak": 156266,
+        "ticks": 8714
+      },
+      {
+        "events": {},
+        "guards": 7313,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 115568,
+        "peak": 168471,
+        "ticks": 7312
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24524,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 75959,
+        "peak": 170951,
+        "ticks": 24523
+      },
+      {
+        "events": {},
+        "guards": 7685,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 129973,
+        "peak": 168634,
+        "ticks": 7684
+      },
+      {
+        "events": {},
+        "guards": 10117,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 110903,
+        "peak": 163551,
+        "ticks": 10116
+      },
+      {
+        "events": {},
+        "guards": 7926,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 118456,
+        "peak": 158166,
+        "ticks": 7925
+      },
+      {
+        "events": {},
+        "guards": 8993,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 113128,
+        "peak": 158499,
+        "ticks": 8992
+      },
+      {
+        "events": {},
+        "guards": 8708,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135923,
+        "peak": 174856,
+        "ticks": 8707
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS052",
+        "outcome": "timeout",
+        "p99": 72990,
+        "peak": 171041,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 7238,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 130280,
+        "peak": 170968,
+        "ticks": 7237
+      },
+      {
+        "events": {},
+        "guards": 7850,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 107784,
+        "peak": 138772,
+        "ticks": 7849
+      },
+      {
+        "events": {},
+        "guards": 7262,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 122128,
+        "peak": 160931,
+        "ticks": 7261
+      },
+      {
+        "events": {},
+        "guards": 6591,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 127644,
+        "peak": 153570,
+        "ticks": 6590
+      }
+    ],
+    "label": "c121-burst-s2-08",
+    "results": "4ef3ff063ff929856b8fe6399deed0da4b503d9317d3b243da54e5bf6e19bc3b",
+    "run": "m3-c121-burst-s2-08-20261231T012036859829Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "FIRE_MARGIN": 160,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 2,
+      "variant": 8
+    },
+    "sha256": "479e2fdd664629f58885d4f2bd53cb6e144afb893e383a04a1946430943b2d71",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135923,
+      "mirror_wins": 0,
+      "peak": 180673,
+      "ticks": 186370,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11182,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 125835,
+        "peak": 172867,
+        "ticks": 11181
+      },
+      {
+        "events": {},
+        "guards": 8127,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 108510,
+        "peak": 155982,
+        "ticks": 8126
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18841,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83851,
+        "peak": 179594,
+        "ticks": 18840
+      },
+      {
+        "events": {},
+        "guards": 9279,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100284,
+        "peak": 171822,
+        "ticks": 9278
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19287,
+        "key": "YS037",
+        "outcome": "loss",
+        "p99": 79840,
+        "peak": 172873,
+        "ticks": 19286
+      },
+      {
+        "events": {},
+        "guards": 9454,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 93443,
+        "peak": 183285,
+        "ticks": 9453
+      },
+      {
+        "events": {},
+        "guards": 9335,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 124156,
+        "peak": 174277,
+        "ticks": 9334
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 37734,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 79881,
+        "peak": 155949,
+        "ticks": 37733
+      },
+      {
+        "events": {},
+        "guards": 8224,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 114399,
+        "peak": 173314,
+        "ticks": 8223
+      },
+      {
+        "events": {},
+        "guards": 9467,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 121015,
+        "peak": 165874,
+        "ticks": 9466
+      },
+      {
+        "events": {},
+        "guards": 9961,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135272,
+        "peak": 175435,
+        "ticks": 9960
+      },
+      {
+        "events": {},
+        "guards": 10213,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 116558,
+        "peak": 171489,
+        "ticks": 10212
+      },
+      {
+        "events": {},
+        "guards": 7579,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 128687,
+        "peak": 173194,
+        "ticks": 7578
+      },
+      {
+        "events": {},
+        "guards": 7718,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 109400,
+        "peak": 167857,
+        "ticks": 7717
+      },
+      {
+        "events": {},
+        "guards": 8354,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 119859,
+        "peak": 162647,
+        "ticks": 8353
+      },
+      {
+        "events": {},
+        "guards": 8783,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 122674,
+        "peak": 153570,
+        "ticks": 8782
+      }
+    ],
+    "label": "c121-burst-s2-13",
+    "results": "0174e1b6c7e91ea011bdbc0c56125a868bb46039d8884300c1dfd4767c8e1344",
+    "run": "m3-c121-burst-s2-13-20261231T012413457317Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "RUN_UP": 10,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 2,
+      "variant": 13
+    },
+    "sha256": "f0ac110a778b22a120bffbe2c223a3dc4bb57246c4418e930101a8e72cda557a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135272,
+      "mirror_wins": 0,
+      "peak": 183285,
+      "ticks": 193522,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 110418,
+        "peak": 170360,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 102060,
+        "peak": 157685,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13907,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 91988,
+        "peak": 183548,
+        "ticks": 13906
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 11302,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 153330,
+        "ticks": 11301
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 9213,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 78062,
+        "peak": 156375,
+        "ticks": 9212
+      },
+      {
+        "events": {},
+        "guards": 7727,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 86026,
+        "peak": 162298,
+        "ticks": 7726
+      },
+      {
+        "events": {},
+        "guards": 7204,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 91113,
+        "peak": 164469,
+        "ticks": 7203
+      },
+      {
+        "events": {},
+        "guards": 7201,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 86190,
+        "peak": 156268,
+        "ticks": 7200
+      },
+      {
+        "events": {},
+        "guards": 7779,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 79547,
+        "peak": 160110,
+        "ticks": 7778
+      },
+      {
+        "events": {},
+        "guards": 6869,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 88015,
+        "peak": 151038,
+        "ticks": 6868
+      },
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 85399,
+        "peak": 171143,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 108107,
+        "peak": 172987,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 61838,
+        "peak": 161381,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90523,
+        "peak": 182813,
+        "ticks": 9348
+      },
+      {
+        "events": {},
+        "guards": 6756,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94337,
+        "peak": 170749,
+        "ticks": 6755
+      },
+      {
+        "events": {},
+        "guards": 6740,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 96292,
+        "peak": 172827,
+        "ticks": 6739
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 117269,
+        "peak": 168471,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 91934,
+        "peak": 170951,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21102,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76328,
+        "peak": 176581,
+        "ticks": 21101
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 124673,
+        "peak": 168113,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 116579,
+        "peak": 159944,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 118790,
+        "peak": 154948,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 109934,
+        "peak": 158499,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8276,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 109865,
+        "peak": 166496,
+        "ticks": 8275
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94584,
+        "peak": 146912,
+        "ticks": 19770
+      },
+      {
+        "events": {},
+        "guards": 7306,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 130853,
+        "peak": 177065,
+        "ticks": 7305
+      },
+      {
+        "events": {},
+        "guards": 10406,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 76049,
+        "peak": 155790,
+        "ticks": 10405
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 123431,
+        "peak": 159484,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 105427,
+        "peak": 146717,
+        "ticks": 7334
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 125186,
+        "peak": 177550,
+        "ticks": 7565
+      },
+      {
+        "events": {},
+        "guards": 8076,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 91953,
+        "peak": 148533,
+        "ticks": 8075
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75247,
+        "peak": 182464,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 117154,
+        "peak": 171751,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 11674,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 90544,
+        "peak": 178917,
+        "ticks": 11673
+      },
+      {
+        "events": {},
+        "guards": 7177,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 119283,
+        "peak": 169696,
+        "ticks": 7176
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 82267,
+        "peak": 169679,
+        "ticks": 7249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19864,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 68966,
+        "peak": 171328,
+        "ticks": 19863
+      },
+      {
+        "events": {},
+        "guards": 8459,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 126563,
+        "peak": 168531,
+        "ticks": 8458
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 106581,
+        "peak": 138772,
+        "ticks": 7295
+      },
+      {
+        "events": {},
+        "guards": 7086,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 123494,
+        "peak": 159691,
+        "ticks": 7085
+      },
+      {
+        "events": {},
+        "guards": 6701,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 126938,
+        "peak": 153570,
+        "ticks": 6700
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15643,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 61668,
+        "peak": 168010,
+        "ticks": 15642
+      },
+      {
+        "events": {},
+        "guards": 7295,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139768,
+        "peak": 173315,
+        "ticks": 7294
+      }
+    ],
+    "label": "c121-burst-s3-24",
+    "results": "77065c98a0428dcd03cc63c494c7e90aecd6fe38d0529ddf74fc2fc18f8d7f3d",
+    "run": "m3-c121-burst-s3-24-20261231T012721140809Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "MUSTER_SHARE": 30,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 3,
+      "variant": 24
+    },
+    "sha256": "96481bb0d3739f4bf8696ef1ff4e76f175554dff6b6eada2f74b52a8ac5f8946",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 40
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139768,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 501698,
+      "total": 48,
+      "wins": 40
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 11272,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 118336,
+        "peak": 171404,
+        "ticks": 11271
+      },
+      {
+        "events": {},
+        "guards": 7830,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 117496,
+        "peak": 156639,
+        "ticks": 7829
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14361,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 86821,
+        "peak": 180673,
+        "ticks": 14360
+      },
+      {
+        "events": {},
+        "guards": 8715,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 97948,
+        "peak": 156266,
+        "ticks": 8714
+      },
+      {
+        "events": {},
+        "guards": 13972,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 102456,
+        "peak": 152475,
+        "ticks": 13971
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19578,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 80320,
+        "peak": 196497,
+        "ticks": 19577
+      },
+      {
+        "events": {},
+        "guards": 9213,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 78062,
+        "peak": 156375,
+        "ticks": 9212
+      },
+      {
+        "events": {},
+        "guards": 7727,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 86026,
+        "peak": 162298,
+        "ticks": 7726
+      },
+      {
+        "events": {},
+        "guards": 7204,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 91113,
+        "peak": 164469,
+        "ticks": 7203
+      },
+      {
+        "events": {},
+        "guards": 7201,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 86190,
+        "peak": 156268,
+        "ticks": 7200
+      },
+      {
+        "events": {},
+        "guards": 7779,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 79547,
+        "peak": 160110,
+        "ticks": 7778
+      },
+      {
+        "events": {},
+        "guards": 6869,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 88015,
+        "peak": 151038,
+        "ticks": 6868
+      },
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 85399,
+        "peak": 171143,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 108107,
+        "peak": 172987,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 61838,
+        "peak": 161381,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90523,
+        "peak": 182813,
+        "ticks": 9348
+      },
+      {
+        "events": {},
+        "guards": 6756,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94337,
+        "peak": 170749,
+        "ticks": 6755
+      },
+      {
+        "events": {},
+        "guards": 6740,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 96292,
+        "peak": 172827,
+        "ticks": 6739
+      },
+      {
+        "events": {},
+        "guards": 7313,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 115568,
+        "peak": 168471,
+        "ticks": 7312
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24524,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 75959,
+        "peak": 170951,
+        "ticks": 24523
+      },
+      {
+        "events": {},
+        "guards": 7644,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 129641,
+        "peak": 172146,
+        "ticks": 7643
+      },
+      {
+        "events": {},
+        "guards": 14453,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 87694,
+        "peak": 171795,
+        "ticks": 14452
+      },
+      {
+        "events": {},
+        "guards": 7685,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 129973,
+        "peak": 168634,
+        "ticks": 7684
+      },
+      {
+        "events": {},
+        "guards": 10117,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 110903,
+        "peak": 163551,
+        "ticks": 10116
+      },
+      {
+        "events": {},
+        "guards": 7926,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 118456,
+        "peak": 158166,
+        "ticks": 7925
+      },
+      {
+        "events": {},
+        "guards": 8993,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 113128,
+        "peak": 158499,
+        "ticks": 8992
+      },
+      {
+        "events": {},
+        "guards": 8708,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135923,
+        "peak": 174856,
+        "ticks": 8707
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS052",
+        "outcome": "timeout",
+        "p99": 72990,
+        "peak": 171041,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 9182,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108916,
+        "peak": 164579,
+        "ticks": 9181
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19690,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 91324,
+        "peak": 146912,
+        "ticks": 19689
+      },
+      {
+        "events": {},
+        "guards": 7306,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 130853,
+        "peak": 177065,
+        "ticks": 7305
+      },
+      {
+        "events": {},
+        "guards": 10406,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 76049,
+        "peak": 155790,
+        "ticks": 10405
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 123431,
+        "peak": 159484,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 105427,
+        "peak": 146717,
+        "ticks": 7334
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 125186,
+        "peak": 177550,
+        "ticks": 7565
+      },
+      {
+        "events": {},
+        "guards": 8076,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 91953,
+        "peak": 148533,
+        "ticks": 8075
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75247,
+        "peak": 182464,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 117154,
+        "peak": 171751,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 11674,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 90544,
+        "peak": 178917,
+        "ticks": 11673
+      },
+      {
+        "events": {},
+        "guards": 7177,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 119283,
+        "peak": 169696,
+        "ticks": 7176
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 82267,
+        "peak": 169679,
+        "ticks": 7249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19864,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 68966,
+        "peak": 171328,
+        "ticks": 19863
+      },
+      {
+        "events": {},
+        "guards": 7238,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 130280,
+        "peak": 170968,
+        "ticks": 7237
+      },
+      {
+        "events": {},
+        "guards": 7850,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 107784,
+        "peak": 138772,
+        "ticks": 7849
+      },
+      {
+        "events": {},
+        "guards": 7262,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 122128,
+        "peak": 160931,
+        "ticks": 7261
+      },
+      {
+        "events": {},
+        "guards": 6591,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 127644,
+        "peak": 153570,
+        "ticks": 6590
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20882,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 55308,
+        "peak": 170007,
+        "ticks": 20881
+      },
+      {
+        "events": {},
+        "guards": 7787,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 139049,
+        "peak": 173065,
+        "ticks": 7786
+      }
+    ],
+    "label": "c121-burst-s3-08",
+    "results": "4b93d3c2b66156e51ffa6d2645089b53cd88353ea1865e0143d59c2f9beb9440",
+    "run": "m3-c121-burst-s3-08-20261231T013351531729Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "FIRE_MARGIN": 160,
+        "MUSTER_GAP": 11,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 3,
+      "variant": 8
+    },
+    "sha256": "479e2fdd664629f58885d4f2bd53cb6e144afb893e383a04a1946430943b2d71",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "timeout": 1,
+            "win": 39
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139049,
+      "mirror_wins": 0,
+      "peak": 196497,
+      "ticks": 533519,
+      "total": 48,
+      "wins": 39
+    }
+  },
+  {
+    "change": "After occupancy is confirmed, can C104's 25-unit reload-protected team improve its shot estimates and gathering conditions? Vary one weapon, grouping or spacing factor at a time. The open-ground response stays fixed. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 110418,
+        "peak": 170360,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 102060,
+        "peak": 157685,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17324,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 80280,
+        "peak": 182156,
+        "ticks": 17323
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 95581,
+        "peak": 142423,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 11302,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 105813,
+        "peak": 153330,
+        "ticks": 11301
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 78878,
+        "peak": 191392,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 9213,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 78062,
+        "peak": 156375,
+        "ticks": 9212
+      },
+      {
+        "events": {},
+        "guards": 7727,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 86026,
+        "peak": 162298,
+        "ticks": 7726
+      },
+      {
+        "events": {},
+        "guards": 7204,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 91113,
+        "peak": 164469,
+        "ticks": 7203
+      },
+      {
+        "events": {},
+        "guards": 7201,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 86190,
+        "peak": 156268,
+        "ticks": 7200
+      },
+      {
+        "events": {},
+        "guards": 7779,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 79547,
+        "peak": 160110,
+        "ticks": 7778
+      },
+      {
+        "events": {},
+        "guards": 6869,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 88015,
+        "peak": 151038,
+        "ticks": 6868
+      },
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 85399,
+        "peak": 171143,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 108107,
+        "peak": 172987,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 61838,
+        "peak": 161381,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90523,
+        "peak": 182813,
+        "ticks": 9348
+      },
+      {
+        "events": {},
+        "guards": 6756,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94337,
+        "peak": 170749,
+        "ticks": 6755
+      },
+      {
+        "events": {},
+        "guards": 6740,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 96292,
+        "peak": 172827,
+        "ticks": 6739
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 117269,
+        "peak": 168471,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 91934,
+        "peak": 170951,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 131893,
+        "peak": 172169,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21102,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 76328,
+        "peak": 176581,
+        "ticks": 21101
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 124673,
+        "peak": 168113,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 116579,
+        "peak": 159944,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 118790,
+        "peak": 154948,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 109934,
+        "peak": 158499,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 135233,
+        "peak": 174319,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93227,
+        "peak": 171041,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 108072,
+        "peak": 164595,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 94584,
+        "peak": 146912,
+        "ticks": 19770
+      },
+      {
+        "events": {},
+        "guards": 7306,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 130853,
+        "peak": 177065,
+        "ticks": 7305
+      },
+      {
+        "events": {},
+        "guards": 10406,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 76049,
+        "peak": 155790,
+        "ticks": 10405
+      },
+      {
+        "events": {},
+        "guards": 7528,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 123431,
+        "peak": 159484,
+        "ticks": 7527
+      },
+      {
+        "events": {},
+        "guards": 7335,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 105427,
+        "peak": 146717,
+        "ticks": 7334
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 125186,
+        "peak": 177550,
+        "ticks": 7565
+      },
+      {
+        "events": {},
+        "guards": 8076,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 91953,
+        "peak": 148533,
+        "ticks": 8075
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75247,
+        "peak": 182464,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 117154,
+        "peak": 171751,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 11674,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 90544,
+        "peak": 178917,
+        "ticks": 11673
+      },
+      {
+        "events": {},
+        "guards": 7177,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 119283,
+        "peak": 169696,
+        "ticks": 7176
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 82267,
+        "peak": 169679,
+        "ticks": 7249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19864,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 68966,
+        "peak": 171328,
+        "ticks": 19863
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 26882,
+        "key": "YS085",
+        "outcome": "loss",
+        "p99": 72111,
+        "peak": 175217,
+        "ticks": 26881
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 106581,
+        "peak": 138772,
+        "ticks": 7295
+      },
+      {
+        "events": {},
+        "guards": 8104,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 119859,
+        "peak": 164404,
+        "ticks": 8103
+      },
+      {
+        "events": {},
+        "guards": 6701,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 126938,
+        "peak": 153570,
+        "ticks": 6700
+      },
+      {
+        "events": {},
+        "guards": 8602,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 116525,
+        "peak": 177779,
+        "ticks": 8601
+      },
+      {
+        "events": {},
+        "guards": 8240,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 132427,
+        "peak": 172604,
+        "ticks": 8239
+      }
+    ],
+    "label": "c121-burst-s3-25",
+    "results": "a0ff11c8e447df811be994000f1bf0504fe5f03d8d8ffcbc08e583baa9406157",
+    "run": "m3-c121-burst-s3-25-20261231T014056523519Z",
+    "settings": {
+      "design": "6655b8ef32021f7fdc95ffc6fb88a70dce4d4e443e9064520860129a41f2fcae",
+      "settings": {
+        "MUSTER_GAP": 11,
+        "MUSTER_SHARE": 60,
+        "OPEN_STYLE": 1,
+        "PRIORITY": 1,
+        "TOWN_STYLE": 2,
+        "URBAN_ROUTE": 3,
+        "URBAN_SQUAD": 25
+      },
+      "stage": 3,
+      "variant": 25
+    },
+    "sha256": "448ac1f4fcfb5cf04135941ffd94afeb64ea221d2a7cc2663b89c41fae8c6995",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 9,
+            "win": 39
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 135233,
+      "mirror_wins": 0,
+      "peak": 191392,
+      "ticks": 519183,
+      "total": 48,
+      "wins": 39
+    }
+  }
+]
