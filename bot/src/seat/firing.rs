@@ -23,7 +23,7 @@ impl Player {
 
     pub(super) fn concentrate(&self) -> bool {
         if self.response.covered_conscripts {
-            return COLUMN_AIM > 0;
+            return COLUMN_AIM > 0 && (OBJECTIVE_ONLY == 0 || self.response.siege_objective);
         }
         if self.response.initiates(self.view.side) {
             return self.response.initiate_fire() > 0 && self.infantry_pressure;

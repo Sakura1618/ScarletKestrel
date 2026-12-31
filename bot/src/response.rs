@@ -8,6 +8,7 @@ pub struct Response {
     production_seen: Option<bool>,
     soviet_column: Option<usize>,
     pub covered_conscripts: bool,
+    pub siege_objective: bool,
     defended_economy: Option<bool>,
     peer_force: Option<usize>,
 }
@@ -61,6 +62,18 @@ impl Response {
     /// A screened position changes the size of the ground assault. An exposed
     /// power source can compensate when we are facing conscripts.
     /// Commit once rather than changing the departure target as sight fluctuates.
+    pub fn note_objective(&mut self, contacts: &[crate::strategy::Contact]) {
+        use crate::economy::Kind;
+        self.siege_objective = self.covered_conscripts
+            && contacts.iter().any(|c| {
+                c.structure
+                    && matches!(
+                        c.kind,
+                        Kind::Yard | Kind::Refinery | Kind::Factory | Kind::Barracks
+                    )
+            });
+    }
+
     pub fn screen(&mut self, own: Faction, live: usize, screen: bool, power: bool) -> bool {
         let threshold = if self.conscripts(own) {
             RUSH_SQUAD
@@ -186,6 +199,25 @@ impl Response {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn ignore_a_picket_without_a_visible_production_objective() {
+        use crate::{economy::Kind, strategy::Contact};
+        let mut c = Response::default();
+        c.identify([0, 2, 0]);
+        c.screen(Faction::Soviet, 40, true, false);
+        let position = Contact {
+            structure: true,
+            ..Contact::default()
+        };
+        c.note_objective(&[position]);
+        assert!(!c.siege_objective);
+        c.note_objective(&[Contact {
+            kind: Kind::Yard,
+            ..position
+        }]);
+        assert!(c.siege_objective);
+    }
+
     #[test]
     fn distinguish_forward_posts_from_a_known_exposed_base() {
         for (screen, power, expected) in [

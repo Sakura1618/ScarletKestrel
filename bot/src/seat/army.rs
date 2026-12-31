@@ -176,6 +176,10 @@ impl Player {
                 .iter()
                 .any(|c| c.structure && c.kind == Kind::Power);
             if self.response.screen(self.view.side, n, screen, power) {
+                self.response.note_objective(contacts);
+                if self.response.siege_objective {
+                    event("SK protected_factory", &[n as i32]);
+                }
                 event(
                     "SK screened",
                     &[
