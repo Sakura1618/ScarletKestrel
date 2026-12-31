@@ -6,7 +6,9 @@ impl Player {
         if self.view.side != Faction::Yuri || self.response.line != Some(Faction::Soviet) {
             return 0;
         }
-        if self.response.guarded_mine() {
+        if self.response.peer_force().is_some() {
+            MASS_STYLE
+        } else if self.response.guarded_mine() {
             HARD_STYLE
         } else if self.urban {
             TOWN_STYLE

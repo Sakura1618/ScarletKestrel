@@ -191,7 +191,11 @@ impl Player {
         {
             event(
                 "SK defended_economy",
-                &[n as i32, i32::from(self.response.guarded_mine())],
+                &[
+                    n as i32,
+                    i32::from(self.response.guarded_mine()),
+                    self.response.peer_force().unwrap_or(0) as i32,
+                ],
             );
         }
         let launch = if self.replanned && self.response.facing_psychic_infantry(self.view.side) {
@@ -204,6 +208,8 @@ impl Player {
             } else {
                 SCREEN_SQUAD
             }
+        } else if let Some(mass) = self.response.peer_force() {
+            mass
         } else if self.response.guarded_mine() {
             HARD_GROUP
         } else if self.urban {

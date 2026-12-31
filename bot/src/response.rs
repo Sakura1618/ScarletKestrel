@@ -9,6 +9,7 @@ pub struct Response {
     soviet_column: Option<usize>,
     pub covered_conscripts: bool,
     defended_economy: Option<bool>,
+    peer_force: Option<usize>,
 }
 
 impl Response {
@@ -126,7 +127,22 @@ impl Response {
             5 => armor,
             _ => false,
         });
+        if self.defended_economy == Some(false) && MASS_PERCENT > 0 {
+            let foes = seen
+                .iter()
+                .filter(|c| {
+                    !c.structure && matches!(c.kind, Kind::Rifle | Kind::Scout | Kind::Specialist)
+                })
+                .count();
+            let desired = (foes * MASS_PERCENT as usize).div_ceil(100).min(44);
+            if desired > URBAN_SQUAD {
+                self.peer_force = Some(desired);
+            }
+        }
         true
+    }
+    pub fn peer_force(self) -> Option<usize> {
+        self.peer_force
     }
     pub fn guarded_mine(self) -> bool {
         self.defended_economy == Some(true)
@@ -200,6 +216,24 @@ mod tests {
         assert_eq!(prepared.initiate_fire(), BUILDUP_FIRE);
         assert_eq!(prepared.squad(Faction::Allied), FIRST_GROUP);
     }
+    #[test]
+    fn reinforcements_scale_with_the_current_rifle_line_and_are_bounded() {
+        use crate::{economy::Kind, strategy::Contact};
+        let mut plan = Response::default();
+        plan.identify([0, 2, 0]);
+        let force = [Contact {
+            kind: Kind::Rifle,
+            ..Contact::default()
+        }; 64];
+        let mut light = plan;
+        assert!(light.assess_cover(Faction::Yuri, true, URBAN_SQUAD, &force[..4]));
+        assert_eq!(light.peer_force(), None);
+        assert!(plan.assess_cover(Faction::Yuri, true, URBAN_SQUAD, &force));
+        assert_eq!(plan.peer_force(), Some(44));
+        assert!(!plan.assess_cover(Faction::Yuri, true, URBAN_SQUAD, &[]));
+        assert_eq!(plan.peer_force(), Some(44));
+    }
+
     #[test]
     fn a_late_miner_cannot_rewrite_a_committed_route() {
         use crate::{economy::Kind, strategy::Contact};
