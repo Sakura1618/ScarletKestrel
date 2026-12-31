@@ -1,0 +1,96 @@
+{
+  "label": "c143-resources",
+  "groups": "YS",
+  "question": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels.",
+  "base": {
+    "CONSCRIPT_OIL": 1,
+    "YURI_WELL": 1,
+    "OIL_AFTER": 0
+  },
+  "variants": [
+    {
+      "YURI_WELL": 0
+    },
+    {},
+    {
+      "OIL_AFTER": 10
+    },
+    {
+      "OIL_AFTER": 12
+    },
+    {
+      "OIL_AFTER": 14
+    },
+    {
+      "OIL_AFTER": 15
+    },
+    {
+      "OIL_AFTER": 16
+    },
+    {
+      "OIL_AFTER": 17
+    },
+    {
+      "OIL_AFTER": 18
+    },
+    {
+      "OIL_AFTER": 19
+    },
+    {
+      "OIL_AFTER": 20
+    },
+    {
+      "OIL_AFTER": 22
+    },
+    {
+      "OIL_AFTER": 24
+    },
+    {
+      "OIL_AFTER": 26
+    },
+    {
+      "OIL_AFTER": 28
+    },
+    {
+      "OIL_AFTER": 32
+    },
+    {
+      "OIL_AFTER": 36
+    },
+    {
+      "HARD_GROUP": 25
+    },
+    {
+      "HARD_GROUP": 28
+    },
+    {
+      "HARD_GROUP": 33
+    },
+    {
+      "HARD_GROUP": 35
+    },
+    {
+      "HARD_STYLE": 2
+    },
+    {
+      "HARD_GROUP": 25,
+      "HARD_STYLE": 2,
+      "OIL_AFTER": 16
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "1,2,3,4,5,6",
+      "advance": 5
+    },
+    {
+      "selection": "1,2,3,4,5,6,39,40,49,50,51,52,53,54,87,88",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
