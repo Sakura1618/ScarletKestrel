@@ -1,0 +1,99 @@
+{
+  "label": "c125-release",
+  "groups": "AS",
+  "question": "When a deployed American line already reports little or no firing, can a shorter or longer release move resolve a stalled breach? Begin with the C108-15 module settings. Changes are only to the duration or order cadence during an active release. Retest every Soviet-opponent pair.",
+  "base": {
+    "STEP": 132,
+    "RESUME": 36
+  },
+  "variants": [
+    {},
+    {
+      "STEP": 24
+    },
+    {
+      "STEP": 36
+    },
+    {
+      "STEP": 48
+    },
+    {
+      "STEP": 60
+    },
+    {
+      "STEP": 72
+    },
+    {
+      "STEP": 84
+    },
+    {
+      "STEP": 96
+    },
+    {
+      "STEP": 108
+    },
+    {
+      "STEP": 120
+    },
+    {
+      "STEP": 144
+    },
+    {
+      "STEP": 156
+    },
+    {
+      "STEP": 168
+    },
+    {
+      "STEP": 180
+    },
+    {
+      "STEP": 192
+    },
+    {
+      "STEP": 204
+    },
+    {
+      "STEP": 216
+    },
+    {
+      "STEP": 240
+    },
+    {
+      "STEP": 264
+    },
+    {
+      "STEP": 300
+    },
+    {
+      "RESUME": 12
+    },
+    {
+      "RESUME": 24
+    },
+    {
+      "RESUME": 48
+    },
+    {
+      "RESUME": 60
+    },
+    {
+      "RESUME": 96
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "49,50,51,52,53,54",
+      "advance": 5
+    },
+    {
+      "selection": "1,2,3,4,37,38,49,50,51,52,53,54,65,66",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
