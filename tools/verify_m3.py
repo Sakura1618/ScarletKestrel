@@ -31,6 +31,7 @@ def run(name,kind):
 def resolve(spec):
     require(set(spec)=={"score","proof","tag","hidden","cross","admission","report","ui"},"wrong seal inputs")
     require(re.fullmatch(r"m3-c[0-9]+",spec["tag"]),"expected a local M3 tactic tag")
+    require(spec["score"].startswith(spec["tag"]+"-matrix-"),"score label differs from strategy tag")
     return dict(score=run(spec["score"],r"c[0-9]+-matrix"),proof=run(spec["proof"],"proof"),
                 hidden=run(spec["hidden"],"hidden"),cross=run(spec["cross"],"cross"),
                 admission=run(spec["admission"],"admission"),
@@ -38,9 +39,38 @@ def resolve(spec):
                 ui=child(BASE,spec["ui"],r"[a-z0-9-]+\.json"),tag=spec["tag"])
 
 
+def diagnostics(*,raw=False):
+    """Inventory unscored probes and historical replay packages separately."""
+    covered=set()
+    history={}
+    for index in sorted(ARCHIVES.glob("*.json")):
+        if re.fullmatch(r"c[0-9]+-c[0-9]+|release-c[0-9]+-matrix",index.stem):
+            continue
+        require(re.fullmatch(r"(capacity|disguise|fleet|isolation|proof)-c[0-9]+|hidden-early",index.stem),
+                "unrecognized diagnostic archive")
+        inventory=read(index)
+        require(inventory["archive"]==index.with_suffix(".zip").name,"wrong diagnostic inventory")
+        names=set()
+        for key in inventory["files"]:
+            parts=Path(key).parts
+            require(len(parts)>2 and parts[0]=="runs" and ".." not in parts and
+                    re.fullmatch(r"m3-(cross|hidden|fleet|proof)-[0-9]{8}T[0-9]{12}Z",parts[1]),
+                    "invalid diagnostic run")
+            names.add(parts[1])
+        require(names and covered.isdisjoint(names),"missing or repeated diagnostic run")
+        covered.update(names)
+        if raw:
+            evidence.check_archive(index,raw=True)
+            expected={f.relative_to(ROOT).as_posix() for name in names for f in evidence.files(ROOT/"runs"/name)}
+            require(expected==set(inventory["files"]),"incomplete diagnostic archive")
+        history[index.name]=dict(index=digest(index),sha256=inventory["sha256"],runs=sorted(names),
+                                 files=len(inventory["files"]))
+    return history,covered
+
+
 def archive_coverage(score,extra,*,raw=False,seal=False):
     """All indexed experiment packages, plus the current release's replay and test evidence."""
-    history=read(BASE/"inventory.json")
+    history=m3_ledger.verified_index()
     seen=set()
     count=0
     group=None
@@ -70,9 +100,12 @@ def archive_coverage(score,extra,*,raw=False,seal=False):
             evidence.check_archive(index,raw=True)
     require(group and count==history["totals"]["games"] and len(seen)==history["totals"]["batches"],
             "missing experiment coverage")
+    appendix,others=diagnostics(raw=raw)
+    supplemental={folder.name for folder in extra}
+    require(others.isdisjoint(supplemental),"duplicate diagnostic and release runs")
     if seal:
-        all_runs={p.name for p in (ROOT/"runs").glob("m3-c*") if re.fullmatch("m3-c[0-9]+-.+",p.name)}
-        require(all_runs==seen,"unarchived M3 experiments")
+        all_runs={p.name for p in (ROOT/"runs").glob("m3-*") if p.is_dir()}
+        require(all_runs==seen|others|supplemental,"unarchived M3 experiments")
     extra_name="release-"+read(score/"m3.json")["label"]
     extra_idx=ARCHIVES/(extra_name+".json")
     if seal and not extra_idx.exists():
@@ -83,7 +116,7 @@ def archive_coverage(score,extra,*,raw=False,seal=False):
             "supplementary evidence mismatch")
     if raw:
         evidence.check_archive(extra_idx,raw=True)
-    return dict(scores=group,supplement=extra_idx.name,checksum=digest(extra_idx),totals=history["totals"],
+    return dict(scores=group,diagnostics=appendix,supplement=extra_idx.name,checksum=digest(extra_idx),totals=history["totals"],
                 inventory=digest(BASE/"inventory.json"),ledger=digest(BASE/"trials.csv"))
 
 

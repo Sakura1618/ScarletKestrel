@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 import csv
+from io import StringIO
 import json
 from pathlib import Path
 import re
@@ -58,7 +59,8 @@ def freeze(start,end):
     save(RECORDS/(name+".json"),reviewed)
 
 
-def register(*, check=False):
+def materialize(*, check=False):
+    """Rebuild both indexes from immutable records without opening either for writing."""
     entries = []
     packages = []
     for path in sorted(RECORDS.glob("*.json")):
@@ -75,7 +77,7 @@ def register(*, check=False):
     require(len(entries)==len({r["run"] for r in entries}) and entries,"overlap or empty")
     entries.sort(key=lambda r:r["run"][-22:])
     totals = Counter()
-    with (BASE/"trials.csv").open("w",encoding="utf-8-sig",newline="") as fp:
+    with StringIO(newline="") as fp:
         for i,entry in enumerate(entries):
             s = entry["summary"]
             details = entry["details"]
@@ -93,7 +95,20 @@ def register(*, check=False):
                 writer=csv.DictWriter(fp,fieldnames=list(row),lineterminator="\n")
                 writer.writeheader()
             writer.writerow(row)
-    inventory = dict(totals=dict(totals),packages=packages)
+        table=fp.getvalue().encode("utf-8-sig")
+    return dict(totals=dict(totals),packages=packages),table
+
+
+def verified_index():
+    inventory,table=materialize()
+    require(read(BASE/"inventory.json")==inventory,"published inventory differs from its records")
+    require((BASE/"trials.csv").read_bytes()==table,"published trial table differs from its records")
+    return inventory
+
+
+def register(*, check=False):
+    inventory,table=materialize(check=check)
+    (BASE/"trials.csv").write_bytes(table)
     (BASE/"inventory.json").write_text(json.dumps(inventory,sort_keys=True,indent=2)+"\n",encoding="utf8",newline="\n")
     print(inventory["totals"])
 

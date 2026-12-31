@@ -356,3 +356,45 @@ class CapacityTests(unittest.TestCase):
             compare(a,dict(a,fixture="b"))
         with self.assertRaises(ValueError):
             compare(a,dict(measures(text.replace("orders 2","orders 3",1)),fixture="a",host="same"))
+
+class EvidenceIndexTests(unittest.TestCase):
+    def test_indexes_are_reconstructed_without_changes(self):
+        from tools import m3_ledger
+        from tools.workspace import LAB,save
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        with TemporaryDirectory(dir=LAB) as tmp, patch.object(m3_ledger,"BASE",Path(tmp)), \
+             patch.object(m3_ledger,"materialize",return_value=({"packages":[]},b"two rows")):
+            save(Path(tmp)/"inventory.json",{"packages":[]})
+            table=Path(tmp)/"trials.csv"
+            table.write_bytes(b"two rows")
+            self.assertEqual(m3_ledger.verified_index(),{"packages":[]})
+            table.write_bytes(b"one row")
+            with self.assertRaisesRegex(ValueError,"trial table"):
+                m3_ledger.verified_index()
+            self.assertEqual(table.read_bytes(),b"one row")
+            (Path(tmp)/"inventory.json").write_bytes(b"{}")
+            with self.assertRaisesRegex(ValueError,"inventory"):
+                m3_ledger.verified_index()
+
+    def test_diagnostic_inventory_cannot_accept_scored_or_overlapping_cases(self):
+        from tools import verify_m3
+        from tools.workspace import LAB,save
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        with TemporaryDirectory(dir=LAB) as tmp, patch.object(verify_m3,"ARCHIVES",Path(tmp)):
+            def record(index,root):
+                save(Path(tmp)/(index+".json"),dict(archive=index+".zip",sha256="ignored",
+                                                     files={"runs/"+root+"/cmd.json":"ignored"}))
+            trial="m3-cross-20261230T211808395569Z"
+            record("isolation-c01",trial)
+            self.assertEqual(verify_m3.diagnostics()[1],{trial})
+            record("isolation-c02",trial)
+            with self.assertRaisesRegex(ValueError,"repeated"):
+                verify_m3.diagnostics()
+            (Path(tmp)/"isolation-c02.json").unlink()
+            record("isolation-c02",trial.replace("cross","c01-matrix"))
+            with self.assertRaisesRegex(ValueError,"invalid diagnostic run"):
+                verify_m3.diagnostics()
