@@ -1,0 +1,6585 @@
+[
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 85782,
+        "peak": 167350,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 69217,
+        "peak": 157765,
+        "ticks": 18663
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 51268,
+        "peak": 139089,
+        "ticks": 27561
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19407,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 57997,
+        "peak": 158721,
+        "ticks": 19406
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 66639,
+        "peak": 141983,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 70409,
+        "peak": 135329,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86465,
+        "peak": 121332,
+        "ticks": 9843
+      }
+    ],
+    "label": "c137-industry-s1-01",
+    "results": "35961d000afa91ddd533ad26c8d43b20b9c2123f9558412b459f021ccbc512a9",
+    "run": "m3-c137-industry-s1-01-20261231T010257662815Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 31,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "7ecd3be1489c68d6677ae5f4f4dedc5f38ec9bc9a6fcd534ed108789a0b02fe5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 167350,
+      "ticks": 163123,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19332,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71979,
+        "peak": 135937,
+        "ticks": 19331
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86423,
+        "peak": 138612,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 68693,
+        "peak": 142886,
+        "ticks": 15663
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80213,
+        "peak": 122348,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18631,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 65701,
+        "peak": 123182,
+        "ticks": 18630
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17582,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 66967,
+        "peak": 168730,
+        "ticks": 17581
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110831,
+        "peak": 150937,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17694,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 61678,
+        "peak": 154692,
+        "ticks": 17693
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114878,
+        "peak": 148739,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 9639,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 83435,
+        "peak": 140992,
+        "ticks": 9638
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90014,
+        "peak": 138895,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19250,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 70152,
+        "peak": 124481,
+        "ticks": 19249
+      }
+    ],
+    "label": "c137-industry-s1-02",
+    "results": "4c0eff2f54ce0894209d7622da8037f9acd0b2a8af7ce58dd8133287e75bd808",
+    "run": "m3-c137-industry-s1-02-20261231T010526477918Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 25,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "c5d2708d8a9b809a19f94a34fb6ac8a57701c827216619de0daeef574ef94242",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114878,
+      "mirror_wins": 0,
+      "peak": 168730,
+      "ticks": 159918,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15332,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71104,
+        "peak": 146589,
+        "ticks": 15331
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {},
+        "guards": 7688,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 91659,
+        "peak": 136929,
+        "ticks": 7687
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15568,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 70721,
+        "peak": 126470,
+        "ticks": 15567
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15468,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 64031,
+        "peak": 176925,
+        "ticks": 15467
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22803,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 59106,
+        "peak": 160450,
+        "ticks": 22802
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 8220,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 96897,
+        "peak": 134870,
+        "ticks": 8219
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19944,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 80250,
+        "peak": 131855,
+        "ticks": 19943
+      }
+    ],
+    "label": "c137-industry-s1-03",
+    "results": "0a239a654a72dc15dbc34bd23f2d986a21bdb81298e309017a629a4edce0e213",
+    "run": "m3-c137-industry-s1-03-20261231T010827043032Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 26,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "4973a0a41a87668da3b04b5c31f67a4099159e72394d7ac51a31634defbe045c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 176925,
+      "ticks": 147149,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21496,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 79344,
+        "peak": 144533,
+        "ticks": 21495
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13793,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 63803,
+        "peak": 141521,
+        "ticks": 13792
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS005",
+        "outcome": "timeout",
+        "p99": 41296,
+        "peak": 123144,
+        "ticks": 40000
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17775,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 62697,
+        "peak": 157943,
+        "ticks": 17774
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18107,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 61074,
+        "peak": 147206,
+        "ticks": 18106
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 10861,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 78219,
+        "peak": 129184,
+        "ticks": 10860
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17099,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 85310,
+        "peak": 125715,
+        "ticks": 17098
+      }
+    ],
+    "label": "c137-industry-s1-04",
+    "results": "f3572bd14e774bc5bc291e0e44f0c593abcd3b7577a2e0484eb225383e9a7a28",
+    "run": "m3-c137-industry-s1-04-20261231T011120311551Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 27,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "3968afdd4f1f6f2482eef4bfc99adf530fbfaf31310f2b7c697d1bab103ae0b2",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "timeout": 1,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 157943,
+      "ticks": 181258,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14693,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 65859,
+        "peak": 150519,
+        "ticks": 14692
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15824,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 68631,
+        "peak": 142247,
+        "ticks": 15823
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18684,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 66612,
+        "peak": 125310,
+        "ticks": 18683
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16118,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 65031,
+        "peak": 161215,
+        "ticks": 16117
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 8903,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 73277,
+        "peak": 142182,
+        "ticks": 8902
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19800,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 81351,
+        "peak": 133655,
+        "ticks": 19799
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16460,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 69820,
+        "peak": 126425,
+        "ticks": 16459
+      }
+    ],
+    "label": "c137-industry-s1-05",
+    "results": "b10e6829985220b076ded97d8cd54854e9af0b42c7a6408ad761a3c82e7f720e",
+    "run": "m3-c137-industry-s1-05-20261231T011430121352Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 28,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "9bf381661c3318f35e863fbc2861c76a0c9b7745c6b5b931faf14374245820a8",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 161215,
+      "ticks": 152608,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27403,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 73438,
+        "peak": 163602,
+        "ticks": 27402
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16242,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 64428,
+        "peak": 164645,
+        "ticks": 16241
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15780,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 62705,
+        "peak": 142413,
+        "ticks": 15779
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18504,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 70394,
+        "peak": 157623,
+        "ticks": 18503
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22576,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 59610,
+        "peak": 144302,
+        "ticks": 22575
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17119,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 72027,
+        "peak": 135257,
+        "ticks": 17118
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16661,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 73605,
+        "peak": 126784,
+        "ticks": 16660
+      }
+    ],
+    "label": "c137-industry-s1-06",
+    "results": "9bebfc17c6f09e97410d267696fb86cd149f0e3716bc6677e83d4c5837c61c46",
+    "run": "m3-c137-industry-s1-06-20261231T011722550019Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 29,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "6c47f1ac6ba2128bf7928c30de9d41bdc47c9a1f44d6d43dc4ff88ba03729a05",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 164645,
+      "ticks": 176411,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26628,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 79500,
+        "peak": 166852,
+        "ticks": 26627
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19585,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 61130,
+        "peak": 163083,
+        "ticks": 19584
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14580,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 67206,
+        "peak": 144491,
+        "ticks": 14579
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17986,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 60765,
+        "peak": 159073,
+        "ticks": 17985
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18434,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 58291,
+        "peak": 145395,
+        "ticks": 18433
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20070,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 78282,
+        "peak": 133909,
+        "ticks": 20069
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16948,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 74661,
+        "peak": 120106,
+        "ticks": 16947
+      }
+    ],
+    "label": "c137-industry-s1-07",
+    "results": "dd771dbc44d080dbeef40e6e0e5f523ea8c65659ac9e32e41000af0a297fb134",
+    "run": "m3-c137-industry-s1-07-20261231T012035025504Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 30,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "a99c0cf1fe8902181d278b45aac48747aa8612123af76cb36695312204282f67",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 166852,
+      "ticks": 176357,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11392,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 84947,
+        "peak": 157175,
+        "ticks": 11391
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19136,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 71431,
+        "peak": 147721,
+        "ticks": 19135
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12363,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 71014,
+        "peak": 134848,
+        "ticks": 12362
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14373,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 62332,
+        "peak": 155796,
+        "ticks": 14372
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 32288,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 57951,
+        "peak": 145008,
+        "ticks": 32287
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18058,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 83541,
+        "peak": 137219,
+        "ticks": 18057
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20417,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 73117,
+        "peak": 123244,
+        "ticks": 20416
+      }
+    ],
+    "label": "c137-industry-s1-08",
+    "results": "612e1f104e95b874d8337e5d2778c3cddd7a991cee40e4efa06b0fa8f713dcd5",
+    "run": "m3-c137-industry-s1-08-20261231T012350057466Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 32,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "ddef65343d4192381ff8304e11ed671d0015b8e1c1bca4ed878c744ee8df9e51",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 157175,
+      "ticks": 170153,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18747,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 72112,
+        "peak": 150190,
+        "ticks": 18746
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17711,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 62729,
+        "peak": 142403,
+        "ticks": 17710
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17285,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 67485,
+        "peak": 130567,
+        "ticks": 17284
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15157,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 63308,
+        "peak": 158535,
+        "ticks": 15156
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20901,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 56058,
+        "peak": 171063,
+        "ticks": 20900
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14579,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 76682,
+        "peak": 137112,
+        "ticks": 14578
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 10218,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 92752,
+        "peak": 123503,
+        "ticks": 10217
+      }
+    ],
+    "label": "c137-industry-s1-09",
+    "results": "d2ab0fc1405ad3b89613bf860d269fd93aee67094e4447b2f6da44066eb2afad",
+    "run": "m3-c137-industry-s1-09-20261231T012703741553Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 33,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "b6ba6c7c9016c9a59cddaa1c0360909337e1f9ad1c8b8da4afc6af0df7708945",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 171063,
+      "ticks": 156724,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22129,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 76777,
+        "peak": 149510,
+        "ticks": 22128
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13811,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 71626,
+        "peak": 141796,
+        "ticks": 13810
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14990,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 66597,
+        "peak": 129985,
+        "ticks": 14989
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16350,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 61803,
+        "peak": 162437,
+        "ticks": 16349
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21823,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 61134,
+        "peak": 153253,
+        "ticks": 21822
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15086,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 72762,
+        "peak": 132519,
+        "ticks": 15085
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17957,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 74322,
+        "peak": 130696,
+        "ticks": 17956
+      }
+    ],
+    "label": "c137-industry-s1-10",
+    "results": "2759de7d8bd34e2b71a12bc4a5a0fb033f2b54e84666915e009bc47ec7102b23",
+    "run": "m3-c137-industry-s1-10-20261231T013045033797Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 34,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "3f521e813c06b56dfd7e55e3215b4fcb7fd1a3b20f9d4d577b9a8f643ea6187a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 162437,
+      "ticks": 164272,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 28834,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 69905,
+        "peak": 154296,
+        "ticks": 28833
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18806,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 66904,
+        "peak": 141757,
+        "ticks": 18805
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16329,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 67453,
+        "peak": 134971,
+        "ticks": 16328
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19531,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 65968,
+        "peak": 169456,
+        "ticks": 19530
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17127,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 70846,
+        "peak": 150496,
+        "ticks": 17126
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14784,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 68700,
+        "peak": 129787,
+        "ticks": 14783
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18520,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 89731,
+        "peak": 122359,
+        "ticks": 18519
+      }
+    ],
+    "label": "c137-industry-s1-11",
+    "results": "694ebdec57aa6bf4d87c866272d565c3f0f3a338c9528d69335e4c0f677e7cb8",
+    "run": "m3-c137-industry-s1-11-20261231T013403649076Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 35,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "383448ea04d51938044688eea87cb82654aff2fe82c735f36aa806b2c63b2854",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 169456,
+      "ticks": 176057,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12532,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 78170,
+        "peak": 153862,
+        "ticks": 12531
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13739,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 69990,
+        "peak": 143209,
+        "ticks": 13738
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19552,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 64474,
+        "peak": 131271,
+        "ticks": 19551
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19418,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 65094,
+        "peak": 166128,
+        "ticks": 19417
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24031,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 63163,
+        "peak": 142406,
+        "ticks": 24030
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18364,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71141,
+        "peak": 131799,
+        "ticks": 18363
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 10153,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 92426,
+        "peak": 120729,
+        "ticks": 10152
+      }
+    ],
+    "label": "c137-industry-s1-12",
+    "results": "0169e79572ed943843fe022c04a9bfd42ae8cd3d944eba1bfe0fcf45811a7410",
+    "run": "m3-c137-industry-s1-12-20261231T013738472200Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 36,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "c911d2ad6b9935ea0924007c6f97a71fa98b7fe442338bae595cf1234073cd3c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 166128,
+      "ticks": 159915,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17183,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 67366,
+        "peak": 161612,
+        "ticks": 17182
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16057,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 70966,
+        "peak": 143309,
+        "ticks": 16056
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15871,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 67919,
+        "peak": 141560,
+        "ticks": 15870
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15564,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 65124,
+        "peak": 161383,
+        "ticks": 15563
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21285,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 65435,
+        "peak": 150556,
+        "ticks": 21284
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14867,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 94949,
+        "peak": 135716,
+        "ticks": 14866
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17687,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 71937,
+        "peak": 121308,
+        "ticks": 17686
+      }
+    ],
+    "label": "c137-industry-s1-13",
+    "results": "7e754a304abdf498070672c83b210f6f36258998e0a8e800c019cf7d5a61423b",
+    "run": "m3-c137-industry-s1-13-20261231T014037341898Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 37,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "2466fe1e9d327cfaff4eae7a6d9f41d70c74da6d2d2c1a5d78a79c8cdaa5ef01",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 161612,
+      "ticks": 160640,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11542,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 81150,
+        "peak": 179594,
+        "ticks": 11541
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15867,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 71202,
+        "peak": 152558,
+        "ticks": 15866
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18928,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 67400,
+        "peak": 142507,
+        "ticks": 18927
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15228,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 60146,
+        "peak": 158920,
+        "ticks": 15227
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24771,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 64908,
+        "peak": 147633,
+        "ticks": 24770
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13246,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90064,
+        "peak": 136770,
+        "ticks": 13245
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17972,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 88112,
+        "peak": 126038,
+        "ticks": 17971
+      }
+    ],
+    "label": "c137-industry-s1-14",
+    "results": "02614a834d1c42d7cbd1e68f93cb54a32333e8c68f2b2435538edba2fea714fe",
+    "run": "m3-c137-industry-s1-14-20261231T014349145566Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 39,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "6878380b0bbf9211c6949a13b718b54e2b1ca0543c2d6e25d86f41142022e1f4",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 179594,
+      "ticks": 159680,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15576,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 74858,
+        "peak": 168740,
+        "ticks": 15575
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16977,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 70663,
+        "peak": 142562,
+        "ticks": 16976
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17580,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 67349,
+        "peak": 143790,
+        "ticks": 17579
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18678,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 66408,
+        "peak": 154282,
+        "ticks": 18677
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 25494,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 69998,
+        "peak": 142379,
+        "ticks": 25493
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 10162,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 99123,
+        "peak": 132924,
+        "ticks": 10161
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18724,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 66537,
+        "peak": 120981,
+        "ticks": 18723
+      }
+    ],
+    "label": "c137-industry-s1-15",
+    "results": "e286ac1efb173199fcf11d5783e2677803f66631f0d5a2c8ad168d50fde0dbe6",
+    "run": "m3-c137-industry-s1-15-20261231T014711176338Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 41,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "3033ca5160a5fba352d59b6457de908b2dea615669245f1457820b4f4c327bea",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 168740,
+      "ticks": 165317,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22500,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 73534,
+        "peak": 168170,
+        "ticks": 22499
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14607,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 71992,
+        "peak": 142646,
+        "ticks": 14606
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18841,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 70507,
+        "peak": 133589,
+        "ticks": 18840
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16741,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 62533,
+        "peak": 150479,
+        "ticks": 16740
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16047,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 71744,
+        "peak": 171693,
+        "ticks": 16046
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19366,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 85238,
+        "peak": 134167,
+        "ticks": 19365
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18060,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 87890,
+        "peak": 125335,
+        "ticks": 18059
+      }
+    ],
+    "label": "c137-industry-s1-16",
+    "results": "352de001c45f2cd5f6e6d854acac9c8d668c282e0fca32e5d983d4923e88658c",
+    "run": "m3-c137-industry-s1-16-20261231T015014885477Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 44,
+        "HARD_STYLE": 0
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "5542d88679dd0ffd83930f56599f4f8ffe9bfc85c8c1402f3c57b4d78abc58f4",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114881,
+      "mirror_wins": 0,
+      "peak": 171693,
+      "ticks": 168288,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10702,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 87015,
+        "peak": 141577,
+        "ticks": 10701
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86427,
+        "peak": 138613,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17686,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 64638,
+        "peak": 144136,
+        "ticks": 17685
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80214,
+        "peak": 122349,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 14722,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 68563,
+        "peak": 127559,
+        "ticks": 14721
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17606,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 62102,
+        "peak": 158910,
+        "ticks": 17605
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110835,
+        "peak": 150938,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18351,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 62094,
+        "peak": 154979,
+        "ticks": 18350
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114879,
+        "peak": 148740,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 9040,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 93442,
+        "peak": 128589,
+        "ticks": 9039
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90018,
+        "peak": 138896,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 10247,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 76808,
+        "peak": 128431,
+        "ticks": 10246
+      }
+    ],
+    "label": "c137-industry-s1-17",
+    "results": "94e7b05d4e30a7b161064105f11e31db2e80e5f41828a1649e2d55217b2aecbf",
+    "run": "m3-c137-industry-s1-17-20261231T015254929844Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 26,
+        "HARD_STYLE": 1
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "2bd36d24677b3bc8b7f112f6dd061079f527a9b7c5da88744075b18e8ef63142",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 9
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114879,
+      "mirror_wins": 0,
+      "peak": 158910,
+      "ticks": 140480,
+      "total": 12,
+      "wins": 9
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16685,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 76485,
+        "peak": 154980,
+        "ticks": 16684
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86427,
+        "peak": 138613,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17322,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 62785,
+        "peak": 160419,
+        "ticks": 17321
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80214,
+        "peak": 122349,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11799,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 66274,
+        "peak": 132887,
+        "ticks": 11798
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15408,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 61566,
+        "peak": 161341,
+        "ticks": 15407
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110835,
+        "peak": 150938,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17647,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 62916,
+        "peak": 146969,
+        "ticks": 17646
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114879,
+        "peak": 148740,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17482,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 75474,
+        "peak": 133743,
+        "ticks": 17481
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90018,
+        "peak": 138896,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16427,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 75958,
+        "peak": 123956,
+        "ticks": 16426
+      }
+    ],
+    "label": "c137-industry-s1-18",
+    "results": "94949c8a68100a6c02d3a4a0eb7d8e05cc70c2d61ba60ae59dec3d7c384c524b",
+    "run": "m3-c137-industry-s1-18-20261231T015534488189Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 28,
+        "HARD_STYLE": 1
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "69c7d811fa2ebe85c91aa5d44da6e1f2b6a83d153a95246c143100bc9ad181f1",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114879,
+      "mirror_wins": 0,
+      "peak": 161341,
+      "ticks": 154896,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18074,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 76164,
+        "peak": 158332,
+        "ticks": 18073
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86427,
+        "peak": 138613,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14372,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 66276,
+        "peak": 158873,
+        "ticks": 14371
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80214,
+        "peak": 122349,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11499,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 73887,
+        "peak": 137747,
+        "ticks": 11498
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15281,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 59703,
+        "peak": 145972,
+        "ticks": 15280
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110835,
+        "peak": 150938,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 8797,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 78627,
+        "peak": 157963,
+        "ticks": 8796
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114879,
+        "peak": 148740,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19614,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 78023,
+        "peak": 131733,
+        "ticks": 19613
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90018,
+        "peak": 138896,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9519,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 87160,
+        "peak": 124761,
+        "ticks": 9518
+      }
+    ],
+    "label": "c137-industry-s1-19",
+    "results": "59773c5405268531f4f556eb46d0ad8f26fb96020f9f92d67566f6bfb4e3d7c0",
+    "run": "m3-c137-industry-s1-19-20261231T015815830085Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 31,
+        "HARD_STYLE": 1
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "9b69dbb9daecf8179e1d133ce459b6f6cdc581d6655b19bd28529c7eac73b4a3",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114879,
+      "mirror_wins": 0,
+      "peak": 158873,
+      "ticks": 139282,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 32932,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 55390,
+        "peak": 156645,
+        "ticks": 32931
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86427,
+        "peak": 138613,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18378,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 70036,
+        "peak": 145158,
+        "ticks": 18377
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80214,
+        "peak": 122349,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12594,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 72555,
+        "peak": 132824,
+        "ticks": 12593
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18954,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 61000,
+        "peak": 164773,
+        "ticks": 18953
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110835,
+        "peak": 150938,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 27320,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 62490,
+        "peak": 163479,
+        "ticks": 27319
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114879,
+        "peak": 148740,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14218,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 79287,
+        "peak": 138734,
+        "ticks": 14217
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90018,
+        "peak": 138896,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15649,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 89972,
+        "peak": 123605,
+        "ticks": 15648
+      }
+    ],
+    "label": "c137-industry-s1-20",
+    "results": "dbee2d0e83990ca861ad78b0f39d468cd7227452631d518cb7321fcba4c96fc1",
+    "run": "m3-c137-industry-s1-20-20261231T020057377771Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 34,
+        "HARD_STYLE": 1
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "df7699d417caa104ba659e243e97112cd78507e9892bc4cd96d4af74dbd10dcf",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114879,
+      "mirror_wins": 0,
+      "peak": 164773,
+      "ticks": 182171,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8574,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 105574,
+        "peak": 155605,
+        "ticks": 8573
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86427,
+        "peak": 138613,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16245,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 70802,
+        "peak": 146671,
+        "ticks": 16244
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80214,
+        "peak": 122349,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12880,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 70525,
+        "peak": 148429,
+        "ticks": 12879
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11576,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 60626,
+        "peak": 141765,
+        "ticks": 11575
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110835,
+        "peak": 150938,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 9357,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 81301,
+        "peak": 157549,
+        "ticks": 9356
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114879,
+        "peak": 148740,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14446,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 85863,
+        "peak": 130932,
+        "ticks": 14445
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90018,
+        "peak": 138896,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 10795,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 73883,
+        "peak": 122102,
+        "ticks": 10794
+      }
+    ],
+    "label": "c137-industry-s1-21",
+    "results": "738f6475a31f413a9ff2cd87f0490fb0fb0fba7a79dece1d1f712314527c1f5c",
+    "run": "m3-c137-industry-s1-21-20261231T020405747469Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 37,
+        "HARD_STYLE": 1
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "a98f776ce49b19cdddfd51fc5166e3ad649133a1993a8bd183571ef5da8ee351",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114879,
+      "mirror_wins": 0,
+      "peak": 157549,
+      "ticks": 125999,
+      "total": 12,
+      "wins": 8
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19009,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 68858,
+        "peak": 173504,
+        "ticks": 19008
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86427,
+        "peak": 138613,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15539,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 72141,
+        "peak": 149954,
+        "ticks": 15538
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80214,
+        "peak": 122349,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22085,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 57414,
+        "peak": 139604,
+        "ticks": 22084
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16919,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 64089,
+        "peak": 166051,
+        "ticks": 16918
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110835,
+        "peak": 150938,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 9025,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 92753,
+        "peak": 173378,
+        "ticks": 9024
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114879,
+        "peak": 148740,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17803,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 74549,
+        "peak": 138313,
+        "ticks": 17802
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90018,
+        "peak": 138896,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21645,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 84502,
+        "peak": 136951,
+        "ticks": 21644
+      }
+    ],
+    "label": "c137-industry-s1-22",
+    "results": "23b9d13925d9ba4688012655a21c890747e92e047def4e555d0f5720bed05ffd",
+    "run": "m3-c137-industry-s1-22-20261231T020616561284Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 40,
+        "HARD_STYLE": 1
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "33332e336e928164ee2683a86ee5feb6150516d27615fa41eee9a18abc720a32",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114879,
+      "mirror_wins": 0,
+      "peak": 173504,
+      "ticks": 164151,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20638,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 79573,
+        "peak": 158844,
+        "ticks": 20637
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86012,
+        "peak": 138301,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15444,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 84629,
+        "peak": 149363,
+        "ticks": 15443
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 79962,
+        "peak": 121952,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22431,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 70794,
+        "peak": 139474,
+        "ticks": 22430
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18888,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 69497,
+        "peak": 169736,
+        "ticks": 18887
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110480,
+        "peak": 150536,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 26522,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 74022,
+        "peak": 166215,
+        "ticks": 26521
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114507,
+        "peak": 148328,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21771,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 93649,
+        "peak": 139487,
+        "ticks": 21770
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 89633,
+        "peak": 138474,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18397,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 86544,
+        "peak": 132501,
+        "ticks": 18396
+      }
+    ],
+    "label": "c137-industry-s1-23",
+    "results": "91c7627fbd7ec9515e500d8cb49806e32174859ce28e940beef45915f344b9d5",
+    "run": "m3-c137-industry-s1-23-20261231T020919538042Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 26,
+        "HARD_STYLE": 2
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "3dc2b21df27e789c1b71004c63dc0267d373cb237a41b2593a547331b2f9e0ae",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 7,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114507,
+      "mirror_wins": 0,
+      "peak": 169736,
+      "ticks": 186217,
+      "total": 12,
+      "wins": 5
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20799,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78921,
+        "peak": 149864,
+        "ticks": 20798
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86012,
+        "peak": 138301,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16121,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 74235,
+        "peak": 143215,
+        "ticks": 16120
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 79962,
+        "peak": 121952,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16732,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 80432,
+        "peak": 131657,
+        "ticks": 16731
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18541,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75213,
+        "peak": 161878,
+        "ticks": 18540
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110480,
+        "peak": 150536,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17350,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 73005,
+        "peak": 147947,
+        "ticks": 17349
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114507,
+        "peak": 148328,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19859,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 86812,
+        "peak": 142934,
+        "ticks": 19858
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 89633,
+        "peak": 138474,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19732,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 85876,
+        "peak": 135199,
+        "ticks": 19731
+      }
+    ],
+    "label": "c137-industry-s1-24",
+    "results": "002194c33fea95bb0ab5acfc661ce6bf56d661163e7a4f6d53ac838a53f9cb06",
+    "run": "m3-c137-industry-s1-24-20261231T021229800983Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 28,
+        "HARD_STYLE": 2
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "2bb4c0298bd9da042dc53b67281c52941a8626540591bf28a3ac7e2302e88c43",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114507,
+      "mirror_wins": 0,
+      "peak": 161878,
+      "ticks": 171260,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS001",
+        "outcome": "timeout",
+        "p99": 60163,
+        "peak": 162148,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86012,
+        "peak": 138301,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 15434,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 80247,
+        "peak": 163461,
+        "ticks": 15433
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 79962,
+        "peak": 121952,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16739,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 79421,
+        "peak": 150200,
+        "ticks": 16738
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19538,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 74920,
+        "peak": 167935,
+        "ticks": 19537
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110480,
+        "peak": 150536,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23100,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 70539,
+        "peak": 151074,
+        "ticks": 23099
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114507,
+        "peak": 148328,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16640,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90167,
+        "peak": 136087,
+        "ticks": 16639
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 89633,
+        "peak": 138474,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 8891,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 98762,
+        "peak": 126153,
+        "ticks": 8890
+      }
+    ],
+    "label": "c137-industry-s1-25",
+    "results": "74159c6082b440b23d97a16b5ad0d4b9b177f735ab2fc5a2a1277a13493d0bbe",
+    "run": "m3-c137-industry-s1-25-20261231T021530806298Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 31,
+        "HARD_STYLE": 2
+      },
+      "stage": 1,
+      "variant": 25
+    },
+    "sha256": "1dcef83d44a61d3629b5f33172571f4d3556d8d417b6f6a3ab65393eb1026f53",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "timeout": 1,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114507,
+      "mirror_wins": 0,
+      "peak": 167935,
+      "ticks": 182469,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22442,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 80956,
+        "peak": 157456,
+        "ticks": 22441
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86012,
+        "peak": 138301,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16931,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 76568,
+        "peak": 149988,
+        "ticks": 16930
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 79962,
+        "peak": 121952,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14396,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 97141,
+        "peak": 138152,
+        "ticks": 14395
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19449,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 65935,
+        "peak": 157582,
+        "ticks": 19448
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110480,
+        "peak": 150536,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 8973,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 114798,
+        "peak": 153981,
+        "ticks": 8972
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114507,
+        "peak": 148328,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18118,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 95858,
+        "peak": 134398,
+        "ticks": 18117
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 89633,
+        "peak": 138474,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13943,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 95996,
+        "peak": 127609,
+        "ticks": 13942
+      }
+    ],
+    "label": "c137-industry-s1-26",
+    "results": "ae27e7c875e5922f2c0158be9d6b5d4052f1531134de17d8bed8ee7409201c26",
+    "run": "m3-c137-industry-s1-26-20261231T021826947892Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 34,
+        "HARD_STYLE": 2
+      },
+      "stage": 1,
+      "variant": 26
+    },
+    "sha256": "74c104204227436410ba1b06cd089d8e05c740af9d9fc96d925dd38a9fee3e5f",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114798,
+      "mirror_wins": 0,
+      "peak": 157582,
+      "ticks": 156378,
+      "total": 12,
+      "wins": 6
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24972,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 81206,
+        "peak": 164075,
+        "ticks": 24971
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86012,
+        "peak": 138301,
+        "ticks": 8226
+      },
+      {
+        "events": {},
+        "guards": 8983,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 123260,
+        "peak": 149005,
+        "ticks": 8982
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 79962,
+        "peak": 121952,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17812,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 84125,
+        "peak": 136933,
+        "ticks": 17811
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17425,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 68178,
+        "peak": 160948,
+        "ticks": 17424
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110480,
+        "peak": 150536,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21457,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 82993,
+        "peak": 156460,
+        "ticks": 21456
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114507,
+        "peak": 148328,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19241,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 101614,
+        "peak": 135387,
+        "ticks": 19240
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 89633,
+        "peak": 138474,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20454,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 84046,
+        "peak": 125085,
+        "ticks": 20453
+      }
+    ],
+    "label": "c137-industry-s1-27",
+    "results": "7b5af2c6329365290a3bad400eb3477d34beb3c7ec6204474c2358c87a02fa36",
+    "run": "m3-c137-industry-s1-27-20261231T022051125828Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 37,
+        "HARD_STYLE": 2
+      },
+      "stage": 1,
+      "variant": 27
+    },
+    "sha256": "810b76da36f70181b982490119f65b6244c6f69206ea7bff99d52409e9848c36",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 123260,
+      "mirror_wins": 0,
+      "peak": 164075,
+      "ticks": 172470,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 26615,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 81227,
+        "peak": 175340,
+        "ticks": 26614
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86012,
+        "peak": 138301,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14073,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 91230,
+        "peak": 154430,
+        "ticks": 14072
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 79962,
+        "peak": 121952,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18002,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 87878,
+        "peak": 136100,
+        "ticks": 18001
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18341,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 71279,
+        "peak": 157105,
+        "ticks": 18340
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110480,
+        "peak": 150536,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 9483,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 117464,
+        "peak": 151429,
+        "ticks": 9482
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114507,
+        "peak": 148328,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19767,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 83646,
+        "peak": 137962,
+        "ticks": 19766
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 89633,
+        "peak": 138474,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9667,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 106110,
+        "peak": 127046,
+        "ticks": 9666
+      }
+    ],
+    "label": "c137-industry-s1-28",
+    "results": "0d76c02d584d02b81315629d1d2a8da77f029aca2ef5f8d0e2c848bbedba9a13",
+    "run": "m3-c137-industry-s1-28-20261231T022354631993Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 40,
+        "HARD_STYLE": 2
+      },
+      "stage": 1,
+      "variant": 28
+    },
+    "sha256": "fc4767f8099f1b586c50dd7d0289a681b8df6922b74b35fed57bcc7f84643746",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 117464,
+      "mirror_wins": 0,
+      "peak": 175340,
+      "ticks": 158074,
+      "total": 12,
+      "wins": 7
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10702,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 87015,
+        "peak": 141577,
+        "ticks": 10701
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86427,
+        "peak": 138613,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17686,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 64638,
+        "peak": 144136,
+        "ticks": 17685
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80214,
+        "peak": 122349,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 14722,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 68563,
+        "peak": 127559,
+        "ticks": 14721
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17606,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 62102,
+        "peak": 158910,
+        "ticks": 17605
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81717,
+        "peak": 145352,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 122472,
+        "peak": 147003,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98031,
+        "peak": 146545,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74648,
+        "peak": 147815,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110835,
+        "peak": 150938,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18351,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 62094,
+        "peak": 154979,
+        "ticks": 18350
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98438,
+        "peak": 130769,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 92765,
+        "peak": 133621,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114879,
+        "peak": 148740,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 9040,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 93442,
+        "peak": 128589,
+        "ticks": 9039
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90018,
+        "peak": 138896,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 10247,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 76808,
+        "peak": 128431,
+        "ticks": 10246
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110671,
+        "peak": 147812,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 89073,
+        "peak": 118775,
+        "ticks": 7295
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 51909,
+        "peak": 144877,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 120744,
+        "peak": 151007,
+        "ticks": 7389
+      }
+    ],
+    "label": "c137-industry-s2-17",
+    "results": "324424dd2acff5860214cebd8ca896e5c67e1a47d577f5c95d8d93d7b6c71afe",
+    "run": "m3-c137-industry-s2-17-20261231T022615929526Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 26,
+        "HARD_STYLE": 1
+      },
+      "stage": 2,
+      "variant": 17
+    },
+    "sha256": "2bd36d24677b3bc8b7f112f6dd061079f527a9b7c5da88744075b18e8ef63142",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 18
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 122472,
+      "mirror_wins": 0,
+      "peak": 158910,
+      "ticks": 227998,
+      "total": 22,
+      "wins": 18
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 85782,
+        "peak": 167350,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 69217,
+        "peak": 157765,
+        "ticks": 18663
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 51268,
+        "peak": 139089,
+        "ticks": 27561
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19407,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 57997,
+        "peak": 158721,
+        "ticks": 19406
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81716,
+        "peak": 145354,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 122471,
+        "peak": 147005,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98033,
+        "peak": 146547,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74650,
+        "peak": 147817,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 66639,
+        "peak": 141983,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98440,
+        "peak": 130771,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 92767,
+        "peak": 133623,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 70409,
+        "peak": 135329,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86465,
+        "peak": 121332,
+        "ticks": 9843
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110670,
+        "peak": 147814,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 89072,
+        "peak": 118777,
+        "ticks": 7295
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 51915,
+        "peak": 144879,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 120743,
+        "peak": 151009,
+        "ticks": 7389
+      }
+    ],
+    "label": "c137-industry-s2-01",
+    "results": "ee0354a15b5dbcc9a61214a008f0d78145f92b1d09d7142ca4853610862fd3c6",
+    "run": "m3-c137-industry-s2-01-20261231T022949279102Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 31,
+        "HARD_STYLE": 0
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "7ecd3be1489c68d6677ae5f4f4dedc5f38ec9bc9a6fcd534ed108789a0b02fe5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 18
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 122471,
+      "mirror_wins": 0,
+      "peak": 167350,
+      "ticks": 250641,
+      "total": 22,
+      "wins": 18
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 8574,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 105574,
+        "peak": 155605,
+        "ticks": 8573
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86427,
+        "peak": 138613,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16245,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 70802,
+        "peak": 146671,
+        "ticks": 16244
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80214,
+        "peak": 122349,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12880,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 70525,
+        "peak": 148429,
+        "ticks": 12879
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 11576,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 60626,
+        "peak": 141765,
+        "ticks": 11575
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81717,
+        "peak": 145352,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 122472,
+        "peak": 147003,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98031,
+        "peak": 146545,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74648,
+        "peak": 147815,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110835,
+        "peak": 150938,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 9357,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 81301,
+        "peak": 157549,
+        "ticks": 9356
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98438,
+        "peak": 130769,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 92765,
+        "peak": 133621,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114879,
+        "peak": 148740,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14446,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 85863,
+        "peak": 130932,
+        "ticks": 14445
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90018,
+        "peak": 138896,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 10795,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 73883,
+        "peak": 122102,
+        "ticks": 10794
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110671,
+        "peak": 147812,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 89073,
+        "peak": 118775,
+        "ticks": 7295
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 51909,
+        "peak": 144877,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 120744,
+        "peak": 151007,
+        "ticks": 7389
+      }
+    ],
+    "label": "c137-industry-s2-21",
+    "results": "deba2a9014b2269e1b2a80610b8d5630c316203712077157bda6f134cd4ed680",
+    "run": "m3-c137-industry-s2-21-20261231T023258292798Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 37,
+        "HARD_STYLE": 1
+      },
+      "stage": 2,
+      "variant": 21
+    },
+    "sha256": "a98f776ce49b19cdddfd51fc5166e3ad649133a1993a8bd183571ef5da8ee351",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 122472,
+      "mirror_wins": 0,
+      "peak": 157549,
+      "ticks": 213517,
+      "total": 22,
+      "wins": 17
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 12532,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 78170,
+        "peak": 153862,
+        "ticks": 12531
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13739,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 69990,
+        "peak": 143209,
+        "ticks": 13738
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19552,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 64474,
+        "peak": 131271,
+        "ticks": 19551
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19418,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 65094,
+        "peak": 166128,
+        "ticks": 19417
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81716,
+        "peak": 145354,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 122471,
+        "peak": 147005,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98033,
+        "peak": 146547,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74650,
+        "peak": 147817,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24031,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 63163,
+        "peak": 142406,
+        "ticks": 24030
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98440,
+        "peak": 130771,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 92767,
+        "peak": 133623,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18364,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71141,
+        "peak": 131799,
+        "ticks": 18363
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 10153,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 92426,
+        "peak": 120729,
+        "ticks": 10152
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110670,
+        "peak": 147814,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 89072,
+        "peak": 118777,
+        "ticks": 7295
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 51915,
+        "peak": 144879,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 120743,
+        "peak": 151009,
+        "ticks": 7389
+      }
+    ],
+    "label": "c137-industry-s2-12",
+    "results": "440a923d2ba3a45165e6d89fc754a5bb2d108d2a88b9860608eac7aa67c414a5",
+    "run": "m3-c137-industry-s2-12-20261231T023556909969Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 36,
+        "HARD_STYLE": 0
+      },
+      "stage": 2,
+      "variant": 12
+    },
+    "sha256": "c911d2ad6b9935ea0924007c6f97a71fa98b7fe442338bae595cf1234073cd3c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 17
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 122471,
+      "mirror_wins": 0,
+      "peak": 166128,
+      "ticks": 247433,
+      "total": 22,
+      "wins": 17
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15332,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 71104,
+        "peak": 146589,
+        "ticks": 15331
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {},
+        "guards": 7688,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 91659,
+        "peak": 136929,
+        "ticks": 7687
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15568,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 70721,
+        "peak": 126470,
+        "ticks": 15567
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15468,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 64031,
+        "peak": 176925,
+        "ticks": 15467
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81716,
+        "peak": 145354,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 122471,
+        "peak": 147005,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98033,
+        "peak": 146547,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74650,
+        "peak": 147817,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22803,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 59106,
+        "peak": 160450,
+        "ticks": 22802
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98440,
+        "peak": 130771,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 92767,
+        "peak": 133623,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 8220,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 96897,
+        "peak": 134870,
+        "ticks": 8219
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19944,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 80250,
+        "peak": 131855,
+        "ticks": 19943
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110670,
+        "peak": 147814,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 89072,
+        "peak": 118777,
+        "ticks": 7295
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 51915,
+        "peak": 144879,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 120743,
+        "peak": 151009,
+        "ticks": 7389
+      }
+    ],
+    "label": "c137-industry-s2-03",
+    "results": "99efc61cd2c8370c8be2f1e06ce0dbef9abfb42f3d6145909481718f6f8a750e",
+    "run": "m3-c137-industry-s2-03-20261231T023924692228Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 26,
+        "HARD_STYLE": 0
+      },
+      "stage": 2,
+      "variant": 3
+    },
+    "sha256": "4973a0a41a87668da3b04b5c31f67a4099159e72394d7ac51a31634defbe045c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 122471,
+      "mirror_wins": 0,
+      "peak": 176925,
+      "ticks": 234667,
+      "total": 22,
+      "wins": 16
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10702,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 87015,
+        "peak": 141577,
+        "ticks": 10701
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86427,
+        "peak": 138613,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17686,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 64638,
+        "peak": 144136,
+        "ticks": 17685
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80214,
+        "peak": 122349,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 14722,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 68563,
+        "peak": 127559,
+        "ticks": 14721
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17606,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 62102,
+        "peak": 158910,
+        "ticks": 17605
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 94968,
+        "peak": 135203,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 106284,
+        "peak": 136116,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 111564,
+        "peak": 146164,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 102189,
+        "peak": 128190,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 86746,
+        "peak": 129098,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 107103,
+        "peak": 129190,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81717,
+        "peak": 145352,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 122472,
+        "peak": 147003,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 117876,
+        "peak": 140993,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 115011,
+        "peak": 152420,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 95102,
+        "peak": 139118,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 122553,
+        "peak": 149781,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98031,
+        "peak": 146545,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74648,
+        "peak": 147815,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110835,
+        "peak": 150938,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18351,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 62094,
+        "peak": 154979,
+        "ticks": 18350
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 106657,
+        "peak": 146074,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 99062,
+        "peak": 138146,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98438,
+        "peak": 130769,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 92765,
+        "peak": 133621,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114879,
+        "peak": 148740,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 9040,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 93442,
+        "peak": 128589,
+        "ticks": 9039
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90018,
+        "peak": 138896,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 10247,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 76808,
+        "peak": 128431,
+        "ticks": 10246
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 122178,
+        "peak": 153025,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 70283,
+        "peak": 138008,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 117307,
+        "peak": 138484,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 95228,
+        "peak": 124139,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 121649,
+        "peak": 155949,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 85933,
+        "peak": 123160,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 125743,
+        "peak": 149172,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 132707,
+        "peak": 149875,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 122920,
+        "peak": 149774,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 132801,
+        "peak": 161381,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 88604,
+        "peak": 160230,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 129243,
+        "peak": 149700,
+        "ticks": 8157
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110671,
+        "peak": 147812,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 89073,
+        "peak": 118775,
+        "ticks": 7295
+      },
+      {
+        "events": {},
+        "guards": 7297,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 104024,
+        "peak": 139369,
+        "ticks": 7296
+      },
+      {
+        "events": {},
+        "guards": 6701,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 109521,
+        "peak": 132570,
+        "ticks": 6700
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 51909,
+        "peak": 144877,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 120744,
+        "peak": 151007,
+        "ticks": 7389
+      }
+    ],
+    "label": "c137-industry-s3-17",
+    "results": "f620da9d0f59588c877da01a18e55f5de273fda4f6afd0b0d36c5359b8f42e9e",
+    "run": "m3-c137-industry-s3-17-20261231T024214002365Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 26,
+        "HARD_STYLE": 1
+      },
+      "stage": 3,
+      "variant": 17
+    },
+    "sha256": "2bd36d24677b3bc8b7f112f6dd061079f527a9b7c5da88744075b18e8ef63142",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 44
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 132801,
+      "mirror_wins": 0,
+      "peak": 161381,
+      "ticks": 418734,
+      "total": 48,
+      "wins": 44
+    }
+  },
+  {
+    "change": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 85782,
+        "peak": 167350,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 86426,
+        "peak": 138615,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 69217,
+        "peak": 157765,
+        "ticks": 18663
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 80216,
+        "peak": 122351,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 51268,
+        "peak": 139089,
+        "ticks": 27561
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19407,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 57997,
+        "peak": 158721,
+        "ticks": 19406
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 94967,
+        "peak": 135205,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 106283,
+        "peak": 136118,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 111563,
+        "peak": 146166,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 102191,
+        "peak": 128189,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 86745,
+        "peak": 129100,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 107102,
+        "peak": 129192,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81716,
+        "peak": 145354,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 122471,
+        "peak": 147005,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 117875,
+        "peak": 140995,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 115010,
+        "peak": 152422,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 95104,
+        "peak": 139120,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 122552,
+        "peak": 149783,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98033,
+        "peak": 146547,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74650,
+        "peak": 147817,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110834,
+        "peak": 150940,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 66639,
+        "peak": 141983,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 106656,
+        "peak": 146076,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 99061,
+        "peak": 138148,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98440,
+        "peak": 130771,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 92767,
+        "peak": 133623,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114881,
+        "peak": 148742,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 70409,
+        "peak": 135329,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90017,
+        "peak": 138898,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86465,
+        "peak": 121332,
+        "ticks": 9843
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 122180,
+        "peak": 153027,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 70285,
+        "peak": 138010,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 117309,
+        "peak": 138486,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 95230,
+        "peak": 124141,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 121651,
+        "peak": 155951,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 85935,
+        "peak": 123162,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 125742,
+        "peak": 149171,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 132709,
+        "peak": 149877,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 122919,
+        "peak": 149776,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 132803,
+        "peak": 161383,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 88606,
+        "peak": 160232,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 129245,
+        "peak": 149702,
+        "ticks": 8157
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110670,
+        "peak": 147814,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 89072,
+        "peak": 118777,
+        "ticks": 7295
+      },
+      {
+        "events": {},
+        "guards": 7297,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 104026,
+        "peak": 139371,
+        "ticks": 7296
+      },
+      {
+        "events": {},
+        "guards": 6701,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 109520,
+        "peak": 132572,
+        "ticks": 6700
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 51915,
+        "peak": 144879,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 120743,
+        "peak": 151009,
+        "ticks": 7389
+      }
+    ],
+    "label": "c137-industry-s3-01",
+    "results": "c4dfb077a5ff7ba62fb8364ae1b9f0b365fde669a6e75be5afbb62a18077a1a5",
+    "run": "m3-c137-industry-s3-01-20261231T024657093228Z",
+    "settings": {
+      "design": "e5727a879d40cb05aa667470fad9c06d64ac5fd09093ae532a23d9f701d80a9d",
+      "settings": {
+        "ARMED_LINE": 4,
+        "HARD_GROUP": 31,
+        "HARD_STYLE": 0
+      },
+      "stage": 3,
+      "variant": 1
+    },
+    "sha256": "7ecd3be1489c68d6677ae5f4f4dedc5f38ec9bc9a6fcd534ed108789a0b02fe5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 44
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 132803,
+      "mirror_wins": 0,
+      "peak": 167350,
+      "ticks": 441377,
+      "total": 48,
+      "wins": 44
+    }
+  }
+]

@@ -1,0 +1,750 @@
+{
+  "design": {
+    "base": {
+      "ARMED_LINE": 4,
+      "HARD_GROUP": 31,
+      "HARD_STYLE": 0
+    },
+    "groups": "YS",
+    "label": "c137-industry",
+    "perfect_tiebreak": true,
+    "question": "On observing armed mining or armored support in a defended area, how large a column and which fire discipline help? Only the industrial branch changes relative to C130. Retain an unchanged comparison arm, then replay additional control pairs before the full 48 games.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "1,2,3,4,5,6,39,40,51,52,53,54"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,3,4,5,6,25,26,37,38,39,40,49,50,51,52,53,54,85,86,89,90"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "HARD_GROUP": 25
+      },
+      {
+        "HARD_GROUP": 26
+      },
+      {
+        "HARD_GROUP": 27
+      },
+      {
+        "HARD_GROUP": 28
+      },
+      {
+        "HARD_GROUP": 29
+      },
+      {
+        "HARD_GROUP": 30
+      },
+      {
+        "HARD_GROUP": 32
+      },
+      {
+        "HARD_GROUP": 33
+      },
+      {
+        "HARD_GROUP": 34
+      },
+      {
+        "HARD_GROUP": 35
+      },
+      {
+        "HARD_GROUP": 36
+      },
+      {
+        "HARD_GROUP": 37
+      },
+      {
+        "HARD_GROUP": 39
+      },
+      {
+        "HARD_GROUP": 41
+      },
+      {
+        "HARD_GROUP": 44
+      },
+      {
+        "HARD_GROUP": 26,
+        "HARD_STYLE": 1
+      },
+      {
+        "HARD_GROUP": 28,
+        "HARD_STYLE": 1
+      },
+      {
+        "HARD_GROUP": 31,
+        "HARD_STYLE": 1
+      },
+      {
+        "HARD_GROUP": 34,
+        "HARD_STYLE": 1
+      },
+      {
+        "HARD_GROUP": 37,
+        "HARD_STYLE": 1
+      },
+      {
+        "HARD_GROUP": 40,
+        "HARD_STYLE": 1
+      },
+      {
+        "HARD_GROUP": 26,
+        "HARD_STYLE": 2
+      },
+      {
+        "HARD_GROUP": 28,
+        "HARD_STYLE": 2
+      },
+      {
+        "HARD_GROUP": 31,
+        "HARD_STYLE": 2
+      },
+      {
+        "HARD_GROUP": 34,
+        "HARD_STYLE": 2
+      },
+      {
+        "HARD_GROUP": 37,
+        "HARD_STYLE": 2
+      },
+      {
+        "HARD_GROUP": 40,
+        "HARD_STYLE": 2
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        16,
+        0,
+        20,
+        11,
+        2
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 16,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 26,
+            "HARD_STYLE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-17-20261231T015254929844Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            86840
+          ],
+          "sha": "2bd36d24677b3bc8b7f112f6dd061079f527a9b7c5da88744075b18e8ef63142"
+        },
+        {
+          "index": 0,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 31,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-01-20261231T010257662815Z",
+          "score": [
+            0,
+            -9,
+            -3,
+            105539
+          ],
+          "sha": "7ecd3be1489c68d6677ae5f4f4dedc5f38ec9bc9a6fcd534ed108789a0b02fe5"
+        },
+        {
+          "index": 20,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 37,
+            "HARD_STYLE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-21-20261231T020405747469Z",
+          "score": [
+            0,
+            -8,
+            -3,
+            70856
+          ],
+          "sha": "a98f776ce49b19cdddfd51fc5166e3ad649133a1993a8bd183571ef5da8ee351"
+        },
+        {
+          "index": 11,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 36,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-12-20261231T013738472200Z",
+          "score": [
+            0,
+            -8,
+            -2,
+            84367
+          ],
+          "sha": "c911d2ad6b9935ea0924007c6f97a71fa98b7fe442338bae595cf1234073cd3c"
+        },
+        {
+          "index": 2,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 26,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-03-20261231T010827043032Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            58039
+          ],
+          "sha": "4973a0a41a87668da3b04b5c31f67a4099159e72394d7ac51a31634defbe045c"
+        },
+        {
+          "index": 18,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 31,
+            "HARD_STYLE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-19-20261231T015815830085Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            60447
+          ],
+          "sha": "9b69dbb9daecf8179e1d133ce459b6f6cdc581d6655b19bd28529c7eac73b4a3"
+        },
+        {
+          "index": 27,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 40,
+            "HARD_STYLE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-28-20261231T022354631993Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            61281
+          ],
+          "sha": "fc4767f8099f1b586c50dd7d0289a681b8df6922b74b35fed57bcc7f84643746"
+        },
+        {
+          "index": 26,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 37,
+            "HARD_STYLE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-27-20261231T022051125828Z",
+          "score": [
+            0,
+            -7,
+            -1,
+            68926
+          ],
+          "sha": "810b76da36f70181b982490119f65b6244c6f69206ea7bff99d52409e9848c36"
+        },
+        {
+          "index": 24,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 31,
+            "HARD_STYLE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-25-20261231T021530806298Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            51023
+          ],
+          "sha": "1dcef83d44a61d3629b5f33172571f4d3556d8d417b6f6a3ab65393eb1026f53"
+        },
+        {
+          "index": 4,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 28,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-05-20261231T011430121352Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            51035
+          ],
+          "sha": "9bf381661c3318f35e863fbc2861c76a0c9b7745c6b5b931faf14374245820a8"
+        },
+        {
+          "index": 25,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 34,
+            "HARD_STYLE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-26-20261231T021826947892Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            51105
+          ],
+          "sha": "74c104204227436410ba1b06cd089d8e05c740af9d9fc96d925dd38a9fee3e5f"
+        },
+        {
+          "index": 21,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 40,
+            "HARD_STYLE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-22-20261231T020616561284Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            51157
+          ],
+          "sha": "33332e336e928164ee2683a86ee5feb6150516d27615fa41eee9a18abc720a32"
+        },
+        {
+          "index": 1,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 25,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-02-20261231T010526477918Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            51771
+          ],
+          "sha": "c5d2708d8a9b809a19f94a34fb6ac8a57701c827216619de0daeef574ef94242"
+        },
+        {
+          "index": 14,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 41,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-15-20261231T014711176338Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            52294
+          ],
+          "sha": "3033ca5160a5fba352d59b6457de908b2dea615669245f1457820b4f4c327bea"
+        },
+        {
+          "index": 8,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 33,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-09-20261231T012703741553Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            52350
+          ],
+          "sha": "b6ba6c7c9016c9a59cddaa1c0360909337e1f9ad1c8b8da4afc6af0df7708945"
+        },
+        {
+          "index": 3,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 27,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-04-20261231T011120311551Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            52993
+          ],
+          "sha": "3968afdd4f1f6f2482eef4bfc99adf530fbfaf31310f2b7c697d1bab103ae0b2"
+        },
+        {
+          "index": 7,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 32,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-08-20261231T012350057466Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            53524
+          ],
+          "sha": "ddef65343d4192381ff8304e11ed671d0015b8e1c1bca4ed878c744ee8df9e51"
+        },
+        {
+          "index": 13,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 39,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-14-20261231T014349145566Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            53674
+          ],
+          "sha": "6878380b0bbf9211c6949a13b718b54e2b1ca0543c2d6e25d86f41142022e1f4"
+        },
+        {
+          "index": 19,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 34,
+            "HARD_STYLE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-20-20261231T020057377771Z",
+          "score": [
+            0,
+            -6,
+            -1,
+            75064
+          ],
+          "sha": "df7699d417caa104ba659e243e97112cd78507e9892bc4cd96d4af74dbd10dcf"
+        },
+        {
+          "index": 23,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 28,
+            "HARD_STYLE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-24-20261231T021229800983Z",
+          "score": [
+            0,
+            -6,
+            0,
+            58864
+          ],
+          "sha": "2bb4c0298bd9da042dc53b67281c52941a8626540591bf28a3ac7e2302e88c43"
+        },
+        {
+          "index": 5,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 29,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-06-20261231T011722550019Z",
+          "score": [
+            0,
+            -5,
+            0,
+            42133
+          ],
+          "sha": "6c47f1ac6ba2128bf7928c30de9d41bdc47c9a1f44d6d43dc4ff88ba03729a05"
+        },
+        {
+          "index": 6,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 30,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-07-20261231T012035025504Z",
+          "score": [
+            0,
+            -5,
+            0,
+            42133
+          ],
+          "sha": "a99c0cf1fe8902181d278b45aac48747aa8612123af76cb36695312204282f67"
+        },
+        {
+          "index": 9,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 34,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-10-20261231T013045033797Z",
+          "score": [
+            0,
+            -5,
+            0,
+            42133
+          ],
+          "sha": "3f521e813c06b56dfd7e55e3215b4fcb7fd1a3b20f9d4d577b9a8f643ea6187a"
+        },
+        {
+          "index": 10,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 35,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-11-20261231T013403649076Z",
+          "score": [
+            0,
+            -5,
+            0,
+            42133
+          ],
+          "sha": "383448ea04d51938044688eea87cb82654aff2fe82c735f36aa806b2c63b2854"
+        },
+        {
+          "index": 12,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 37,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-13-20261231T014037341898Z",
+          "score": [
+            0,
+            -5,
+            0,
+            42133
+          ],
+          "sha": "2466fe1e9d327cfaff4eae7a6d9f41d70c74da6d2d2c1a5d78a79c8cdaa5ef01"
+        },
+        {
+          "index": 15,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 44,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-16-20261231T015014885477Z",
+          "score": [
+            0,
+            -5,
+            0,
+            42133
+          ],
+          "sha": "5542d88679dd0ffd83930f56599f4f8ffe9bfc85c8c1402f3c57b4d78abc58f4"
+        },
+        {
+          "index": 17,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 28,
+            "HARD_STYLE": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-18-20261231T015534488189Z",
+          "score": [
+            0,
+            -5,
+            0,
+            42133
+          ],
+          "sha": "69c7d811fa2ebe85c91aa5d44da6e1f2b6a83d153a95246c143100bc9ad181f1"
+        },
+        {
+          "index": 22,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 26,
+            "HARD_STYLE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c137-industry-s1-23-20261231T020919538042Z",
+          "score": [
+            0,
+            -5,
+            0,
+            42133
+          ],
+          "sha": "3dc2b21df27e789c1b71004c63dc0267d373cb237a41b2593a547331b2f9e0ae"
+        }
+      ]
+    },
+    {
+      "advance": [
+        16,
+        0
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 16,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 26,
+            "HARD_STYLE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c137-industry-s2-17-20261231T022615929526Z",
+          "score": [
+            0,
+            -18,
+            -7,
+            156459
+          ],
+          "sha": "2bd36d24677b3bc8b7f112f6dd061079f527a9b7c5da88744075b18e8ef63142"
+        },
+        {
+          "index": 0,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 31,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c137-industry-s2-01-20261231T022949279102Z",
+          "score": [
+            0,
+            -18,
+            -7,
+            175158
+          ],
+          "sha": "7ecd3be1489c68d6677ae5f4f4dedc5f38ec9bc9a6fcd534ed108789a0b02fe5"
+        },
+        {
+          "index": 20,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 37,
+            "HARD_STYLE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c137-industry-s2-21-20261231T023258292798Z",
+          "score": [
+            0,
+            -17,
+            -7,
+            140475
+          ],
+          "sha": "a98f776ce49b19cdddfd51fc5166e3ad649133a1993a8bd183571ef5da8ee351"
+        },
+        {
+          "index": 11,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 36,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c137-industry-s2-12-20261231T023556909969Z",
+          "score": [
+            0,
+            -17,
+            -6,
+            153986
+          ],
+          "sha": "c911d2ad6b9935ea0924007c6f97a71fa98b7fe442338bae595cf1234073cd3c"
+        },
+        {
+          "index": 2,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 26,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c137-industry-s2-03-20261231T023924692228Z",
+          "score": [
+            0,
+            -16,
+            -6,
+            127658
+          ],
+          "sha": "4973a0a41a87668da3b04b5c31f67a4099159e72394d7ac51a31634defbe045c"
+        }
+      ]
+    },
+    {
+      "advance": [
+        16
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 16,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 26,
+            "HARD_STYLE": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c137-industry-s3-17-20261231T024214002365Z",
+          "score": [
+            0,
+            -44,
+            -20,
+            347195
+          ],
+          "sha": "2bd36d24677b3bc8b7f112f6dd061079f527a9b7c5da88744075b18e8ef63142"
+        },
+        {
+          "index": 0,
+          "params": {
+            "ARMED_LINE": 4,
+            "HARD_GROUP": 31,
+            "HARD_STYLE": 0
+          },
+          "prior_perfect": false,
+          "run": "m3-c137-industry-s3-01-20261231T024657093228Z",
+          "score": [
+            0,
+            -44,
+            -20,
+            365894
+          ],
+          "sha": "7ecd3be1489c68d6677ae5f4f4dedc5f38ec9bc9a6fcd534ed108789a0b02fe5"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c137-industry-20261231T010249535736Z"
+}

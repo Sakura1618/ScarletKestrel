@@ -211,6 +211,13 @@
       "sha256": "119fe6b1bafb48c2fa4a9bf80cd26335e15a1637ee725494a4c0ada4269cb94c"
     },
     {
+      "files": 6664,
+      "index": "9fbd2d746193a4a55edbd0e69d53980d92eb3e26b4684fc22403c9f0fb62b5d1",
+      "name": "c137-c137.zip",
+      "record": "5a5d7e02c842fc83db137a5d71bfb47c5b4806fd7e20fd9a98f99452803b00d3",
+      "sha256": "5a4bc3219df8c296967c07c0f275746584accc1d48a81659d7a596924453d6c7"
+    },
+    {
       "files": 6130,
       "index": "4154626dccabdcfbd893b0f178f76e6f9471352961c94b3b3689535850b96526",
       "name": "c138-c138.zip",
@@ -232,6 +239,13 @@
       "sha256": "efa772c3041197aa1689973ec82114d5dd6a192df98c7a915647725a1ea9fc34"
     },
     {
+      "files": 4718,
+      "index": "8f4409f7c18748334a123ccbb9971f6cfe7ef60711c00cf48e80e69a1349c657",
+      "name": "c143-c143.zip",
+      "record": "c77b94d3df789b70fc94194ca4f59f3d078fd099fc33ca2fe6b63d379d01b99c",
+      "sha256": "2f0022d59e7b0ad03c03ddc397f255af3dc092a0a035e09183be541f65db0890"
+    },
+    {
       "files": 421,
       "index": "09c1db29a64d457d76fa2ecbf7d796e37eea81468e03c6b985f8cb5583228519",
       "name": "c145-c145.zip",
@@ -244,6 +258,13 @@
       "name": "c147-c147.zip",
       "record": "605b7c03d64bdb08f57ebbfc7291a1018ed4bd2a1daba3cdff3e29d9f7e8030a",
       "sha256": "6099cafe117ad062e8b963c699cd72dd940bec9df68b339a20c07172dafb60b3"
+    },
+    {
+      "files": 418,
+      "index": "08b4f1a36ed171a77517efd7a7511da1358de1b4780932f00582a79f8dfee703",
+      "name": "c152-c152.zip",
+      "record": "909ff169edd66644b2ea6aba5f30c23bef8449392dc34b7579d9dc37b17ca530",
+      "sha256": "c86e6544999f0822afeff36d6214a14514c3e1609c4ba7d196d3c7f0620b1e9f"
     },
     {
       "files": 6702,
@@ -457,13 +478,13 @@
     }
   ],
   "totals": {
-    "batches": 1108,
-    "games": 23204,
-    "guards": 297920341,
-    "loss": 6606,
+    "batches": 1174,
+    "games": 24108,
+    "guards": 308502838,
+    "loss": 6859,
     "opponent_failure": 57,
-    "ticks": 297897137,
-    "timeout": 182,
-    "win": 16359
+    "ticks": 308478730,
+    "timeout": 185,
+    "win": 17007
   }
 }

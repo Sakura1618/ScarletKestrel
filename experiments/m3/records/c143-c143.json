@@ -1,0 +1,4086 @@
+[
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 87426,
+        "peak": 139915,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 69811,
+        "peak": 159070,
+        "ticks": 18663
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 81177,
+        "peak": 123570,
+        "ticks": 9031
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 51719,
+        "peak": 140183,
+        "ticks": 27561
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19407,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 58266,
+        "peak": 160212,
+        "ticks": 19406
+      }
+    ],
+    "label": "c143-resources-s1-01",
+    "results": "95a707c5bd2b4f821569383719a1ec1e239b4956e99b29a8da0d325e6019f443",
+    "run": "m3-c143-resources-s1-01-20261231T015048337944Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 0
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "1673f152a79266ad82391bf8b8eb9c6bd3ded23b4321d3541152b919b13408eb",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 87426,
+      "mirror_wins": 0,
+      "peak": 168713,
+      "ticks": 93768,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20839,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78932,
+        "peak": 148579,
+        "ticks": 20838
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98653,
+        "peak": 153644,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 106140,
+        "peak": 151272,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100736,
+        "peak": 137134,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103042,
+        "peak": 141205,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 9302,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 82913,
+        "peak": 166014,
+        "ticks": 9301
+      }
+    ],
+    "label": "c143-resources-s1-02",
+    "results": "84114249ab6ccba5f90b44081cdd122dc3f5df2424585d9624f675039a96f7e3",
+    "run": "m3-c143-resources-s1-02-20261231T015250237246Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "37a74d201ba5584f9323909917d3ada47d65060d50d0bd053fa22cd1b0d4b188",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106140,
+      "mirror_wins": 0,
+      "peak": 166014,
+      "ticks": 71080,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19949,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 93604,
+        "peak": 140569,
+        "ticks": 19948
+      },
+      {
+        "events": {},
+        "guards": 9344,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 104880,
+        "peak": 140353,
+        "ticks": 9343
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20847,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 78246,
+        "peak": 161114,
+        "ticks": 20846
+      },
+      {
+        "events": {},
+        "guards": 9166,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 103378,
+        "peak": 136712,
+        "ticks": 9165
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19006,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 81318,
+        "peak": 131594,
+        "ticks": 19005
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17953,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 69495,
+        "peak": 166652,
+        "ticks": 17952
+      }
+    ],
+    "label": "c143-resources-s1-03",
+    "results": "be86e008233288f753311248981ba15457c913c2a8db33b6692ba7c8c30a4643",
+    "run": "m3-c143-resources-s1-03-20261231T015420543248Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 10,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "d2509fcb02e326ff1b882ec882d43f4403bfd70ba1b15a1ae68e6f2764945e50",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104880,
+      "mirror_wins": 0,
+      "peak": 166652,
+      "ticks": 96259,
+      "total": 6,
+      "wins": 2
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15495,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 74073,
+        "peak": 152956,
+        "ticks": 15494
+      },
+      {
+        "events": {},
+        "guards": 8223,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 101302,
+        "peak": 147638,
+        "ticks": 8222
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18284,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 89357,
+        "peak": 149438,
+        "ticks": 18283
+      },
+      {
+        "events": {},
+        "guards": 12669,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 88362,
+        "peak": 135513,
+        "ticks": 12668
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 24874,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 78223,
+        "peak": 130982,
+        "ticks": 24873
+      },
+      {
+        "events": {},
+        "guards": 13762,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 73873,
+        "peak": 174456,
+        "ticks": 13761
+      }
+    ],
+    "label": "c143-resources-s1-04",
+    "results": "7a175f6c32bfd751268ca891a1f8184a4694840aa48e1c4ca5bb051b8a992e25",
+    "run": "m3-c143-resources-s1-04-20261231T015617150874Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 12,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "f7017eded72fff16fc47030499167e6a181ef7d01e2082817594f4e4f42aa882",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 101302,
+      "mirror_wins": 0,
+      "peak": 174456,
+      "ticks": 93301,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12262,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 81314,
+        "peak": 149720,
+        "ticks": 12261
+      },
+      {
+        "events": {},
+        "guards": 8542,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 100227,
+        "peak": 149353,
+        "ticks": 8541
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20396,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 75339,
+        "peak": 160877,
+        "ticks": 20395
+      },
+      {
+        "events": {},
+        "guards": 8375,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 105271,
+        "peak": 150062,
+        "ticks": 8374
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17622,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 87982,
+        "peak": 130919,
+        "ticks": 17621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17956,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 69378,
+        "peak": 175095,
+        "ticks": 17955
+      }
+    ],
+    "label": "c143-resources-s1-05",
+    "results": "96d00b06e48e2874b06e0724e4789e607be1f9e77d0f0ad7b999aca276e441e9",
+    "run": "m3-c143-resources-s1-05-20261231T015824795685Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 14,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "4393b9b29ffae18e65dd5008b8682b45ebf0a364fc37b125947fd3705224dd41",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105271,
+      "mirror_wins": 0,
+      "peak": 175095,
+      "ticks": 85147,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12262,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 81314,
+        "peak": 149720,
+        "ticks": 12261
+      },
+      {
+        "events": {},
+        "guards": 8674,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 97717,
+        "peak": 146389,
+        "ticks": 8673
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20396,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 75339,
+        "peak": 160877,
+        "ticks": 20395
+      },
+      {
+        "events": {},
+        "guards": 8375,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 105271,
+        "peak": 150062,
+        "ticks": 8374
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17622,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 87982,
+        "peak": 130919,
+        "ticks": 17621
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17956,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 69378,
+        "peak": 175095,
+        "ticks": 17955
+      }
+    ],
+    "label": "c143-resources-s1-06",
+    "results": "2db6517980aca63ca14fe396d0729ed589b11c5b95c1dcc16da7fc30f6c70b32",
+    "run": "m3-c143-resources-s1-06-20261231T020001632027Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 15,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "5ca35c62fa0eb525c1028854645dd72ba041968a300627f51c88d3b28d26a645",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 105271,
+      "mirror_wins": 0,
+      "peak": 175095,
+      "ticks": 85279,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8674,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 97717,
+        "peak": 146389,
+        "ticks": 8673
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21523,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 81832,
+        "peak": 160032,
+        "ticks": 21522
+      },
+      {
+        "events": {},
+        "guards": 8585,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 104073,
+        "peak": 140413,
+        "ticks": 8584
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87024,
+        "peak": 136490,
+        "ticks": 27951
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17269,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 67700,
+        "peak": 179571,
+        "ticks": 17268
+      }
+    ],
+    "label": "c143-resources-s1-07",
+    "results": "c7376ecd1ed4eef39c86e1ebe3c9965466dcfbc6fcde4cea2220beef3951c692",
+    "run": "m3-c143-resources-s1-07-20261231T020128936758Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 16,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "12ada237bf57f03d1956c4d78ac03d1cb8881b6aadaf425584a325c06ac3694e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104073,
+      "mirror_wins": 0,
+      "peak": 179571,
+      "ticks": 94879,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8071,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 104502,
+        "peak": 165991,
+        "ticks": 8070
+      },
+      {
+        "events": {},
+        "guards": 13492,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 102966,
+        "peak": 163938,
+        "ticks": 13491
+      },
+      {
+        "events": {},
+        "guards": 9246,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 96952,
+        "peak": 137055,
+        "ticks": 9245
+      },
+      {
+        "events": {},
+        "guards": 11062,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 102977,
+        "peak": 147609,
+        "ticks": 11061
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15049,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 65988,
+        "peak": 178004,
+        "ticks": 15048
+      }
+    ],
+    "label": "c143-resources-s1-08",
+    "results": "f64efc487c7182d22d70328fb6baa5d6335e50a36501958627343145a8f9f211",
+    "run": "m3-c143-resources-s1-08-20261231T020321803266Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 17,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "18b65419547b336dc7f2ff02dfe483d8f51a9cc9d8d5eb84f46df0dd5427dd1b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104502,
+      "mirror_wins": 0,
+      "peak": 178004,
+      "ticks": 67796,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8744,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 88714,
+        "peak": 139067,
+        "ticks": 8743
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21572,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83389,
+        "peak": 161398,
+        "ticks": 21571
+      },
+      {
+        "events": {},
+        "guards": 8988,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 89785,
+        "peak": 140092,
+        "ticks": 8987
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15472,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 98005,
+        "peak": 137702,
+        "ticks": 15471
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20262,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75993,
+        "peak": 172889,
+        "ticks": 20261
+      }
+    ],
+    "label": "c143-resources-s1-09",
+    "results": "1578881e78308bac579378179e928d17dfe8034dfeabacb4a71052c64bf4cac7",
+    "run": "m3-c143-resources-s1-09-20261231T020435854222Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 18,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "a4354e5edff75fdfd81f7037ec7c57ed7a8d524b964b676c8b51d0f0cae9279e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98005,
+      "mirror_wins": 0,
+      "peak": 172889,
+      "ticks": 85914,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8744,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 88714,
+        "peak": 139067,
+        "ticks": 8743
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21572,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 83389,
+        "peak": 161398,
+        "ticks": 21571
+      },
+      {
+        "events": {},
+        "guards": 8988,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 89785,
+        "peak": 140092,
+        "ticks": 8987
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15472,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 98005,
+        "peak": 137702,
+        "ticks": 15471
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20262,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 75993,
+        "peak": 172889,
+        "ticks": 20261
+      }
+    ],
+    "label": "c143-resources-s1-10",
+    "results": "b43cd1a586f227306dcaffba17b6582c84ac1af5a2d2aea5caa02c75b2c910ca",
+    "run": "m3-c143-resources-s1-10-20261231T020634611707Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 19,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "12173726a92f5b742440ae85ae93a4e6cec277bb6cb8b641b899cbf62c85f68d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98005,
+      "mirror_wins": 0,
+      "peak": 172889,
+      "ticks": 85914,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8363,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 103632,
+        "peak": 145646,
+        "ticks": 8362
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16727,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 92108,
+        "peak": 165727,
+        "ticks": 16726
+      },
+      {
+        "events": {},
+        "guards": 9571,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 71935,
+        "peak": 146796,
+        "ticks": 9570
+      },
+      {
+        "events": {},
+        "guards": 10822,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 104579,
+        "peak": 144417,
+        "ticks": 10821
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17998,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72036,
+        "peak": 170843,
+        "ticks": 17997
+      }
+    ],
+    "label": "c143-resources-s1-11",
+    "results": "ed4cbd96f0a33346e9ec6a99fad68ad80a5a49781b30caf50340236298c80f1a",
+    "run": "m3-c143-resources-s1-11-20261231T020838009838Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 20,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "7d53ac184524894f340a396fca1de28feebfe7f87c0f8bbec16cbd6d32e23096",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104579,
+      "mirror_wins": 0,
+      "peak": 170843,
+      "ticks": 74357,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8017,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 93566,
+        "peak": 151364,
+        "ticks": 8016
+      },
+      {
+        "events": {},
+        "guards": 8647,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 111090,
+        "peak": 163642,
+        "ticks": 8646
+      },
+      {
+        "events": {},
+        "guards": 9024,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 82385,
+        "peak": 152383,
+        "ticks": 9023
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21695,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 84664,
+        "peak": 138408,
+        "ticks": 21694
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 66690,
+        "peak": 179395,
+        "ticks": 19223
+      }
+    ],
+    "label": "c143-resources-s1-12",
+    "results": "763a66942dd61f414cf9ee511503c7717e9b6c367def87e3167956c7941c102a",
+    "run": "m3-c143-resources-s1-12-20261231T021022505922Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 22,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "01a5d86222217991344d60394cabb19f2124da1fcb0811b9c5c975a56243e54d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 111090,
+      "mirror_wins": 0,
+      "peak": 179395,
+      "ticks": 77483,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 7962,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 94552,
+        "peak": 145127,
+        "ticks": 7961
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21687,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 66069,
+        "peak": 147266,
+        "ticks": 21686
+      },
+      {
+        "events": {},
+        "guards": 8439,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 91964,
+        "peak": 139340,
+        "ticks": 8438
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17899,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 80386,
+        "peak": 135347,
+        "ticks": 17898
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15732,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 70228,
+        "peak": 180734,
+        "ticks": 15731
+      }
+    ],
+    "label": "c143-resources-s1-13",
+    "results": "850f0234cab1259652a8eab30827f944bf72736391d235e107258379d56db01b",
+    "run": "m3-c143-resources-s1-13-20261231T021231635292Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 24,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "e41f8fd9a3619b6211e49ac19d34e64d5c5bf0190ef3cef0a649cff3351bc71e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 94552,
+      "mirror_wins": 0,
+      "peak": 180734,
+      "ticks": 82595,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8452,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 94688,
+        "peak": 144489,
+        "ticks": 8451
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27028,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 65259,
+        "peak": 145426,
+        "ticks": 27027
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 98344,
+        "peak": 147353,
+        "ticks": 8417
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS005",
+        "outcome": "timeout",
+        "p99": 49169,
+        "peak": 139182,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 20520,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 68906,
+        "peak": 185934,
+        "ticks": 20519
+      }
+    ],
+    "label": "c143-resources-s1-14",
+    "results": "faad56008243909453949cdab43ddb0fa9221dd42363fd3edb51957717e181c0",
+    "run": "m3-c143-resources-s1-14-20261231T021418987406Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 26,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "265b9b3426ef1797b77297a2ea1b4b45051e9d2bd492ac2d3390e1be0392c1e9",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98344,
+      "mirror_wins": 0,
+      "peak": 185934,
+      "ticks": 115295,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8570,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 92688,
+        "peak": 139218,
+        "ticks": 8569
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21822,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 71034,
+        "peak": 145426,
+        "ticks": 21821
+      },
+      {
+        "events": {},
+        "guards": 9619,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 84581,
+        "peak": 137842,
+        "ticks": 9618
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20396,
+        "key": "YS005",
+        "outcome": "loss",
+        "p99": 63732,
+        "peak": 132646,
+        "ticks": 20395
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18204,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72002,
+        "peak": 175606,
+        "ticks": 18203
+      }
+    ],
+    "label": "c143-resources-s1-15",
+    "results": "9e56e614cb926e8541b660852aceb5cd9570e400737dc33ca3debe8a16e15e29",
+    "run": "m3-c143-resources-s1-15-20261231T021636123016Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 28,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "b9a0ddef631d7d44630153b95e7f52ae547812c6871b33db8973e3ca7d528da1",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 92688,
+      "mirror_wins": 0,
+      "peak": 175606,
+      "ticks": 89487,
+      "total": 6,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8048,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 96476,
+        "peak": 146852,
+        "ticks": 8047
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20506,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 74799,
+        "peak": 160356,
+        "ticks": 20505
+      },
+      {
+        "events": {},
+        "guards": 8915,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 88239,
+        "peak": 137795,
+        "ticks": 8914
+      },
+      {
+        "events": {},
+        "guards": 10792,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 89310,
+        "peak": 141423,
+        "ticks": 10791
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20099,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 68576,
+        "peak": 156468,
+        "ticks": 20098
+      }
+    ],
+    "label": "c143-resources-s1-16",
+    "results": "e19541785c66259b7113c75b0fed9c9c62f2812c0c9a84f78f2c4b76ff2add32",
+    "run": "m3-c143-resources-s1-16-20261231T021824099674Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 32,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "7908e5e569dae3cd459615d1c7fa8acefb6ac8fbc2b1f13a802fe6b23958125c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 96476,
+      "mirror_wins": 0,
+      "peak": 168713,
+      "ticks": 79236,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8120,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 95210,
+        "peak": 151927,
+        "ticks": 8119
+      },
+      {
+        "events": {},
+        "guards": 12142,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 78196,
+        "peak": 160356,
+        "ticks": 12141
+      },
+      {
+        "events": {},
+        "guards": 8633,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100290,
+        "peak": 146643,
+        "ticks": 8632
+      },
+      {
+        "events": {},
+        "guards": 13132,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 77062,
+        "peak": 140413,
+        "ticks": 13131
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12868,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 70161,
+        "peak": 158853,
+        "ticks": 12867
+      }
+    ],
+    "label": "c143-resources-s1-17",
+    "results": "ce5d040031b5c30a6f1ae34c522f0647f3aa8f60a858ce35dd86ee388d34a8da",
+    "run": "m3-c143-resources-s1-17-20261231T022053822795Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 36,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "1a7872ccfbf61e24303b7f816c24b3a8d9acca73c9dcf67da1d5a1b59aba3423",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100290,
+      "mirror_wins": 0,
+      "peak": 168713,
+      "ticks": 65771,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15492,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 79398,
+        "peak": 140879,
+        "ticks": 15491
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98650,
+        "peak": 153641,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 106140,
+        "peak": 151272,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100733,
+        "peak": 137131,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103039,
+        "peak": 141202,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 10432,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 84432,
+        "peak": 153064,
+        "ticks": 10431
+      }
+    ],
+    "label": "c143-resources-s1-18",
+    "results": "55e0232536cba63fc64a1a3fc19f2650b3b7e0ee6a997f37d9bb9e63353e3acf",
+    "run": "m3-c143-resources-s1-18-20261231T022224498967Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_GROUP": 25,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "f4d3d2ca47f897fba74dc83af8bba51acfdc751410e2d3590959bc5de2cefa10",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106140,
+      "mirror_wins": 0,
+      "peak": 153641,
+      "ticks": 66863,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14211,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 77211,
+        "peak": 163642,
+        "ticks": 14210
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98653,
+        "peak": 153644,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 106140,
+        "peak": 151272,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100736,
+        "peak": 137134,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103042,
+        "peak": 141205,
+        "ticks": 11991
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20559,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72784,
+        "peak": 152672,
+        "ticks": 20558
+      }
+    ],
+    "label": "c143-resources-s1-19",
+    "results": "5abd752c70dc7fabd53006fe60f879e4bfedce42d21cb6345a8b8a5b52b105e0",
+    "run": "m3-c143-resources-s1-19-20261231T022412758322Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_GROUP": 28,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "211da24ddaabd7e01fb672775d3add5d1ef0037fcd3b6de11e1e16b39525d0d5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106140,
+      "mirror_wins": 0,
+      "peak": 163642,
+      "ticks": 75709,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14363,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 86038,
+        "peak": 153579,
+        "ticks": 14362
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98653,
+        "peak": 153644,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 106140,
+        "peak": 151272,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100736,
+        "peak": 137134,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103042,
+        "peak": 141205,
+        "ticks": 11991
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18447,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 72495,
+        "peak": 158312,
+        "ticks": 18446
+      }
+    ],
+    "label": "c143-resources-s1-20",
+    "results": "0ce2490be2eea6591ad649759f82d69eac942f81037d23dc0233e5cdabc0a391",
+    "run": "m3-c143-resources-s1-20-20261231T022614966679Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_GROUP": 33,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "87c4f16502137cb50be862d943f536ae83aa936751c065f10af630a5f519053f",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106140,
+      "mirror_wins": 0,
+      "peak": 158312,
+      "ticks": 73749,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11512,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 89387,
+        "peak": 167755,
+        "ticks": 11511
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98653,
+        "peak": 153644,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 106140,
+        "peak": 151272,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100736,
+        "peak": 137134,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103042,
+        "peak": 141205,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 10269,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 80115,
+        "peak": 153252,
+        "ticks": 10268
+      }
+    ],
+    "label": "c143-resources-s1-21",
+    "results": "c10949933c4f9af88d62164cb8eedd3a16d0dd0643c471469f51d010678cf452",
+    "run": "m3-c143-resources-s1-21-20261231T022749720177Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_GROUP": 35,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "1ca1ba766992c6f5a37e82592177e6fa863c70c329819436a3fba45a255996ce",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106140,
+      "mirror_wins": 0,
+      "peak": 167755,
+      "ticks": 62720,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11353,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 118692,
+        "peak": 149027,
+        "ticks": 11352
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 97809,
+        "peak": 152700,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 105889,
+        "peak": 150941,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 99892,
+        "peak": 136270,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 102438,
+        "peak": 140581,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 13342,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 95214,
+        "peak": 150583,
+        "ticks": 13341
+      }
+    ],
+    "label": "c143-resources-s1-22",
+    "results": "9190bf7677622b73933c4eededbc478d469397a1cc1d616d72e51fbe3d7dec6a",
+    "run": "m3-c143-resources-s1-22-20261231T022919304765Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_STYLE": 2,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "cf45463cd09749adad0b24f43e929d5f35ff3891557cb318a4bb72230fa7d76a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 118692,
+      "mirror_wins": 0,
+      "peak": 152700,
+      "ticks": 65634,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 94946,
+        "peak": 147400,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 8674,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 96860,
+        "peak": 145502,
+        "ticks": 8673
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21523,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 81765,
+        "peak": 159701,
+        "ticks": 21522
+      },
+      {
+        "events": {},
+        "guards": 8585,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 103146,
+        "peak": 139506,
+        "ticks": 8584
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 86477,
+        "peak": 135743,
+        "ticks": 27951
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17517,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 77940,
+        "peak": 156537,
+        "ticks": 17516
+      }
+    ],
+    "label": "c143-resources-s1-23",
+    "results": "0220b51b92f92ff17cce0cfbba72bc899bb8129609eb379dee3739a5a853eb16",
+    "run": "m3-c143-resources-s1-23-20261231T023052065912Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_GROUP": 25,
+        "HARD_STYLE": 2,
+        "OIL_AFTER": 16,
+        "YURI_WELL": 1
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "d29ac7bc3347e1a3513a42234095655694cfcdddbb236278e379cdeecedde9db",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103146,
+      "mirror_wins": 0,
+      "peak": 159701,
+      "ticks": 96597,
+      "total": 6,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11512,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 89387,
+        "peak": 167755,
+        "ticks": 11511
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98653,
+        "peak": 153644,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 106140,
+        "peak": 151272,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100736,
+        "peak": 137134,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103042,
+        "peak": 141205,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 10269,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 80115,
+        "peak": 153252,
+        "ticks": 10268
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112132,
+        "peak": 152411,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17127,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 71574,
+        "peak": 151784,
+        "ticks": 17126
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99561,
+        "peak": 132076,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93872,
+        "peak": 134923,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116192,
+        "peak": 150224,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14784,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 69085,
+        "peak": 130802,
+        "ticks": 14783
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91039,
+        "peak": 140420,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18520,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 90734,
+        "peak": 123291,
+        "ticks": 18519
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103038,
+        "peak": 136790,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102774,
+        "peak": 154518,
+        "ticks": 7246
+      }
+    ],
+    "label": "c143-resources-s2-21",
+    "results": "f7fcbfebe1bb092ed715ee46aeaded423f552a1f54ea373e293bd0517d5ae136",
+    "run": "m3-c143-resources-s2-21-20261231T023222090894Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_GROUP": 35,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 2,
+      "variant": 21
+    },
+    "sha256": "1ca1ba766992c6f5a37e82592177e6fa863c70c329819436a3fba45a255996ce",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116192,
+      "mirror_wins": 0,
+      "peak": 167755,
+      "ticks": 170686,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11353,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 118692,
+        "peak": 149027,
+        "ticks": 11352
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 97809,
+        "peak": 152700,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 105889,
+        "peak": 150941,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 99892,
+        "peak": 136270,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 102438,
+        "peak": 140581,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 13342,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 95214,
+        "peak": 150583,
+        "ticks": 13341
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 111408,
+        "peak": 151587,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23100,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 70949,
+        "peak": 152191,
+        "ticks": 23099
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98707,
+        "peak": 131232,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93148,
+        "peak": 134059,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 115428,
+        "peak": 149380,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16640,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90907,
+        "peak": 136982,
+        "ticks": 16639
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90255,
+        "peak": 139556,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 8891,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 99474,
+        "peak": 126953,
+        "ticks": 8890
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 102787,
+        "peak": 136475,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102459,
+        "peak": 154191,
+        "ticks": 7246
+      }
+    ],
+    "label": "c143-resources-s2-22",
+    "results": "a5a4c320b7aed58d26b282d30cef9fe045aa4b0a5304c031de805d758b6d14f6",
+    "run": "m3-c143-resources-s2-22-20261231T023445422700Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_STYLE": 2,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 2,
+      "variant": 22
+    },
+    "sha256": "cf45463cd09749adad0b24f43e929d5f35ff3891557cb318a4bb72230fa7d76a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 14
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 118692,
+      "mirror_wins": 0,
+      "peak": 154191,
+      "ticks": 171800,
+      "total": 16,
+      "wins": 14
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20839,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78932,
+        "peak": 148579,
+        "ticks": 20838
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98653,
+        "peak": 153644,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 106140,
+        "peak": 151272,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100736,
+        "peak": 137134,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103042,
+        "peak": 141205,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 9302,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 82913,
+        "peak": 166014,
+        "ticks": 9301
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112132,
+        "peak": 152411,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 66932,
+        "peak": 143264,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99561,
+        "peak": 132076,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93872,
+        "peak": 134923,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116192,
+        "peak": 150224,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71424,
+        "peak": 136411,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91039,
+        "peak": 140420,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121377,
+        "ticks": 9843
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103038,
+        "peak": 136790,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102774,
+        "peak": 154518,
+        "ticks": 7246
+      }
+    ],
+    "label": "c143-resources-s2-02",
+    "results": "1c797fad2488f7322844d633ad72982d9216cd485f8a5bba1821b3d51d94e092",
+    "run": "m3-c143-resources-s2-02-20261231T023720165943Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 2,
+      "variant": 2
+    },
+    "sha256": "37a74d201ba5584f9323909917d3ada47d65060d50d0bd053fa22cd1b0d4b188",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 14
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116192,
+      "mirror_wins": 0,
+      "peak": 166014,
+      "ticks": 173097,
+      "total": 16,
+      "wins": 14
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15492,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 79398,
+        "peak": 140879,
+        "ticks": 15491
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98650,
+        "peak": 153641,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 106140,
+        "peak": 151272,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100733,
+        "peak": 137131,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103039,
+        "peak": 141202,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 10432,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 84432,
+        "peak": 153064,
+        "ticks": 10431
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112129,
+        "peak": 152408,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17694,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 62533,
+        "peak": 155958,
+        "ticks": 17693
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99558,
+        "peak": 132073,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93869,
+        "peak": 134920,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116189,
+        "peak": 150221,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 9639,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 84269,
+        "peak": 142065,
+        "ticks": 9638
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91036,
+        "peak": 140417,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19250,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 70783,
+        "peak": 125435,
+        "ticks": 19249
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103038,
+        "peak": 136790,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102774,
+        "peak": 154518,
+        "ticks": 7246
+      }
+    ],
+    "label": "c143-resources-s2-18",
+    "results": "e9ef3722860f26b19626a1742b9031698dee7fce86a4c393a3fb4e8173884d02",
+    "run": "m3-c143-resources-s2-18-20261231T023937944836Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_GROUP": 25,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "f4d3d2ca47f897fba74dc83af8bba51acfdc751410e2d3590959bc5de2cefa10",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116189,
+      "mirror_wins": 0,
+      "peak": 155958,
+      "ticks": 170981,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86505,
+        "peak": 168713,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8071,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 104502,
+        "peak": 165991,
+        "ticks": 8070
+      },
+      {
+        "events": {},
+        "guards": 13492,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 102966,
+        "peak": 163938,
+        "ticks": 13491
+      },
+      {
+        "events": {},
+        "guards": 9246,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 96952,
+        "peak": 137055,
+        "ticks": 9245
+      },
+      {
+        "events": {},
+        "guards": 11062,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 102977,
+        "peak": 147609,
+        "ticks": 11061
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15049,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 65988,
+        "peak": 178004,
+        "ticks": 15048
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112132,
+        "peak": 152411,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 66932,
+        "peak": 143264,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99561,
+        "peak": 132076,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93872,
+        "peak": 134923,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116192,
+        "peak": 150224,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71424,
+        "peak": 136411,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91039,
+        "peak": 140420,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121377,
+        "ticks": 9843
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103038,
+        "peak": 136790,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102774,
+        "peak": 154518,
+        "ticks": 7246
+      }
+    ],
+    "label": "c143-resources-s2-08",
+    "results": "14eb0cfa26730ee64ae22bd598b551f2a68aef3251187896016584fa96b4f20e",
+    "run": "m3-c143-resources-s2-08-20261231T024156665009Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 17,
+        "YURI_WELL": 1
+      },
+      "stage": 2,
+      "variant": 8
+    },
+    "sha256": "18b65419547b336dc7f2ff02dfe483d8f51a9cc9d8d5eb84f46df0dd5427dd1b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 14
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116192,
+      "mirror_wins": 0,
+      "peak": 178004,
+      "ticks": 169813,
+      "total": 16,
+      "wins": 14
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 11353,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 118692,
+        "peak": 149027,
+        "ticks": 11352
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 97809,
+        "peak": 152700,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 105889,
+        "peak": 150941,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 99892,
+        "peak": 136270,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 102438,
+        "peak": 140581,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 13342,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 95214,
+        "peak": 150583,
+        "ticks": 13341
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 95401,
+        "peak": 135963,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 106862,
+        "peak": 136763,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 112161,
+        "peak": 146911,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 102647,
+        "peak": 128743,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 87034,
+        "peak": 129646,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 107636,
+        "peak": 129755,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81879,
+        "peak": 146274,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 123135,
+        "peak": 147714,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 118498,
+        "peak": 141657,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 115718,
+        "peak": 153267,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 95405,
+        "peak": 139767,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 123256,
+        "peak": 150527,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98383,
+        "peak": 147176,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74776,
+        "peak": 148463,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 111408,
+        "peak": 151587,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23100,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 70949,
+        "peak": 152191,
+        "ticks": 23099
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 107280,
+        "peak": 146651,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 99447,
+        "peak": 138694,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98707,
+        "peak": 131232,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93148,
+        "peak": 134059,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 115428,
+        "peak": 149380,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16640,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90907,
+        "peak": 136982,
+        "ticks": 16639
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90255,
+        "peak": 139556,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 8891,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 99474,
+        "peak": 126953,
+        "ticks": 8890
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 122832,
+        "peak": 153707,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 70401,
+        "peak": 138751,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 117883,
+        "peak": 138992,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 95530,
+        "peak": 124571,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 122278,
+        "peak": 156632,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 86107,
+        "peak": 123633,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 126436,
+        "peak": 149900,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 133476,
+        "peak": 150644,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 123623,
+        "peak": 150574,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 133570,
+        "peak": 162216,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 88804,
+        "peak": 161077,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 129977,
+        "peak": 150434,
+        "ticks": 8157
+      },
+      {
+        "events": {},
+        "guards": 8348,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 109696,
+        "peak": 136659,
+        "ticks": 8347
+      },
+      {
+        "events": {},
+        "guards": 7459,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 96597,
+        "peak": 127049,
+        "ticks": 7458
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 102787,
+        "peak": 136475,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102459,
+        "peak": 154191,
+        "ticks": 7246
+      },
+      {
+        "events": {},
+        "guards": 8190,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 102357,
+        "peak": 144152,
+        "ticks": 8189
+      },
+      {
+        "events": {},
+        "guards": 7735,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 129647,
+        "peak": 158265,
+        "ticks": 7734
+      }
+    ],
+    "label": "c143-resources-s3-22",
+    "results": "753a6434ebbddedf75218bb3edee40122bace4c465d1bbe54ce8fec6629f6b26",
+    "run": "m3-c143-resources-s3-22-20261231T024403255664Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "HARD_STYLE": 2,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 3,
+      "variant": 22
+    },
+    "sha256": "cf45463cd09749adad0b24f43e929d5f35ff3891557cb318a4bb72230fa7d76a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 46
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 133570,
+      "mirror_wins": 0,
+      "peak": 162216,
+      "ticks": 410049,
+      "total": 48,
+      "wins": 46
+    }
+  },
+  {
+    "change": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels. Stage 3",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20839,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 78932,
+        "peak": 148579,
+        "ticks": 20838
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98653,
+        "peak": 153644,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 11482,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 106140,
+        "peak": 151272,
+        "ticks": 11481
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100736,
+        "peak": 137134,
+        "ticks": 9219
+      },
+      {
+        "events": {},
+        "guards": 11992,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 103042,
+        "peak": 141205,
+        "ticks": 11991
+      },
+      {
+        "events": {},
+        "guards": 9302,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 82913,
+        "peak": 166014,
+        "ticks": 9301
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 96125,
+        "peak": 136777,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 107566,
+        "peak": 137547,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 112905,
+        "peak": 147695,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 103391,
+        "peak": 129557,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 87778,
+        "peak": 130490,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 108380,
+        "peak": 130579,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 82703,
+        "peak": 147058,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 123919,
+        "peak": 148568,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 119282,
+        "peak": 142481,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 116422,
+        "peak": 154121,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 96259,
+        "peak": 140611,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 124020,
+        "peak": 151381,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99197,
+        "peak": 148020,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75520,
+        "peak": 149337,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112132,
+        "peak": 152411,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 66932,
+        "peak": 143264,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 107944,
+        "peak": 147495,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 100219,
+        "peak": 139558,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99561,
+        "peak": 132076,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93872,
+        "peak": 134923,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116192,
+        "peak": 150224,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71424,
+        "peak": 136411,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91039,
+        "peak": 140420,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121377,
+        "ticks": 9843
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 123576,
+        "peak": 154651,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 71125,
+        "peak": 139585,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 118715,
+        "peak": 139886,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 96364,
+        "peak": 125415,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 123115,
+        "peak": 157546,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 86951,
+        "peak": 124457,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 127240,
+        "peak": 150754,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 134300,
+        "peak": 151508,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 124387,
+        "peak": 151398,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 134397,
+        "peak": 163070,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 89618,
+        "peak": 161911,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 130801,
+        "peak": 151288,
+        "ticks": 8157
+      },
+      {
+        "events": {},
+        "guards": 8348,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110003,
+        "peak": 136982,
+        "ticks": 8347
+      },
+      {
+        "events": {},
+        "guards": 7459,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 96928,
+        "peak": 127340,
+        "ticks": 7458
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103038,
+        "peak": 136790,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102774,
+        "peak": 154518,
+        "ticks": 7246
+      },
+      {
+        "events": {},
+        "guards": 8190,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 102584,
+        "peak": 144475,
+        "ticks": 8189
+      },
+      {
+        "events": {},
+        "guards": 7735,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 129938,
+        "peak": 158596,
+        "ticks": 7734
+      }
+    ],
+    "label": "c143-resources-s3-02",
+    "results": "a3b0e049c8b620126c29252583ed6066838e6ba3776f816993b9b2fb829750bb",
+    "run": "m3-c143-resources-s3-02-20261231T024832134066Z",
+    "settings": {
+      "design": "301289e82d668b10784a50246e6c25c0083406fe19fc828b3c4ddb529b829821",
+      "settings": {
+        "CONSCRIPT_OIL": 1,
+        "OIL_AFTER": 0,
+        "YURI_WELL": 1
+      },
+      "stage": 3,
+      "variant": 2
+    },
+    "sha256": "37a74d201ba5584f9323909917d3ada47d65060d50d0bd053fa22cd1b0d4b188",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 46
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 134397,
+      "mirror_wins": 0,
+      "peak": 166014,
+      "ticks": 411346,
+      "total": 48,
+      "wins": 46
+    }
+  }
+]

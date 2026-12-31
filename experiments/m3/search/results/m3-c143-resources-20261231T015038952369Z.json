@@ -1,0 +1,651 @@
+{
+  "design": {
+    "base": {
+      "CONSCRIPT_OIL": 1,
+      "OIL_AFTER": 0,
+      "YURI_WELL": 1
+    },
+    "groups": "YS",
+    "label": "c143-resources",
+    "perfect_tiebreak": true,
+    "question": "Does a current nearby neutral oil opportunity justify one ordinary engineer under the C136 armor and concentration rules? Compare early and delayed funding, then re-run neutral-site controls and the complete 48 games. Use no world labels.",
+    "stages": [
+      {
+        "advance": 5,
+        "selection": "1,2,3,4,5,6"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,3,4,5,6,39,40,49,50,51,52,53,54,87,88"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {
+        "YURI_WELL": 0
+      },
+      {},
+      {
+        "OIL_AFTER": 10
+      },
+      {
+        "OIL_AFTER": 12
+      },
+      {
+        "OIL_AFTER": 14
+      },
+      {
+        "OIL_AFTER": 15
+      },
+      {
+        "OIL_AFTER": 16
+      },
+      {
+        "OIL_AFTER": 17
+      },
+      {
+        "OIL_AFTER": 18
+      },
+      {
+        "OIL_AFTER": 19
+      },
+      {
+        "OIL_AFTER": 20
+      },
+      {
+        "OIL_AFTER": 22
+      },
+      {
+        "OIL_AFTER": 24
+      },
+      {
+        "OIL_AFTER": 26
+      },
+      {
+        "OIL_AFTER": 28
+      },
+      {
+        "OIL_AFTER": 32
+      },
+      {
+        "OIL_AFTER": 36
+      },
+      {
+        "HARD_GROUP": 25
+      },
+      {
+        "HARD_GROUP": 28
+      },
+      {
+        "HARD_GROUP": 33
+      },
+      {
+        "HARD_GROUP": 35
+      },
+      {
+        "HARD_STYLE": 2
+      },
+      {
+        "HARD_GROUP": 25,
+        "HARD_STYLE": 2,
+        "OIL_AFTER": 16
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        20,
+        21,
+        1,
+        17,
+        7
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 20,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_GROUP": 35,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-21-20261231T022749720177Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            62720
+          ],
+          "sha": "1ca1ba766992c6f5a37e82592177e6fa863c70c329819436a3fba45a255996ce"
+        },
+        {
+          "index": 21,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_STYLE": 2,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-22-20261231T022919304765Z",
+          "score": [
+            0,
+            -6,
+            -3,
+            65634
+          ],
+          "sha": "cf45463cd09749adad0b24f43e929d5f35ff3891557cb318a4bb72230fa7d76a"
+        },
+        {
+          "index": 1,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-02-20261231T015250237246Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            50242
+          ],
+          "sha": "37a74d201ba5584f9323909917d3ada47d65060d50d0bd053fa22cd1b0d4b188"
+        },
+        {
+          "index": 17,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_GROUP": 25,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-18-20261231T022224498967Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            51372
+          ],
+          "sha": "f4d3d2ca47f897fba74dc83af8bba51acfdc751410e2d3590959bc5de2cefa10"
+        },
+        {
+          "index": 7,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 17,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-08-20261231T020321803266Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            52748
+          ],
+          "sha": "18b65419547b336dc7f2ff02dfe483d8f51a9cc9d8d5eb84f46df0dd5427dd1b"
+        },
+        {
+          "index": 16,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 36,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-17-20261231T022053822795Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            52904
+          ],
+          "sha": "1a7872ccfbf61e24303b7f816c24b3a8d9acca73c9dcf67da1d5a1b59aba3423"
+        },
+        {
+          "index": 11,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 22,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-12-20261231T021022505922Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            36566
+          ],
+          "sha": "01a5d86222217991344d60394cabb19f2124da1fcb0811b9c5c975a56243e54d"
+        },
+        {
+          "index": 15,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 32,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-16-20261231T021824099674Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            38633
+          ],
+          "sha": "7908e5e569dae3cd459615d1c7fa8acefb6ac8fbc2b1f13a802fe6b23958125c"
+        },
+        {
+          "index": 10,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 20,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-11-20261231T020838009838Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            39634
+          ],
+          "sha": "7d53ac184524894f340a396fca1de28feebfe7f87c0f8bbec16cbd6d32e23096"
+        },
+        {
+          "index": 18,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_GROUP": 28,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-19-20261231T022412758322Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40941
+          ],
+          "sha": "211da24ddaabd7e01fb672775d3add5d1ef0037fcd3b6de11e1e16b39525d0d5"
+        },
+        {
+          "index": 19,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_GROUP": 33,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-20-20261231T022614966679Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            40941
+          ],
+          "sha": "87c4f16502137cb50be862d943f536ae83aa936751c065f10af630a5f519053f"
+        },
+        {
+          "index": 8,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 18,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-09-20261231T020435854222Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            44082
+          ],
+          "sha": "a4354e5edff75fdfd81f7037ec7c57ed7a8d524b964b676c8b51d0f0cae9279e"
+        },
+        {
+          "index": 9,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 19,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-10-20261231T020634611707Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            44082
+          ],
+          "sha": "12173726a92f5b742440ae85ae93a4e6cec277bb6cb8b641b899cbf62c85f68d"
+        },
+        {
+          "index": 0,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 0
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-01-20261231T015048337944Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            55699
+          ],
+          "sha": "1673f152a79266ad82391bf8b8eb9c6bd3ded23b4321d3541152b919b13408eb"
+        },
+        {
+          "index": 6,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 16,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-07-20261231T020128936758Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            56089
+          ],
+          "sha": "12ada237bf57f03d1956c4d78ac03d1cb8881b6aadaf425584a325c06ac3694e"
+        },
+        {
+          "index": 22,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_GROUP": 25,
+            "HARD_STYLE": 2,
+            "OIL_AFTER": 16,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-23-20261231T023052065912Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            57559
+          ],
+          "sha": "d29ac7bc3347e1a3513a42234095655694cfcdddbb236278e379cdeecedde9db"
+        },
+        {
+          "index": 12,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 24,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-13-20261231T021231635292Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27280
+          ],
+          "sha": "e41f8fd9a3619b6211e49ac19d34e64d5c5bf0190ef3cef0a649cff3351bc71e"
+        },
+        {
+          "index": 13,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 26,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-14-20261231T021418987406Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27749
+          ],
+          "sha": "265b9b3426ef1797b77297a2ea1b4b45051e9d2bd492ac2d3390e1be0392c1e9"
+        },
+        {
+          "index": 14,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 28,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-15-20261231T021636123016Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29068
+          ],
+          "sha": "b9a0ddef631d7d44630153b95e7f52ae547812c6871b33db8973e3ca7d528da1"
+        },
+        {
+          "index": 4,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 14,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-05-20261231T015824795685Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29176
+          ],
+          "sha": "4393b9b29ffae18e65dd5008b8682b45ebf0a364fc37b125947fd3705224dd41"
+        },
+        {
+          "index": 5,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 15,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-06-20261231T020001632027Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29308
+          ],
+          "sha": "5ca35c62fa0eb525c1028854645dd72ba041968a300627f51c88d3b28d26a645"
+        },
+        {
+          "index": 3,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 12,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-04-20261231T015617150874Z",
+          "score": [
+            0,
+            -3,
+            0,
+            34651
+          ],
+          "sha": "f7017eded72fff16fc47030499167e6a181ef7d01e2082817594f4e4f42aa882"
+        },
+        {
+          "index": 2,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 10,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s1-03-20261231T015420543248Z",
+          "score": [
+            0,
+            -2,
+            0,
+            18508
+          ],
+          "sha": "d2509fcb02e326ff1b882ec882d43f4403bfd70ba1b15a1ae68e6f2764945e50"
+        }
+      ]
+    },
+    {
+      "advance": [
+        21,
+        1
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 21,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_STYLE": 2,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s2-22-20261231T023445422700Z",
+          "score": [
+            0,
+            -14,
+            -6,
+            132062
+          ],
+          "sha": "cf45463cd09749adad0b24f43e929d5f35ff3891557cb318a4bb72230fa7d76a"
+        },
+        {
+          "index": 1,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c143-resources-s2-02-20261231T023720165943Z",
+          "score": [
+            0,
+            -14,
+            -6,
+            132744
+          ],
+          "sha": "37a74d201ba5584f9323909917d3ada47d65060d50d0bd053fa22cd1b0d4b188"
+        },
+        {
+          "index": 7,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 17,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c143-resources-s2-08-20261231T024156665009Z",
+          "score": [
+            0,
+            -14,
+            -6,
+            135250
+          ],
+          "sha": "18b65419547b336dc7f2ff02dfe483d8f51a9cc9d8d5eb84f46df0dd5427dd1b"
+        },
+        {
+          "index": 20,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_GROUP": 35,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c143-resources-s2-21-20261231T023222090894Z",
+          "score": [
+            0,
+            -13,
+            -5,
+            120258
+          ],
+          "sha": "1ca1ba766992c6f5a37e82592177e6fa863c70c329819436a3fba45a255996ce"
+        },
+        {
+          "index": 17,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_GROUP": 25,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c143-resources-s2-18-20261231T023937944836Z",
+          "score": [
+            0,
+            -13,
+            -5,
+            118548
+          ],
+          "sha": "f4d3d2ca47f897fba74dc83af8bba51acfdc751410e2d3590959bc5de2cefa10"
+        }
+      ]
+    },
+    {
+      "advance": [
+        21
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 21,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "HARD_STYLE": 2,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c143-resources-s3-22-20261231T024403255664Z",
+          "score": [
+            0,
+            -46,
+            -22,
+            370311
+          ],
+          "sha": "cf45463cd09749adad0b24f43e929d5f35ff3891557cb318a4bb72230fa7d76a"
+        },
+        {
+          "index": 1,
+          "params": {
+            "CONSCRIPT_OIL": 1,
+            "OIL_AFTER": 0,
+            "YURI_WELL": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c143-resources-s3-02-20261231T024832134066Z",
+          "score": [
+            0,
+            -46,
+            -22,
+            370993
+          ],
+          "sha": "37a74d201ba5584f9323909917d3ada47d65060d50d0bd053fa22cd1b0d4b188"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c143-resources-20261231T015038952369Z"
+}
