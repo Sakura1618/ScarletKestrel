@@ -165,7 +165,7 @@ impl Player {
             );
         }
         if (self.response.conscripts(self.view.side)
-            || self.response.facing_psychic_infantry(self.view.side))
+            || (!self.replanned && self.response.facing_psychic_infantry(self.view.side)))
             && self.attacks == 0
         {
             let screen = contacts
@@ -194,7 +194,11 @@ impl Player {
                 &[n as i32, i32::from(self.response.guarded_mine())],
             );
         }
-        let launch = if self.allied_screen() {
+        let launch = if self.replanned && self.response.facing_psychic_infantry(self.view.side) {
+            // A late cancellation trades the armored route for infantry. Let
+            // the larger fallback group form so its replacements are ready.
+            PIVOT_GROUP
+        } else if self.allied_screen() {
             if self.oil.committed() {
                 WELL_SQUAD
             } else {

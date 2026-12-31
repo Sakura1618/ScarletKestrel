@@ -108,6 +108,7 @@ pub const RUSH_SQUAD: usize = 22;
 pub const COVERED_GROUP: usize = 28;
 pub const SCREEN_MODE: i32 = 2;
 pub const ADVANCE_GROUP: usize = 26;
+pub const PIVOT_GROUP: usize = 38;
 pub const REINFORCED_GROUP: usize = 28;
 pub const RUSH_MINES: i32 = 1;
 pub const RUSH_END: i32 = 18000;

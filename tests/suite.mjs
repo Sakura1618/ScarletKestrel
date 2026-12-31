@@ -23,5 +23,5 @@ function exercise(name,guest){
   console.log(guest?"current":"historical",name,info.at(-1));
 }
 console.log("Candidate",id);
-for(const name of ["seat","tactics","countries","oil","retire","sea","sappers"])exercise(name,modulePath);
+for(const name of ["seat","tactics","countries","oil","retire","sea","sappers","readiness"])exercise(name,modulePath);
 if(history)for(const name of ["airborne","patrol","engineers","civic","guardians","crew"])exercise(name);
