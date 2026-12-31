@@ -35,7 +35,9 @@ impl Player {
             found: self.found_base,
         };
         let other_initiates = self.response.initiates(self.view.side);
-        let gap = if other_initiates {
+        let gap = if self.response.covered_conscripts {
+            PLATOON_GAP
+        } else if other_initiates {
             INITIATE_GAP
         } else if self.view.side == Faction::Yuri
             && self.response.line == Some(Faction::Soviet)
@@ -47,7 +49,12 @@ impl Player {
         };
         if gap > 0 && self.extra_wave() {
             use crate::route::Turn;
-            match self.muster.step(now, &force, seen, gap, MUSTER_SHARE) {
+            let required = if self.response.covered_conscripts {
+                PLATOON_SHARE
+            } else {
+                MUSTER_SHARE
+            };
+            match self.muster.step(now, &force, seen, gap, required) {
                 Turn::Begin(p) => {
                     event("SK muster", &[p.x, p.y]);
                     return p;
@@ -70,7 +77,9 @@ impl Player {
                 } else {
                     BLIND
                 };
-            if other_initiates {
+            if self.response.covered_conscripts {
+                PLATOON_ENTRY
+            } else if other_initiates {
                 INITIATE_ROUTE
             } else if self.urban {
                 URBAN_ROUTE

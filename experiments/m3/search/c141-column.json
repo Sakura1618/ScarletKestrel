@@ -1,0 +1,102 @@
+{
+  "label": "c141-column",
+  "groups": "SS",
+  "question": "When the forward approach is defended, assemble the first group behind the nearest visible screen before crossing. Test setback and arrival requirements, followed by a direct route or one lateral turn. Leave other observation profiles unchanged.",
+  "base": {
+    "PLATOON_GAP": 10,
+    "PLATOON_SHARE": 42,
+    "PLATOON_ENTRY": 0
+  },
+  "variants": [
+    {
+      "PLATOON_GAP": 0
+    },
+    {},
+    {
+      "PLATOON_GAP": 6
+    },
+    {
+      "PLATOON_GAP": 8
+    },
+    {
+      "PLATOON_GAP": 9
+    },
+    {
+      "PLATOON_GAP": 11
+    },
+    {
+      "PLATOON_GAP": 12
+    },
+    {
+      "PLATOON_GAP": 13
+    },
+    {
+      "PLATOON_GAP": 14
+    },
+    {
+      "PLATOON_GAP": 15
+    },
+    {
+      "PLATOON_GAP": 16
+    },
+    {
+      "PLATOON_GAP": 17
+    },
+    {
+      "PLATOON_GAP": 18
+    },
+    {
+      "PLATOON_GAP": 20
+    },
+    {
+      "PLATOON_GAP": 22
+    },
+    {
+      "PLATOON_SHARE": 22
+    },
+    {
+      "PLATOON_SHARE": 30
+    },
+    {
+      "PLATOON_SHARE": 50
+    },
+    {
+      "PLATOON_SHARE": 60
+    },
+    {
+      "PLATOON_SHARE": 70
+    },
+    {
+      "PLATOON_ENTRY": 1
+    },
+    {
+      "PLATOON_ENTRY": 2
+    },
+    {
+      "PLATOON_ENTRY": 3
+    },
+    {
+      "PLATOON_GAP": 16,
+      "PLATOON_ENTRY": 1
+    },
+    {
+      "PLATOON_GAP": 16,
+      "PLATOON_ENTRY": 2
+    }
+  ],
+  "perfect_tiebreak": true,
+  "stages": [
+    {
+      "selection": "37,38,39,40",
+      "advance": 7
+    },
+    {
+      "selection": "37,38,39,40,41,42,49,50,51,52",
+      "advance": 2
+    },
+    {
+      "selection": "vera",
+      "advance": 1
+    }
+  ]
+}
