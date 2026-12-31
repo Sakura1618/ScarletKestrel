@@ -1,0 +1,712 @@
+{
+  "design": {
+    "base": {
+      "OPEN_STYLE": 1,
+      "REINFORCED_SQUAD": 35
+    },
+    "groups": "YS",
+    "label": "c115-field",
+    "perfect_tiebreak": true,
+    "question": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "25,26,27,28,73,74,77,78"
+      },
+      {
+        "advance": 2,
+        "selection": "13,14,15,16,17,18,29,30,61,62,63,64,65,66,75,76"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "REINFORCED_SQUAD": 23
+      },
+      {
+        "REINFORCED_SQUAD": 25
+      },
+      {
+        "REINFORCED_SQUAD": 27
+      },
+      {
+        "REINFORCED_SQUAD": 29
+      },
+      {
+        "REINFORCED_SQUAD": 31
+      },
+      {
+        "REINFORCED_SQUAD": 32
+      },
+      {
+        "REINFORCED_SQUAD": 33
+      },
+      {
+        "REINFORCED_SQUAD": 34
+      },
+      {
+        "REINFORCED_SQUAD": 36
+      },
+      {
+        "REINFORCED_SQUAD": 37
+      },
+      {
+        "REINFORCED_SQUAD": 38
+      },
+      {
+        "REINFORCED_SQUAD": 39
+      },
+      {
+        "REINFORCED_SQUAD": 40
+      },
+      {
+        "REINFORCED_SQUAD": 42
+      },
+      {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 18
+      },
+      {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 23
+      },
+      {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 28
+      },
+      {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 31
+      },
+      {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 35
+      },
+      {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 38
+      },
+      {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 18
+      },
+      {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 23
+      },
+      {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 28
+      },
+      {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 31
+      },
+      {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 35
+      },
+      {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 38
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        18,
+        15,
+        24,
+        16,
+        19,
+        12
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 18,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-19-20261230T234957706286Z",
+          "score": [
+            0,
+            -8,
+            -4,
+            57244
+          ],
+          "sha": "cc66645438adb2c8ed68e0238666ca8e5d966e5a61cba239033c31fa4b16836c"
+        },
+        {
+          "index": 15,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-16-20261230T234650223655Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            45363
+          ],
+          "sha": "b3033b57b10d5f3923f22b7ef816b5f4221772db2246553b8a88d6dfaa531034"
+        },
+        {
+          "index": 24,
+          "params": {
+            "OPEN_STYLE": 0,
+            "REINFORCED_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-25-20261230T235651008114Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            48054
+          ],
+          "sha": "ed90af62e0810c2bcea433c8a7542bc4a5185eca5bdbacc03553e7e9dc00ad41"
+        },
+        {
+          "index": 16,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 23
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-17-20261230T234739506314Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            48957
+          ],
+          "sha": "6c1b53f1bbc233b9bb0bae5fbe0a2c49cf454e07fe4afb01c07cbee5e880b083"
+        },
+        {
+          "index": 19,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 35
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-20-20261230T235056488979Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            49239
+          ],
+          "sha": "bf9f76708113613d6c80cdbc8a2ceb5a6756ac4254fa15f47ae5c1a8a1c2d0eb"
+        },
+        {
+          "index": 12,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 39
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-13-20261230T234335588406Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            49726
+          ],
+          "sha": "2f264c15dbe47b75515ce9280f730d96fa236b4f124419c6d814f0aaa87c2f86"
+        },
+        {
+          "index": 17,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-18-20261230T234852584979Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            41562
+          ],
+          "sha": "6e0a111ee6be25bab6302cacb3fde8d86dc4791e7a4f10a932c5c281b5707526"
+        },
+        {
+          "index": 8,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 34
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-09-20261230T233900164333Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            41950
+          ],
+          "sha": "9c4bc1b5d58eb1053bb417a89877243f7570cdab404f3da3dbcdb81fa29d0bec"
+        },
+        {
+          "index": 6,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 32
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-07-20261230T233656085877Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            42535
+          ],
+          "sha": "adea88caf687d4c1686c2754894d5fe5644e93c4b57830fb1d23a3a7321d4363"
+        },
+        {
+          "index": 26,
+          "params": {
+            "OPEN_STYLE": 0,
+            "REINFORCED_SQUAD": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-27-20261230T235923954736Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            45996
+          ],
+          "sha": "700fe403f2735e547907b94eeaee2801a132654b82997de78ab00d5ea52208f3"
+        },
+        {
+          "index": 20,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-21-20261230T235158005364Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            46308
+          ],
+          "sha": "fc5b397108b98e058efb7518deccf49daabbfcf8689dc9ba46c309008e6cda2a"
+        },
+        {
+          "index": 11,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 38
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-12-20261230T234237044494Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            54139
+          ],
+          "sha": "8d579d6b7dca4cd202f831b80bf379b739c126de4c5046081311e339d2096273"
+        },
+        {
+          "index": 13,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 40
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-14-20261230T234421213733Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            38399
+          ],
+          "sha": "0ab3a47dd2d1f98c3584abff72bf9393b702bc5c1114f6383c2042825012211a"
+        },
+        {
+          "index": 1,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 23
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-02-20261230T233009109021Z",
+          "score": [
+            0,
+            -5,
+            -2,
+            38614
+          ],
+          "sha": "149e17bc39b6273221d139857cb12b72ef4624625b99f1ff29d5c9fcab35aea7"
+        },
+        {
+          "index": 3,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 27
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-04-20261230T233253917882Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            31328
+          ],
+          "sha": "7c782d9dccdc5fe12c9a322ffe9b94bbeedf0b58fd6d7fa6a0433650638dc0d4"
+        },
+        {
+          "index": 21,
+          "params": {
+            "OPEN_STYLE": 0,
+            "REINFORCED_SQUAD": 18
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-22-20261230T235307688895Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            33280
+          ],
+          "sha": "538f542477c7e194128cbd38073e912e7b9c8591a80ff7ba4f77d62e709023b2"
+        },
+        {
+          "index": 5,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-06-20261230T233520965146Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            36091
+          ],
+          "sha": "9a753bd589fcab2c9220ee5a41d7c7b70f2cdf8af57f16f87018eadff330f863"
+        },
+        {
+          "index": 0,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 35
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-01-20261230T232854370875Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            37250
+          ],
+          "sha": "7b9053abc488abd2176bc518216cc8287dead2a80b354cb02f626428b04836bc"
+        },
+        {
+          "index": 23,
+          "params": {
+            "OPEN_STYLE": 0,
+            "REINFORCED_SQUAD": 28
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-24-20261230T235532630512Z",
+          "score": [
+            0,
+            -5,
+            -1,
+            41117
+          ],
+          "sha": "f93023523050038fd6e89702ef10abec09faeb3ce28cb9a8b6695503faefe973"
+        },
+        {
+          "index": 2,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 25
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-03-20261230T233141084859Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            24424
+          ],
+          "sha": "6f9fff2df426d0857c2dee56ce23507429a922389a9190f836f65c829ae3fbfc"
+        },
+        {
+          "index": 25,
+          "params": {
+            "OPEN_STYLE": 0,
+            "REINFORCED_SQUAD": 35
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-26-20261230T235755664747Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            28673
+          ],
+          "sha": "bc17be11c3fab2eef653f70b138c092937da16f92b56adde012a8ba538966cfc"
+        },
+        {
+          "index": 4,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 29
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-05-20261230T233406282570Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            29360
+          ],
+          "sha": "9e08138ff489ac4ccffa5d93478b66a0cbfe0f5d67d3638be09e36eff0ba4e97"
+        },
+        {
+          "index": 14,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-15-20261230T234537521066Z",
+          "score": [
+            0,
+            -4,
+            -1,
+            35887
+          ],
+          "sha": "cc8f2354302ebdbc13988913a696ff9ad6709669028937d8e3938ef89b1d393d"
+        },
+        {
+          "index": 22,
+          "params": {
+            "OPEN_STYLE": 0,
+            "REINFORCED_SQUAD": 23
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-23-20261230T235408409445Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            18048
+          ],
+          "sha": "8ffbc93578f546b4a420a8630125355cfe4d8ce3124eae19e56c66334a896035"
+        },
+        {
+          "index": 10,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 37
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-11-20261230T234123565215Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            21086
+          ],
+          "sha": "ec61d2ca697b8ed27f33876b908b1849ffc14840705e3dd21ee448336d06135a"
+        },
+        {
+          "index": 9,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 36
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-10-20261230T234005344261Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            21262
+          ],
+          "sha": "d98a26367c48b573f2fa42a04b5309624e57f31465c6d592b85956052d534e78"
+        },
+        {
+          "index": 7,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 33
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s1-08-20261230T233752843758Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            21392
+          ],
+          "sha": "d447528209faece85ad4e1b9a5150fc9410bf5d6fe8cf84b9b99f251ea5c24d5"
+        }
+      ]
+    },
+    {
+      "advance": [
+        18,
+        15
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 18,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s2-19-20261231T000030045136Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            114391
+          ],
+          "sha": "cc66645438adb2c8ed68e0238666ca8e5d966e5a61cba239033c31fa4b16836c"
+        },
+        {
+          "index": 15,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c115-field-s2-16-20261231T000158460901Z",
+          "score": [
+            0,
+            -15,
+            -7,
+            92555
+          ],
+          "sha": "b3033b57b10d5f3923f22b7ef816b5f4221772db2246553b8a88d6dfaa531034"
+        },
+        {
+          "index": 16,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 23
+          },
+          "prior_perfect": false,
+          "run": "m3-c115-field-s2-17-20261231T000537070096Z",
+          "score": [
+            0,
+            -15,
+            -7,
+            96564
+          ],
+          "sha": "6c1b53f1bbc233b9bb0bae5fbe0a2c49cf454e07fe4afb01c07cbee5e880b083"
+        },
+        {
+          "index": 19,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 35
+          },
+          "prior_perfect": false,
+          "run": "m3-c115-field-s2-20-20261231T000703644059Z",
+          "score": [
+            0,
+            -14,
+            -6,
+            99765
+          ],
+          "sha": "bf9f76708113613d6c80cdbc8a2ceb5a6756ac4254fa15f47ae5c1a8a1c2d0eb"
+        },
+        {
+          "index": 12,
+          "params": {
+            "OPEN_STYLE": 1,
+            "REINFORCED_SQUAD": 39
+          },
+          "prior_perfect": false,
+          "run": "m3-c115-field-s2-13-20261231T000852807147Z",
+          "score": [
+            0,
+            -14,
+            -6,
+            108448
+          ],
+          "sha": "2f264c15dbe47b75515ce9280f730d96fa236b4f124419c6d814f0aaa87c2f86"
+        },
+        {
+          "index": 24,
+          "params": {
+            "OPEN_STYLE": 0,
+            "REINFORCED_SQUAD": 31
+          },
+          "prior_perfect": false,
+          "run": "m3-c115-field-s2-25-20261231T000344839486Z",
+          "score": [
+            0,
+            -13,
+            -6,
+            96300
+          ],
+          "sha": "ed90af62e0810c2bcea433c8a7542bc4a5185eca5bdbacc03553e7e9dc00ad41"
+        }
+      ]
+    },
+    {
+      "advance": [
+        18
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 18,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 31
+          },
+          "prior_perfect": true,
+          "run": "m3-c115-field-s3-19-20261231T001053855631Z",
+          "score": [
+            0,
+            -40,
+            -17,
+            336498
+          ],
+          "sha": "cc66645438adb2c8ed68e0238666ca8e5d966e5a61cba239033c31fa4b16836c"
+        },
+        {
+          "index": 15,
+          "params": {
+            "OPEN_STYLE": 2,
+            "REINFORCED_SQUAD": 18
+          },
+          "prior_perfect": false,
+          "run": "m3-c115-field-s3-16-20261231T001644510324Z",
+          "score": [
+            0,
+            -35,
+            -13,
+            259652
+          ],
+          "sha": "b3033b57b10d5f3923f22b7ef816b5f4221772db2246553b8a88d6dfaa531034"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c115-field-20261230T232846476561Z"
+}

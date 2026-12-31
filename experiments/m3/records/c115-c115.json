@@ -1,0 +1,5152 @@
+[
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7331,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 85198,
+        "peak": 170957,
+        "ticks": 7330
+      },
+      {
+        "events": {},
+        "guards": 6253,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 107851,
+        "peak": 172791,
+        "ticks": 6252
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 31878,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 61838,
+        "peak": 161160,
+        "ticks": 31877
+      },
+      {
+        "events": {},
+        "guards": 9349,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 90324,
+        "peak": 182602,
+        "ticks": 9348
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18439,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75078,
+        "peak": 182253,
+        "ticks": 18438
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 116993,
+        "peak": 171530,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 82136,
+        "peak": 169488,
+        "ticks": 7249
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19864,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 68827,
+        "peak": 171107,
+        "ticks": 19863
+      }
+    ],
+    "label": "c115-field-s1-01",
+    "results": "9f9211c2503626ac00ef1975950cde1a331c8281edf6ab4f2b7b0be5a399269d",
+    "run": "m3-c115-field-s1-01-20261230T232854370875Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 35
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "7b9053abc488abd2176bc518216cc8287dead2a80b354cb02f626428b04836bc",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116993,
+      "mirror_wins": 0,
+      "peak": 182602,
+      "ticks": 107428,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6158,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81027,
+        "peak": 162020,
+        "ticks": 6157
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13250,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 67301,
+        "peak": 149185,
+        "ticks": 13249
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 25020,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 52775,
+        "peak": 151514,
+        "ticks": 25019
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 19798,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 59772,
+        "peak": 166990,
+        "ticks": 19797
+      },
+      {
+        "events": {},
+        "guards": 6406,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 106456,
+        "peak": 161300,
+        "ticks": 6405
+      },
+      {
+        "events": {},
+        "guards": 6862,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 100194,
+        "peak": 159073,
+        "ticks": 6861
+      },
+      {
+        "events": {},
+        "guards": 5943,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 85976,
+        "peak": 174486,
+        "ticks": 5942
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21096,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 66622,
+        "peak": 161845,
+        "ticks": 21095
+      }
+    ],
+    "label": "c115-field-s1-02",
+    "results": "584737b76e33e9842da4d403c6cfc8f0f03213294e0d7c1df28962674a15458f",
+    "run": "m3-c115-field-s1-02-20261230T233009109021Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 23
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "149e17bc39b6273221d139857cb12b72ef4624625b99f1ff29d5c9fcab35aea7",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106456,
+      "mirror_wins": 0,
+      "peak": 174486,
+      "ticks": 104525,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 22525,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 50984,
+        "peak": 162391,
+        "ticks": 22524
+      },
+      {
+        "events": {},
+        "guards": 6114,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 107957,
+        "peak": 158739,
+        "ticks": 6113
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21381,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 48969,
+        "peak": 160387,
+        "ticks": 21380
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20482,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 58454,
+        "peak": 183646,
+        "ticks": 20481
+      },
+      {
+        "events": {},
+        "guards": 6041,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 113827,
+        "peak": 165636,
+        "ticks": 6040
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21214,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 70183,
+        "peak": 172797,
+        "ticks": 21213
+      },
+      {
+        "events": {},
+        "guards": 5901,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 87149,
+        "peak": 173963,
+        "ticks": 5900
+      },
+      {
+        "events": {},
+        "guards": 6372,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 110618,
+        "peak": 172726,
+        "ticks": 6371
+      }
+    ],
+    "label": "c115-field-s1-03",
+    "results": "e3e7b6e9bfee36a1960b5d5abccd3b8e6388c3310746347571f987118acbdf2d",
+    "run": "m3-c115-field-s1-03-20261230T233141084859Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 25
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "6f9fff2df426d0857c2dee56ce23507429a922389a9190f836f65c829ae3fbfc",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113827,
+      "mirror_wins": 0,
+      "peak": 183646,
+      "ticks": 110022,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 29238,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 54633,
+        "peak": 177208,
+        "ticks": 29237
+      },
+      {
+        "events": {},
+        "guards": 6532,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 99709,
+        "peak": 168577,
+        "ticks": 6531
+      },
+      {
+        "events": {},
+        "guards": 6242,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 107544,
+        "peak": 164076,
+        "ticks": 6241
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 28152,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 47908,
+        "peak": 175891,
+        "ticks": 28151
+      },
+      {
+        "events": {},
+        "guards": 6153,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 117652,
+        "peak": 172381,
+        "ticks": 6152
+      },
+      {
+        "events": {},
+        "guards": 6241,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 117711,
+        "peak": 171494,
+        "ticks": 6240
+      },
+      {
+        "events": {},
+        "guards": 6165,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 85256,
+        "peak": 172815,
+        "ticks": 6164
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14878,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 72179,
+        "peak": 165462,
+        "ticks": 14877
+      }
+    ],
+    "label": "c115-field-s1-04",
+    "results": "e051684859353a1abe6d18394312f0730f2f21cac3c254d4b10d9fdbedb6bde4",
+    "run": "m3-c115-field-s1-04-20261230T233253917882Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 27
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "7c782d9dccdc5fe12c9a322ffe9b94bbeedf0b58fd6d7fa6a0433650638dc0d4",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 117711,
+      "mirror_wins": 0,
+      "peak": 177208,
+      "ticks": 103593,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27416,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 56508,
+        "peak": 165616,
+        "ticks": 27415
+      },
+      {
+        "events": {},
+        "guards": 6727,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 93044,
+        "peak": 167271,
+        "ticks": 6726
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23175,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 51238,
+        "peak": 160990,
+        "ticks": 23174
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 33870,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 57405,
+        "peak": 173770,
+        "ticks": 33869
+      },
+      {
+        "events": {},
+        "guards": 9917,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 91237,
+        "peak": 169062,
+        "ticks": 9916
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17571,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 67380,
+        "peak": 170721,
+        "ticks": 17570
+      },
+      {
+        "events": {},
+        "guards": 6400,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 87913,
+        "peak": 156887,
+        "ticks": 6399
+      },
+      {
+        "events": {},
+        "guards": 6320,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 120596,
+        "peak": 165462,
+        "ticks": 6319
+      }
+    ],
+    "label": "c115-field-s1-05",
+    "results": "f4d070046bc2697ec980e0dee2b09f6e8e844f61719daa0aeb02640aa7f36876",
+    "run": "m3-c115-field-s1-05-20261230T233406282570Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 29
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "9e08138ff489ac4ccffa5d93478b66a0cbfe0f5d67d3638be09e36eff0ba4e97",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 120596,
+      "mirror_wins": 0,
+      "peak": 173770,
+      "ticks": 131388,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 28172,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 54887,
+        "peak": 164942,
+        "ticks": 28171
+      },
+      {
+        "events": {},
+        "guards": 7160,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 92190,
+        "peak": 164931,
+        "ticks": 7159
+      },
+      {
+        "events": {},
+        "guards": 6339,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 113000,
+        "peak": 161302,
+        "ticks": 6338
+      },
+      {
+        "events": {},
+        "guards": 8548,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 88824,
+        "peak": 164160,
+        "ticks": 8547
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15803,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 79197,
+        "peak": 167616,
+        "ticks": 15802
+      },
+      {
+        "events": {},
+        "guards": 7402,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 94589,
+        "peak": 169819,
+        "ticks": 7401
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 81612,
+        "peak": 159687,
+        "ticks": 6646
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22034,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 63558,
+        "peak": 169048,
+        "ticks": 22033
+      }
+    ],
+    "label": "c115-field-s1-06",
+    "results": "7844df75a9917eb87bf38a56b6a59ccb8eb52fa0794f9371caeafb1059f2065a",
+    "run": "m3-c115-field-s1-06-20261230T233520965146Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "9a753bd589fcab2c9220ee5a41d7c7b70f2cdf8af57f16f87018eadff330f863",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113000,
+      "mirror_wins": 0,
+      "peak": 169819,
+      "ticks": 102097,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19934,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 55458,
+        "peak": 169925,
+        "ticks": 19933
+      },
+      {
+        "events": {},
+        "guards": 6263,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 107688,
+        "peak": 173044,
+        "ticks": 6262
+      },
+      {
+        "events": {},
+        "guards": 6533,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 110645,
+        "peak": 173637,
+        "ticks": 6532
+      },
+      {
+        "events": {},
+        "guards": 7190,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 92295,
+        "peak": 166217,
+        "ticks": 7189
+      },
+      {
+        "events": {},
+        "guards": 8783,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 93265,
+        "peak": 168543,
+        "ticks": 8782
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 29869,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 70646,
+        "peak": 169824,
+        "ticks": 29868
+      },
+      {
+        "events": {},
+        "guards": 6765,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 80858,
+        "peak": 159947,
+        "ticks": 6764
+      },
+      {
+        "events": {},
+        "guards": 7007,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 125097,
+        "peak": 166341,
+        "ticks": 7006
+      }
+    ],
+    "label": "c115-field-s1-07",
+    "results": "541fdf5e46a86297bec63bae4c5c553347251ccfb26b95c9d6874393822b7ce8",
+    "run": "m3-c115-field-s1-07-20261230T233656085877Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 32
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "adea88caf687d4c1686c2754894d5fe5644e93c4b57830fb1d23a3a7321d4363",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 125097,
+      "mirror_wins": 0,
+      "peak": 173637,
+      "ticks": 92336,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 20101,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 56096,
+        "peak": 166971,
+        "ticks": 20100
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23365,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 61968,
+        "peak": 166464,
+        "ticks": 23364
+      },
+      {
+        "events": {},
+        "guards": 6233,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 120392,
+        "peak": 166938,
+        "ticks": 6232
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 26747,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 58454,
+        "peak": 166300,
+        "ticks": 26746
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18996,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 72790,
+        "peak": 168541,
+        "ticks": 18995
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13890,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 78745,
+        "peak": 169824,
+        "ticks": 13889
+      },
+      {
+        "events": {},
+        "guards": 6599,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 85858,
+        "peak": 189633,
+        "ticks": 6598
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 92775,
+        "peak": 173195,
+        "ticks": 8562
+      }
+    ],
+    "label": "c115-field-s1-08",
+    "results": "fde96ef722b9d4233d2c6267535fdeca3a90fd510f0319283cda9aa769f16841",
+    "run": "m3-c115-field-s1-08-20261230T233752843758Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 33
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "d447528209faece85ad4e1b9a5150fc9410bf5d6fe8cf84b9b99f251ea5c24d5",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 120392,
+      "mirror_wins": 0,
+      "peak": 189633,
+      "ticks": 124486,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6870,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 87214,
+        "peak": 169355,
+        "ticks": 6869
+      },
+      {
+        "events": {},
+        "guards": 6619,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 95756,
+        "peak": 173657,
+        "ticks": 6618
+      },
+      {
+        "events": {},
+        "guards": 6628,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 98333,
+        "peak": 161153,
+        "ticks": 6627
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 20828,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 61592,
+        "peak": 178151,
+        "ticks": 20827
+      },
+      {
+        "events": {},
+        "guards": 8082,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 93466,
+        "peak": 180039,
+        "ticks": 8081
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 15686,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 73661,
+        "peak": 173541,
+        "ticks": 15685
+      },
+      {
+        "events": {},
+        "guards": 6817,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 83467,
+        "peak": 178491,
+        "ticks": 6816
+      },
+      {
+        "events": {},
+        "guards": 6940,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 118699,
+        "peak": 172247,
+        "ticks": 6939
+      }
+    ],
+    "label": "c115-field-s1-09",
+    "results": "641ae2adf02ff8f1f73b0d30e5528345254e6860fe645709ab345fbe721f7023",
+    "run": "m3-c115-field-s1-09-20261230T233900164333Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 34
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "9c4bc1b5d58eb1053bb417a89877243f7570cdab404f3da3dbcdb81fa29d0bec",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 118699,
+      "mirror_wins": 0,
+      "peak": 180039,
+      "ticks": 78462,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 20237,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 55205,
+        "peak": 179937,
+        "ticks": 20236
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23145,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 63239,
+        "peak": 182502,
+        "ticks": 23144
+      },
+      {
+        "events": {},
+        "guards": 6445,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 98425,
+        "peak": 169462,
+        "ticks": 6444
+      },
+      {
+        "events": {},
+        "guards": 7980,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 92295,
+        "peak": 181729,
+        "ticks": 7979
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 22977,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 68873,
+        "peak": 183160,
+        "ticks": 22976
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 11869,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 100744,
+        "peak": 171738,
+        "ticks": 11868
+      },
+      {
+        "events": {},
+        "guards": 6840,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 89197,
+        "peak": 174941,
+        "ticks": 6839
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20779,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 74373,
+        "peak": 169896,
+        "ticks": 20778
+      }
+    ],
+    "label": "c115-field-s1-10",
+    "results": "31d524c9b99582418ec1484f10ddefe8e8a6369e1254273e69dc4b04f6e85b40",
+    "run": "m3-c115-field-s1-10-20261230T234005344261Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 36
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "d98a26367c48b573f2fa42a04b5309624e57f31465c6d592b85956052d534e78",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 100744,
+      "mirror_wins": 0,
+      "peak": 183160,
+      "ticks": 120264,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16450,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 60471,
+        "peak": 182554,
+        "ticks": 16449
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23459,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 62524,
+        "peak": 183147,
+        "ticks": 23458
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 30329,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 61817,
+        "peak": 176892,
+        "ticks": 30328
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20685,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 64821,
+        "peak": 177375,
+        "ticks": 20684
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16964,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 78149,
+        "peak": 179759,
+        "ticks": 16963
+      },
+      {
+        "events": {},
+        "guards": 6562,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 137103,
+        "peak": 171740,
+        "ticks": 6561
+      },
+      {
+        "events": {},
+        "guards": 6915,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 92107,
+        "peak": 162235,
+        "ticks": 6914
+      },
+      {
+        "events": {},
+        "guards": 7612,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 95948,
+        "peak": 171598,
+        "ticks": 7611
+      }
+    ],
+    "label": "c115-field-s1-11",
+    "results": "d6b7b872152e19f4067bb58d2dab9ce3c740db12d6c3d43bba12ec7d495035e8",
+    "run": "m3-c115-field-s1-11-20261230T234123565215Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 37
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "ec61d2ca697b8ed27f33876b908b1849ffc14840705e3dd21ee448336d06135a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 137103,
+      "mirror_wins": 0,
+      "peak": 183147,
+      "ticks": 128968,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8536,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81126,
+        "peak": 190455,
+        "ticks": 8535
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 28034,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 57708,
+        "peak": 183774,
+        "ticks": 28033
+      },
+      {
+        "events": {},
+        "guards": 6704,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 93371,
+        "peak": 184416,
+        "ticks": 6703
+      },
+      {
+        "events": {},
+        "guards": 17614,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 70692,
+        "peak": 172734,
+        "ticks": 17613
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17385,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 78291,
+        "peak": 178988,
+        "ticks": 17384
+      },
+      {
+        "events": {},
+        "guards": 7132,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 127261,
+        "peak": 170803,
+        "ticks": 7131
+      },
+      {
+        "events": {},
+        "guards": 6911,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 89987,
+        "peak": 169720,
+        "ticks": 6910
+      },
+      {
+        "events": {},
+        "guards": 7248,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 111458,
+        "peak": 169896,
+        "ticks": 7247
+      }
+    ],
+    "label": "c115-field-s1-12",
+    "results": "560f624298c25022b956e3a1a21fb0af1da521e420cea853bfe4e5556af026c9",
+    "run": "m3-c115-field-s1-12-20261230T234237044494Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 38
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "8d579d6b7dca4cd202f831b80bf379b739c126de4c5046081311e339d2096273",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 127261,
+      "mirror_wins": 0,
+      "peak": 190455,
+      "ticks": 99556,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 7756,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 88883,
+        "peak": 175991,
+        "ticks": 7755
+      },
+      {
+        "events": {},
+        "guards": 6923,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 95457,
+        "peak": 178422,
+        "ticks": 6922
+      },
+      {
+        "events": {},
+        "guards": 6578,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 92546,
+        "peak": 172503,
+        "ticks": 6577
+      },
+      {
+        "events": {},
+        "guards": 7252,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 94200,
+        "peak": 178709,
+        "ticks": 7251
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18710,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 77543,
+        "peak": 176582,
+        "ticks": 18709
+      },
+      {
+        "events": {},
+        "guards": 7099,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 139707,
+        "peak": 193590,
+        "ticks": 7098
+      },
+      {
+        "events": {},
+        "guards": 6955,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 82753,
+        "peak": 166571,
+        "ticks": 6954
+      },
+      {
+        "events": {},
+        "guards": 7170,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 111131,
+        "peak": 170811,
+        "ticks": 7169
+      }
+    ],
+    "label": "c115-field-s1-13",
+    "results": "1cbb65958d6de73f4f77c5e6e2369f692da4a04bd6260065bdb05111d4687cd0",
+    "run": "m3-c115-field-s1-13-20261230T234335588406Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 39
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "2f264c15dbe47b75515ce9280f730d96fa236b4f124419c6d814f0aaa87c2f86",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139707,
+      "mirror_wins": 0,
+      "peak": 193590,
+      "ticks": 68435,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 22078,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 56251,
+        "peak": 169982,
+        "ticks": 22077
+      },
+      {
+        "events": {
+          "regroup": 12
+        },
+        "guards": 40001,
+        "key": "YS026",
+        "outcome": "timeout",
+        "p99": 50887,
+        "peak": 176106,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 8307,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 90591,
+        "peak": 169083,
+        "ticks": 8306
+      },
+      {
+        "events": {},
+        "guards": 6932,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 94590,
+        "peak": 171045,
+        "ticks": 6931
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16238,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 81439,
+        "peak": 177515,
+        "ticks": 16237
+      },
+      {
+        "events": {},
+        "guards": 7759,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 98086,
+        "peak": 178823,
+        "ticks": 7758
+      },
+      {
+        "events": {},
+        "guards": 7126,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 88180,
+        "peak": 161995,
+        "ticks": 7125
+      },
+      {
+        "events": {},
+        "guards": 8280,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 94997,
+        "peak": 170813,
+        "ticks": 8279
+      }
+    ],
+    "label": "c115-field-s1-14",
+    "results": "7e4431e16666c3503d02360795d117f77df75a29cc7ea3ef6679a2b69d4c26f2",
+    "run": "m3-c115-field-s1-14-20261230T234421213733Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 40
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "0ab3a47dd2d1f98c3584abff72bf9393b702bc5c1114f6383c2042825012211a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 98086,
+      "mirror_wins": 0,
+      "peak": 178823,
+      "ticks": 116713,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24253,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 57550,
+        "peak": 175930,
+        "ticks": 24252
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22125,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 67992,
+        "peak": 175153,
+        "ticks": 22124
+      },
+      {
+        "events": {},
+        "guards": 13026,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 78637,
+        "peak": 169041,
+        "ticks": 13025
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 28782,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 62444,
+        "peak": 178257,
+        "ticks": 28781
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22289,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 77084,
+        "peak": 176583,
+        "ticks": 22288
+      },
+      {
+        "events": {},
+        "guards": 7477,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 113923,
+        "peak": 183217,
+        "ticks": 7476
+      },
+      {
+        "events": {},
+        "guards": 7072,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 90684,
+        "peak": 188804,
+        "ticks": 7071
+      },
+      {
+        "events": {},
+        "guards": 8316,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 95948,
+        "peak": 174430,
+        "ticks": 8315
+      }
+    ],
+    "label": "c115-field-s1-15",
+    "results": "4fbb2ac7ae052243afe56b08ab2ae1f967d40198b71cab1b7647f50742ddce4e",
+    "run": "m3-c115-field-s1-15-20261230T234537521066Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 42
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "cc8f2354302ebdbc13988913a696ff9ad6709669028937d8e3938ef89b1d393d",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 113923,
+      "mirror_wins": 0,
+      "peak": 188804,
+      "ticks": 133332,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 5566,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 89906,
+        "peak": 156653,
+        "ticks": 5565
+      },
+      {
+        "events": {},
+        "guards": 5711,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 115984,
+        "peak": 148122,
+        "ticks": 5710
+      },
+      {
+        "events": {},
+        "guards": 6159,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 111822,
+        "peak": 154274,
+        "ticks": 6158
+      },
+      {
+        "events": {},
+        "guards": 7368,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 113073,
+        "peak": 155576,
+        "ticks": 7367
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21034,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75345,
+        "peak": 157216,
+        "ticks": 21033
+      },
+      {
+        "events": {},
+        "guards": 6659,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 126243,
+        "peak": 173594,
+        "ticks": 6658
+      },
+      {
+        "events": {},
+        "guards": 7347,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 79587,
+        "peak": 163154,
+        "ticks": 7346
+      },
+      {
+        "events": {},
+        "guards": 6560,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 127989,
+        "peak": 166347,
+        "ticks": 6559
+      }
+    ],
+    "label": "c115-field-s1-16",
+    "results": "77c31994b23093f409efe6ba77a2f0e43fdb5a4e049d7c31e96d82820f4c5e25",
+    "run": "m3-c115-field-s1-16-20261230T234650223655Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "b3033b57b10d5f3923f22b7ef816b5f4221772db2246553b8a88d6dfaa531034",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 127989,
+      "mirror_wins": 0,
+      "peak": 173594,
+      "ticks": 66396,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 30377,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 62090,
+        "peak": 159395,
+        "ticks": 30376
+      },
+      {
+        "events": {},
+        "guards": 6422,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 123111,
+        "peak": 153962,
+        "ticks": 6421
+      },
+      {
+        "events": {},
+        "guards": 5811,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 120325,
+        "peak": 158812,
+        "ticks": 5810
+      },
+      {
+        "events": {},
+        "guards": 7023,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 124847,
+        "peak": 161088,
+        "ticks": 7022
+      },
+      {
+        "events": {},
+        "guards": 8847,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 121237,
+        "peak": 172248,
+        "ticks": 8846
+      },
+      {
+        "events": {},
+        "guards": 6927,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 137144,
+        "peak": 177008,
+        "ticks": 6926
+      },
+      {
+        "events": {},
+        "guards": 6262,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 91548,
+        "peak": 167745,
+        "ticks": 6261
+      },
+      {
+        "events": {},
+        "guards": 7672,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 131765,
+        "peak": 170142,
+        "ticks": 7671
+      }
+    ],
+    "label": "c115-field-s1-17",
+    "results": "2ef5dda30198172f4105f7039a07f60f12ceb635654d5d63c3de79e082393f01",
+    "run": "m3-c115-field-s1-17-20261230T234739506314Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 23
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "6c1b53f1bbc233b9bb0bae5fbe0a2c49cf454e07fe4afb01c07cbee5e880b083",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 137144,
+      "mirror_wins": 0,
+      "peak": 177008,
+      "ticks": 79333,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 40001,
+        "key": "YS025",
+        "outcome": "timeout",
+        "p99": 47513,
+        "peak": 171915,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 6013,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 134025,
+        "peak": 161714,
+        "ticks": 6012
+      },
+      {
+        "events": {},
+        "guards": 6016,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 130028,
+        "peak": 164237,
+        "ticks": 6015
+      },
+      {
+        "events": {},
+        "guards": 9775,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 124830,
+        "peak": 176590,
+        "ticks": 9774
+      },
+      {
+        "events": {},
+        "guards": 6504,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 139123,
+        "peak": 173407,
+        "ticks": 6503
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20558,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 68952,
+        "peak": 175897,
+        "ticks": 20557
+      },
+      {
+        "events": {},
+        "guards": 6596,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 94634,
+        "peak": 177269,
+        "ticks": 6595
+      },
+      {
+        "events": {},
+        "guards": 6664,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 149113,
+        "peak": 176042,
+        "ticks": 6663
+      }
+    ],
+    "label": "c115-field-s1-18",
+    "results": "36f649cceacce38ffa841cb6b7410fd2063d0ba4acef877563e065374c9e660d",
+    "run": "m3-c115-field-s1-18-20261230T234852584979Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "6e0a111ee6be25bab6302cacb3fde8d86dc4791e7a4f10a932c5c281b5707526",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "timeout": 1,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 149113,
+      "mirror_wins": 0,
+      "peak": 177269,
+      "ticks": 102119,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 98321,
+        "peak": 165792,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 142052,
+        "peak": 168888,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 137364,
+        "peak": 161647,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 132669,
+        "peak": 174518,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 145431,
+        "peak": 171271,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 154305,
+        "peak": 172483,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 106089,
+        "peak": 181742,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 150100,
+        "peak": 171783,
+        "ticks": 8157
+      }
+    ],
+    "label": "c115-field-s1-19",
+    "results": "ba9b415f2afaa3509fb1076364fc5e5602c8f5190aaf24d46b8076f2689493cd",
+    "run": "m3-c115-field-s1-19-20261230T234957706286Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "cc66645438adb2c8ed68e0238666ca8e5d966e5a61cba239033c31fa4b16836c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "win": 8
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 154305,
+      "mirror_wins": 0,
+      "peak": 181742,
+      "ticks": 57244,
+      "total": 8,
+      "wins": 8
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 6459,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 102742,
+        "peak": 170573,
+        "ticks": 6458
+      },
+      {
+        "events": {},
+        "guards": 6661,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 147057,
+        "peak": 174069,
+        "ticks": 6660
+      },
+      {
+        "events": {},
+        "guards": 6333,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 141296,
+        "peak": 163853,
+        "ticks": 6332
+      },
+      {
+        "events": {},
+        "guards": 8312,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 143681,
+        "peak": 175753,
+        "ticks": 8311
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16664,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 83195,
+        "peak": 174525,
+        "ticks": 16663
+      },
+      {
+        "events": {},
+        "guards": 7021,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 157629,
+        "peak": 176363,
+        "ticks": 7020
+      },
+      {
+        "events": {},
+        "guards": 6894,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 102984,
+        "peak": 177329,
+        "ticks": 6893
+      },
+      {
+        "events": {},
+        "guards": 7566,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 153622,
+        "peak": 175458,
+        "ticks": 7565
+      }
+    ],
+    "label": "c115-field-s1-20",
+    "results": "466b491b38feeffb3f060542aa78bd80909e8777880015c08460b61928e55693",
+    "run": "m3-c115-field-s1-20-20261230T235056488979Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 35
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "bf9f76708113613d6c80cdbc8a2ceb5a6756ac4254fa15f47ae5c1a8a1c2d0eb",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 157629,
+      "mirror_wins": 0,
+      "peak": 177329,
+      "ticks": 65902,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8234,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 101743,
+        "peak": 182687,
+        "ticks": 8233
+      },
+      {
+        "events": {},
+        "guards": 7132,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 149640,
+        "peak": 183932,
+        "ticks": 7131
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 27168,
+        "key": "YS027",
+        "outcome": "loss",
+        "p99": 71009,
+        "peak": 167794,
+        "ticks": 27167
+      },
+      {
+        "events": {},
+        "guards": 8660,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 147639,
+        "peak": 173446,
+        "ticks": 8659
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20996,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 77202,
+        "peak": 184457,
+        "ticks": 20995
+      },
+      {
+        "events": {},
+        "guards": 7538,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 157916,
+        "peak": 177805,
+        "ticks": 7537
+      },
+      {
+        "events": {},
+        "guards": 7042,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 106120,
+        "peak": 191177,
+        "ticks": 7041
+      },
+      {
+        "events": {},
+        "guards": 7708,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 153928,
+        "peak": 172187,
+        "ticks": 7707
+      }
+    ],
+    "label": "c115-field-s1-21",
+    "results": "f3d6945625fe4616ca33db935115a1d62ab9fafc2c80d307877534d488fd8b27",
+    "run": "m3-c115-field-s1-21-20261230T235158005364Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 38
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "fc5b397108b98e058efb7518deccf49daabbfcf8689dc9ba46c309008e6cda2a",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 157916,
+      "mirror_wins": 0,
+      "peak": 191177,
+      "ticks": 94470,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21883,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 57337,
+        "peak": 154120,
+        "ticks": 21882
+      },
+      {
+        "events": {},
+        "guards": 5931,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 91510,
+        "peak": 148873,
+        "ticks": 5930
+      },
+      {
+        "events": {},
+        "guards": 6251,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 84653,
+        "peak": 162492,
+        "ticks": 6250
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 82344,
+        "peak": 147836,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7302,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 90715,
+        "peak": 153208,
+        "ticks": 7301
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18963,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 65147,
+        "peak": 164815,
+        "ticks": 18962
+      },
+      {
+        "events": {},
+        "guards": 7176,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 70283,
+        "peak": 169154,
+        "ticks": 7175
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15167,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 95526,
+        "peak": 162045,
+        "ticks": 15166
+      }
+    ],
+    "label": "c115-field-s1-22",
+    "results": "9ad6b7c2ddbc39da85de13619170a65a87b4182354004a9466e19579d0453cae",
+    "run": "m3-c115-field-s1-22-20261230T235307688895Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 18
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "538f542477c7e194128cbd38073e912e7b9c8591a80ff7ba4f77d62e709023b2",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 95526,
+      "mirror_wins": 0,
+      "peak": 169154,
+      "ticks": 89290,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21470,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 52313,
+        "peak": 155038,
+        "ticks": 21469
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 21237,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 50513,
+        "peak": 155877,
+        "ticks": 21236
+      },
+      {
+        "events": {},
+        "guards": 6266,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 94295,
+        "peak": 158404,
+        "ticks": 6265
+      },
+      {
+        "events": {},
+        "guards": 5835,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 103536,
+        "peak": 159512,
+        "ticks": 5834
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17373,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 70193,
+        "peak": 156330,
+        "ticks": 17372
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 26861,
+        "key": "YS074",
+        "outcome": "loss",
+        "p99": 65582,
+        "peak": 170226,
+        "ticks": 26860
+      },
+      {
+        "events": {},
+        "guards": 5950,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 91076,
+        "peak": 165999,
+        "ticks": 5949
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 22388,
+        "key": "YS078",
+        "outcome": "loss",
+        "p99": 59378,
+        "peak": 167102,
+        "ticks": 22387
+      }
+    ],
+    "label": "c115-field-s1-23",
+    "results": "03c67f1f62b311bb26f3f190b3a6afaf57dec337eafe30227ac6997b882494bb",
+    "run": "m3-c115-field-s1-23-20261230T235408409445Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 23
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "8ffbc93578f546b4a420a8630125355cfe4d8ce3124eae19e56c66334a896035",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 5,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 103536,
+      "mirror_wins": 0,
+      "peak": 170226,
+      "ticks": 127372,
+      "total": 8,
+      "wins": 3
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 24750,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 54181,
+        "peak": 178664,
+        "ticks": 24749
+      },
+      {
+        "events": {},
+        "guards": 6251,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 92249,
+        "peak": 164204,
+        "ticks": 6250
+      },
+      {
+        "events": {},
+        "guards": 12484,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 69912,
+        "peak": 173445,
+        "ticks": 12483
+      },
+      {
+        "events": {
+          "regroup": 7
+        },
+        "guards": 29202,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 56796,
+        "peak": 171273,
+        "ticks": 29201
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17617,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 77447,
+        "peak": 166263,
+        "ticks": 17616
+      },
+      {
+        "events": {},
+        "guards": 8002,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 114093,
+        "peak": 166872,
+        "ticks": 8001
+      },
+      {
+        "events": {},
+        "guards": 6750,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 82005,
+        "peak": 168473,
+        "ticks": 6749
+      },
+      {
+        "events": {},
+        "guards": 7635,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 115297,
+        "peak": 168261,
+        "ticks": 7634
+      }
+    ],
+    "label": "c115-field-s1-24",
+    "results": "f96bca80dc122230759e32adc1d3e5083622818ebf15f40803e9a838fb2323ea",
+    "run": "m3-c115-field-s1-24-20261230T235532630512Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 28
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "f93023523050038fd6e89702ef10abec09faeb3ce28cb9a8b6695503faefe973",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115297,
+      "mirror_wins": 0,
+      "peak": 178664,
+      "ticks": 112683,
+      "total": 8,
+      "wins": 5
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 23512,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 55201,
+        "peak": 164398,
+        "ticks": 23511
+      },
+      {
+        "events": {},
+        "guards": 6115,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 102722,
+        "peak": 162870,
+        "ticks": 6114
+      },
+      {
+        "events": {},
+        "guards": 6919,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 89506,
+        "peak": 150781,
+        "ticks": 6918
+      },
+      {
+        "events": {},
+        "guards": 7541,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 91685,
+        "peak": 171775,
+        "ticks": 7540
+      },
+      {
+        "events": {},
+        "guards": 7004,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 114955,
+        "peak": 164092,
+        "ticks": 7003
+      },
+      {
+        "events": {},
+        "guards": 6912,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 133813,
+        "peak": 164368,
+        "ticks": 6911
+      },
+      {
+        "events": {},
+        "guards": 6823,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 92593,
+        "peak": 171729,
+        "ticks": 6822
+      },
+      {
+        "events": {},
+        "guards": 6747,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 126984,
+        "peak": 164918,
+        "ticks": 6746
+      }
+    ],
+    "label": "c115-field-s1-25",
+    "results": "22def3a79c624eb988dbb2311de6ae823d6c1ce3dd94cf129ef14a2bbfe08e7d",
+    "run": "m3-c115-field-s1-25-20261230T235651008114Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 31
+      },
+      "stage": 1,
+      "variant": 25
+    },
+    "sha256": "ed90af62e0810c2bcea433c8a7542bc4a5185eca5bdbacc03553e7e9dc00ad41",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 7
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 133813,
+      "mirror_wins": 0,
+      "peak": 171775,
+      "ticks": 71565,
+      "total": 8,
+      "wins": 7
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 20958,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 54246,
+        "peak": 158537,
+        "ticks": 20957
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 24691,
+        "key": "YS026",
+        "outcome": "loss",
+        "p99": 66556,
+        "peak": 170129,
+        "ticks": 24690
+      },
+      {
+        "events": {},
+        "guards": 6333,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 98897,
+        "peak": 160874,
+        "ticks": 6332
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 30502,
+        "key": "YS028",
+        "outcome": "loss",
+        "p99": 59743,
+        "peak": 185421,
+        "ticks": 30501
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 25820,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 76884,
+        "peak": 178981,
+        "ticks": 25819
+      },
+      {
+        "events": {},
+        "guards": 6989,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 140765,
+        "peak": 181501,
+        "ticks": 6988
+      },
+      {
+        "events": {},
+        "guards": 6963,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 85495,
+        "peak": 174144,
+        "ticks": 6962
+      },
+      {
+        "events": {},
+        "guards": 8392,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 116039,
+        "peak": 166014,
+        "ticks": 8391
+      }
+    ],
+    "label": "c115-field-s1-26",
+    "results": "69c89192671913f813d8dbc9eab3650a596284ee73501bfdc843e0976829ed8b",
+    "run": "m3-c115-field-s1-26-20261230T235755664747Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 35
+      },
+      "stage": 1,
+      "variant": 26
+    },
+    "sha256": "bc17be11c3fab2eef653f70b138c092937da16f92b56adde012a8ba538966cfc",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 4,
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 140765,
+      "mirror_wins": 0,
+      "peak": 185421,
+      "ticks": 130640,
+      "total": 8,
+      "wins": 4
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 1",
+    "details": [
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 27092,
+        "key": "YS025",
+        "outcome": "loss",
+        "p99": 65863,
+        "peak": 185086,
+        "ticks": 27091
+      },
+      {
+        "events": {},
+        "guards": 7563,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 94002,
+        "peak": 177124,
+        "ticks": 7562
+      },
+      {
+        "events": {},
+        "guards": 7762,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 91089,
+        "peak": 186974,
+        "ticks": 7761
+      },
+      {
+        "events": {},
+        "guards": 8267,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 92594,
+        "peak": 170964,
+        "ticks": 8266
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14025,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 84439,
+        "peak": 177187,
+        "ticks": 14024
+      },
+      {
+        "events": {},
+        "guards": 7447,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 144936,
+        "peak": 171178,
+        "ticks": 7446
+      },
+      {
+        "events": {},
+        "guards": 7007,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 96194,
+        "peak": 186980,
+        "ticks": 7006
+      },
+      {
+        "events": {},
+        "guards": 7956,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 136254,
+        "peak": 171314,
+        "ticks": 7955
+      }
+    ],
+    "label": "c115-field-s1-27",
+    "results": "05a144867f30b2dc874e4f55ad1b4ca9069ecb2440b95e6ec9572aa38f2e405b",
+    "run": "m3-c115-field-s1-27-20261230T235923954736Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 38
+      },
+      "stage": 1,
+      "variant": 27
+    },
+    "sha256": "700fe403f2735e547907b94eeaee2801a132654b82997de78ab00d5ea52208f3",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 144936,
+      "mirror_wins": 0,
+      "peak": 186980,
+      "ticks": 87111,
+      "total": 8,
+      "wins": 6
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 111606,
+        "peak": 155466,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 124593,
+        "peak": 155429,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 130240,
+        "peak": 165738,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 119996,
+        "peak": 148043,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 104168,
+        "peak": 149774,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 125473,
+        "peak": 149385,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 112679,
+        "peak": 159454,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 142131,
+        "peak": 171842,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 143410,
+        "peak": 177740,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 88250,
+        "peak": 158716,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 138896,
+        "peak": 160971,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 113929,
+        "peak": 143687,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 144146,
+        "peak": 179975,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 104392,
+        "peak": 142585,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 142798,
+        "peak": 170769,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 153936,
+        "peak": 183124,
+        "ticks": 7276
+      }
+    ],
+    "label": "c115-field-s2-19",
+    "results": "7df99ebca0d98dc69e4a04f88b514f28075795d64814bdf319293cac393df48a",
+    "run": "m3-c115-field-s2-19-20261231T000030045136Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 31
+      },
+      "stage": 2,
+      "variant": 19
+    },
+    "sha256": "cc66645438adb2c8ed68e0238666ca8e5d966e5a61cba239033c31fa4b16836c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 153936,
+      "mirror_wins": 0,
+      "peak": 183124,
+      "ticks": 114391,
+      "total": 16,
+      "wins": 16
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 5895,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 95055,
+        "peak": 135812,
+        "ticks": 5894
+      },
+      {
+        "events": {},
+        "guards": 5872,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 103935,
+        "peak": 133956,
+        "ticks": 5871
+      },
+      {
+        "events": {},
+        "guards": 5788,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 100678,
+        "peak": 146967,
+        "ticks": 5787
+      },
+      {
+        "events": {},
+        "guards": 5785,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 102597,
+        "peak": 134535,
+        "ticks": 5784
+      },
+      {
+        "events": {},
+        "guards": 5332,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 94491,
+        "peak": 137159,
+        "ticks": 5331
+      },
+      {
+        "events": {},
+        "guards": 5668,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 100245,
+        "peak": 120869,
+        "ticks": 5667
+      },
+      {
+        "events": {},
+        "guards": 5523,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 101934,
+        "peak": 119467,
+        "ticks": 5522
+      },
+      {
+        "events": {},
+        "guards": 5944,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 115510,
+        "peak": 147337,
+        "ticks": 5943
+      },
+      {
+        "events": {},
+        "guards": 6688,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 125746,
+        "peak": 161668,
+        "ticks": 6687
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31711,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 78561,
+        "peak": 155933,
+        "ticks": 31710
+      },
+      {
+        "events": {},
+        "guards": 7119,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 124719,
+        "peak": 151637,
+        "ticks": 7118
+      },
+      {
+        "events": {},
+        "guards": 6227,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 102072,
+        "peak": 133906,
+        "ticks": 6226
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 125423,
+        "peak": 158459,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 96854,
+        "peak": 136106,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 6951,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 113637,
+        "peak": 148316,
+        "ticks": 6950
+      },
+      {
+        "events": {},
+        "guards": 6506,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 127374,
+        "peak": 161319,
+        "ticks": 6505
+      }
+    ],
+    "label": "c115-field-s2-16",
+    "results": "c546a7fa42cb2a3e6dae9639ba52231da772616191acb52595529e0092a25e28",
+    "run": "m3-c115-field-s2-16-20261231T000158460901Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 18
+      },
+      "stage": 2,
+      "variant": 16
+    },
+    "sha256": "b3033b57b10d5f3923f22b7ef816b5f4221772db2246553b8a88d6dfaa531034",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 15
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 127374,
+      "mirror_wins": 0,
+      "peak": 161668,
+      "ticks": 124265,
+      "total": 16,
+      "wins": 15
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7443,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 81188,
+        "peak": 148288,
+        "ticks": 7442
+      },
+      {
+        "events": {},
+        "guards": 6399,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 89935,
+        "peak": 149656,
+        "ticks": 6398
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 8645,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 82230,
+        "peak": 171564,
+        "ticks": 8644
+      },
+      {
+        "events": {},
+        "guards": 6711,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 92216,
+        "peak": 144674,
+        "ticks": 6710
+      },
+      {
+        "events": {},
+        "guards": 6714,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 84508,
+        "peak": 150481,
+        "ticks": 6713
+      },
+      {
+        "events": {},
+        "guards": 7124,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 84274,
+        "peak": 139852,
+        "ticks": 7123
+      },
+      {
+        "events": {},
+        "guards": 6639,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94962,
+        "peak": 154847,
+        "ticks": 6638
+      },
+      {
+        "events": {},
+        "guards": 6170,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 95053,
+        "peak": 165293,
+        "ticks": 6169
+      },
+      {
+        "events": {},
+        "guards": 7671,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 116429,
+        "peak": 166089,
+        "ticks": 7670
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 24330,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 66860,
+        "peak": 160473,
+        "ticks": 24329
+      },
+      {
+        "events": {},
+        "guards": 7422,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 115501,
+        "peak": 153428,
+        "ticks": 7421
+      },
+      {
+        "events": {},
+        "guards": 7996,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 103050,
+        "peak": 138064,
+        "ticks": 7995
+      },
+      {
+        "events": {},
+        "guards": 8978,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 98589,
+        "peak": 172250,
+        "ticks": 8977
+      },
+      {
+        "events": {},
+        "guards": 8401,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 84608,
+        "peak": 138841,
+        "ticks": 8400
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16232,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 78115,
+        "peak": 162421,
+        "ticks": 16231
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 23196,
+        "key": "YS076",
+        "outcome": "loss",
+        "p99": 68234,
+        "peak": 177229,
+        "ticks": 23195
+      }
+    ],
+    "label": "c115-field-s2-25",
+    "results": "1a442705cbd75440e99568deb5cc42a94cdd6b50b5d3db751dfd1de650c6942c",
+    "run": "m3-c115-field-s2-25-20261231T000344839486Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 0,
+        "REINFORCED_SQUAD": 31
+      },
+      "stage": 2,
+      "variant": 25
+    },
+    "sha256": "ed90af62e0810c2bcea433c8a7542bc4a5185eca5bdbacc03553e7e9dc00ad41",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116429,
+      "mirror_wins": 0,
+      "peak": 177229,
+      "ticks": 160055,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6373,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 101126,
+        "peak": 147633,
+        "ticks": 6372
+      },
+      {
+        "events": {},
+        "guards": 6032,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 111804,
+        "peak": 146238,
+        "ticks": 6031
+      },
+      {
+        "events": {},
+        "guards": 5491,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 110003,
+        "peak": 155760,
+        "ticks": 5490
+      },
+      {
+        "events": {},
+        "guards": 6113,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 111542,
+        "peak": 141152,
+        "ticks": 6112
+      },
+      {
+        "events": {},
+        "guards": 6387,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 92943,
+        "peak": 149275,
+        "ticks": 6386
+      },
+      {
+        "events": {},
+        "guards": 6015,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 110937,
+        "peak": 132397,
+        "ticks": 6014
+      },
+      {
+        "events": {},
+        "guards": 6260,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 112675,
+        "peak": 149583,
+        "ticks": 6259
+      },
+      {
+        "events": {},
+        "guards": 6240,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 124740,
+        "peak": 156128,
+        "ticks": 6239
+      },
+      {
+        "events": {},
+        "guards": 7163,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 138488,
+        "peak": 181440,
+        "ticks": 7162
+      },
+      {
+        "events": {},
+        "guards": 6642,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 86670,
+        "peak": 166101,
+        "ticks": 6641
+      },
+      {
+        "events": {},
+        "guards": 7100,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 129823,
+        "peak": 160009,
+        "ticks": 7099
+      },
+      {
+        "events": {},
+        "guards": 6234,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 115102,
+        "peak": 143846,
+        "ticks": 6233
+      },
+      {
+        "events": {},
+        "guards": 6987,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 138257,
+        "peak": 172907,
+        "ticks": 6986
+      },
+      {
+        "events": {},
+        "guards": 6948,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 100944,
+        "peak": 144642,
+        "ticks": 6947
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16482,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 80488,
+        "peak": 161825,
+        "ticks": 16481
+      },
+      {
+        "events": {},
+        "guards": 6594,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 135858,
+        "peak": 168339,
+        "ticks": 6593
+      }
+    ],
+    "label": "c115-field-s2-17",
+    "results": "283d84db9b6e5e8efb313137b3f08ec083c1caa3ec74cf92ef428ae2bf25efa2",
+    "run": "m3-c115-field-s2-17-20261231T000537070096Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 23
+      },
+      "stage": 2,
+      "variant": 17
+    },
+    "sha256": "6c1b53f1bbc233b9bb0bae5fbe0a2c49cf454e07fe4afb01c07cbee5e880b083",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 15
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 138488,
+      "mirror_wins": 0,
+      "peak": 181440,
+      "ticks": 113045,
+      "total": 16,
+      "wins": 15
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 6763,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 121185,
+        "peak": 154167,
+        "ticks": 6762
+      },
+      {
+        "events": {},
+        "guards": 6560,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 133554,
+        "peak": 166142,
+        "ticks": 6559
+      },
+      {
+        "events": {},
+        "guards": 7557,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 134697,
+        "peak": 166737,
+        "ticks": 7556
+      },
+      {
+        "events": {},
+        "guards": 7002,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 130929,
+        "peak": 153313,
+        "ticks": 7001
+      },
+      {
+        "events": {},
+        "guards": 5703,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 115775,
+        "peak": 157842,
+        "ticks": 5702
+      },
+      {
+        "events": {},
+        "guards": 7842,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 126077,
+        "peak": 163002,
+        "ticks": 7841
+      },
+      {
+        "events": {},
+        "guards": 6718,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 112666,
+        "peak": 166361,
+        "ticks": 6717
+      },
+      {
+        "events": {},
+        "guards": 6784,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 148241,
+        "peak": 185852,
+        "ticks": 6783
+      },
+      {
+        "events": {},
+        "guards": 7896,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 149695,
+        "peak": 181946,
+        "ticks": 7895
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20541,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 66433,
+        "peak": 158323,
+        "ticks": 20540
+      },
+      {
+        "events": {},
+        "guards": 7539,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 140124,
+        "peak": 166897,
+        "ticks": 7538
+      },
+      {
+        "events": {},
+        "guards": 7674,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 113936,
+        "peak": 141002,
+        "ticks": 7673
+      },
+      {
+        "events": {},
+        "guards": 7635,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 145723,
+        "peak": 179978,
+        "ticks": 7634
+      },
+      {
+        "events": {},
+        "guards": 6914,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 106109,
+        "peak": 144220,
+        "ticks": 6913
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20977,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 74073,
+        "peak": 177070,
+        "ticks": 20976
+      },
+      {
+        "events": {},
+        "guards": 7192,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 155947,
+        "peak": 180091,
+        "ticks": 7191
+      }
+    ],
+    "label": "c115-field-s2-20",
+    "results": "f140ef3af1c7abc59b735f557c69120d18d6b903c0c59c496410370b040cf515",
+    "run": "m3-c115-field-s2-20-20261231T000703644059Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 35
+      },
+      "stage": 2,
+      "variant": 20
+    },
+    "sha256": "bf9f76708113613d6c80cdbc8a2ceb5a6756ac4254fa15f47ae5c1a8a1c2d0eb",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 14
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 155947,
+      "mirror_wins": 0,
+      "peak": 185852,
+      "ticks": 141281,
+      "total": 16,
+      "wins": 14
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 7527,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 82992,
+        "peak": 152210,
+        "ticks": 7526
+      },
+      {
+        "events": {},
+        "guards": 7797,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 86884,
+        "peak": 156994,
+        "ticks": 7796
+      },
+      {
+        "events": {},
+        "guards": 7110,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 91558,
+        "peak": 165244,
+        "ticks": 7109
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17113,
+        "key": "YS016",
+        "outcome": "loss",
+        "p99": 65566,
+        "peak": 157789,
+        "ticks": 17112
+      },
+      {
+        "events": {},
+        "guards": 7010,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 91537,
+        "peak": 152785,
+        "ticks": 7009
+      },
+      {
+        "events": {},
+        "guards": 7518,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 85530,
+        "peak": 153555,
+        "ticks": 7517
+      },
+      {
+        "events": {},
+        "guards": 7081,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94931,
+        "peak": 158651,
+        "ticks": 7080
+      },
+      {
+        "events": {},
+        "guards": 8513,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 93218,
+        "peak": 187478,
+        "ticks": 8512
+      },
+      {
+        "events": {},
+        "guards": 7136,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 139325,
+        "peak": 175579,
+        "ticks": 7135
+      },
+      {
+        "events": {},
+        "guards": 8765,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 80654,
+        "peak": 151988,
+        "ticks": 8764
+      },
+      {
+        "events": {},
+        "guards": 7656,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 131932,
+        "peak": 155975,
+        "ticks": 7655
+      },
+      {
+        "events": {},
+        "guards": 8870,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 86575,
+        "peak": 136039,
+        "ticks": 8869
+      },
+      {
+        "events": {},
+        "guards": 7698,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 114505,
+        "peak": 178324,
+        "ticks": 7697
+      },
+      {
+        "events": {},
+        "guards": 8379,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 88653,
+        "peak": 141724,
+        "ticks": 8378
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 23149,
+        "key": "YS075",
+        "outcome": "loss",
+        "p99": 73923,
+        "peak": 175093,
+        "ticks": 23148
+      },
+      {
+        "events": {},
+        "guards": 7402,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 116299,
+        "peak": 185343,
+        "ticks": 7401
+      }
+    ],
+    "label": "c115-field-s2-13",
+    "results": "0e37f2c1d804933660dc7e4359746bf54d07a302f14ca42a225a512ad2985f1a",
+    "run": "m3-c115-field-s2-13-20261231T000852807147Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 1,
+        "REINFORCED_SQUAD": 39
+      },
+      "stage": 2,
+      "variant": 13
+    },
+    "sha256": "2f264c15dbe47b75515ce9280f730d96fa236b4f124419c6d814f0aaa87c2f86",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 14
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 139325,
+      "mirror_wins": 0,
+      "peak": 187478,
+      "ticks": 148708,
+      "total": 16,
+      "wins": 14
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 103589,
+        "peak": 191793,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8482,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 81981,
+        "peak": 155287,
+        "ticks": 8481
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18664,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 84178,
+        "peak": 181398,
+        "ticks": 18663
+      },
+      {
+        "events": {},
+        "guards": 9968,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 83506,
+        "peak": 145300,
+        "ticks": 9967
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 27562,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 65410,
+        "peak": 161499,
+        "ticks": 27561
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19407,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 71716,
+        "peak": 181667,
+        "ticks": 19406
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 111606,
+        "peak": 155466,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 124593,
+        "peak": 155429,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 130240,
+        "peak": 165738,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 119996,
+        "peak": 148043,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 104168,
+        "peak": 149774,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 125473,
+        "peak": 149385,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 98321,
+        "peak": 165792,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 142052,
+        "peak": 168888,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 137364,
+        "peak": 161647,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 132669,
+        "peak": 174518,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 112679,
+        "peak": 159454,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 142131,
+        "peak": 171842,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7914,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102345,
+        "peak": 165214,
+        "ticks": 7913
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21200,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 80413,
+        "peak": 170206,
+        "ticks": 21199
+      },
+      {
+        "events": {},
+        "guards": 7985,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 93907,
+        "peak": 160533,
+        "ticks": 7984
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 82888,
+        "peak": 162723,
+        "ticks": 15121
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18910,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 85553,
+        "peak": 163574,
+        "ticks": 18909
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18393,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 73616,
+        "peak": 161541,
+        "ticks": 18392
+      },
+      {
+        "events": {},
+        "guards": 8695,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 110923,
+        "peak": 169389,
+        "ticks": 8694
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19037,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 92820,
+        "peak": 151776,
+        "ticks": 19036
+      },
+      {
+        "events": {},
+        "guards": 8877,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 113499,
+        "peak": 163687,
+        "ticks": 8876
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 84939,
+        "peak": 159287,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8788,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 102682,
+        "peak": 162454,
+        "ticks": 8787
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 103035,
+        "peak": 143137,
+        "ticks": 9843
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 143410,
+        "peak": 177740,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 88250,
+        "peak": 158716,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 138896,
+        "peak": 160971,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 113929,
+        "peak": 143687,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 144146,
+        "peak": 179975,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 104392,
+        "peak": 142585,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 145431,
+        "peak": 171271,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 154305,
+        "peak": 172483,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 142798,
+        "peak": 170769,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 153936,
+        "peak": 183124,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 106089,
+        "peak": 181742,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 150100,
+        "peak": 171783,
+        "ticks": 8157
+      },
+      {
+        "events": {},
+        "guards": 8218,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 83280,
+        "peak": 157750,
+        "ticks": 8217
+      },
+      {
+        "events": {},
+        "guards": 8141,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 88957,
+        "peak": 168689,
+        "ticks": 8140
+      },
+      {
+        "events": {},
+        "guards": 8781,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 80903,
+        "peak": 148370,
+        "ticks": 8780
+      },
+      {
+        "events": {},
+        "guards": 8015,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 85161,
+        "peak": 146140,
+        "ticks": 8014
+      },
+      {
+        "events": {},
+        "guards": 7605,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 81981,
+        "peak": 163292,
+        "ticks": 7604
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22949,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 73367,
+        "peak": 172680,
+        "ticks": 22948
+      }
+    ],
+    "label": "c115-field-s3-19",
+    "results": "87dd9ba1322ce8e7af66356f3ae854b78796854cf5c23bc206561bda2614a766",
+    "run": "m3-c115-field-s3-19-20261231T001053855631Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 31
+      },
+      "stage": 3,
+      "variant": 19
+    },
+    "sha256": "cc66645438adb2c8ed68e0238666ca8e5d966e5a61cba239033c31fa4b16836c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 8,
+            "win": 40
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 154305,
+      "mirror_wins": 0,
+      "peak": 191793,
+      "ticks": 494566,
+      "total": 48,
+      "wins": 40
+    }
+  },
+  {
+    "change": "Does a moving infantry column need a different gathering and fire discipline when no hostile occupied building has been seen by departure? C103 no-contact controls in the two early stages, all 48 positions for the two survivors. Ensure earlier launches are retested for changed sight conditions. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 103592,
+        "peak": 191796,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8482,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 81981,
+        "peak": 155290,
+        "ticks": 8481
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19617,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 91185,
+        "peak": 165195,
+        "ticks": 19616
+      },
+      {
+        "events": {},
+        "guards": 9968,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 83509,
+        "peak": 145303,
+        "ticks": 9967
+      },
+      {
+        "events": {},
+        "guards": 10072,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 104448,
+        "peak": 140580,
+        "ticks": 10071
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19407,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 71719,
+        "peak": 181670,
+        "ticks": 19406
+      },
+      {
+        "events": {},
+        "guards": 5895,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 95055,
+        "peak": 135812,
+        "ticks": 5894
+      },
+      {
+        "events": {},
+        "guards": 5872,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 103935,
+        "peak": 133956,
+        "ticks": 5871
+      },
+      {
+        "events": {},
+        "guards": 5788,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 100678,
+        "peak": 146967,
+        "ticks": 5787
+      },
+      {
+        "events": {},
+        "guards": 5785,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 102597,
+        "peak": 134535,
+        "ticks": 5784
+      },
+      {
+        "events": {},
+        "guards": 5332,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 94491,
+        "peak": 137159,
+        "ticks": 5331
+      },
+      {
+        "events": {},
+        "guards": 5668,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 100245,
+        "peak": 120869,
+        "ticks": 5667
+      },
+      {
+        "events": {},
+        "guards": 5566,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 89906,
+        "peak": 156653,
+        "ticks": 5565
+      },
+      {
+        "events": {},
+        "guards": 5711,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 115984,
+        "peak": 148122,
+        "ticks": 5710
+      },
+      {
+        "events": {},
+        "guards": 6159,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 111822,
+        "peak": 154274,
+        "ticks": 6158
+      },
+      {
+        "events": {},
+        "guards": 7368,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 113073,
+        "peak": 155576,
+        "ticks": 7367
+      },
+      {
+        "events": {},
+        "guards": 5523,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 101934,
+        "peak": 119467,
+        "ticks": 5522
+      },
+      {
+        "events": {},
+        "guards": 5944,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 115510,
+        "peak": 147337,
+        "ticks": 5943
+      },
+      {
+        "events": {},
+        "guards": 7914,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 102348,
+        "peak": 165217,
+        "ticks": 7913
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21200,
+        "key": "YS038",
+        "outcome": "loss",
+        "p99": 80413,
+        "peak": 170209,
+        "ticks": 21199
+      },
+      {
+        "events": {},
+        "guards": 7985,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 93910,
+        "peak": 160536,
+        "ticks": 7984
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 82891,
+        "peak": 162726,
+        "ticks": 15121
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18910,
+        "key": "YS041",
+        "outcome": "loss",
+        "p99": 85556,
+        "peak": 163577,
+        "ticks": 18909
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 18393,
+        "key": "YS042",
+        "outcome": "loss",
+        "p99": 73619,
+        "peak": 161544,
+        "ticks": 18392
+      },
+      {
+        "events": {},
+        "guards": 8695,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 110926,
+        "peak": 169392,
+        "ticks": 8694
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19037,
+        "key": "YS050",
+        "outcome": "loss",
+        "p99": 92823,
+        "peak": 151779,
+        "ticks": 19036
+      },
+      {
+        "events": {},
+        "guards": 8877,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 113502,
+        "peak": 163690,
+        "ticks": 8876
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 84942,
+        "peak": 159290,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8788,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 102685,
+        "peak": 162457,
+        "ticks": 8787
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 103038,
+        "peak": 143140,
+        "ticks": 9843
+      },
+      {
+        "events": {},
+        "guards": 6688,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 125746,
+        "peak": 161668,
+        "ticks": 6687
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 31711,
+        "key": "YS062",
+        "outcome": "loss",
+        "p99": 78561,
+        "peak": 155933,
+        "ticks": 31710
+      },
+      {
+        "events": {},
+        "guards": 7119,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 124719,
+        "peak": 151637,
+        "ticks": 7118
+      },
+      {
+        "events": {},
+        "guards": 6227,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 102072,
+        "peak": 133906,
+        "ticks": 6226
+      },
+      {
+        "events": {},
+        "guards": 6647,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 125423,
+        "peak": 158459,
+        "ticks": 6646
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 96854,
+        "peak": 136106,
+        "ticks": 6624
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21034,
+        "key": "YS073",
+        "outcome": "loss",
+        "p99": 75345,
+        "peak": 157216,
+        "ticks": 21033
+      },
+      {
+        "events": {},
+        "guards": 6659,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 126243,
+        "peak": 173594,
+        "ticks": 6658
+      },
+      {
+        "events": {},
+        "guards": 6951,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 113637,
+        "peak": 148316,
+        "ticks": 6950
+      },
+      {
+        "events": {},
+        "guards": 6506,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 127374,
+        "peak": 161319,
+        "ticks": 6505
+      },
+      {
+        "events": {},
+        "guards": 7347,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 79587,
+        "peak": 163154,
+        "ticks": 7346
+      },
+      {
+        "events": {},
+        "guards": 6560,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 127989,
+        "peak": 166347,
+        "ticks": 6559
+      },
+      {
+        "events": {},
+        "guards": 8239,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 112483,
+        "peak": 156252,
+        "ticks": 8238
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 27641,
+        "key": "YS086",
+        "outcome": "loss",
+        "p99": 72147,
+        "peak": 161865,
+        "ticks": 27640
+      },
+      {
+        "events": {},
+        "guards": 6879,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 107123,
+        "peak": 151145,
+        "ticks": 6878
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 23188,
+        "key": "YS088",
+        "outcome": "loss",
+        "p99": 58947,
+        "peak": 155756,
+        "ticks": 23187
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 21086,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 69154,
+        "peak": 142445,
+        "ticks": 21085
+      },
+      {
+        "events": {
+          "regroup": 6
+        },
+        "guards": 22949,
+        "key": "YS090",
+        "outcome": "loss",
+        "p99": 73370,
+        "peak": 172683,
+        "ticks": 22948
+      }
+    ],
+    "label": "c115-field-s3-16",
+    "results": "31588fa23951a7ddd8bfb02402d5cbd36d011828c386aba36d37ff58b2363fb0",
+    "run": "m3-c115-field-s3-16-20261231T001644510324Z",
+    "settings": {
+      "design": "b422b177966e53bec713d38d29ae47a694e1bf64bab020419950d4afc8d66e62",
+      "settings": {
+        "OPEN_STYLE": 2,
+        "REINFORCED_SQUAD": 18
+      },
+      "stage": 3,
+      "variant": 16
+    },
+    "sha256": "b3033b57b10d5f3923f22b7ef816b5f4221772db2246553b8a88d6dfaa531034",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 13,
+            "win": 35
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 127989,
+      "mirror_wins": 0,
+      "peak": 191796,
+      "ticks": 543328,
+      "total": 48,
+      "wins": 35
+    }
+  }
+]

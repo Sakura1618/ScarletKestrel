@@ -1,0 +1,474 @@
+[
+  {
+    "change": "In towns with a hostile occupiable building use a 25-unit volley. Otherwise form up with 31. Do not move a firing unit during its reload. Compare the complete single policy against C103 and C104.",
+    "details": [
+      {
+        "events": {},
+        "guards": 12352,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 93980,
+        "peak": 146283,
+        "ticks": 12351
+      },
+      {
+        "events": {},
+        "guards": 8227,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 85955,
+        "peak": 138244,
+        "ticks": 8226
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14773,
+        "key": "YS003",
+        "outcome": "loss",
+        "p99": 74385,
+        "peak": 156366,
+        "ticks": 14772
+      },
+      {
+        "events": {},
+        "guards": 9032,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 79905,
+        "peak": 121895,
+        "ticks": 9031
+      },
+      {
+        "events": {},
+        "guards": 11302,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 90214,
+        "peak": 129990,
+        "ticks": 11301
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 20224,
+        "key": "YS006",
+        "outcome": "loss",
+        "p99": 67667,
+        "peak": 168637,
+        "ticks": 20223
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 94571,
+        "peak": 134764,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 105897,
+        "peak": 135692,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 111157,
+        "peak": 145740,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 101785,
+        "peak": 127748,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 86339,
+        "peak": 128644,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 106696,
+        "peak": 128746,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 81270,
+        "peak": 144928,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 122045,
+        "peak": 146544,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 117449,
+        "peak": 140549,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 114624,
+        "peak": 151961,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 94643,
+        "peak": 138664,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 122136,
+        "peak": 149322,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 97577,
+        "peak": 146076,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74229,
+        "peak": 147331,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 110423,
+        "peak": 150479,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21102,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 62914,
+        "peak": 153100,
+        "ticks": 21101
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 106275,
+        "peak": 145605,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 98634,
+        "peak": 137667,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 97964,
+        "peak": 130300,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 92356,
+        "peak": 133142,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 114450,
+        "peak": 148271,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22708,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 77504,
+        "peak": 144543,
+        "ticks": 22707
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 89576,
+        "peak": 138417,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19771,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 79159,
+        "peak": 123790,
+        "ticks": 19770
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 121794,
+        "peak": 152521,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 69889,
+        "peak": 137559,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 116858,
+        "peak": 138005,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 94779,
+        "peak": 123685,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 121199,
+        "peak": 155460,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 85479,
+        "peak": 122716,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 125306,
+        "peak": 148710,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 132263,
+        "peak": 149411,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 122503,
+        "peak": 149330,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 132356,
+        "peak": 160922,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 88165,
+        "peak": 159781,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 128799,
+        "peak": 149241,
+        "ticks": 8157
+      },
+      {
+        "events": {},
+        "guards": 7555,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110286,
+        "peak": 147363,
+        "ticks": 7554
+      },
+      {
+        "events": {},
+        "guards": 7296,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 88621,
+        "peak": 118386,
+        "ticks": 7295
+      },
+      {
+        "events": {},
+        "guards": 7297,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103615,
+        "peak": 138930,
+        "ticks": 7296
+      },
+      {
+        "events": {},
+        "guards": 6701,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 108703,
+        "peak": 132171,
+        "ticks": 6700
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 17900,
+        "key": "YS089",
+        "outcome": "loss",
+        "p99": 51811,
+        "peak": 144428,
+        "ticks": 17899
+      },
+      {
+        "events": {},
+        "guards": 7390,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 120362,
+        "peak": 150598,
+        "ticks": 7389
+      }
+    ],
+    "label": "c126-volley",
+    "results": "88535bbe36873051a2c9066b57cac32e0e67d065d842c596a806ec635e5488a6",
+    "run": "m3-c126-volley-20261231T000545635903Z",
+    "settings": null,
+    "sha256": "3e7941731e6353518b89740f5281236f685dff47a6eb56815e9b7d5d9ff82e79",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 6,
+            "win": 42
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 132356,
+      "mirror_wins": 0,
+      "peak": 168637,
+      "ticks": 442612,
+      "total": 48,
+      "wins": 42
+    }
+  }
+]
