@@ -246,12 +246,23 @@ impl Player {
         // Never touch another player's buildings. The engine computes any refund,
         // surviving crew and buildability. There is no buy/sell loop.
         let b = roster.base;
+        // A sustained visible armored counterattack may require paying for
+        // another wave before the first breach. A lost sight resets the timer.
+        let emergency = RELIEF_FUND > 0
+            && self.response.siege_objective
+            && self.engaged
+            && !self.breached
+            && b.cash < RELIEF_FUND
+            && now < 10500
+            && self
+                .armor_pressure
+                .is_some_and(|t| now - t >= ARMOR_CONFIRM);
         if LIQUIDATE > 0
             && FLEET_FIRST == 0
             && match self.view.side {
                 Faction::Allied => self.response.line == Some(Faction::Soviet),
                 Faction::Soviet => {
-                    matches!(self.response.line, Some(Faction::Allied | Faction::Yuri))
+                    emergency || matches!(self.response.line, Some(Faction::Allied | Faction::Yuri))
                 }
                 Faction::Yuri => {
                     matches!(self.response.line, Some(Faction::Yuri | Faction::Soviet))
@@ -267,7 +278,7 @@ impl Player {
             && b.miners > 0
             && b.factories == 0
             && self.infantry_orders >= LIQUIDATE
-            && now < 4800
+            && (now < 4800 || emergency)
             && self.view.own(Prop::Factory_Building_Queued) == 0
             && let Some(yard) = roster.get(Kind::Yard)
             && self.submit(Order::sell(&[yard.actor]))

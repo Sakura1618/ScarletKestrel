@@ -36,6 +36,34 @@ impl Player {
         contacts: &[Contact],
     ) {
         self.intel.observe(now, home, contacts);
+        if RELIEF_FUND > 0
+            && self.response.siege_objective
+            && self.engaged
+            && !self.breached
+            && !self.retired_yard
+        {
+            let mut armor = 0;
+            let mut miners = 0;
+            for v in &visible.live[..visible.n] {
+                if v.family == Some(Faction::Soviet) && !v.contact.structure {
+                    match v.contact.kind {
+                        Kind::Tank | Kind::Support | Kind::Advanced => armor += 1,
+                        Kind::Miner => miners += 1,
+                        _ => {}
+                    }
+                }
+            }
+            if armor >= HEAVY_CONTACTS && miners >= ARMED_MINERS {
+                if self.armor_pressure.is_none() {
+                    event("SK armored_wave", &[armor, miners, roster.base.cash]);
+                    self.armor_pressure = Some(now);
+                }
+            } else {
+                self.armor_pressure = None
+            }
+        } else {
+            self.armor_pressure = None
+        }
         // The first large formation determines whether the home infantry joins
         // the tanks. Only fresh sightings of heavy industry enter this decision.
         if visible.live[..visible.n].iter().any(|v| {
