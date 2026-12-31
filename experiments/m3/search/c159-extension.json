@@ -1,0 +1,47 @@
+{
+  "base": {
+    "GUARD_CASH": 1000,
+    "MOTOR_LIMIT": 3
+  },
+  "groups": "cases",
+  "label": "c159-extension",
+  "origin": "m3-c156",
+  "perfect_tiebreak": true,
+  "question": "When a non-infantry force has retreated twice, a stable mining economy may use excess cash for additional factory capacity. Compare caps and minimum cash reserves above 2,000 cost. Never preempt standard prerequisites or an existing naval project. Use both starts, then retest the whole eligible cohort.",
+  "stages": [
+    {
+      "advance": 3,
+      "selection": "AA071,AA072,AS057,AS058,SS055,SS056,SS093,SS094,YS059,YS060"
+    },
+    {
+      "advance": 2,
+      "selection": "AA081,AA082,AS057,AS058,SS007,SS008,SS033,SS034,SS055,SS056,SS093,SS094,YS059,YS060,YS067,YS068,YS069,YS070,YS071,YS072"
+    },
+    {
+      "advance": 1,
+      "selection": "AA067,AA068,AA071,AA072,AA081,AA082,AS019,AS020,AS031,AS032,AS033,AS034,AS047,AS048,AS055,AS056,AS057,AS058,AS059,AS060,AS067,AS068,AS071,AS072,AS079,AS080,AS081,AS082,SS007,SS008,SS021,SS022,SS033,SS034,SS045,SS046,SS055,SS056,SS081,SS082,SS093,SS094,YS011,YS012,YS021,YS022,YS035,YS036,YS043,YS044,YS047,YS048,YS055,YS056,YS057,YS058,YS059,YS060,YS067,YS068,YS069,YS070,YS071,YS072,YS079,YS080,YS081,YS082"
+    }
+  ],
+  "strategy_patch": "5ec535cb7bf8314aef0c38900738928d09e478a2336c77cfd7d957d21eecc95a",
+  "variants": [
+    {
+      "MOTOR_LIMIT": 2
+    },
+    {},
+    {
+      "GUARD_CASH": 0
+    },
+    {
+      "GUARD_CASH": 500
+    },
+    {
+      "GUARD_CASH": 1500
+    },
+    {
+      "GUARD_CASH": 2000
+    },
+    {
+      "MOTOR_LIMIT": 4
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+  "design": {
+    "base": {
+      "HARD_GAP": 11,
+      "HARD_GROUP": 31,
+      "HARD_SHARE": 42
+    },
+    "groups": "YS",
+    "label": "c149-assembly",
+    "perfect_tiebreak": true,
+    "question": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials.",
+    "stages": [
+      {
+        "advance": 7,
+        "selection": "51,52,53,54"
+      },
+      {
+        "advance": 2,
+        "selection": "1,2,3,4,5,6,37,38,39,40,49,50,51,52,53,54"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {},
+      {
+        "HARD_GAP": 0
+      },
+      {
+        "HARD_GAP": 5
+      },
+      {
+        "HARD_GAP": 7
+      },
+      {
+        "HARD_GAP": 8
+      },
+      {
+        "HARD_GAP": 9
+      },
+      {
+        "HARD_GAP": 10
+      },
+      {
+        "HARD_GAP": 12
+      },
+      {
+        "HARD_GAP": 13
+      },
+      {
+        "HARD_GAP": 14
+      },
+      {
+        "HARD_GAP": 15
+      },
+      {
+        "HARD_GAP": 16
+      },
+      {
+        "HARD_GAP": 17
+      },
+      {
+        "HARD_GAP": 18
+      },
+      {
+        "HARD_GAP": 20
+      },
+      {
+        "HARD_GAP": 22
+      },
+      {
+        "HARD_SHARE": 22
+      },
+      {
+        "HARD_SHARE": 30
+      },
+      {
+        "HARD_SHARE": 50
+      },
+      {
+        "HARD_SHARE": 60
+      },
+      {
+        "HARD_SHARE": 72
+      },
+      {
+        "HARD_GAP": 8,
+        "HARD_GROUP": 25
+      },
+      {
+        "HARD_GAP": 14,
+        "HARD_GROUP": 26
+      },
+      {
+        "HARD_GAP": 9,
+        "HARD_GROUP": 28
+      },
+      {
+        "HARD_GROUP": 31,
+        "HARD_STYLE": 2
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        23,
+        24,
+        4,
+        10,
+        12,
+        0,
+        16
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 23,
+          "params": {
+            "HARD_GAP": 9,
+            "HARD_GROUP": 28,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-24-20261231T030225117595Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            35083
+          ],
+          "sha": "6c442b7b5643082ed329717a9c180b82c4da17ae573a68b6b59d8426c79490f1"
+        },
+        {
+          "index": 24,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42,
+            "HARD_STYLE": 2
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-25-20261231T030324245288Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            26522
+          ],
+          "sha": "79848b171163a9d88a87818a64eb8b56bf63ade30774329e177421cb7d02b0ea"
+        },
+        {
+          "index": 4,
+          "params": {
+            "HARD_GAP": 8,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-05-20261231T023424143621Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27175
+          ],
+          "sha": "edbd00e49fd96cc15c90f7da1a347f22c1552f6bbb8fe9c4312d2a0d9dc9db5c"
+        },
+        {
+          "index": 10,
+          "params": {
+            "HARD_GAP": 15,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-11-20261231T024330491011Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27295
+          ],
+          "sha": "6e2b878131de0d29d8c37f7b42dae48074befaa1312c219a5475f9733404f95b"
+        },
+        {
+          "index": 12,
+          "params": {
+            "HARD_GAP": 17,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-13-20261231T024610229809Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27307
+          ],
+          "sha": "a237bdf33830dcb7e3b4ca9bf133484565a8be3086a85feb2e0f45571d576a40"
+        },
+        {
+          "index": 0,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-01-20261231T022632062508Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27475
+          ],
+          "sha": "8091071e938d5e1811271afcd0b7b12c8aec4371a00f62d93d39e34f61dbb5f9"
+        },
+        {
+          "index": 16,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 22
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-17-20261231T025334301868Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27475
+          ],
+          "sha": "5b67215177f3e89b4fa9299d4b2bd8a82348af1566f2441b79afc8dc3454d5b3"
+        },
+        {
+          "index": 17,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 30
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-18-20261231T025453082052Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27475
+          ],
+          "sha": "7195ec9fd3a7c4502a93c2765ac201a0405c82cd2afdc7163f7df44e91886e03"
+        },
+        {
+          "index": 18,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 50
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-19-20261231T025600868614Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27475
+          ],
+          "sha": "53f8d0c3d622ef7b0df878997a0632bee63dd2b95fe4959deac96e9127130b04"
+        },
+        {
+          "index": 19,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 60
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-20-20261231T025716360984Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27475
+          ],
+          "sha": "c7e09bc495715458ae3d0d33e181cfdaedf1a34f2670ba38a8d5903679c9c683"
+        },
+        {
+          "index": 20,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 72
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-21-20261231T025830274234Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            27475
+          ],
+          "sha": "b3905a0c1f769afcce6246511ff0d53c48ce3edc4c8f672298ae4edac739601c"
+        },
+        {
+          "index": 6,
+          "params": {
+            "HARD_GAP": 10,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-07-20261231T023724623840Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            28360
+          ],
+          "sha": "994f19990f76792c843690cbee2373145335a6e1c823963f838d97f9c0c615a9"
+        },
+        {
+          "index": 2,
+          "params": {
+            "HARD_GAP": 5,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-03-20261231T023055032549Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29195
+          ],
+          "sha": "b6bdb220d0d7323b00433c9d5c7c719140e58637be5f4c836d31afe1df88834c"
+        },
+        {
+          "index": 1,
+          "params": {
+            "HARD_GAP": 0,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-02-20261231T022907053836Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "1afd105d8d3071ee48ea35e5ee7176266d7011b8ffe75167fb03da91b0d4b5bc"
+        },
+        {
+          "index": 3,
+          "params": {
+            "HARD_GAP": 7,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-04-20261231T023229014038Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "a73724e5d4531aaadb23fdd5ccc034664d7fdf631a8604047bd97abe202a0f2b"
+        },
+        {
+          "index": 5,
+          "params": {
+            "HARD_GAP": 9,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-06-20261231T023539165271Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "375f98135eb07a260a9caaca3e853e0bf84230c99c15a1cd9db47cc408e50747"
+        },
+        {
+          "index": 7,
+          "params": {
+            "HARD_GAP": 12,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-08-20261231T023904091295Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "1e793f6eb79b6dbb8d26835fbbcc41e5cbac22ba7b6ce28c140bfd331cf10e4e"
+        },
+        {
+          "index": 8,
+          "params": {
+            "HARD_GAP": 13,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-09-20261231T024024154845Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "0e372a35b035b171b0ba6dd69ef47de98e7ecdaee68cf0d4175c03073e5917ca"
+        },
+        {
+          "index": 9,
+          "params": {
+            "HARD_GAP": 14,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-10-20261231T024159918288Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "0a08033105e0f63bb2998456ebc64293b6a78392c9e636cdbeb27e94b755762e"
+        },
+        {
+          "index": 11,
+          "params": {
+            "HARD_GAP": 16,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-12-20261231T024445900396Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "1ef4b86a634bd60dff6b7cf24a83bbe99c29d86ce45b5f382d8a600d5d75b208"
+        },
+        {
+          "index": 13,
+          "params": {
+            "HARD_GAP": 18,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-14-20261231T024803712898Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "2cfebad72d625c1ed28f08337adea598cc1826454eb51a18f8c8e744cd84aaa3"
+        },
+        {
+          "index": 14,
+          "params": {
+            "HARD_GAP": 20,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-15-20261231T024941904402Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "db69d7a4961bcebeec884e7162f250607d9cd85768d434aba465f7ea8de78bbc"
+        },
+        {
+          "index": 15,
+          "params": {
+            "HARD_GAP": 22,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-16-20261231T025135760664Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "14c0eaa71d8f114773505a313acbb72556aa0449ceccc04d67776dde4ab3854e"
+        },
+        {
+          "index": 21,
+          "params": {
+            "HARD_GAP": 8,
+            "HARD_GROUP": 25,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-22-20261231T025939097944Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "10c58893b1d9852400f2f9a6893aa6365d0af2fec70d9f7dbf6a2c510dbb8fea"
+        },
+        {
+          "index": 22,
+          "params": {
+            "HARD_GAP": 14,
+            "HARD_GROUP": 26,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s1-23-20261231T030059551354Z",
+          "score": [
+            0,
+            -2,
+            0,
+            17632
+          ],
+          "sha": "6e92956e459836ad40bf96b89f1cfe3836520c6121283ebb9a5b9b526ce59109"
+        }
+      ]
+    },
+    {
+      "advance": [
+        23,
+        4
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 23,
+          "params": {
+            "HARD_GAP": 9,
+            "HARD_GROUP": 28,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s2-24-20261231T030414980635Z",
+          "score": [
+            0,
+            -16,
+            -8,
+            183112
+          ],
+          "sha": "6c442b7b5643082ed329717a9c180b82c4da17ae573a68b6b59d8426c79490f1"
+        },
+        {
+          "index": 4,
+          "params": {
+            "HARD_GAP": 8,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c149-assembly-s2-05-20261231T031020047805Z",
+          "score": [
+            0,
+            -15,
+            -7,
+            160321
+          ],
+          "sha": "edbd00e49fd96cc15c90f7da1a347f22c1552f6bbb8fe9c4312d2a0d9dc9db5c"
+        },
+        {
+          "index": 0,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c149-assembly-s2-01-20261231T031659295501Z",
+          "score": [
+            0,
+            -15,
+            -7,
+            166844
+          ],
+          "sha": "8091071e938d5e1811271afcd0b7b12c8aec4371a00f62d93d39e34f61dbb5f9"
+        },
+        {
+          "index": 16,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 22
+          },
+          "prior_perfect": false,
+          "run": "m3-c149-assembly-s2-17-20261231T031845368599Z",
+          "score": [
+            0,
+            -15,
+            -7,
+            167534
+          ],
+          "sha": "5b67215177f3e89b4fa9299d4b2bd8a82348af1566f2441b79afc8dc3454d5b3"
+        },
+        {
+          "index": 24,
+          "params": {
+            "HARD_GAP": 11,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42,
+            "HARD_STYLE": 2
+          },
+          "prior_perfect": false,
+          "run": "m3-c149-assembly-s2-25-20261231T030616223648Z",
+          "score": [
+            0,
+            -13,
+            -5,
+            139889
+          ],
+          "sha": "79848b171163a9d88a87818a64eb8b56bf63ade30774329e177421cb7d02b0ea"
+        },
+        {
+          "index": 10,
+          "params": {
+            "HARD_GAP": 15,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c149-assembly-s2-11-20261231T031221309578Z",
+          "score": [
+            0,
+            -13,
+            -5,
+            140662
+          ],
+          "sha": "6e2b878131de0d29d8c37f7b42dae48074befaa1312c219a5475f9733404f95b"
+        },
+        {
+          "index": 12,
+          "params": {
+            "HARD_GAP": 17,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c149-assembly-s2-13-20261231T031455096768Z",
+          "score": [
+            0,
+            -13,
+            -5,
+            140674
+          ],
+          "sha": "a237bdf33830dcb7e3b4ca9bf133484565a8be3086a85feb2e0f45571d576a40"
+        }
+      ]
+    },
+    {
+      "advance": [
+        23
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 23,
+          "params": {
+            "HARD_GAP": 9,
+            "HARD_GROUP": 28,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": true,
+          "run": "m3-c149-assembly-s3-24-20261231T032021804617Z",
+          "score": [
+            0,
+            -48,
+            -24,
+            419730
+          ],
+          "sha": "6c442b7b5643082ed329717a9c180b82c4da17ae573a68b6b59d8426c79490f1"
+        },
+        {
+          "index": 4,
+          "params": {
+            "HARD_GAP": 8,
+            "HARD_GROUP": 31,
+            "HARD_SHARE": 42
+          },
+          "prior_perfect": false,
+          "run": "m3-c149-assembly-s3-05-20261231T032247576197Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            396939
+          ],
+          "sha": "edbd00e49fd96cc15c90f7da1a347f22c1552f6bbb8fe9c4312d2a0d9dc9db5c"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c149-assembly-20261231T022622357180Z"
+}

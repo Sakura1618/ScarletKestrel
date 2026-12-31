@@ -1,0 +1,21 @@
+{
+  "before": "m3-c159-extension-s1-02-20261231T034256284135Z",
+  "fixture_sha256": "33e51cc76fe8d36ee083c2077d8362f4937ecd59d317868cecc5ab2e4f2e80f6",
+  "observations": [
+    {
+      "candidate": "C159",
+      "exit": 1,
+      "output": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: unrelated ready order was cancelled\n\n1 !== 0\n\n    at file:///I:/Red%20Alert%202/ScarletKestrel/experiments/m3/analysis/factory-check.mjs:39:10\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: 1,\n  expected: 0,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.22.1\n",
+      "unrelated_cancellation": true,
+      "wasm": "e241a81135be88c78725a0c31aac49b8de7c0491f809c2b1ca249c58c1755158"
+    },
+    {
+      "candidate": "C160",
+      "exit": 0,
+      "output": "Only a supplied ground force with two retreats can fund more capacity. A blocked extension is cancelled at most once.\n",
+      "unrelated_cancellation": false,
+      "wasm": "db0d5ff45986177e73c346a9cc062628b84e8ddbb22050bb3a0d80e387ea46ce"
+    }
+  ],
+  "patch": "7f93c763ef9d684ef3894202981d1ae0e47221b7d024bea6f24dbb8e2fc3aef5"
+}

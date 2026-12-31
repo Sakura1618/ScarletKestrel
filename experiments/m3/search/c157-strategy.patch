@@ -1,0 +1,100 @@
+--- a/bot/src/regroup.rs
++++ b/bot/src/regroup.rs
+@@ -7,12 +7,25 @@
+     Returning,
+ }
+ 
++pub fn muster_size(supplied: bool, retreats: i32, elapsed: i32) -> usize {
++    use crate::tuning::*;
++    if supplied && retreats >= RETREAT_COUNT && elapsed < REBUILD_WAIT {
++        REJOIN_COUNT.max(5)
++    } else {
++        5
++    }
++}
++
+ impl Phase {
+     pub fn step(self, committed: bool, live: usize, nearby: usize) -> Self {
++        self.with_quorum(committed, live, nearby, 5)
++    }
++
++    pub fn with_quorum(self, committed: bool, live: usize, nearby: usize, needed: usize) -> Self {
+         match self {
+             _ if live == 0 => Self::Normal,
+             Self::Normal if committed && live < 3 => Self::Returning,
+-            Self::Returning if nearby >= 5 => Self::Normal,
++            Self::Returning if nearby >= needed => Self::Normal,
+             other => other,
+         }
+     }
+@@ -21,6 +34,18 @@
+ #[cfg(test)]
+ mod tests {
+     use super::Phase::*;
++    #[test]
++    fn rally_can_grow_only_after_multiple_routs_while_supplied() {
++        use super::muster_size;
++        use crate::tuning::{REBUILD_WAIT, REJOIN_COUNT, RETREAT_COUNT};
++        assert_eq!(muster_size(false, RETREAT_COUNT, 1), 5);
++        assert_eq!(muster_size(true, RETREAT_COUNT, REBUILD_WAIT), 5);
++        assert_eq!(muster_size(true, RETREAT_COUNT - 1, 1), 5);
++        assert_eq!(muster_size(true, RETREAT_COUNT, 1), REJOIN_COUNT);
++        assert_eq!(Returning.with_quorum(false, 9, 5, 8), Returning);
++        assert_eq!(Returning.with_quorum(false, 9, 8, 8), Normal);
++        assert_eq!(Returning.with_quorum(false, 0, 0, 8), Normal);
++    }
+     #[test]
+     fn no_change_before_first_attack() {
+         assert_eq!(Normal.step(false, 2, 2), Normal);
+--- a/bot/src/seat/army.rs
++++ b/bot/src/seat/army.rs
+@@ -99,11 +99,19 @@
+             })
+             .count();
+         let prior = self.phase;
+-        self.phase = self.phase.step(self.engaged, n, nearby);
++        let can_rebuild = !self.infantry_pressure
++            && !self.intel.imminent
++            && roster.base.factories > 0
++            && roster.base.miners > 0
++            && roster.base.reserve >= 0;
++        let needed =
++            crate::regroup::muster_size(can_rebuild, self.fallbacks, now - self.regroup_since);
++        self.phase = self.phase.with_quorum(self.engaged, n, nearby, needed);
+         if self.phase == Phase::Returning {
+             self.engaged = false;
+             if prior != self.phase {
+                 self.fallbacks += 1;
++                self.regroup_since = now;
+                 event("SK regroup", &[n as i32, nearby as i32]);
+                 self.last_order = Objective::Wait;
+                 self.recall = now - 180;
+--- a/bot/src/seat/mod.rs
++++ b/bot/src/seat/mod.rs
+@@ -55,6 +55,7 @@
+     last_order: Objective,
+     engaged: bool,
+     fallbacks: i32,
++    regroup_since: i32,
+     raid_seen: bool,
+     phase: Phase,
+     line: Line,
+@@ -116,6 +117,7 @@
+             last_order: Objective::Wait,
+             engaged: false,
+             fallbacks: 0,
++            regroup_since: 0,
+             raid_seen: false,
+             phase: Phase::Normal,
+             line: Line::default(),
+--- a/bot/src/tuning.rs
++++ b/bot/src/tuning.rs
+@@ -166,3 +166,8 @@
+ pub const INITIATE_FIRE: i32 = 6;
+ pub const BUILDUP_GROUP: usize = 28;
+ pub const BUILDUP_FIRE: i32 = 1;
++
++// After repeated routs in the armored game, mass reinforcements at home.
++pub const RETREAT_COUNT: i32 = 2;
++pub const REJOIN_COUNT: usize = 5;
++pub const REBUILD_WAIT: i32 = 3000;

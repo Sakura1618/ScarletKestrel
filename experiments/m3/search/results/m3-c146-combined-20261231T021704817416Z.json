@@ -1,0 +1,637 @@
+{
+  "design": {
+    "base": {
+      "COLUMN_AIM": 4,
+      "OBJECTIVE_ONLY": 1
+    },
+    "groups": "SS",
+    "label": "c146-combined",
+    "perfect_tiebreak": true,
+    "question": "With armor-focused fire restricted to a covered economic objective, compare a shorter or stronger assault column. Do the timings that held with independent fire still work with volley allocation? All research uses the same economic and visibility rules.",
+    "stages": [
+      {
+        "advance": 6,
+        "selection": "37,38,39,40"
+      },
+      {
+        "advance": 2,
+        "selection": "37,38,39,40,41,42,49,50,51,52"
+      },
+      {
+        "advance": 1,
+        "selection": "vera"
+      }
+    ],
+    "variants": [
+      {
+        "COVERED_GROUP": 28
+      },
+      {
+        "COVERED_GROUP": 22
+      },
+      {
+        "COVERED_GROUP": 23
+      },
+      {
+        "COVERED_GROUP": 24
+      },
+      {
+        "COVERED_GROUP": 25
+      },
+      {
+        "COVERED_GROUP": 26
+      },
+      {
+        "COVERED_GROUP": 27
+      },
+      {
+        "COVERED_GROUP": 29
+      },
+      {
+        "COVERED_GROUP": 30
+      },
+      {
+        "COVERED_GROUP": 31
+      },
+      {
+        "COVERED_GROUP": 32
+      },
+      {
+        "COVERED_GROUP": 33
+      },
+      {
+        "COVERED_GROUP": 34
+      },
+      {
+        "COVERED_GROUP": 35
+      },
+      {
+        "COVERED_GROUP": 36
+      },
+      {
+        "COVERED_GROUP": 37
+      },
+      {
+        "COVERED_GROUP": 38
+      },
+      {
+        "COVERED_GROUP": 39
+      },
+      {
+        "COVERED_GROUP": 40
+      },
+      {
+        "COVERED_GROUP": 42
+      },
+      {
+        "COVERED_GROUP": 45
+      },
+      {
+        "COVERED_GROUP": 48
+      }
+    ]
+  },
+  "history": [
+    {
+      "advance": [
+        6,
+        13,
+        0,
+        10,
+        11,
+        4
+      ],
+      "stage": 1,
+      "table": [
+        {
+          "index": 6,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 27,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-07-20261231T022905192814Z",
+          "score": [
+            0,
+            -4,
+            -2,
+            54327
+          ],
+          "sha": "d6859c7d03017c0102d8ed105eb7ba4e46ab67b93fe98911dc2573bcb0247e75"
+        },
+        {
+          "index": 13,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 35,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-14-20261231T024139966853Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29052
+          ],
+          "sha": "0d8428f5a941a24c1adf1eeb6b9a63f32965ce6f4e58594cddc36b0ab990a9d4"
+        },
+        {
+          "index": 0,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 28,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-01-20261231T021715093191Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            29971
+          ],
+          "sha": "b03a3c26e575138e31121ab91c407b916b02df7884155c243dfc6ee9dd130e86"
+        },
+        {
+          "index": 10,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 32,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-11-20261231T023636753950Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            30863
+          ],
+          "sha": "130c46115790ef4cb005c44af815eaa6df6b82696b62d387c65872a8591700e0"
+        },
+        {
+          "index": 11,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 33,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-12-20261231T023812943589Z",
+          "score": [
+            0,
+            -3,
+            -1,
+            36294
+          ],
+          "sha": "bfaf2097c623a02b3cd9a0901ded0c9bed5e5885e3f436dd7007556e17e32ee0"
+        },
+        {
+          "index": 4,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 25,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-05-20261231T022514289544Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            18296
+          ],
+          "sha": "1c1bccc8e25d51a78ca0de62e5fc5ec6af40c9d4eed5ef3e49bbda1e120af5a3"
+        },
+        {
+          "index": 3,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 24,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-04-20261231T022347394259Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            19188
+          ],
+          "sha": "910f96f78b1e774b13c5e4ae17b685afb81172f776acb9f0fac082edc517f8b4"
+        },
+        {
+          "index": 16,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 38,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-17-20261231T024629663775Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            22467
+          ],
+          "sha": "2332bd0f590a9b043d7ef609ade4b98dba34fc02cb4b64970d7175c244728ff8"
+        },
+        {
+          "index": 15,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 37,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-16-20261231T024447727982Z",
+          "score": [
+            0,
+            -2,
+            -1,
+            26677
+          ],
+          "sha": "5276f476122b29b153dbf0004b116659159b8694cfe0c9ecb56554cf3766270e"
+        },
+        {
+          "index": 8,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 30,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-09-20261231T023222949910Z",
+          "score": [
+            0,
+            -2,
+            0,
+            18964
+          ],
+          "sha": "92aeea02f305cc589459b0f1595efaafa113f46bc60da0fe9245007e7ab133dd"
+        },
+        {
+          "index": 12,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 34,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-13-20261231T023941088363Z",
+          "score": [
+            0,
+            -2,
+            0,
+            19285
+          ],
+          "sha": "7f62f5765f9ce090677a5f89d94f07db3a93dee519d998cbc3c2af01c6dfe3dd"
+        },
+        {
+          "index": 7,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 29,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-08-20261231T023029548628Z",
+          "score": [
+            0,
+            -2,
+            0,
+            19571
+          ],
+          "sha": "1ac86b0f1cc7f10140bd8a987f3178fb3f32c415b0de4dd46d7a1c1bca2ecbeb"
+        },
+        {
+          "index": 18,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 40,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-19-20261231T025007870181Z",
+          "score": [
+            0,
+            -2,
+            0,
+            20942
+          ],
+          "sha": "39789240e16ff19a7934c3a69d17dbd7db31b23fa6c37026971e034714938517"
+        },
+        {
+          "index": 17,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 39,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-18-20261231T024809945603Z",
+          "score": [
+            0,
+            -2,
+            0,
+            21568
+          ],
+          "sha": "fdf8def7c51dc6097216bd039b492a7f0ecb99483a41d140829e2930ea0349d5"
+        },
+        {
+          "index": 9,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 31,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-10-20261231T023429130636Z",
+          "score": [
+            0,
+            -1,
+            0,
+            10108
+          ],
+          "sha": "ee99a81b71ce41b99829d24d73fc119e937f3956a35dab69a8a7e35ceb7cf7de"
+        },
+        {
+          "index": 1,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 22,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-02-20261231T021857421029Z",
+          "score": [
+            0,
+            -1,
+            0,
+            10904
+          ],
+          "sha": "1b248c7a4c5707151b82902ecee003b958d2f27b047b46a9cc6189eb330c3b7d"
+        },
+        {
+          "index": 19,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 42,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-20-20261231T025155993464Z",
+          "score": [
+            0,
+            -1,
+            0,
+            11210
+          ],
+          "sha": "cf438e51992c81c2777a3665d6007cc1001ae188bb9c458c55ed0ee7f60a0372"
+        },
+        {
+          "index": 5,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 26,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-06-20261231T022646674957Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12799
+          ],
+          "sha": "9b2fc6554ddee7c141170359638de84704dad286e54757cce621c3c3f553f0b2"
+        },
+        {
+          "index": 21,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 48,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-22-20261231T025542205315Z",
+          "score": [
+            0,
+            -1,
+            0,
+            12851
+          ],
+          "sha": "4f644880ff8db62824c4151f52f2ec0cc37e27ff3a121e83bfc7d189587e91af"
+        },
+        {
+          "index": 2,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 23,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-03-20261231T022120241242Z",
+          "score": [
+            0,
+            -1,
+            0,
+            25821
+          ],
+          "sha": "0c4b1f505a4804d149dbdeab25aad281d10ae92e950adc38d021ef8a2c3f0ced"
+        },
+        {
+          "index": 14,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 36,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-15-20261231T024257148886Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "103f5d0482815a7731ab1846b43b4a0a6779693c6e122fd75ee58b4353dd720d"
+        },
+        {
+          "index": 20,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 45,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s1-21-20261231T025357240764Z",
+          "score": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha": "f2e577a1e8f111ecd11ba78787d712693f34c7cab23bbcbdbe5bc93d67382a05"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0,
+        6
+      ],
+      "stage": 2,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 28,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c146-combined-s2-01-20261231T030141251941Z",
+          "score": [
+            0,
+            -9,
+            -4,
+            86001
+          ],
+          "sha": "b03a3c26e575138e31121ab91c407b916b02df7884155c243dfc6ee9dd130e86"
+        },
+        {
+          "index": 6,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 27,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": true,
+          "run": "m3-c146-combined-s2-07-20261231T025705370115Z",
+          "score": [
+            0,
+            -8,
+            -3,
+            86991
+          ],
+          "sha": "d6859c7d03017c0102d8ed105eb7ba4e46ab67b93fe98911dc2573bcb0247e75"
+        },
+        {
+          "index": 13,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 35,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c146-combined-s2-14-20261231T025932435229Z",
+          "score": [
+            0,
+            -8,
+            -3,
+            74975
+          ],
+          "sha": "0d8428f5a941a24c1adf1eeb6b9a63f32965ce6f4e58594cddc36b0ab990a9d4"
+        },
+        {
+          "index": 4,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 25,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c146-combined-s2-05-20261231T030706158113Z",
+          "score": [
+            0,
+            -7,
+            -3,
+            62439
+          ],
+          "sha": "1c1bccc8e25d51a78ca0de62e5fc5ec6af40c9d4eed5ef3e49bbda1e120af5a3"
+        },
+        {
+          "index": 10,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 32,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c146-combined-s2-11-20261231T030349239058Z",
+          "score": [
+            0,
+            -7,
+            -2,
+            70966
+          ],
+          "sha": "130c46115790ef4cb005c44af815eaa6df6b82696b62d387c65872a8591700e0"
+        },
+        {
+          "index": 11,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 33,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c146-combined-s2-12-20261231T030531274487Z",
+          "score": [
+            0,
+            -6,
+            -2,
+            62181
+          ],
+          "sha": "bfaf2097c623a02b3cd9a0901ded0c9bed5e5885e3f436dd7007556e17e32ee0"
+        }
+      ]
+    },
+    {
+      "advance": [
+        0
+      ],
+      "stage": 3,
+      "table": [
+        {
+          "index": 0,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 28,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c146-combined-s3-01-20261231T030936388564Z",
+          "score": [
+            0,
+            -47,
+            -23,
+            444890
+          ],
+          "sha": "b03a3c26e575138e31121ab91c407b916b02df7884155c243dfc6ee9dd130e86"
+        },
+        {
+          "index": 6,
+          "params": {
+            "COLUMN_AIM": 4,
+            "COVERED_GROUP": 27,
+            "OBJECTIVE_ONLY": 1
+          },
+          "prior_perfect": false,
+          "run": "m3-c146-combined-s3-07-20261231T031446162764Z",
+          "score": [
+            0,
+            -46,
+            -22,
+            445880
+          ],
+          "sha": "d6859c7d03017c0102d8ed105eb7ba4e46ab67b93fe98911dc2573bcb0247e75"
+        }
+      ]
+    }
+  ],
+  "study": "m3-c146-combined-20261231T021704817416Z"
+}

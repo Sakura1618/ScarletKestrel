@@ -1,0 +1,963 @@
+[
+  {
+    "change": "Verify the typed firing policy reproduces all 48 C152 verdicts and player logs. Check the same tactics under the other opponent in a separate 48-game bracket.",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86622,
+        "peak": 168893,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98336,
+        "peak": 153255,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100178,
+        "peak": 145289,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100402,
+        "peak": 136750,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 86822,
+        "peak": 136009,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92300,
+        "peak": 151069,
+        "ticks": 13221
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15049,
+        "key": "YS007",
+        "outcome": "win",
+        "p99": 38580,
+        "peak": 57782,
+        "ticks": 15048
+      },
+      {
+        "events": {},
+        "guards": 10767,
+        "key": "YS008",
+        "outcome": "win",
+        "p99": 35388,
+        "peak": 65167,
+        "ticks": 10766
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12894,
+        "key": "YS009",
+        "outcome": "win",
+        "p99": 34765,
+        "peak": 53572,
+        "ticks": 12893
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16222,
+        "key": "YS010",
+        "outcome": "win",
+        "p99": 39109,
+        "peak": 64769,
+        "ticks": 16221
+      },
+      {
+        "events": {},
+        "guards": 15102,
+        "key": "YS011",
+        "outcome": "win",
+        "p99": 35824,
+        "peak": 47678,
+        "ticks": 15101
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 22468,
+        "key": "YS012",
+        "outcome": "win",
+        "p99": 46425,
+        "peak": 65337,
+        "ticks": 22467
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 95950,
+        "peak": 136459,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 107394,
+        "peak": 137301,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 112707,
+        "peak": 147385,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 103179,
+        "peak": 129365,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 87600,
+        "peak": 130249,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 108202,
+        "peak": 130372,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 9400,
+        "key": "YS019",
+        "outcome": "win",
+        "p99": 33137,
+        "peak": 48017,
+        "ticks": 9399
+      },
+      {
+        "events": {},
+        "guards": 11755,
+        "key": "YS020",
+        "outcome": "win",
+        "p99": 32916,
+        "peak": 53824,
+        "ticks": 11754
+      },
+      {
+        "events": {},
+        "guards": 9555,
+        "key": "YS021",
+        "outcome": "win",
+        "p99": 33099,
+        "peak": 53651,
+        "ticks": 9554
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 25277,
+        "key": "YS022",
+        "outcome": "win",
+        "p99": 42589,
+        "peak": 64544,
+        "ticks": 25276
+      },
+      {
+        "events": {},
+        "guards": 9100,
+        "key": "YS023",
+        "outcome": "win",
+        "p99": 33809,
+        "peak": 49610,
+        "ticks": 9099
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13985,
+        "key": "YS024",
+        "outcome": "win",
+        "p99": 34358,
+        "peak": 56574,
+        "ticks": 13984
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 82486,
+        "peak": 146746,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 123735,
+        "peak": 148338,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 119078,
+        "peak": 142260,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 116230,
+        "peak": 153793,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 96013,
+        "peak": 140286,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 123839,
+        "peak": 151151,
+        "ticks": 6274
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14207,
+        "key": "YS031",
+        "outcome": "win",
+        "p99": 36487,
+        "peak": 59380,
+        "ticks": 14206
+      },
+      {
+        "events": {},
+        "guards": 9491,
+        "key": "YS032",
+        "outcome": "win",
+        "p99": 35228,
+        "peak": 58239,
+        "ticks": 9490
+      },
+      {
+        "events": {},
+        "guards": 9056,
+        "key": "YS033",
+        "outcome": "win",
+        "p99": 33877,
+        "peak": 51030,
+        "ticks": 9055
+      },
+      {
+        "events": {},
+        "guards": 9418,
+        "key": "YS034",
+        "outcome": "win",
+        "p99": 35022,
+        "peak": 55326,
+        "ticks": 9417
+      },
+      {
+        "events": {},
+        "guards": 8609,
+        "key": "YS035",
+        "outcome": "win",
+        "p99": 33531,
+        "peak": 51030,
+        "ticks": 8608
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17520,
+        "key": "YS036",
+        "outcome": "win",
+        "p99": 36449,
+        "peak": 63080,
+        "ticks": 17519
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98863,
+        "peak": 147644,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75317,
+        "peak": 148980,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 111886,
+        "peak": 152027,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 67180,
+        "peak": 143403,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 107709,
+        "peak": 147191,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 99981,
+        "peak": 139199,
+        "ticks": 8562
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13974,
+        "key": "YS043",
+        "outcome": "win",
+        "p99": 37877,
+        "peak": 72731,
+        "ticks": 13973
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 23640,
+        "key": "YS044",
+        "outcome": "win",
+        "p99": 46084,
+        "peak": 76523,
+        "ticks": 23639
+      },
+      {
+        "events": {},
+        "guards": 10610,
+        "key": "YS045",
+        "outcome": "win",
+        "p99": 36958,
+        "peak": 63313,
+        "ticks": 10609
+      },
+      {
+        "events": {},
+        "guards": 10743,
+        "key": "YS046",
+        "outcome": "win",
+        "p99": 38370,
+        "peak": 70655,
+        "ticks": 10742
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 13699,
+        "key": "YS047",
+        "outcome": "win",
+        "p99": 41757,
+        "peak": 63249,
+        "ticks": 13698
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18425,
+        "key": "YS048",
+        "outcome": "win",
+        "p99": 42324,
+        "peak": 75466,
+        "ticks": 18424
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99247,
+        "peak": 131709,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93662,
+        "peak": 134584,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 115882,
+        "peak": 149800,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 9040,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 93884,
+        "peak": 129125,
+        "ticks": 9039
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90759,
+        "peak": 140033,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 10247,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 77099,
+        "peak": 129000,
+        "ticks": 10246
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16666,
+        "key": "YS055",
+        "outcome": "win",
+        "p99": 40335,
+        "peak": 80198,
+        "ticks": 16665
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27126,
+        "key": "YS056",
+        "outcome": "win",
+        "p99": 51956,
+        "peak": 109275,
+        "ticks": 27125
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16510,
+        "key": "YS057",
+        "outcome": "win",
+        "p99": 39614,
+        "peak": 90145,
+        "ticks": 16509
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 29101,
+        "key": "YS058",
+        "outcome": "win",
+        "p99": 51799,
+        "peak": 110990,
+        "ticks": 29100
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 21025,
+        "key": "YS059",
+        "outcome": "win",
+        "p99": 48445,
+        "peak": 84046,
+        "ticks": 21024
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 33999,
+        "key": "YS060",
+        "outcome": "win",
+        "p99": 48414,
+        "peak": 102949,
+        "ticks": 33998
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 123372,
+        "peak": 154340,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 70928,
+        "peak": 139201,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 118503,
+        "peak": 139603,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 96120,
+        "peak": 125090,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 122908,
+        "peak": 157253,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 86742,
+        "peak": 124192,
+        "ticks": 6811
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 33293,
+        "key": "YS067",
+        "outcome": "win",
+        "p99": 44373,
+        "peak": 68140,
+        "ticks": 33292
+      },
+      {
+        "events": {},
+        "guards": 9281,
+        "key": "YS068",
+        "outcome": "win",
+        "p99": 33322,
+        "peak": 66683,
+        "ticks": 9280
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 30377,
+        "key": "YS069",
+        "outcome": "win",
+        "p99": 43254,
+        "peak": 69366,
+        "ticks": 30376
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 12405,
+        "key": "YS070",
+        "outcome": "win",
+        "p99": 33574,
+        "peak": 68766,
+        "ticks": 12404
+      },
+      {
+        "events": {
+          "regroup": 8
+        },
+        "guards": 35969,
+        "key": "YS071",
+        "outcome": "win",
+        "p99": 43359,
+        "peak": 68009,
+        "ticks": 35968
+      },
+      {
+        "events": {},
+        "guards": 10584,
+        "key": "YS072",
+        "outcome": "win",
+        "p99": 34638,
+        "peak": 67523,
+        "ticks": 10583
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 127053,
+        "peak": 150542,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 134101,
+        "peak": 151289,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 124206,
+        "peak": 151115,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 134195,
+        "peak": 162772,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 89378,
+        "peak": 161603,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 130602,
+        "peak": 151074,
+        "ticks": 8157
+      },
+      {
+        "events": {
+          "fleet": 66,
+          "regroup": 4,
+          "salvo": 59
+        },
+        "guards": 25538,
+        "key": "YS079",
+        "outcome": "win",
+        "p99": 46828,
+        "peak": 86292,
+        "ticks": 25537
+      },
+      {
+        "events": {
+          "fleet": 2,
+          "regroup": 2
+        },
+        "guards": 20287,
+        "key": "YS080",
+        "outcome": "win",
+        "p99": 44112,
+        "peak": 109709,
+        "ticks": 20286
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15626,
+        "key": "YS081",
+        "outcome": "win",
+        "p99": 38489,
+        "peak": 83180,
+        "ticks": 15625
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 19822,
+        "key": "YS082",
+        "outcome": "win",
+        "p99": 41488,
+        "peak": 106717,
+        "ticks": 19821
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19541,
+        "key": "YS083",
+        "outcome": "win",
+        "p99": 40965,
+        "peak": 117667,
+        "ticks": 19540
+      },
+      {
+        "events": {},
+        "guards": 9825,
+        "key": "YS084",
+        "outcome": "win",
+        "p99": 35747,
+        "peak": 107865,
+        "ticks": 9824
+      },
+      {
+        "events": {},
+        "guards": 8348,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110273,
+        "peak": 137160,
+        "ticks": 8347
+      },
+      {
+        "events": {},
+        "guards": 7459,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 97196,
+        "peak": 127545,
+        "ticks": 7458
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103245,
+        "peak": 137064,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 103053,
+        "peak": 154685,
+        "ticks": 7246
+      },
+      {
+        "events": {},
+        "guards": 8190,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 102764,
+        "peak": 144608,
+        "ticks": 8189
+      },
+      {
+        "events": {},
+        "guards": 7735,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 130190,
+        "peak": 158862,
+        "ticks": 7734
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15592,
+        "key": "YS091",
+        "outcome": "win",
+        "p99": 42291,
+        "peak": 58243,
+        "ticks": 15591
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17290,
+        "key": "YS092",
+        "outcome": "win",
+        "p99": 38589,
+        "peak": 52130,
+        "ticks": 17289
+      },
+      {
+        "events": {},
+        "guards": 14348,
+        "key": "YS093",
+        "outcome": "win",
+        "p99": 35124,
+        "peak": 49503,
+        "ticks": 14347
+      },
+      {
+        "events": {},
+        "guards": 9028,
+        "key": "YS094",
+        "outcome": "win",
+        "p99": 33885,
+        "peak": 47033,
+        "ticks": 9027
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19728,
+        "key": "YS095",
+        "outcome": "win",
+        "p99": 43459,
+        "peak": 55416,
+        "ticks": 19727
+      },
+      {
+        "events": {},
+        "guards": 8942,
+        "key": "YS096",
+        "outcome": "win",
+        "p99": 35099,
+        "peak": 48888,
+        "ticks": 8941
+      }
+    ],
+    "label": "c153-fire",
+    "results": "1faaff3b66b69ef3247c15c2113c09b7e63ea3807e53f05d65c9974e5499934d",
+    "run": "m3-c153-fire-20261231T030709614737Z",
+    "settings": null,
+    "sha256": "328333bac69dbab6450d5438294f07ea45fb8872441a3d9b4e28e7cc9d6637e0",
+    "summary": {
+      "counts": {
+        "YS": {
+          "skylyn": {
+            "win": 48
+          },
+          "vera": {
+            "win": 48
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 134195,
+      "mirror_wins": 0,
+      "peak": 168893,
+      "ticks": 1215725,
+      "total": 96,
+      "wins": 96
+    }
+  }
+]

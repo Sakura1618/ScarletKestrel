@@ -1,14 +1,16 @@
 # 绯隼 AI · Scarlet Kestrel
 
-**M3 三阵营开发进行中。** [C138 全量战报](experiments/m3/c138/index.html) 在 8 张开发图使用同一模块完成 864 局，858 胜。SkyLyn 432/432，VERA 426/432，美军镜像 96/96。各组至少 45 胜，尚未冻结。详见 [跨阵营实验](docs/M3.md)、[迭代记录](experiments/m3/README.md) 和 [进度交接](STATUS.md)。
+**M3 的 C156 在八张开发图取得 864/864 胜。** 同一模块对 VERA、SkyLyn 各 432/432。美、苏、尤里全部九种组合每组对每位对手各 48/48。美军镜像保持 96/96。独立复跑进行中，尚未封存。仅为开发成绩，未使用验收地图。
 
-构建后用 `node tests/suite.mjs --history` 验证当前模块和单独保留的历史试验。用 `python -X utf8 -m tools.m3_provenance runs/m3-c138-matrix-20261231T010839145786Z m3-c138 --unified` 对照 Git、原始日志、环境和控制权。自我博弈只用于诊断，不混入 VERA 或 SkyLyn 赛程。
+[对阵和用时](docs/M3.md) · [原始计分](runs/m3-c156-matrix-20261231T032231463274Z/score.json) · [公平性审计](docs/M3公平性审计.md) · [实验记录](experiments/m3/README.md) · [交接](STATUS.md) · [C138 历史战报](experiments/m3/c138/index.html)
+
+构建后用 `node tests/suite.mjs --history` 验证当前模块和单独保留的历史试验。用 `python -X utf8 -m tools.m3_provenance runs/m3-c156-matrix-20261231T032231463274Z m3-c156 --unified` 对照 Git、原始日志、环境和控制权。自我博弈只用于诊断，不混入 VERA 或 SkyLyn 赛程。
 
 **0.2.1 · P56 已在开发集取得 96/96 胜。** 在原版《尤里的复仇》1.001 的美军镜像赛程上，VERA AI 与 SkyLyn Experimental 0.1.3 均为 48 胜、0 负、0 超时。8 张图全部双起点全胜。所有 969,383 步均通过独立复跑和重放核验。独立地图和其他阵营尚未验收。
 
 [P56 历史冠军](artifacts/0.2.1/ScarletKestrel.wasm)　·　[交互战报](experiments/m2plus/report/index.html)　·　[强化分析](docs/M2强化.md)　·　[进度交接](STATUS.md)　·　[设计与公平边界](docs/设计.md)
 
-## 在本机复核
+## P56 历史复核
 
 在 PowerShell 进入项目根目录，执行下方命令从原始证据重算判决、对照逐帧状态与回放，无须重新比赛。
 
@@ -33,7 +35,7 @@ python -X utf8 -m tools.develop reproduce all "Local development repeat" --jobs 
 
 如需对新一轮再独立复跑和单独重放，可将其输出目录作为 tools.m2_verify 的第一个参数并加上 --reproduce --jobs 6。完整重放入口会先检查该轮通过两个独立门槛。仅核对原始成绩时，请使用本节第一条复核命令，不重复计分。
 
-## 如何查看数据
+## 查看 P56 历史数据
 
 - [交互战报](experiments/m2plus/report/index.html) 可离线查看。选对手和编号查看日志、命令、帧哈希、复验和回放，带加号的 22 个编号从 E29 的失利或超时转为胜利。
 - [逐局 CSV](experiments/m2plus/report/matches.csv) · [汇总 JSON](experiments/m2plus/report/summary.json) · [211 批实验台账](experiments/m2plus/trials.csv) · [本机归档](experiments/m2plus/README.md)。
@@ -55,9 +57,10 @@ python -X utf8 -m tools.develop reproduce all "Local development repeat" --jobs 
 | 新工作区拉取依赖及编译 | `python -X utf8 -m tools.build setup` |
 | 验证资源和独立副本 | `python -X utf8 -m tools.workspace` |
 | 重建工作副本 | `python -X utf8 -m tools.build bot` |
+| 当前 Wasm 和独立的历史客体回归 | `node tests/suite.mjs --history` |
 | Rust 策略单测 | `cargo +1.99.1 test --manifest-path bot/Cargo.toml --target x86_64-pc-windows-msvc --lib --locked` |
 | Python 计分、隔离、回归 | `python -X utf8 -m unittest discover -s tests -v` |
-| 当前 Wasm 权限、改道、清场、部署和集火 | `node tests/tactics.mjs artifacts/0.2.1/ScarletKestrel.wasm` |
+| P56 的权限、改道、清场、部署和集火 | `node tests/tactics.mjs artifacts/0.2.1/ScarletKestrel.wasm` |
 | P56 证据包与重编 | `python -X utf8 -m tools.verify_p56 --archives --rebuild` |
 | E29 真实 Wasm 受控观测 | `node tests/seat.mjs artifacts/0.2.0/ScarletKestrel.wasm` |
 | 标准权限和组局测试 | `python -X utf8 -m tools.build engine-tests` |

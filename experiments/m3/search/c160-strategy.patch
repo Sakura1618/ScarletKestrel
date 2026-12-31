@@ -1,0 +1,176 @@
+--- a/bot/src/economy.rs
++++ b/bot/src/economy.rs
+@@ -128,6 +128,24 @@
+         None
+     }
+ 
++    /// Only spend surplus cash on extra capacity, after established production.
++    pub fn industry(self, limit: i32, reserve: i32) -> Option<Kind> {
++        if self.miners < 3
++            || self.factories < 2
++            || self.factories >= limit
++            || self.power == 0
++            || self.reserve < 0
++            || self.cash < 2000 + reserve
++        {
++            return None;
++        }
++        Some(if self.reserve < 25 {
++            Kind::Power
++        } else {
++            Kind::Factory
++        })
++    }
++
+     pub fn vehicle(self, imminent: bool, prioritize_armor: bool) -> Kind {
+         if self.miners == 0
+             || (!imminent && self.miners < 2)
+@@ -166,6 +184,26 @@
+ mod tests {
+     use super::*;
+ 
++    #[test]
++    fn a_factory_extension_respects_reserve_and_power() {
++        let b = Base {
++            cash: 3500,
++            miners: 3,
++            power: 2,
++            factories: 2,
++            reserve: 25,
++            ..Base::default()
++        };
++        assert_eq!(b.industry(3, 1500), Some(Kind::Factory));
++        assert_eq!(b.industry(2, 1000), None);
++        assert_eq!(b.industry(3, 1501), None);
++        assert_eq!(
++            Base { reserve: 24, ..b }.industry(3, 1500),
++            Some(Kind::Power)
++        );
++        assert_eq!(Base { miners: 2, ..b }.industry(3, 1500), None);
++        assert_eq!(Base { factories: 1, ..b }.industry(3, 0), None);
++    }
+     #[test]
+     fn opening_repair_and_loss_of_power() {
+         let mut b = Base {
+--- a/bot/src/seat/logistics.rs
++++ b/bot/src/seat/logistics.rs
+@@ -1,5 +1,13 @@
+ //! Mineral routing, building priorities and legal placement.
+ use super::*;
++
++/// Only an accepted optional order can enter Pending. No target or actor ID is retained.
++#[derive(Clone, Copy, PartialEq, Eq)]
++pub(super) enum Extension {
++    Idle,
++    Pending,
++    Blocked,
++}
+ 
+ impl Player {
+     pub(super) fn mining(&mut self, now: i32, roster: &Roster, home: Point) {
+@@ -162,8 +170,23 @@
+         }
+         if self.view.own(Prop::Factory_Building_Ready) != 0 {
+             let k = self.view.kind(self.view.own(Prop::Factory_Building_Type));
++            if k != Kind::Factory && self.extension == Extension::Pending {
++                self.extension = Extension::Idle;
++            }
+             if k == Kind::Other {
+                 return;
++            }
++            // An optional extension cannot permanently occupy the building queue.
++            if k == Kind::Factory
++                && roster.base.factories >= 2
++                && self.place_failures >= 48
++                && self.extension == Extension::Pending
++            {
++                self.extension = Extension::Blocked;
++                if self.submit(Order::cancel_production(self.view.ty(k))) {
++                    event("SK extension_cancel", &[roster.base.factories]);
++                    return;
++                }
+             }
+             if k == Kind::Dock && self.place_failures >= 24 {
+                 self.navy.retry = now + 1800;
+@@ -208,6 +231,12 @@
+             }
+             self.place_failures = self.place_failures.saturating_add(1);
+             return;
++        }
++        if self.extension == Extension::Pending
++            && (self.view.own(Prop::Factory_Building_Queued) == 0
++                || self.view.kind(self.view.own(Prop::Factory_Building_Type)) != Kind::Factory)
++        {
++            self.extension = Extension::Idle;
+         }
+         self.placement = None;
+         self.place_failures = 0;
+@@ -269,6 +298,18 @@
+                         self.attacks > 0,
+                     )
+                 })
++                .or_else(|| {
++                    if self.fallbacks < 2
++                        || self.infantry_pressure
++                        || self.intel.imminent
++                        || self.extension != Extension::Idle
++                        || self.navy.investing
++                    {
++                        None
++                    } else {
++                        b.industry(MOTOR_LIMIT, GUARD_CASH)
++                    }
++                })
+             && !(k == Kind::Factory
+                 && self.extra_wave()
+                 && now < self.response.deadline(self.view.side)
+@@ -276,6 +317,10 @@
+             && self.view.permitted(k)
+             && self.submit(Order::queue_production(self.view.ty(k)))
+         {
++            if k == Kind::Factory && b.factories >= 2 {
++                self.extension = Extension::Pending;
++                event("SK extension", &[b.factories, b.cash]);
++            }
+             event("SK build", &[k as i32]);
+         }
+     }
+--- a/bot/src/seat/mod.rs
++++ b/bot/src/seat/mod.rs
+@@ -35,6 +35,7 @@
+     last_deploy: i32,
+     placement: Option<(Kind, Point)>,
+     place_failures: u32,
++    extension: logistics::Extension,
+     next_scout: i32,
+     dispatched: bool,
+     screen: escort::Screen,
+@@ -96,6 +97,7 @@
+             last_deploy: -90,
+             placement: None,
+             place_failures: 0,
++            extension: logistics::Extension::Idle,
+             next_scout: 0,
+             dispatched: false,
+             screen: escort::Screen::default(),
+--- a/bot/src/seat/navy.rs
++++ b/bot/src/seat/navy.rs
+@@ -18,7 +18,7 @@
+     sea_contact: Option<i32>,
+     escorts: usize,
+     replacement_after: i32,
+-    investing: bool,
++    pub(super) investing: bool,
+     siege: crate::seaborne::Siege,
+ }
+ 
+--- a/bot/src/tuning.rs
++++ b/bot/src/tuning.rs
+@@ -166,3 +166,7 @@
+ pub const INITIATE_FIRE: i32 = 6;
+ pub const BUILDUP_GROUP: usize = 28;
+ pub const BUILDUP_FIRE: i32 = 1;
++
++// Optional late vehicle factories, with cash held back for units.
++pub const MOTOR_LIMIT: i32 = 3;
++pub const GUARD_CASH: i32 = 1000;

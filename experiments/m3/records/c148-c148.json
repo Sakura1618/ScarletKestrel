@@ -1,0 +1,3302 @@
+[
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100126,
+        "peak": 135288,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95075,
+        "peak": 168697,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 150948,
+        "ticks": 8417
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20760,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78242,
+        "peak": 174351,
+        "ticks": 20759
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97995,
+        "peak": 130471,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95395,
+        "peak": 141748,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-01",
+    "results": "8a89672098c25dd9f486b5614d08e8e59498c97dcc6b8bc60de794323f1a7750",
+    "run": "m3-c148-reserves-s1-01-20261231T023554082118Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 0
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "5300c27e00ffa725bb6e8c8c5ae9edae82c0f8606d4f81ab056156f0453b6710",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106254,
+      "mirror_wins": 0,
+      "peak": 174351,
+      "ticks": 68280,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 9357,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 104814,
+        "peak": 151393,
+        "ticks": 9356
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-02",
+    "results": "fad6700106d32db1168c88d8b80478a9c475e58bfa4d1cf4f23df35dbbd9fb70",
+    "run": "m3-c148-reserves-s1-02-20261231T023745605974Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "3c1c0392843307cb92cf9260d0c554c6db5dc7c713ff6dc8c70cf2a133b14db1",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104814,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 61555,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151393,
+        "ticks": 8417
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20760,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78452,
+        "peak": 174992,
+        "ticks": 20759
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-03",
+    "results": "60c318b87b7e1dc7eb2eac2b1bf92fe842f231ced8c4383d07dc6e01f04e040a",
+    "run": "m3-c148-reserves-s1-03-20261231T023926368361Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 100
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "91bab6ba4e4774a757a46a9f4d315691338203b2e96a86dfbf5fbfa66375583d",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106254,
+      "mirror_wins": 0,
+      "peak": 174992,
+      "ticks": 68280,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151393,
+        "ticks": 8417
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20760,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78452,
+        "peak": 174992,
+        "ticks": 20759
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-04",
+    "results": "6a4e473ca111617ce5724b53158f1105da3ab590adf194402c609d2775ee4e63",
+    "run": "m3-c148-reserves-s1-04-20261231T024102448779Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 300
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "a4eb7c3c5bdae80b838ed793535b75814d1153a48a5f79bd4d2787c5dff44ac9",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106254,
+      "mirror_wins": 0,
+      "peak": 174992,
+      "ticks": 68280,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151393,
+        "ticks": 8417
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20760,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78452,
+        "peak": 174992,
+        "ticks": 20759
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-05",
+    "results": "6b45d6c6a7d29ad5dc914dfc6e6d8dc4d0283ef86bc4c539ed702abb30ad9b0a",
+    "run": "m3-c148-reserves-s1-05-20261231T024233167615Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 500
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "b35c7fe09573066886ed1074707a69bacc37b205467486e5b014723bd8080a87",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106254,
+      "mirror_wins": 0,
+      "peak": 174992,
+      "ticks": 68280,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 9137,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 108202,
+        "peak": 151393,
+        "ticks": 9136
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20760,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78452,
+        "peak": 174992,
+        "ticks": 20759
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-06",
+    "results": "1941d04fe61615cc5a39500c567fe0d719fcc51c9a7607680aabd9feb27a3b3f",
+    "run": "m3-c148-reserves-s1-06-20261231T024414759054Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 700
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "66bceeea5d73bae60dd95272921778bc4acd8473e68b9470305399ec3d01fcd2",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 108202,
+      "mirror_wins": 0,
+      "peak": 174992,
+      "ticks": 68999,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 9357,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 104814,
+        "peak": 151393,
+        "ticks": 9356
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20760,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 78452,
+        "peak": 174992,
+        "ticks": 20759
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-07",
+    "results": "cc796d687f66e8413c3b81221a7ea8d4467c0747ba0c54ef5beeebdd01fde6c9",
+    "run": "m3-c148-reserves-s1-07-20261231T024558415434Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 900
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "c75af79e4b8c5c2cdc6acffdc8c81c24fd85f9d3d8736d43dc00115431f38c7d",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104814,
+      "mirror_wins": 0,
+      "peak": 174992,
+      "ticks": 69219,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 9357,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 104814,
+        "peak": 151393,
+        "ticks": 9356
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 19893,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 84148,
+        "peak": 174992,
+        "ticks": 19892
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-08",
+    "results": "b3a878f519c9c87b0388a3b85787cc241f71225c241b40b5b080bce052f72951",
+    "run": "m3-c148-reserves-s1-08-20261231T024758357106Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1100
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "03d8e8847eb38d09a8e7f03a0c2a36b58cd4904a574f9b0dc1036536e21a51bb",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104814,
+      "mirror_wins": 0,
+      "peak": 174992,
+      "ticks": 68352,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 9357,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 104814,
+        "peak": 151393,
+        "ticks": 9356
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21432,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 85421,
+        "peak": 178993,
+        "ticks": 21431
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-09",
+    "results": "5c3c8142b5e61afa548ba95a46be98661cf97646e9b72815294be822e8f3d299",
+    "run": "m3-c148-reserves-s1-09-20261231T024940545480Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 2000
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "f742c3c84ce66ac66d241f268a1b90f9df23b619f554a86fac7d62d5dda6f9da",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104814,
+      "mirror_wins": 0,
+      "peak": 178993,
+      "ticks": 69891,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 9357,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 104814,
+        "peak": 151393,
+        "ticks": 9356
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 21432,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 85421,
+        "peak": 178993,
+        "ticks": 21431
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-10",
+    "results": "1e3e27890c75ddf67b12319c7b1c304dd163cf4391b85b8a97a1431a8d8170dd",
+    "run": "m3-c148-reserves-s1-10-20261231T025133773268Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 3000
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "9fb9c68ad1086aff080a71e91410101edc62a1c9f8fe170b92e5eeab23f0df21",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 104814,
+      "mirror_wins": 0,
+      "peak": 178993,
+      "ticks": 69891,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8367,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106219,
+        "peak": 155765,
+        "ticks": 8366
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-11",
+    "results": "36d0ab1e35cb35533ab3e6633ecd4096ebea0d761e0f85385d19b047d60d6b36",
+    "run": "m3-c148-reserves-s1-11-20261231T025329412588Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 0,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "e4f980e5e52f51449d3029bbb8c935032f1f00b4b96e94349ea1869eb555663e",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106219,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 60565,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8794,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 111004,
+        "peak": 151393,
+        "ticks": 8793
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-12",
+    "results": "41d912327e5327434b60fb4bb395cbaebee4acd8a2eabd646c0f803ef3204cb6",
+    "run": "m3-c148-reserves-s1-12-20261231T025458821503Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 24,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "61e7e4451c59f67bc0ee19c8257d459191f02f1ee4f92f7642a939056c45cba3",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 111004,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 60992,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8397,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106788,
+        "peak": 151393,
+        "ticks": 8396
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-13",
+    "results": "6bd9445a2eb5ae3db92007dc38fdf86f04f51da5bfb0957ac59309616d286efd",
+    "run": "m3-c148-reserves-s1-13-20261231T025626250380Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 48,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "e2581ae0d7aeeb76313b5bbbb5dca239823c7c1cbff670a83953da6d07618558",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106788,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 60595,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 9239,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110674,
+        "peak": 151393,
+        "ticks": 9238
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20352,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 81872,
+        "peak": 178993,
+        "ticks": 20351
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-14",
+    "results": "844bc5255ebfeaf9b963d44502227664dbd85585e0fad450776fd557f0be1bd3",
+    "run": "m3-c148-reserves-s1-14-20261231T025753919786Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 120,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "dd3ee16631c795675d216cc10ccd1e1b460d3a9edd148234ad73e416f39a9d6a",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110674,
+      "mirror_wins": 0,
+      "peak": 178993,
+      "ticks": 68693,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 9427,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 110629,
+        "peak": 151393,
+        "ticks": 9426
+      },
+      {
+        "events": {},
+        "guards": 13576,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100298,
+        "peak": 178461,
+        "ticks": 13575
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-15",
+    "results": "2efdbaea5d19e785fdef887a9df61f307b3117e000a018fd3a24c6efeef4df73",
+    "run": "m3-c148-reserves-s1-15-20261231T025925959527Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 180,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "16cbfda61db2152b31b4fab2388da0ccff9c099f7c788bfdceb75c527ec446ad",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 110629,
+      "mirror_wins": 0,
+      "peak": 178461,
+      "ticks": 62105,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151393,
+        "ticks": 8417
+      },
+      {
+        "events": {},
+        "guards": 21218,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 80942,
+        "peak": 178415,
+        "ticks": 21217
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-16",
+    "results": "2e2e6be44cfcf517dc99ed8da78c0eeb5f57e20348e3a392bca7af171706177b",
+    "run": "m3-c148-reserves-s1-16-20261231T030042220396Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 240,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "3d807530d41b82e65a222c81c72b1a30e38441e368d31f8d15866cd0dd4012f2",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106254,
+      "mirror_wins": 0,
+      "peak": 178415,
+      "ticks": 68738,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151393,
+        "ticks": 8417
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 20295,
+        "key": "SS040",
+        "outcome": "loss",
+        "p99": 80342,
+        "peak": 174992,
+        "ticks": 20294
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-17",
+    "results": "cd55d4147d97e90a033f931b78a70550efbe9118c4014574ff3791347b32d81c",
+    "run": "m3-c148-reserves-s1-17-20261231T030208461229Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 360,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "92fef4e587c900dc9756f0a2963fe74076f62b8914f5e21ce8b73d99bf1abd91",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "loss": 1,
+            "win": 5
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106254,
+      "mirror_wins": 0,
+      "peak": 174992,
+      "ticks": 67815,
+      "total": 6,
+      "wins": 5
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151395,
+        "ticks": 8417
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-18",
+    "results": "3b53c7221ee7b7ee2d75f6b2f0a4b89caac1926eb9b1779dfb99a622324cd99c",
+    "run": "m3-c148-reserves-s1-18-20261231T030342126344Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 2,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "bccd9be36c8af023521fc3c818a5efb4db0b2fbb9d8f9aa4b77087692f9485b1",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106254,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 60616,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151395,
+        "ticks": 8417
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      }
+    ],
+    "label": "c148-reserves-s1-19",
+    "results": "65134b0564af6d5a2fe01eb014709f8d97da1144b07677f20d12f6abe50105dc",
+    "run": "m3-c148-reserves-s1-19-20261231T030447471265Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 2,
+        "ARMOR_CONFIRM": 12,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "2e0d56b95a1a00494dc997a78e5afb6534ba0eb85291aac7644df377bc695254",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 106254,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 60616,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 10225,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 109334,
+        "peak": 135722,
+        "ticks": 10224
+      },
+      {
+        "events": {},
+        "guards": 12587,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 97332,
+        "peak": 169302,
+        "ticks": 12586
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151395,
+        "ticks": 8417
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130821,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 8817,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 98130,
+        "peak": 144914,
+        "ticks": 8816
+      }
+    ],
+    "label": "c148-reserves-s1-20",
+    "results": "bbf01246bb98bdccef693baea26e976c2b945a0b4fe59953c2e0a9dcf65846cb",
+    "run": "m3-c148-reserves-s1-20-20261231T030543953552Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 2,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 1,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "9b8f24d263ff6c7b454297ac6668925f1587076e1f152a5f3a7bc7d295684b74",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 6
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 109334,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 61365,
+      "total": 6,
+      "wins": 6
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8367,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106219,
+        "peak": 155765,
+        "ticks": 8366
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114765,
+        "peak": 144463,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105195,
+        "peak": 135874,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9347,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98907,
+        "peak": 129196,
+        "ticks": 9346
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102925,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c148-reserves-s2-11",
+    "results": "0e1eed56bdc7c56a4c413ceae109e6b813ef095cd61132a6a25d7bb92621e662",
+    "run": "m3-c148-reserves-s2-11-20261231T030641964963Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 0,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 2,
+      "variant": 11
+    },
+    "sha256": "e4f980e5e52f51449d3029bbb8c935032f1f00b4b96e94349ea1869eb555663e",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114765,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 99045,
+      "total": 10,
+      "wins": 10
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8397,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106788,
+        "peak": 151393,
+        "ticks": 8396
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114765,
+        "peak": 144463,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105195,
+        "peak": 135874,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9347,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98907,
+        "peak": 129196,
+        "ticks": 9346
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102925,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c148-reserves-s2-13",
+    "results": "ddb2529bb704c33e5addf4c9ed699db3970bcb1e7cb773eb528fd12df6cfb521",
+    "run": "m3-c148-reserves-s2-13-20261231T030944605346Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 48,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 2,
+      "variant": 13
+    },
+    "sha256": "e2581ae0d7aeeb76313b5bbbb5dca239823c7c1cbff670a83953da6d07618558",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114765,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 99075,
+      "total": 10,
+      "wins": 10
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151395,
+        "ticks": 8417
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114765,
+        "peak": 144463,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105195,
+        "peak": 135874,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9347,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98907,
+        "peak": 129196,
+        "ticks": 9346
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102925,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c148-reserves-s2-18",
+    "results": "f712e1ff82d72b840d731def5c406365be2f0f2b52f30d7c91b8191e61c01ea8",
+    "run": "m3-c148-reserves-s2-18-20261231T031103931501Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 2,
+        "ARMOR_CONFIRM": 84,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 2,
+      "variant": 18
+    },
+    "sha256": "bccd9be36c8af023521fc3c818a5efb4db0b2fbb9d8f9aa4b77087692f9485b1",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114765,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 99096,
+      "total": 10,
+      "wins": 10
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8418,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106254,
+        "peak": 151395,
+        "ticks": 8417
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114765,
+        "peak": 144463,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105195,
+        "peak": 135874,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9347,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98907,
+        "peak": 129196,
+        "ticks": 9346
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102925,
+        "peak": 150573,
+        "ticks": 8574
+      }
+    ],
+    "label": "c148-reserves-s2-19",
+    "results": "ee348652ab88d27b65c1d4509dd2b50c1b83a423e02f3608314ccd7e86356e9e",
+    "run": "m3-c148-reserves-s2-19-20261231T031223793236Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 2,
+        "ARMOR_CONFIRM": 12,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 2,
+      "variant": 19
+    },
+    "sha256": "2e0d56b95a1a00494dc997a78e5afb6534ba0eb85291aac7644df377bc695254",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 10
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 114765,
+      "mirror_wins": 0,
+      "peak": 178167,
+      "ticks": 99096,
+      "total": 10,
+      "wins": 10
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 11710,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 129275,
+        "peak": 203826,
+        "ticks": 11709
+      },
+      {
+        "events": {},
+        "guards": 14866,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 119782,
+        "peak": 178000,
+        "ticks": 14865
+      },
+      {
+        "events": {},
+        "guards": 9830,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 102988,
+        "peak": 168202,
+        "ticks": 9829
+      },
+      {
+        "events": {},
+        "guards": 12773,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 131715,
+        "peak": 182864,
+        "ticks": 12772
+      },
+      {
+        "events": {},
+        "guards": 10341,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 112798,
+        "peak": 157055,
+        "ticks": 10340
+      },
+      {
+        "events": {},
+        "guards": 16396,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 118875,
+        "peak": 182561,
+        "ticks": 16395
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 90140,
+        "peak": 152587,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75592,
+        "peak": 150217,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88744,
+        "peak": 157836,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86612,
+        "peak": 132874,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88718,
+        "peak": 155022,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88812,
+        "peak": 153228,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97528,
+        "peak": 157098,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 93125,
+        "peak": 142431,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 98233,
+        "peak": 150981,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80674,
+        "peak": 141418,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87852,
+        "peak": 152645,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85942,
+        "peak": 145523,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8367,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106219,
+        "peak": 155765,
+        "ticks": 8366
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114765,
+        "peak": 144463,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105195,
+        "peak": 135874,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9347,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98907,
+        "peak": 129196,
+        "ticks": 9346
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102925,
+        "peak": 150573,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 104222,
+        "peak": 141254,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 106396,
+        "peak": 143736,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97648,
+        "peak": 135609,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114578,
+        "peak": 152191,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 99018,
+        "peak": 133013,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 96058,
+        "peak": 157959,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 107186,
+        "peak": 145869,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103967,
+        "peak": 162566,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93822,
+        "peak": 144814,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83535,
+        "peak": 148751,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 88014,
+        "peak": 138066,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 91028,
+        "peak": 152778,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 95022,
+        "peak": 148893,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102756,
+        "peak": 133970,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94825,
+        "peak": 163899,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66533,
+        "peak": 110311,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 102323,
+        "peak": 155366,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 98032,
+        "peak": 139442,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101770,
+        "peak": 162347,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 97247,
+        "peak": 154222,
+        "ticks": 8020
+      }
+    ],
+    "label": "c148-reserves-s3-11",
+    "results": "095bff445873096cfc05957eb213ae99945fc9bae8b9aa1943a205979c452778",
+    "run": "m3-c148-reserves-s3-11-20261231T031400517791Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 0,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 3,
+      "variant": 11
+    },
+    "sha256": "e4f980e5e52f51449d3029bbb8c935032f1f00b4b96e94349ea1869eb555663e",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 48
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 131715,
+      "mirror_wins": 0,
+      "peak": 203826,
+      "ticks": 457934,
+      "total": 48,
+      "wins": 48
+    }
+  },
+  {
+    "change": "If armor stalls a covered offensive before the breach, can a one-time self-owned yard sale pay for replacements? Require positive power, a miner, two barracks and current evidence of tanks plus resource vehicles. Test cash thresholds and how long the sighting has to persist. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 11710,
+        "key": "SS001",
+        "outcome": "win",
+        "p99": 129275,
+        "peak": 203826,
+        "ticks": 11709
+      },
+      {
+        "events": {},
+        "guards": 14866,
+        "key": "SS002",
+        "outcome": "win",
+        "p99": 119782,
+        "peak": 178000,
+        "ticks": 14865
+      },
+      {
+        "events": {},
+        "guards": 9830,
+        "key": "SS003",
+        "outcome": "win",
+        "p99": 102988,
+        "peak": 168202,
+        "ticks": 9829
+      },
+      {
+        "events": {},
+        "guards": 12773,
+        "key": "SS004",
+        "outcome": "win",
+        "p99": 131715,
+        "peak": 182864,
+        "ticks": 12772
+      },
+      {
+        "events": {},
+        "guards": 10341,
+        "key": "SS005",
+        "outcome": "win",
+        "p99": 112798,
+        "peak": 157055,
+        "ticks": 10340
+      },
+      {
+        "events": {},
+        "guards": 16396,
+        "key": "SS006",
+        "outcome": "win",
+        "p99": 118875,
+        "peak": 182561,
+        "ticks": 16395
+      },
+      {
+        "events": {},
+        "guards": 8656,
+        "key": "SS013",
+        "outcome": "win",
+        "p99": 90140,
+        "peak": 152587,
+        "ticks": 8655
+      },
+      {
+        "events": {},
+        "guards": 8812,
+        "key": "SS014",
+        "outcome": "win",
+        "p99": 75592,
+        "peak": 150217,
+        "ticks": 8811
+      },
+      {
+        "events": {},
+        "guards": 7404,
+        "key": "SS015",
+        "outcome": "win",
+        "p99": 88744,
+        "peak": 157836,
+        "ticks": 7403
+      },
+      {
+        "events": {},
+        "guards": 7250,
+        "key": "SS016",
+        "outcome": "win",
+        "p99": 86612,
+        "peak": 132874,
+        "ticks": 7249
+      },
+      {
+        "events": {},
+        "guards": 8806,
+        "key": "SS017",
+        "outcome": "win",
+        "p99": 88718,
+        "peak": 155022,
+        "ticks": 8805
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "SS018",
+        "outcome": "win",
+        "p99": 88812,
+        "peak": 153228,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 7375,
+        "key": "SS025",
+        "outcome": "win",
+        "p99": 97528,
+        "peak": 157098,
+        "ticks": 7374
+      },
+      {
+        "events": {},
+        "guards": 7154,
+        "key": "SS026",
+        "outcome": "win",
+        "p99": 93125,
+        "peak": 142431,
+        "ticks": 7153
+      },
+      {
+        "events": {},
+        "guards": 6367,
+        "key": "SS027",
+        "outcome": "win",
+        "p99": 98233,
+        "peak": 150981,
+        "ticks": 6366
+      },
+      {
+        "events": {},
+        "guards": 7772,
+        "key": "SS028",
+        "outcome": "win",
+        "p99": 80674,
+        "peak": 141418,
+        "ticks": 7771
+      },
+      {
+        "events": {},
+        "guards": 8182,
+        "key": "SS029",
+        "outcome": "win",
+        "p99": 87852,
+        "peak": 152645,
+        "ticks": 8181
+      },
+      {
+        "events": {},
+        "guards": 8062,
+        "key": "SS030",
+        "outcome": "win",
+        "p99": 85942,
+        "peak": 145523,
+        "ticks": 8061
+      },
+      {
+        "events": {},
+        "guards": 11514,
+        "key": "SS037",
+        "outcome": "win",
+        "p99": 100153,
+        "peak": 135722,
+        "ticks": 11513
+      },
+      {
+        "events": {},
+        "guards": 10042,
+        "key": "SS038",
+        "outcome": "win",
+        "p99": 95233,
+        "peak": 169302,
+        "ticks": 10041
+      },
+      {
+        "events": {},
+        "guards": 8397,
+        "key": "SS039",
+        "outcome": "win",
+        "p99": 106788,
+        "peak": 151393,
+        "ticks": 8396
+      },
+      {
+        "events": {},
+        "guards": 13096,
+        "key": "SS040",
+        "outcome": "win",
+        "p99": 100135,
+        "peak": 178167,
+        "ticks": 13095
+      },
+      {
+        "events": {},
+        "guards": 8228,
+        "key": "SS041",
+        "outcome": "win",
+        "p99": 97955,
+        "peak": 130816,
+        "ticks": 8227
+      },
+      {
+        "events": {},
+        "guards": 9324,
+        "key": "SS042",
+        "outcome": "win",
+        "p99": 95488,
+        "peak": 142245,
+        "ticks": 9323
+      },
+      {
+        "events": {},
+        "guards": 11338,
+        "key": "SS049",
+        "outcome": "win",
+        "p99": 114765,
+        "peak": 144463,
+        "ticks": 11337
+      },
+      {
+        "events": {},
+        "guards": 9224,
+        "key": "SS050",
+        "outcome": "win",
+        "p99": 105195,
+        "peak": 135874,
+        "ticks": 9223
+      },
+      {
+        "events": {},
+        "guards": 9347,
+        "key": "SS051",
+        "outcome": "win",
+        "p99": 98907,
+        "peak": 129196,
+        "ticks": 9346
+      },
+      {
+        "events": {},
+        "guards": 8575,
+        "key": "SS052",
+        "outcome": "win",
+        "p99": 102925,
+        "peak": 150573,
+        "ticks": 8574
+      },
+      {
+        "events": {},
+        "guards": 17236,
+        "key": "SS053",
+        "outcome": "win",
+        "p99": 104222,
+        "peak": 141254,
+        "ticks": 17235
+      },
+      {
+        "events": {},
+        "guards": 10145,
+        "key": "SS054",
+        "outcome": "win",
+        "p99": 106396,
+        "peak": 143736,
+        "ticks": 10144
+      },
+      {
+        "events": {},
+        "guards": 7824,
+        "key": "SS061",
+        "outcome": "win",
+        "p99": 97648,
+        "peak": 135609,
+        "ticks": 7823
+      },
+      {
+        "events": {},
+        "guards": 6830,
+        "key": "SS062",
+        "outcome": "win",
+        "p99": 114578,
+        "peak": 152191,
+        "ticks": 6829
+      },
+      {
+        "events": {},
+        "guards": 7792,
+        "key": "SS063",
+        "outcome": "win",
+        "p99": 99018,
+        "peak": 133013,
+        "ticks": 7791
+      },
+      {
+        "events": {},
+        "guards": 9559,
+        "key": "SS064",
+        "outcome": "win",
+        "p99": 96058,
+        "peak": 157959,
+        "ticks": 9558
+      },
+      {
+        "events": {},
+        "guards": 7778,
+        "key": "SS065",
+        "outcome": "win",
+        "p99": 107186,
+        "peak": 145869,
+        "ticks": 7777
+      },
+      {
+        "events": {},
+        "guards": 9276,
+        "key": "SS066",
+        "outcome": "win",
+        "p99": 103967,
+        "peak": 162566,
+        "ticks": 9275
+      },
+      {
+        "events": {},
+        "guards": 9823,
+        "key": "SS073",
+        "outcome": "win",
+        "p99": 93822,
+        "peak": 144814,
+        "ticks": 9822
+      },
+      {
+        "events": {},
+        "guards": 8142,
+        "key": "SS074",
+        "outcome": "win",
+        "p99": 83535,
+        "peak": 148751,
+        "ticks": 8141
+      },
+      {
+        "events": {},
+        "guards": 17046,
+        "key": "SS075",
+        "outcome": "win",
+        "p99": 88014,
+        "peak": 138066,
+        "ticks": 17045
+      },
+      {
+        "events": {},
+        "guards": 8102,
+        "key": "SS076",
+        "outcome": "win",
+        "p99": 91028,
+        "peak": 152778,
+        "ticks": 8101
+      },
+      {
+        "events": {},
+        "guards": 9587,
+        "key": "SS077",
+        "outcome": "win",
+        "p99": 95022,
+        "peak": 148893,
+        "ticks": 9586
+      },
+      {
+        "events": {},
+        "guards": 7725,
+        "key": "SS078",
+        "outcome": "win",
+        "p99": 102756,
+        "peak": 133970,
+        "ticks": 7724
+      },
+      {
+        "events": {},
+        "guards": 8764,
+        "key": "SS085",
+        "outcome": "win",
+        "p99": 94825,
+        "peak": 163899,
+        "ticks": 8763
+      },
+      {
+        "events": {},
+        "guards": 12800,
+        "key": "SS086",
+        "outcome": "win",
+        "p99": 66533,
+        "peak": 110311,
+        "ticks": 12799
+      },
+      {
+        "events": {},
+        "guards": 7957,
+        "key": "SS087",
+        "outcome": "win",
+        "p99": 102323,
+        "peak": 155366,
+        "ticks": 7956
+      },
+      {
+        "events": {},
+        "guards": 7934,
+        "key": "SS088",
+        "outcome": "win",
+        "p99": 98032,
+        "peak": 139442,
+        "ticks": 7933
+      },
+      {
+        "events": {},
+        "guards": 7781,
+        "key": "SS089",
+        "outcome": "win",
+        "p99": 101770,
+        "peak": 162347,
+        "ticks": 7780
+      },
+      {
+        "events": {},
+        "guards": 8021,
+        "key": "SS090",
+        "outcome": "win",
+        "p99": 97247,
+        "peak": 154222,
+        "ticks": 8020
+      }
+    ],
+    "label": "c148-reserves-s3-13",
+    "results": "bb57977432e775f07874c81920afec30029a64d0f66d2bd11446a9f61720de8c",
+    "run": "m3-c148-reserves-s3-13-20261231T031832056304Z",
+    "settings": {
+      "design": "db4844abae5e59eb291562b6d77c233b43ca7421e373f3a6e0d066a3b07d4327",
+      "settings": {
+        "ARMED_MINERS": 1,
+        "ARMOR_CONFIRM": 48,
+        "HEAVY_CONTACTS": 2,
+        "RELIEF_FUND": 1500
+      },
+      "stage": 3,
+      "variant": 13
+    },
+    "sha256": "e2581ae0d7aeeb76313b5bbbb5dca239823c7c1cbff670a83953da6d07618558",
+    "summary": {
+      "counts": {
+        "SS": {
+          "vera": {
+            "win": 48
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 131715,
+      "mirror_wins": 0,
+      "peak": 203826,
+      "ticks": 457964,
+      "total": 48,
+      "wins": 48
+    }
+  }
+]

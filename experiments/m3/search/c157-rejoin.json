@@ -1,0 +1,56 @@
+{
+  "base": {
+    "REBUILD_WAIT": 3000,
+    "REJOIN_COUNT": 5,
+    "RETREAT_COUNT": 2
+  },
+  "groups": "cases",
+  "label": "c157-rejoin",
+  "origin": "m3-c156",
+  "perfect_tiebreak": true,
+  "question": "After two armored withdrawals, vary only the number required for a fresh attack while safe and supplied. Keep immediate defense and the five-unit release after a bounded wait. Evaluate both starts from C138 long games and all potentially affected pairs. Never combine results across stages.",
+  "stages": [
+    {
+      "advance": 4,
+      "selection": "AA081,AA082,AS057,AS058,SS093,SS094,YS059,YS060,YS067,YS068,YS071,YS072"
+    },
+    {
+      "advance": 2,
+      "selection": "AA081,AA082,AS057,AS058,SS007,SS008,SS033,SS034,SS055,SS056,SS093,SS094,YS059,YS060,YS067,YS068,YS069,YS070,YS071,YS072"
+    },
+    {
+      "advance": 1,
+      "selection": "AA067,AA068,AA071,AA072,AA081,AA082,AS019,AS020,AS031,AS032,AS033,AS034,AS047,AS048,AS055,AS056,AS057,AS058,AS059,AS060,AS067,AS068,AS071,AS072,AS079,AS080,AS081,AS082,SS007,SS008,SS021,SS022,SS033,SS034,SS045,SS046,SS055,SS056,SS081,SS082,SS093,SS094,YS011,YS012,YS021,YS022,YS035,YS036,YS043,YS044,YS047,YS048,YS055,YS056,YS057,YS058,YS059,YS060,YS067,YS068,YS069,YS070,YS071,YS072,YS079,YS080,YS081,YS082"
+    }
+  ],
+  "strategy_patch": "04eb43381a597cf1b88d47d275dade10fd58584672c6d363a4557db36c5f7d2d",
+  "variants": [
+    {
+      "REJOIN_COUNT": 5
+    },
+    {
+      "REJOIN_COUNT": 6
+    },
+    {
+      "REJOIN_COUNT": 7
+    },
+    {
+      "REJOIN_COUNT": 8
+    },
+    {
+      "REJOIN_COUNT": 9
+    },
+    {
+      "REJOIN_COUNT": 10
+    },
+    {
+      "REJOIN_COUNT": 11
+    },
+    {
+      "REJOIN_COUNT": 12
+    },
+    {
+      "REJOIN_COUNT": 14
+    }
+  ]
+}

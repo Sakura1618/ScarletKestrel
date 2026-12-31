@@ -1,0 +1,48 @@
+{
+  "base": {
+    "SUPPORT_RESUME": 0
+  },
+  "groups": "cases",
+  "label": "c158-escort",
+  "origin": "m3-c156",
+  "perfect_tiebreak": true,
+  "question": "In a combined-arms force with two or more withdrawals, can we invest spare income in replacement rifle escorts? Only above the original allocation and with two miners, stable power, a factory and cash for production. Change only the allowance per further retreat. Compare the same paired diagnostics as C157.",
+  "stages": [
+    {
+      "advance": 3,
+      "selection": "AA081,AA082,AS057,AS058,SS093,SS094,YS059,YS060,YS067,YS068,YS071,YS072"
+    },
+    {
+      "advance": 2,
+      "selection": "AA081,AA082,AS057,AS058,SS007,SS008,SS033,SS034,SS055,SS056,SS093,SS094,YS059,YS060,YS067,YS068,YS069,YS070,YS071,YS072"
+    },
+    {
+      "advance": 1,
+      "selection": "AA067,AA068,AA071,AA072,AA081,AA082,AS019,AS020,AS031,AS032,AS033,AS034,AS047,AS048,AS055,AS056,AS057,AS058,AS059,AS060,AS067,AS068,AS071,AS072,AS079,AS080,AS081,AS082,SS007,SS008,SS021,SS022,SS033,SS034,SS045,SS046,SS055,SS056,SS081,SS082,SS093,SS094,YS011,YS012,YS021,YS022,YS035,YS036,YS043,YS044,YS047,YS048,YS055,YS056,YS057,YS058,YS059,YS060,YS067,YS068,YS069,YS070,YS071,YS072,YS079,YS080,YS081,YS082"
+    }
+  ],
+  "strategy_patch": "de869cd6fda55ef5e6b701ba4137da4ab10e65a54c7b5f191c63e48d43690f03",
+  "variants": [
+    {
+      "SUPPORT_RESUME": 0
+    },
+    {
+      "SUPPORT_RESUME": 2
+    },
+    {
+      "SUPPORT_RESUME": 4
+    },
+    {
+      "SUPPORT_RESUME": 6
+    },
+    {
+      "SUPPORT_RESUME": 8
+    },
+    {
+      "SUPPORT_RESUME": 10
+    },
+    {
+      "SUPPORT_RESUME": 12
+    }
+  ]
+}

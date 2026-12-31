@@ -1,0 +1,4156 @@
+[
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116281,
+        "peak": 150325,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71443,
+        "peak": 136510,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91132,
+        "peak": 140527,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121482,
+        "ticks": 9843
+      }
+    ],
+    "label": "c149-assembly-s1-01",
+    "results": "1e6355acafac568481180441f62c3765366bc696fc75d5b3c573134ae686087f",
+    "run": "m3-c149-assembly-s1-01-20261231T022632062508Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 1
+    },
+    "sha256": "8091071e938d5e1811271afcd0b7b12c8aec4371a00f62d93d39e34f61dbb5f9",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116281,
+      "mirror_wins": 0,
+      "peak": 150325,
+      "ticks": 46990,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116286,
+        "peak": 150330,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 16493,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 81363,
+        "peak": 134486,
+        "ticks": 16492
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91137,
+        "peak": 140532,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18897,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 80925,
+        "peak": 130916,
+        "ticks": 18896
+      }
+    ],
+    "label": "c149-assembly-s1-02",
+    "results": "1194e2162983ca848842474becc8bc404be43db32ac8d144c724440d1a2c4bbe",
+    "run": "m3-c149-assembly-s1-02-20261231T022907053836Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 0,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 2
+    },
+    "sha256": "1afd105d8d3071ee48ea35e5ee7176266d7011b8ffe75167fb03da91b0d4b5bc",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116286,
+      "mirror_wins": 0,
+      "peak": 150330,
+      "ticks": 53020,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 11564,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 83404,
+        "peak": 133494,
+        "ticks": 11563
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18197,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 82993,
+        "peak": 127682,
+        "ticks": 18196
+      }
+    ],
+    "label": "c149-assembly-s1-03",
+    "results": "ff5994678a62ce1e47d7630566549ddf7019d2899e2046aca0c891c8e0aa718b",
+    "run": "m3-c149-assembly-s1-03-20261231T023055032549Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 5,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 3
+    },
+    "sha256": "b6bdb220d0d7323b00433c9d5c7c719140e58637be5f4c836d31afe1df88834c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 47391,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16998,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 69137,
+        "peak": 132588,
+        "ticks": 16997
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 18197,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 82993,
+        "peak": 127682,
+        "ticks": 18196
+      }
+    ],
+    "label": "c149-assembly-s1-04",
+    "results": "97aec8319e09f878882ffa6deca7e008bd66f106a5dd1464988a29ed9959a487",
+    "run": "m3-c149-assembly-s1-04-20261231T023229014038Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 7,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 4
+    },
+    "sha256": "a73724e5d4531aaadb23fdd5ccc034664d7fdf631a8604047bd97abe202a0f2b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 52825,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14010,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 65909,
+        "peak": 143145,
+        "ticks": 14009
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9544,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 81147,
+        "peak": 126560,
+        "ticks": 9543
+      }
+    ],
+    "label": "c149-assembly-s1-05",
+    "results": "b4fb2df2ebfe2e7178204b1802525316047f1a21e798615aa230dd8bbe3d7a1c",
+    "run": "m3-c149-assembly-s1-05-20261231T023424143621Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 8,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 5
+    },
+    "sha256": "edbd00e49fd96cc15c90f7da1a347f22c1552f6bbb8fe9c4312d2a0d9dc9db5c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 41184,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 14124,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 64043,
+        "peak": 139075,
+        "ticks": 14123
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 5
+        },
+        "guards": 18865,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 76761,
+        "peak": 122058,
+        "ticks": 18864
+      }
+    ],
+    "label": "c149-assembly-s1-06",
+    "results": "6a9ba8ec8e8b42021aa8a6b402b5572e761d36054b745e8fe1fcf552f91afe00",
+    "run": "m3-c149-assembly-s1-06-20261231T023539165271Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 9,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 6
+    },
+    "sha256": "375f98135eb07a260a9caaca3e853e0bf84230c99c15a1cd9db47cc408e50747",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 50619,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 10729,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 90621,
+        "peak": 147862,
+        "ticks": 10728
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 19079,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 81477,
+        "peak": 126984,
+        "ticks": 19078
+      }
+    ],
+    "label": "c149-assembly-s1-07",
+    "results": "d7ccf69e71f77a32c028ae34968fbee98996257c557cadee6844dc2e579435b4",
+    "run": "m3-c149-assembly-s1-07-20261231T023724623840Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 10,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 7
+    },
+    "sha256": "994f19990f76792c843690cbee2373145335a6e1c823963f838d97f9c0c615a9",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 47438,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18888,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 67197,
+        "peak": 141065,
+        "ticks": 18887
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 14818,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 81846,
+        "peak": 133099,
+        "ticks": 14817
+      }
+    ],
+    "label": "c149-assembly-s1-08",
+    "results": "4bb1c63e85b92e89d3e743e0e379308fd8f42ffbf5d794db9837befa6cf9a9c5",
+    "run": "m3-c149-assembly-s1-08-20261231T023904091295Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 12,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 8
+    },
+    "sha256": "1e793f6eb79b6dbb8d26835fbbcc41e5cbac22ba7b6ce28c140bfd331cf10e4e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 51336,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17263,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 78468,
+        "peak": 136861,
+        "ticks": 17262
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 17454,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 79839,
+        "peak": 127650,
+        "ticks": 17453
+      }
+    ],
+    "label": "c149-assembly-s1-09",
+    "results": "4dcc9ba57dc9bd6992fbd2d0b43cd569febe64dba9b809a10c39335efcbd74c3",
+    "run": "m3-c149-assembly-s1-09-20261231T024024154845Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 13,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 9
+    },
+    "sha256": "0e372a35b035b171b0ba6dd69ef47de98e7ecdaee68cf0d4175c03073e5917ca",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 52347,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 17969,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71853,
+        "peak": 140688,
+        "ticks": 17968
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 16789,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 77239,
+        "peak": 121839,
+        "ticks": 16788
+      }
+    ],
+    "label": "c149-assembly-s1-10",
+    "results": "c303f891909de60fc578c4e62cc933bd3d70ebc5ad3a7d53726958a7d0d2ebec",
+    "run": "m3-c149-assembly-s1-10-20261231T024159918288Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 14,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 10
+    },
+    "sha256": "0a08033105e0f63bb2998456ebc64293b6a78392c9e636cdbeb27e94b755762e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 52388,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20041,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 70836,
+        "peak": 134633,
+        "ticks": 20040
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9664,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 85013,
+        "peak": 124978,
+        "ticks": 9663
+      }
+    ],
+    "label": "c149-assembly-s1-11",
+    "results": "21ed3abbea2e258cba60720cf4b5d13b617abb175e417cbd94fc23b11979cc15",
+    "run": "m3-c149-assembly-s1-11-20261231T024330491011Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 15,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 11
+    },
+    "sha256": "6e2b878131de0d29d8c37f7b42dae48074befaa1312c219a5475f9733404f95b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 47335,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 13451,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 69128,
+        "peak": 138533,
+        "ticks": 13450
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17090,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 78131,
+        "peak": 121522,
+        "ticks": 17089
+      }
+    ],
+    "label": "c149-assembly-s1-12",
+    "results": "b869bc6e3ffef5d45d3cc01fbba1f6d38c68cfc13cecb4960aec2b89f5d21b76",
+    "run": "m3-c149-assembly-s1-12-20261231T024445900396Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 16,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 12
+    },
+    "sha256": "1ef4b86a634bd60dff6b7cf24a83bbe99c29d86ce45b5f382d8a600d5d75b208",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 48171,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18686,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 75597,
+        "peak": 135392,
+        "ticks": 18685
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9676,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 87753,
+        "peak": 121486,
+        "ticks": 9675
+      }
+    ],
+    "label": "c149-assembly-s1-13",
+    "results": "dfb5da632b2485eb41cad5159abd1f20cb6a5247ac55930289ab3831de625729",
+    "run": "m3-c149-assembly-s1-13-20261231T024610229809Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 17,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 13
+    },
+    "sha256": "a237bdf33830dcb7e3b4ca9bf133484565a8be3086a85feb2e0f45571d576a40",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 45992,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16800,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 81670,
+        "peak": 129055,
+        "ticks": 16799
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18897,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 80974,
+        "peak": 130965,
+        "ticks": 18896
+      }
+    ],
+    "label": "c149-assembly-s1-14",
+    "results": "6029fd6ad8e95ef8fc244a22ea740989a804c885c34aa5cba39208c694fe1d5b",
+    "run": "m3-c149-assembly-s1-14-20261231T024803712898Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 18,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 14
+    },
+    "sha256": "2cfebad72d625c1ed28f08337adea598cc1826454eb51a18f8c8e744cd84aaa3",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 53327,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 16800,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 81670,
+        "peak": 129055,
+        "ticks": 16799
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18667,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 85080,
+        "peak": 126832,
+        "ticks": 18666
+      }
+    ],
+    "label": "c149-assembly-s1-15",
+    "results": "ffe97ee752c6f438bfbfd24979adf997cda3a3d16f44ed4b8f6c33ca2a5629ac",
+    "run": "m3-c149-assembly-s1-15-20261231T024941904402Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 20,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 15
+    },
+    "sha256": "db69d7a4961bcebeec884e7162f250607d9cd85768d434aba465f7ea8de78bbc",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 53097,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17885,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 67969,
+        "peak": 130292,
+        "ticks": 17884
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 18667,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 85080,
+        "peak": 126832,
+        "ticks": 18666
+      }
+    ],
+    "label": "c149-assembly-s1-16",
+    "results": "74bac00a5055ef9f73d653f191642d0e1ccd0accc7406f27697ac24cc3b14882",
+    "run": "m3-c149-assembly-s1-16-20261231T025135760664Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 22,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 16
+    },
+    "sha256": "14c0eaa71d8f114773505a313acbb72556aa0449ceccc04d67776dde4ab3854e",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 54182,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71449,
+        "peak": 136516,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121488,
+        "ticks": 9843
+      }
+    ],
+    "label": "c149-assembly-s1-17",
+    "results": "b39651d7abe708306de4bf1f7969d19fe43087adc14dbaadf0ffcc0e68a26748",
+    "run": "m3-c149-assembly-s1-17-20261231T025334301868Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 22
+      },
+      "stage": 1,
+      "variant": 17
+    },
+    "sha256": "5b67215177f3e89b4fa9299d4b2bd8a82348af1566f2441b79afc8dc3454d5b3",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 46990,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71449,
+        "peak": 136516,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121488,
+        "ticks": 9843
+      }
+    ],
+    "label": "c149-assembly-s1-18",
+    "results": "c21efd256a75a8c581ce9527363eadb96811c8007040b1cc3b5c6699f2e921b2",
+    "run": "m3-c149-assembly-s1-18-20261231T025453082052Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 30
+      },
+      "stage": 1,
+      "variant": 18
+    },
+    "sha256": "7195ec9fd3a7c4502a93c2765ac201a0405c82cd2afdc7163f7df44e91886e03",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 46990,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71449,
+        "peak": 136516,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121488,
+        "ticks": 9843
+      }
+    ],
+    "label": "c149-assembly-s1-19",
+    "results": "0a2a05e9e1fc513b56ecbdf4d914dcfee85c965b473cc02a1db1ae8555b03380",
+    "run": "m3-c149-assembly-s1-19-20261231T025600868614Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 50
+      },
+      "stage": 1,
+      "variant": 19
+    },
+    "sha256": "53f8d0c3d622ef7b0df878997a0632bee63dd2b95fe4959deac96e9127130b04",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 46990,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71449,
+        "peak": 136516,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121488,
+        "ticks": 9843
+      }
+    ],
+    "label": "c149-assembly-s1-20",
+    "results": "2bb8d3c8628e775e070a8f61c299adff95d3396cdd0713938b9deda0342cdc9b",
+    "run": "m3-c149-assembly-s1-20-20261231T025716360984Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 60
+      },
+      "stage": 1,
+      "variant": 20
+    },
+    "sha256": "c7e09bc495715458ae3d0d33e181cfdaedf1a34f2670ba38a8d5903679c9c683",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 46990,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71449,
+        "peak": 136516,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121488,
+        "ticks": 9843
+      }
+    ],
+    "label": "c149-assembly-s1-21",
+    "results": "fbfd715e64f63d33c4a3cade46e92e5fc25f030bd7e400a83de742c2b8ba4388",
+    "run": "m3-c149-assembly-s1-21-20261231T025830274234Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 72
+      },
+      "stage": 1,
+      "variant": 21
+    },
+    "sha256": "b3905a0c1f769afcce6246511ff0d53c48ce3edc4c8f672298ae4edac739601c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 46990,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116284,
+        "peak": 150328,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19887,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 83445,
+        "peak": 142597,
+        "ticks": 19886
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91135,
+        "peak": 140530,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 17922,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 61681,
+        "peak": 129816,
+        "ticks": 17921
+      }
+    ],
+    "label": "c149-assembly-s1-22",
+    "results": "60af69d4f85025573a78058cf0704251dc15fd2f8b5673a4d5fb121e028dfc79",
+    "run": "m3-c149-assembly-s1-22-20261231T025939097944Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 8,
+        "HARD_GROUP": 25,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 22
+    },
+    "sha256": "10c58893b1d9852400f2f9a6893aa6365d0af2fec70d9f7dbf6a2c510dbb8fea",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116284,
+      "mirror_wins": 0,
+      "peak": 150328,
+      "ticks": 55439,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17851,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 60098,
+        "peak": 140436,
+        "ticks": 17850
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18426,
+        "key": "YS054",
+        "outcome": "loss",
+        "p99": 68896,
+        "peak": 126968,
+        "ticks": 18425
+      }
+    ],
+    "label": "c149-assembly-s1-23",
+    "results": "31940c296f95a09900b6904b4a142500b3565605c4a6bb93bde2b887b9310cf0",
+    "run": "m3-c149-assembly-s1-23-20261231T030059551354Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 14,
+        "HARD_GROUP": 26,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 23
+    },
+    "sha256": "6e92956e459836ad40bf96b89f1cfe3836520c6121283ebb9a5b9b526ce59109",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "win": 2
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 53907,
+      "total": 4,
+      "wins": 2
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 9298,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 89559,
+        "peak": 138298,
+        "ticks": 9297
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 8155,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 95021,
+        "peak": 128648,
+        "ticks": 8154
+      }
+    ],
+    "label": "c149-assembly-s1-24",
+    "results": "dde804dfb656e0b4705d2876ef053865c8cac09cea48784eb8d7de2b033dab57",
+    "run": "m3-c149-assembly-s1-24-20261231T030225117595Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 9,
+        "HARD_GROUP": 28,
+        "HARD_SHARE": 42
+      },
+      "stage": 1,
+      "variant": 24
+    },
+    "sha256": "6c442b7b5643082ed329717a9c180b82c4da17ae573a68b6b59d8426c79490f1",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "win": 4
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 150331,
+      "ticks": 35083,
+      "total": 4,
+      "wins": 4
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 1",
+    "details": [
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 115513,
+        "peak": 149477,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16640,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90982,
+        "peak": 137083,
+        "ticks": 16639
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90344,
+        "peak": 139659,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 8891,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 99563,
+        "peak": 127054,
+        "ticks": 8890
+      }
+    ],
+    "label": "c149-assembly-s1-25",
+    "results": "ec147c75879c33328585fa900768072616aed856c2b977c87a9a13a230cabd0b",
+    "run": "m3-c149-assembly-s1-25-20261231T030324245288Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42,
+        "HARD_STYLE": 2
+      },
+      "stage": 1,
+      "variant": 25
+    },
+    "sha256": "79848b171163a9d88a87818a64eb8b56bf63ade30774329e177421cb7d02b0ea",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 3
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115513,
+      "mirror_wins": 0,
+      "peak": 149477,
+      "ticks": 43161,
+      "total": 4,
+      "wins": 3
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11032,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 85586,
+        "peak": 156688,
+        "ticks": 11031
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98742,
+        "peak": 153753,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100673,
+        "peak": 145762,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100825,
+        "peak": 137227,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87081,
+        "peak": 136567,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92702,
+        "peak": 151556,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99298,
+        "peak": 148127,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75613,
+        "peak": 149450,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112223,
+        "peak": 152514,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23632,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 51351,
+        "peak": 152808,
+        "ticks": 23631
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99670,
+        "peak": 132183,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93963,
+        "peak": 135034,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 9298,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 89559,
+        "peak": 138298,
+        "ticks": 9297
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 8155,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 95021,
+        "peak": 128648,
+        "ticks": 8154
+      }
+    ],
+    "label": "c149-assembly-s2-24",
+    "results": "bdbc2966e064832d1769416398b7e42dd7eb6aaf0af8ce37e0dad2048443ebb2",
+    "run": "m3-c149-assembly-s2-24-20261231T030414980635Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 9,
+        "HARD_GROUP": 28,
+        "HARD_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 24
+    },
+    "sha256": "6c442b7b5643082ed329717a9c180b82c4da17ae573a68b6b59d8426c79490f1",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "win": 16
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 156688,
+      "ticks": 183112,
+      "total": 16,
+      "wins": 16
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 40001,
+        "key": "YS001",
+        "outcome": "timeout",
+        "p99": 60737,
+        "peak": 163466,
+        "ticks": 40000
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 97888,
+        "peak": 152799,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100079,
+        "peak": 144898,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 99971,
+        "peak": 136353,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 86527,
+        "peak": 135813,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92117,
+        "peak": 150712,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 98474,
+        "peak": 147273,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 74859,
+        "peak": 148566,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 111489,
+        "peak": 151680,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23100,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 70949,
+        "peak": 152288,
+        "ticks": 23099
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 98806,
+        "peak": 131329,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93229,
+        "peak": 134160,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 115513,
+        "peak": 149477,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16640,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 90982,
+        "peak": 137083,
+        "ticks": 16639
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 90344,
+        "peak": 139659,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 8891,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 99563,
+        "peak": 127054,
+        "ticks": 8890
+      }
+    ],
+    "label": "c149-assembly-s2-25",
+    "results": "ba85da6185f1e2b220122fa4048b1a056ad7103d1ed82eafc7a3bcdb35ea7352",
+    "run": "m3-c149-assembly-s2-25-20261231T030616223648Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42,
+        "HARD_STYLE": 2
+      },
+      "stage": 2,
+      "variant": 25
+    },
+    "sha256": "79848b171163a9d88a87818a64eb8b56bf63ade30774329e177421cb7d02b0ea",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 2,
+            "timeout": 1,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 115513,
+      "mirror_wins": 0,
+      "peak": 163466,
+      "ticks": 219627,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11062,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 83161,
+        "peak": 168798,
+        "ticks": 11061
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98742,
+        "peak": 153753,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100673,
+        "peak": 145762,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100825,
+        "peak": 137227,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87081,
+        "peak": 136567,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92702,
+        "peak": 151556,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99298,
+        "peak": 148127,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75613,
+        "peak": 149450,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112223,
+        "peak": 152514,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 8719,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 82088,
+        "peak": 145114,
+        "ticks": 8718
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99670,
+        "peak": 132183,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93963,
+        "peak": 135034,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14010,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 65909,
+        "peak": 143145,
+        "ticks": 14009
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9544,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 81147,
+        "peak": 126560,
+        "ticks": 9543
+      }
+    ],
+    "label": "c149-assembly-s2-05",
+    "results": "55ef06b9b68701237e40bdc52fa5c5dae193fda6ee86f747cb83af461c8ced19",
+    "run": "m3-c149-assembly-s2-05-20261231T031020047805Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 8,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 5
+    },
+    "sha256": "edbd00e49fd96cc15c90f7da1a347f22c1552f6bbb8fe9c4312d2a0d9dc9db5c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 15
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 168798,
+      "ticks": 174330,
+      "total": 16,
+      "wins": 15
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 27027,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 70431,
+        "peak": 168392,
+        "ticks": 27026
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98742,
+        "peak": 153753,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100673,
+        "peak": 145762,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100825,
+        "peak": 137227,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87081,
+        "peak": 136567,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92702,
+        "peak": 151556,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99298,
+        "peak": 148127,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75613,
+        "peak": 149450,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112223,
+        "peak": 152514,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 16040,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 64498,
+        "peak": 146233,
+        "ticks": 16039
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99670,
+        "peak": 132183,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93963,
+        "peak": 135034,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 20041,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 70836,
+        "peak": 134633,
+        "ticks": 20040
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9664,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 85013,
+        "peak": 124978,
+        "ticks": 9663
+      }
+    ],
+    "label": "c149-assembly-s2-11",
+    "results": "511c2138ea6a85bb0daafc32d60d2ce1f569b5793e91f78d982b1deea97519e7",
+    "run": "m3-c149-assembly-s2-11-20261231T031221309578Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 15,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 11
+    },
+    "sha256": "6e2b878131de0d29d8c37f7b42dae48074befaa1312c219a5475f9733404f95b",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 168392,
+      "ticks": 203767,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 2",
+    "details": [
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 21207,
+        "key": "YS001",
+        "outcome": "loss",
+        "p99": 73594,
+        "peak": 163336,
+        "ticks": 21206
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98742,
+        "peak": 153753,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100673,
+        "peak": 145762,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100825,
+        "peak": 137227,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87081,
+        "peak": 136567,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92702,
+        "peak": 151556,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99298,
+        "peak": 148127,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75613,
+        "peak": 149450,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112223,
+        "peak": 152514,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 2
+        },
+        "guards": 17665,
+        "key": "YS040",
+        "outcome": "loss",
+        "p99": 67609,
+        "peak": 159247,
+        "ticks": 17664
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99670,
+        "peak": 132183,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93963,
+        "peak": 135034,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 18686,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 75597,
+        "peak": 135392,
+        "ticks": 18685
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9676,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 87753,
+        "peak": 121486,
+        "ticks": 9675
+      }
+    ],
+    "label": "c149-assembly-s2-13",
+    "results": "689fc5726cb6909d45738a1d0196aa5d2631f5739f4044906f3bae36e6941a67",
+    "run": "m3-c149-assembly-s2-13-20261231T031455096768Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 17,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 13
+    },
+    "sha256": "a237bdf33830dcb7e3b4ca9bf133484565a8be3086a85feb2e0f45571d576a40",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 3,
+            "win": 13
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 163336,
+      "ticks": 198229,
+      "total": 16,
+      "wins": 13
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 10882,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 86588,
+        "peak": 168826,
+        "ticks": 10881
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98736,
+        "peak": 153747,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100667,
+        "peak": 145756,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100819,
+        "peak": 137221,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87075,
+        "peak": 136561,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92696,
+        "peak": 151550,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99292,
+        "peak": 148121,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75607,
+        "peak": 149444,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112217,
+        "peak": 152508,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 67013,
+        "peak": 143359,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99664,
+        "peak": 132177,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93957,
+        "peak": 135028,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116281,
+        "peak": 150325,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71443,
+        "peak": 136510,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91132,
+        "peak": 140527,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121482,
+        "ticks": 9843
+      }
+    ],
+    "label": "c149-assembly-s2-01",
+    "results": "da961e590384e274dc806181bc7b871ff9c6714dbd4bb7c64b253d99a159ed9c",
+    "run": "m3-c149-assembly-s2-01-20261231T031659295501Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 2,
+      "variant": 1
+    },
+    "sha256": "8091071e938d5e1811271afcd0b7b12c8aec4371a00f62d93d39e34f61dbb5f9",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 15
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116281,
+      "mirror_wins": 0,
+      "peak": 168826,
+      "ticks": 186359,
+      "total": 16,
+      "wins": 15
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 2",
+    "details": [
+      {
+        "events": {},
+        "guards": 11572,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 81124,
+        "peak": 161403,
+        "ticks": 11571
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98742,
+        "peak": 153753,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100673,
+        "peak": 145762,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100825,
+        "peak": 137227,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87081,
+        "peak": 136567,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92702,
+        "peak": 151556,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99298,
+        "peak": 148127,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75613,
+        "peak": 149450,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112223,
+        "peak": 152514,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 15122,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 67019,
+        "peak": 143365,
+        "ticks": 15121
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99670,
+        "peak": 132183,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93963,
+        "peak": 135034,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 19516,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 71449,
+        "peak": 136516,
+        "ticks": 19515
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9844,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 86785,
+        "peak": 121488,
+        "ticks": 9843
+      }
+    ],
+    "label": "c149-assembly-s2-17",
+    "results": "14a0faeeb533fcffba2928d2b09d9450197ed2f231b3e66f8ca16903c1e4ecba",
+    "run": "m3-c149-assembly-s2-17-20261231T031845368599Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 11,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 22
+      },
+      "stage": 2,
+      "variant": 17
+    },
+    "sha256": "5b67215177f3e89b4fa9299d4b2bd8a82348af1566f2441b79afc8dc3454d5b3",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 15
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 116287,
+      "mirror_wins": 0,
+      "peak": 161403,
+      "ticks": 187049,
+      "total": 16,
+      "wins": 15
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 11032,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 85586,
+        "peak": 156688,
+        "ticks": 11031
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98742,
+        "peak": 153753,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100673,
+        "peak": 145762,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100825,
+        "peak": 137227,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87081,
+        "peak": 136567,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92702,
+        "peak": 151556,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 96218,
+        "peak": 136880,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 107657,
+        "peak": 137646,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 113000,
+        "peak": 147794,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 103486,
+        "peak": 129660,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 87873,
+        "peak": 130599,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 108475,
+        "peak": 130684,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 82808,
+        "peak": 147157,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 124018,
+        "peak": 148679,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 119381,
+        "peak": 142586,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 116513,
+        "peak": 154232,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 96370,
+        "peak": 140720,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 124117,
+        "peak": 151492,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99298,
+        "peak": 148127,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75613,
+        "peak": 149450,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112223,
+        "peak": 152514,
+        "ticks": 7244
+      },
+      {
+        "events": {
+          "regroup": 1
+        },
+        "guards": 23632,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 51351,
+        "peak": 152808,
+        "ticks": 23631
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 108029,
+        "peak": 147602,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 100304,
+        "peak": 139669,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99670,
+        "peak": 132183,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93963,
+        "peak": 135034,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {},
+        "guards": 9298,
+        "key": "YS052",
+        "outcome": "win",
+        "p99": 89559,
+        "peak": 138298,
+        "ticks": 9297
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 8155,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 95021,
+        "peak": 128648,
+        "ticks": 8154
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 123683,
+        "peak": 154780,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 71218,
+        "peak": 139692,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 118825,
+        "peak": 140005,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 96471,
+        "peak": 125524,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 123224,
+        "peak": 157669,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 87060,
+        "peak": 124562,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 127341,
+        "peak": 150865,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 134405,
+        "peak": 151621,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 124484,
+        "peak": 151503,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 134504,
+        "peak": 163181,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 89721,
+        "peak": 162018,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 130906,
+        "peak": 151399,
+        "ticks": 8157
+      },
+      {
+        "events": {},
+        "guards": 8348,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110105,
+        "peak": 137090,
+        "ticks": 8347
+      },
+      {
+        "events": {},
+        "guards": 7459,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 97040,
+        "peak": 127438,
+        "ticks": 7458
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103126,
+        "peak": 136894,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102878,
+        "peak": 154628,
+        "ticks": 7246
+      },
+      {
+        "events": {},
+        "guards": 8190,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 102666,
+        "peak": 144583,
+        "ticks": 8189
+      },
+      {
+        "events": {},
+        "guards": 7735,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 130036,
+        "peak": 158708,
+        "ticks": 7734
+      }
+    ],
+    "label": "c149-assembly-s3-24",
+    "results": "a7ccc0561208a7f1ad81ec30f709812261eea0ec42f5c5663b396aa324a5fefb",
+    "run": "m3-c149-assembly-s3-24-20261231T032021804617Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 9,
+        "HARD_GROUP": 28,
+        "HARD_SHARE": 42
+      },
+      "stage": 3,
+      "variant": 24
+    },
+    "sha256": "6c442b7b5643082ed329717a9c180b82c4da17ae573a68b6b59d8426c79490f1",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "win": 48
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 134504,
+      "mirror_wins": 0,
+      "peak": 163181,
+      "ticks": 419730,
+      "total": 48,
+      "wins": 48
+    }
+  },
+  {
+    "change": "How should troops gather short of the visible armed economy? Shift only the setback, arrival requirement or size of the protected industrial column. Keep neutral-engineer timing, ordinary towns and open routes fixed. Recheck every pair known to activate and then all 48 trials. Stage 3",
+    "details": [
+      {
+        "events": {},
+        "guards": 11062,
+        "key": "YS001",
+        "outcome": "win",
+        "p99": 83161,
+        "peak": 168798,
+        "ticks": 11061
+      },
+      {
+        "events": {},
+        "guards": 8251,
+        "key": "YS002",
+        "outcome": "win",
+        "p99": 98742,
+        "peak": 153753,
+        "ticks": 8250
+      },
+      {
+        "events": {},
+        "guards": 13190,
+        "key": "YS003",
+        "outcome": "win",
+        "p99": 100673,
+        "peak": 145762,
+        "ticks": 13189
+      },
+      {
+        "events": {},
+        "guards": 9220,
+        "key": "YS004",
+        "outcome": "win",
+        "p99": 100825,
+        "peak": 137227,
+        "ticks": 9219
+      },
+      {
+        "events": {
+          "regroup": 4
+        },
+        "guards": 27952,
+        "key": "YS005",
+        "outcome": "win",
+        "p99": 87081,
+        "peak": 136567,
+        "ticks": 27951
+      },
+      {
+        "events": {},
+        "guards": 13222,
+        "key": "YS006",
+        "outcome": "win",
+        "p99": 92702,
+        "peak": 151556,
+        "ticks": 13221
+      },
+      {
+        "events": {},
+        "guards": 7523,
+        "key": "YS013",
+        "outcome": "win",
+        "p99": 96218,
+        "peak": 136880,
+        "ticks": 7522
+      },
+      {
+        "events": {},
+        "guards": 6707,
+        "key": "YS014",
+        "outcome": "win",
+        "p99": 107657,
+        "peak": 137646,
+        "ticks": 6706
+      },
+      {
+        "events": {},
+        "guards": 6625,
+        "key": "YS015",
+        "outcome": "win",
+        "p99": 113000,
+        "peak": 147794,
+        "ticks": 6624
+      },
+      {
+        "events": {},
+        "guards": 7036,
+        "key": "YS016",
+        "outcome": "win",
+        "p99": 103486,
+        "peak": 129660,
+        "ticks": 7035
+      },
+      {
+        "events": {},
+        "guards": 6498,
+        "key": "YS017",
+        "outcome": "win",
+        "p99": 87873,
+        "peak": 130599,
+        "ticks": 6497
+      },
+      {
+        "events": {},
+        "guards": 6081,
+        "key": "YS018",
+        "outcome": "win",
+        "p99": 108475,
+        "peak": 130684,
+        "ticks": 6080
+      },
+      {
+        "events": {},
+        "guards": 6893,
+        "key": "YS025",
+        "outcome": "win",
+        "p99": 82808,
+        "peak": 147157,
+        "ticks": 6892
+      },
+      {
+        "events": {},
+        "guards": 6197,
+        "key": "YS026",
+        "outcome": "win",
+        "p99": 124018,
+        "peak": 148679,
+        "ticks": 6196
+      },
+      {
+        "events": {},
+        "guards": 6565,
+        "key": "YS027",
+        "outcome": "win",
+        "p99": 119381,
+        "peak": 142586,
+        "ticks": 6564
+      },
+      {
+        "events": {},
+        "guards": 8600,
+        "key": "YS028",
+        "outcome": "win",
+        "p99": 116513,
+        "peak": 154232,
+        "ticks": 8599
+      },
+      {
+        "events": {},
+        "guards": 6430,
+        "key": "YS029",
+        "outcome": "win",
+        "p99": 96370,
+        "peak": 140720,
+        "ticks": 6429
+      },
+      {
+        "events": {},
+        "guards": 6275,
+        "key": "YS030",
+        "outcome": "win",
+        "p99": 124117,
+        "peak": 151492,
+        "ticks": 6274
+      },
+      {
+        "events": {},
+        "guards": 7094,
+        "key": "YS037",
+        "outcome": "win",
+        "p99": 99298,
+        "peak": 148127,
+        "ticks": 7093
+      },
+      {
+        "events": {},
+        "guards": 9601,
+        "key": "YS038",
+        "outcome": "win",
+        "p99": 75613,
+        "peak": 149450,
+        "ticks": 9600
+      },
+      {
+        "events": {},
+        "guards": 7245,
+        "key": "YS039",
+        "outcome": "win",
+        "p99": 112223,
+        "peak": 152514,
+        "ticks": 7244
+      },
+      {
+        "events": {},
+        "guards": 8719,
+        "key": "YS040",
+        "outcome": "win",
+        "p99": 82088,
+        "peak": 145114,
+        "ticks": 8718
+      },
+      {
+        "events": {},
+        "guards": 9632,
+        "key": "YS041",
+        "outcome": "win",
+        "p99": 108029,
+        "peak": 147602,
+        "ticks": 9631
+      },
+      {
+        "events": {},
+        "guards": 8563,
+        "key": "YS042",
+        "outcome": "win",
+        "p99": 100304,
+        "peak": 139669,
+        "ticks": 8562
+      },
+      {
+        "events": {},
+        "guards": 7478,
+        "key": "YS049",
+        "outcome": "win",
+        "p99": 99670,
+        "peak": 132183,
+        "ticks": 7477
+      },
+      {
+        "events": {},
+        "guards": 10124,
+        "key": "YS050",
+        "outcome": "win",
+        "p99": 93963,
+        "peak": 135034,
+        "ticks": 10123
+      },
+      {
+        "events": {},
+        "guards": 8635,
+        "key": "YS051",
+        "outcome": "win",
+        "p99": 116287,
+        "peak": 150331,
+        "ticks": 8634
+      },
+      {
+        "events": {
+          "regroup": 3
+        },
+        "guards": 14010,
+        "key": "YS052",
+        "outcome": "loss",
+        "p99": 65909,
+        "peak": 143145,
+        "ticks": 14009
+      },
+      {
+        "events": {},
+        "guards": 8999,
+        "key": "YS053",
+        "outcome": "win",
+        "p99": 91138,
+        "peak": 140533,
+        "ticks": 8998
+      },
+      {
+        "events": {},
+        "guards": 9544,
+        "key": "YS054",
+        "outcome": "win",
+        "p99": 81147,
+        "peak": 126560,
+        "ticks": 9543
+      },
+      {
+        "events": {},
+        "guards": 7681,
+        "key": "YS061",
+        "outcome": "win",
+        "p99": 123683,
+        "peak": 154780,
+        "ticks": 7680
+      },
+      {
+        "events": {},
+        "guards": 9192,
+        "key": "YS062",
+        "outcome": "win",
+        "p99": 71218,
+        "peak": 139692,
+        "ticks": 9191
+      },
+      {
+        "events": {},
+        "guards": 7323,
+        "key": "YS063",
+        "outcome": "win",
+        "p99": 118825,
+        "peak": 140005,
+        "ticks": 7322
+      },
+      {
+        "events": {},
+        "guards": 8079,
+        "key": "YS064",
+        "outcome": "win",
+        "p99": 96471,
+        "peak": 125524,
+        "ticks": 8078
+      },
+      {
+        "events": {},
+        "guards": 7453,
+        "key": "YS065",
+        "outcome": "win",
+        "p99": 123224,
+        "peak": 157669,
+        "ticks": 7452
+      },
+      {
+        "events": {},
+        "guards": 6812,
+        "key": "YS066",
+        "outcome": "win",
+        "p99": 87060,
+        "peak": 124562,
+        "ticks": 6811
+      },
+      {
+        "events": {},
+        "guards": 7049,
+        "key": "YS073",
+        "outcome": "win",
+        "p99": 127341,
+        "peak": 150865,
+        "ticks": 7048
+      },
+      {
+        "events": {},
+        "guards": 6908,
+        "key": "YS074",
+        "outcome": "win",
+        "p99": 134405,
+        "peak": 151621,
+        "ticks": 6907
+      },
+      {
+        "events": {},
+        "guards": 7415,
+        "key": "YS075",
+        "outcome": "win",
+        "p99": 124484,
+        "peak": 151503,
+        "ticks": 7414
+      },
+      {
+        "events": {},
+        "guards": 7277,
+        "key": "YS076",
+        "outcome": "win",
+        "p99": 134504,
+        "peak": 163181,
+        "ticks": 7276
+      },
+      {
+        "events": {},
+        "guards": 6882,
+        "key": "YS077",
+        "outcome": "win",
+        "p99": 89721,
+        "peak": 162018,
+        "ticks": 6881
+      },
+      {
+        "events": {},
+        "guards": 8158,
+        "key": "YS078",
+        "outcome": "win",
+        "p99": 130906,
+        "peak": 151399,
+        "ticks": 8157
+      },
+      {
+        "events": {},
+        "guards": 8348,
+        "key": "YS085",
+        "outcome": "win",
+        "p99": 110105,
+        "peak": 137090,
+        "ticks": 8347
+      },
+      {
+        "events": {},
+        "guards": 7459,
+        "key": "YS086",
+        "outcome": "win",
+        "p99": 97040,
+        "peak": 127438,
+        "ticks": 7458
+      },
+      {
+        "events": {},
+        "guards": 7817,
+        "key": "YS087",
+        "outcome": "win",
+        "p99": 103126,
+        "peak": 136894,
+        "ticks": 7816
+      },
+      {
+        "events": {},
+        "guards": 7247,
+        "key": "YS088",
+        "outcome": "win",
+        "p99": 102878,
+        "peak": 154628,
+        "ticks": 7246
+      },
+      {
+        "events": {},
+        "guards": 8190,
+        "key": "YS089",
+        "outcome": "win",
+        "p99": 102666,
+        "peak": 144583,
+        "ticks": 8189
+      },
+      {
+        "events": {},
+        "guards": 7735,
+        "key": "YS090",
+        "outcome": "win",
+        "p99": 130036,
+        "peak": 158708,
+        "ticks": 7734
+      }
+    ],
+    "label": "c149-assembly-s3-05",
+    "results": "dbfee13a855ac67ed16823bdc1bd4158ebcfea4e9d753c13e66cfa23ad809f2b",
+    "run": "m3-c149-assembly-s3-05-20261231T032247576197Z",
+    "settings": {
+      "design": "40746fa2168d9549b887cdcc9c8d446567ab425310e7c3c2cdf8bba30b90add8",
+      "settings": {
+        "HARD_GAP": 8,
+        "HARD_GROUP": 31,
+        "HARD_SHARE": 42
+      },
+      "stage": 3,
+      "variant": 5
+    },
+    "sha256": "edbd00e49fd96cc15c90f7da1a347f22c1552f6bbb8fe9c4312d2a0d9dc9db5c",
+    "summary": {
+      "counts": {
+        "YS": {
+          "vera": {
+            "loss": 1,
+            "win": 47
+          }
+        }
+      },
+      "full": false,
+      "healthy": true,
+      "max_p99": 134504,
+      "mirror_wins": 0,
+      "peak": 168798,
+      "ticks": 410948,
+      "total": 48,
+      "wins": 47
+    }
+  }
+]
