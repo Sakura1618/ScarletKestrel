@@ -156,7 +156,8 @@ pub const URBAN_ROUTE: i32 = 3;
 // 0 coordinated volleys, 1 direct attack, 2 protect units in mid-reload.
 pub const OPEN_STYLE: i32 = 2;
 pub const TOWN_STYLE: i32 = 2;
-pub const ARMED_LINE: i32 = 4;
+pub const RAID_GROUP: usize = 26;
+pub const RAID_STYLE: i32 = 1;
 pub const HARD_GROUP: usize = 31;
 pub const HARD_GAP: i32 = 11;
 pub const HARD_DANGER: i32 = 7;

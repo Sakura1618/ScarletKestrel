@@ -2,6 +2,16 @@
 //! commander field on another house. Identifiers cannot be stored here.
 use crate::{faction::Faction, tuning::*};
 
+/// Snapshot of the visible front at first readiness. Never stores a target
+/// reference or presumes that a missing enemy asset does not exist.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum Town {
+    Light,
+    Crowded(usize),
+    ArmedMine,
+    ArmorScreen,
+}
+
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
 pub struct Response {
     pub line: Option<Faction>,
@@ -9,8 +19,7 @@ pub struct Response {
     soviet_column: Option<usize>,
     pub covered_conscripts: bool,
     pub siege_objective: bool,
-    defended_economy: Option<bool>,
-    peer_force: Option<usize>,
+    town: Option<Town>,
 }
 
 impl Response {
@@ -117,7 +126,7 @@ impl Response {
         if own != Faction::Yuri
             || self.line != Some(Faction::Soviet)
             || !urban
-            || self.defended_economy.is_some()
+            || self.town.is_some()
             || live < URBAN_SQUAD
         {
             return false;
@@ -132,15 +141,14 @@ impl Response {
         let armor = seen
             .iter()
             .any(|c| matches!(c.kind, Kind::Tank | Kind::Support | Kind::Factory));
-        self.defended_economy = Some(match ARMED_LINE {
-            1 => mining,
-            2 => mining || armor,
-            3 => (mining || armor) && sites >= 2,
-            4 => mining || (armor && sites >= 2),
-            5 => armor,
-            _ => false,
-        });
-        if self.defended_economy == Some(false) && MASS_PERCENT > 0 {
+        // A visible mining line can absorb sustained damage. Keep the full
+        // column together. Against armor or a factory behind a screen, take
+        // the short route before more vehicles can reach the front.
+        self.town = Some(if mining {
+            Town::ArmedMine
+        } else if armor && sites >= 2 {
+            Town::ArmorScreen
+        } else {
             let foes = seen
                 .iter()
                 .filter(|c| {
@@ -149,16 +157,25 @@ impl Response {
                 .count();
             let desired = (foes * MASS_PERCENT as usize).div_ceil(100).min(44);
             if desired > URBAN_SQUAD {
-                self.peer_force = Some(desired);
+                Town::Crowded(desired)
+            } else {
+                Town::Light
             }
-        }
+        });
         true
     }
     pub fn peer_force(self) -> Option<usize> {
-        self.peer_force
+        if let Some(Town::Crowded(size)) = self.town {
+            Some(size)
+        } else {
+            None
+        }
     }
     pub fn guarded_mine(self) -> bool {
-        self.defended_economy == Some(true)
+        self.town == Some(Town::ArmedMine)
+    }
+    pub fn disrupt_armor(self) -> bool {
+        self.town == Some(Town::ArmorScreen)
     }
     pub fn squad(self, own: Faction) -> usize {
         if self.initiates(own) {
@@ -264,6 +281,37 @@ mod tests {
         assert_eq!(plan.peer_force(), Some(44));
         assert!(!plan.assess_cover(Faction::Yuri, true, URBAN_SQUAD, &[]));
         assert_eq!(plan.peer_force(), Some(44));
+    }
+
+    #[test]
+    fn a_visible_mine_takes_precedence_over_a_factory_raid() {
+        use crate::{economy::Kind, strategy::Contact};
+        let mut scout = Response::default();
+        scout.identify([0, 3, 0]);
+        let post = Contact {
+            structure: true,
+            ..Contact::default()
+        };
+        let factory = Contact {
+            kind: Kind::Factory,
+            ..post
+        };
+        let ore = Contact {
+            kind: Kind::Refinery,
+            ..post
+        };
+        for (seen, expected) in [
+            (&[factory, post][..], Town::Light),
+            (&[factory, post, post][..], Town::ArmorScreen),
+            (&[ore, post, post, factory][..], Town::ArmedMine),
+            (&[post, ore, factory, post][..], Town::ArmedMine),
+        ] {
+            let mut plan = scout;
+            assert!(!plan.assess_cover(Faction::Yuri, true, URBAN_SQUAD - 1, seen));
+            assert!(plan.assess_cover(Faction::Yuri, true, URBAN_SQUAD, seen));
+            assert!(!plan.assess_cover(Faction::Yuri, true, URBAN_SQUAD + 3, &[ore]));
+            assert_eq!(plan.town, Some(expected));
+        }
     }
 
     #[test]

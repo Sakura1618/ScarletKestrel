@@ -175,10 +175,13 @@ impl Player {
                 "SK defended_economy",
                 &[
                     n as i32,
-                    i32::from(self.response.guarded_mine()),
+                    i32::from(self.response.guarded_mine() || self.response.disrupt_armor()),
                     self.response.peer_force().unwrap_or(0) as i32,
                 ],
             );
+            if self.response.disrupt_armor() {
+                event("SK factory_raid", &[RAID_GROUP as i32]);
+            }
         }
         let launch = if self.replanned && self.response.facing_psychic_infantry(self.view.side) {
             // A late cancellation trades the armored route for infantry. Let
@@ -192,6 +195,8 @@ impl Player {
             }
         } else if let Some(mass) = self.response.peer_force() {
             mass
+        } else if self.response.disrupt_armor() {
+            RAID_GROUP
         } else if self.response.guarded_mine() {
             HARD_GROUP
         } else if self.urban {

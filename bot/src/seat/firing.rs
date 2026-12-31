@@ -8,6 +8,8 @@ impl Player {
         }
         if self.response.peer_force().is_some() {
             MASS_STYLE
+        } else if self.response.disrupt_armor() {
+            RAID_STYLE
         } else if self.response.guarded_mine() {
             HARD_STYLE
         } else if self.urban {

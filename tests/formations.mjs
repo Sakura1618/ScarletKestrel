@@ -33,7 +33,7 @@ function town({building="CAARMY01",neutral=false,miners=false,plant=false,gun=fa
     const ready=t>=firstSeen&&t<170;
     return {
       army:[...slots(1,1,"YACNST",8,8),...slots(1,2,"YABRCK",11,8),...slots(1,3,"BRUTE",10,12),
-            ...slots(t<73?14:t<144?25:t<225?31:46,30,"INIT",14,11)],
+            ...slots(t<73?14:t<115?25:t<144?26:t<225?31:46,30,"INIT",14,11)],
       contacts:[...slots(foes,500,"E2",44,34),...(!neutral?site:[]),
                 ...slots(+(miners&&ready),563,"HARV",41,29),...slots(+(plant&&ready),566,"NAWEAP",44,30),
                 ...slots(+(gun&&ready),569,"NALASR",35,32)],
@@ -45,11 +45,16 @@ const ordinary=town(),mine=town({miners:true}),industrial=town({plant:true,gun:t
 const decisions=r=>log(r,"defended_economy").map(([,m])=>m.split(" ").slice(2).map(Number));
 assert(wave(ordinary)<144);
 assert.deepEqual(decisions(ordinary),[[25,0,0]]);
-for(const r of [mine,industrial]){
-  assert.deepEqual(decisions(r),[[25,1,0]]);
-  assert(wave(r)>=144);
-  assert.equal(log(r,"muster").length,1);
-}
+for(const r of [mine,industrial]) assert.deepEqual(decisions(r),[[25,1,0]]);
+assert(wave(mine)>=144);
+assert.equal(log(mine,"muster").length,1);
+assert(wave(industrial)>=115&&wave(industrial)<144);
+assert.equal(log(industrial,"factory_raid").length,1);
+assert.equal(log(industrial,"muster").length,0);
+assert.deepEqual(industrial,town({plant:true,gun:true,...shifted}));
+const both=town({miners:true,plant:true,gun:true});
+assert.equal(log(both,"factory_raid").length,0);
+assert(wave(both)>=144);
 assert.deepEqual(mine,town({miners:true,...shifted}));
 assert.deepEqual(decisions(town({miners:true,firstSeen:125})),[[25,0,0]]);
 assert.deepEqual(decisions(town({plant:true})),[[25,0,0]]);
