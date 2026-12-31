@@ -166,3 +166,9 @@ pub const INITIATE_GROUP: usize = 21;
 pub const INITIATE_FIRE: i32 = 6;
 pub const BUILDUP_GROUP: usize = 28;
 pub const BUILDUP_FIRE: i32 = 1;
+
+// Optional late vehicle factories, with cash held back for units.
+pub const MOTOR_LIMIT: i32 = 3;
+// Protect the first replacement order. Mixed columns can hold more in reserve.
+pub const UNIT_BUFFER: i32 = 1000;
+pub const GUARD_CASH: i32 = 1000;

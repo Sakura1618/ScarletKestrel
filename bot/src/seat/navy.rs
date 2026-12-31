@@ -18,7 +18,7 @@ pub(super) struct Fleet {
     sea_contact: Option<i32>,
     escorts: usize,
     replacement_after: i32,
-    investing: bool,
+    pub(super) investing: bool,
     siege: crate::seaborne::Siege,
 }
 

@@ -1,6 +1,14 @@
 //! Mineral routing, building priorities and legal placement.
 use super::*;
 
+/// Only an accepted optional order can enter Pending. No target or actor ID is retained.
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub(super) enum Extension {
+    Idle,
+    Pending,
+    Blocked,
+}
+
 impl Player {
     pub(super) fn mining(&mut self, now: i32, roster: &Roster, home: Point) {
         self.oil_plan(now, roster, home);
@@ -162,8 +170,23 @@ impl Player {
         }
         if self.view.own(Prop::Factory_Building_Ready) != 0 {
             let k = self.view.kind(self.view.own(Prop::Factory_Building_Type));
+            if k != Kind::Factory && self.extension == Extension::Pending {
+                self.extension = Extension::Idle;
+            }
             if k == Kind::Other {
                 return;
+            }
+            // An optional extension cannot permanently occupy the building queue.
+            if k == Kind::Factory
+                && roster.base.factories >= 2
+                && self.place_failures >= 48
+                && self.extension == Extension::Pending
+            {
+                self.extension = Extension::Blocked;
+                if self.submit(Order::cancel_production(self.view.ty(k))) {
+                    event("SK extension_cancel", &[roster.base.factories]);
+                    return;
+                }
             }
             if k == Kind::Dock && self.place_failures >= 24 {
                 self.navy.retry = now + 1800;
@@ -208,6 +231,12 @@ impl Player {
             }
             self.place_failures = self.place_failures.saturating_add(1);
             return;
+        }
+        if self.extension == Extension::Pending
+            && (self.view.own(Prop::Factory_Building_Queued) == 0
+                || self.view.kind(self.view.own(Prop::Factory_Building_Type)) != Kind::Factory)
+        {
+            self.extension = Extension::Idle;
         }
         self.placement = None;
         self.place_failures = 0;
@@ -269,6 +298,18 @@ impl Player {
                         self.attacks > 0,
                     )
                 })
+                .or_else(|| {
+                    if self.fallbacks < 2
+                        || self.infantry_pressure
+                        || self.intel.imminent
+                        || self.extension != Extension::Idle
+                        || self.navy.investing
+                    {
+                        None
+                    } else {
+                        self.view.side.extension(b, self.combined)
+                    }
+                })
             && !(k == Kind::Factory
                 && self.extra_wave()
                 && now < self.response.deadline(self.view.side)
@@ -276,6 +317,10 @@ impl Player {
             && self.view.permitted(k)
             && self.submit(Order::queue_production(self.view.ty(k)))
         {
+            if k == Kind::Factory && b.factories >= 2 {
+                self.extension = Extension::Pending;
+                event("SK extension", &[b.factories, b.cash]);
+            }
             event("SK build", &[k as i32]);
         }
     }

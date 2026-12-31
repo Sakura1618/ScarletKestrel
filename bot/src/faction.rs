@@ -155,6 +155,16 @@ impl Faction {
         )
     }
 
+    /// A refinery and a miner are separate assets in a truck economy.
+    /// Yuri's mobile refinery changes form, so keep its normal construction plan.
+    pub fn extension(self, base: Base, mixed: bool) -> Option<Kind> {
+        if self == Self::Yuri {
+            return None;
+        }
+        let retained = UNIT_BUFFER + if mixed { GUARD_CASH } else { 0 };
+        base.industry(MOTOR_LIMIT, retained)
+    }
+
     pub fn vehicle(
         self,
         b: Base,
@@ -182,6 +192,56 @@ impl Faction {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn optional_capacity_checks_actual_supply_and_economic_tree() {
+        let base = Base {
+            cash: 2000 + UNIT_BUFFER,
+            power: 2,
+            reserve: 50,
+            factories: 2,
+            miners: 4,
+            ..Base::default()
+        };
+        for side in [Faction::Allied, Faction::Soviet] {
+            assert_eq!(side.extension(base, false).is_some(), MOTOR_LIMIT > 2);
+            assert_eq!(
+                side.extension(base, true).is_some(),
+                MOTOR_LIMIT > 2 && GUARD_CASH == 0
+            );
+            assert_eq!(
+                side.extension(
+                    Base {
+                        cash: base.cash - 1,
+                        ..base
+                    },
+                    false
+                ),
+                None
+            );
+            assert_eq!(
+                side.extension(
+                    Base {
+                        cash: base.cash + GUARD_CASH,
+                        ..base
+                    },
+                    true
+                )
+                .is_some(),
+                MOTOR_LIMIT > 2
+            );
+        }
+        assert_eq!(
+            Faction::Yuri.extension(
+                Base {
+                    cash: 12000,
+                    ..base
+                },
+                true
+            ),
+            None
+        );
+    }
+
     #[test]
     fn foundations_keep_public_axes_and_faction_variants() {
         assert_eq!(Faction::Allied.foundation(Kind::Barracks), Some((3, 2)));

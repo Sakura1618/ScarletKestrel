@@ -128,6 +128,24 @@ impl Base {
         None
     }
 
+    /// Only spend surplus cash on extra capacity, after established production.
+    pub fn industry(self, limit: i32, reserve: i32) -> Option<Kind> {
+        if self.miners < 3
+            || self.factories < 2
+            || self.factories >= limit
+            || self.power == 0
+            || self.reserve < 0
+            || self.cash < 2000 + reserve
+        {
+            return None;
+        }
+        Some(if self.reserve < 25 {
+            Kind::Power
+        } else {
+            Kind::Factory
+        })
+    }
+
     pub fn vehicle(self, imminent: bool, prioritize_armor: bool) -> Kind {
         if self.miners == 0
             || (!imminent && self.miners < 2)
@@ -166,6 +184,26 @@ pub fn site_cost(kind: Kind, at: Point, home: Point, ore: Option<Point>, outward
 mod tests {
     use super::*;
 
+    #[test]
+    fn a_factory_extension_respects_reserve_and_power() {
+        let b = Base {
+            cash: 3500,
+            miners: 3,
+            power: 2,
+            factories: 2,
+            reserve: 25,
+            ..Base::default()
+        };
+        assert_eq!(b.industry(3, 1500), Some(Kind::Factory));
+        assert_eq!(b.industry(2, 1000), None);
+        assert_eq!(b.industry(3, 1501), None);
+        assert_eq!(
+            Base { reserve: 24, ..b }.industry(3, 1500),
+            Some(Kind::Power)
+        );
+        assert_eq!(Base { miners: 2, ..b }.industry(3, 1500), None);
+        assert_eq!(Base { factories: 1, ..b }.industry(3, 0), None);
+    }
     #[test]
     fn opening_repair_and_loss_of_power() {
         let mut b = Base {
