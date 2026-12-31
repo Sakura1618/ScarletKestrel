@@ -54,7 +54,8 @@ impl Player {
         let Some(site) = target else {
             return;
         };
-        let front = self.view.side != Faction::Allied
+        let front = (self.view.side == Faction::Soviet
+            || (self.view.side == Faction::Yuri && crate::tuning::YURI_WELL > 0))
             && self.response.line == Some(Faction::Soviet)
             && CONSCRIPT_OIL > 0;
         if !(front
